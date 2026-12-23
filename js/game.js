@@ -7,7 +7,9 @@ import { DIFFICULTIES, RESULTS, SUBJECTS, dayName, opponentFor, scorelineFor } f
 
 const $ = (id) => document.getElementById(id);
 
-export async function startGame({ store, questions }) {
+// onHome runs each time the player comes back to the club.
+export async function startGame({ store, questions, onHome }) {
+  const known = new Set(questions.map(({ id }) => id));
   let next = null;
   // Questions in an unfinished match can't be used for training as well.
   let busyIds = [];
@@ -46,7 +48,8 @@ export async function startGame({ store, questions }) {
       .filter((match) => match.finishedAt)
       .sort((a, b) => a.finishedAt - b.finishedAt);
     const unfinished = matches
-      .filter((match) => !match.finishedAt)
+      // A backup from a newer version can hold questions this one doesn't have.
+      .filter((match) => !match.finishedAt && match.questionIds.every((id) => known.has(id)))
       .sort((a, b) => a.startedAt - b.startedAt)[0];
 
     showLastMatch(finished);
@@ -81,6 +84,7 @@ export async function startGame({ store, questions }) {
     questions,
     async onLeave() {
       await refresh();
+      onHome();
       showMatch(false);
       $('content').scrollTo(0, 0);
     },
@@ -128,4 +132,5 @@ export async function startGame({ store, questions }) {
   });
 
   await refresh();
+  return { refresh };
 }

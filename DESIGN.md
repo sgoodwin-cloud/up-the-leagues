@@ -1,6 +1,6 @@
 # Up the Leagues: design doc
 
-**Status:** Milestone 1 under way: matches, rematches and training can be played. Export, import and more questions come next
+**Status:** Milestone 1 under way: everything is built except the extra questions and the real-world check
 **Name:** working title, may change before launch
 **Last updated:** 23 December 2026
 
@@ -205,7 +205,8 @@ Progress is saved on the device first, in IndexedDB. Every answer is a separate 
 Chrome and a phone **don't share progress until Milestone 3**. Before then, use one main device. Clearing Chrome's site data or using a guest window loses progress, so Milestone 1 includes an export and import button.
 
 - Other apps on the same GitHub Pages address share the browser's storage, so this app's database and offline files start with `up-the-leagues`, and it only cleans up its own.
-- Safari can delete a site's data after seven days without use, so the app asks the browser to keep it and reminds the player to export if there's no recent backup.
+- Safari can delete a site's data after seven days without use, so the app asks the browser to keep it and reminds the player to export once results have gone a week without a backup.
+- Importing a backup only ever adds. Answers are merged by ID, a finished match beats an unfinished one, and otherwise the latest edit wins.
 
 ### Releases
 
@@ -250,7 +251,7 @@ There is no fixture list until Milestone 2, so matches are a repeating run of si
 - [x] Full match, with explanations, result and scoreline
 - [x] Rematch queue, in matches and in training
 - [x] Mouse, touch and keyboard controls
-- [ ] Saving on the device, with export and import
+- [x] Saving on the device, with export and import
 - [x] Pack checker and update prompt
 
 **Done when:** the player can open the link in Chrome, finish a match, close the browser and find a wrong answer waiting as a rematch at least two days later.

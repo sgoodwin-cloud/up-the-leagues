@@ -183,9 +183,16 @@ export function startMatchScreen({ store, questions, onLeave }) {
     }
   }
 
+  // Clears the screen, so the next match never opens with this one still showing.
+  function leave() {
+    $('playing').hidden = true;
+    $('result').hidden = true;
+    onLeave();
+  }
+
   $('continue').addEventListener('click', next);
-  $('leave').addEventListener('click', onLeave);
-  $('result-done').addEventListener('click', onLeave);
+  $('leave').addEventListener('click', leave);
+  $('result-done').addEventListener('click', leave);
   $('show-hint').addEventListener('click', () => {
     $('hint').textContent = question.hint;
     $('hint').hidden = false;
@@ -204,7 +211,7 @@ export function startMatchScreen({ store, questions, onLeave }) {
     } else if (event.key === 'Enter' && !event.target.closest('button')) {
       // A focused button already responds to Enter by itself.
       if (stage === 'answered') next();
-      else if (stage === 'over') onLeave();
+      else if (stage === 'over' && !$('result').hidden) leave();
     }
   });
 

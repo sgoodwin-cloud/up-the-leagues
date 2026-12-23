@@ -70,6 +70,18 @@
             <button type="button" id="rename">Rename club</button>
           </div>
 
+          <div class="backup" id="backup" hidden>
+            <h2>Backup</h2>
+            <p class="tip" id="backup-due" hidden>There's over a week of results that aren't in a backup. Save one now to keep them safe.</p>
+            <p>Your progress is only on this device. Save a backup file to keep it safe or move it to another device. Loading one adds to what's here and never removes anything.</p>
+            <div class="actions">
+              <button type="button" id="save-backup">Save a backup</button>
+              <button type="button" id="load-backup">Load a backup</button>
+            </div>
+            <input id="backup-file" type="file" accept=".json,application/json" aria-label="Backup file" hidden>
+            <p class="status" id="backup-status" role="status"></p>
+          </div>
+
           <ul class="facts">
             <li id="question-count">Loading questions...</li>
             <li id="offline-status">Saving for offline use...</li>
