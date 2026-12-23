@@ -182,6 +182,32 @@ h1:focus { outline: none; }
 .badge.medium { background: var(--medium); }
 .badge.hard { background: var(--hard); }
 
+/* Rematches */
+.training {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--page);
+  border-left: 6px solid var(--accent);
+  border-radius: 0.5rem;
+}
+
+.training h2 { margin: 0; font-size: 1.125rem; }
+.details .training p { margin-bottom: 0.5rem; }
+.training .error:empty { display: none; }
+
+.match .rematch {
+  width: fit-content;
+  margin-top: 1.25rem;
+  padding: 0.125rem 0.75rem;
+  border-radius: 1rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 700;
+}
+
+.match .rematch + .question { margin-top: 0.625rem; }
+.feedback .rematch-news { margin-top: 0.625rem; font-weight: 700; }
+
 /* Match */
 .match {
   max-width: 44rem;

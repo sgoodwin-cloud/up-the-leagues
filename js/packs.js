@@ -7,8 +7,10 @@ async function loadJson(file) {
   return response.json();
 }
 
-// Every question from every pack, in one list.
+// Every question from every pack, in one list, each marked school or football.
 export async function loadQuestions() {
   const index = await loadJson('index.json');
-  return (await Promise.all(index.map(({ file }) => loadJson(file)))).flat();
+  const packs = await Promise.all(index.map(async ({ file, group }) =>
+    (await loadJson(file)).map((question) => ({ ...question, group }))));
+  return packs.flat();
 }

@@ -60,6 +60,13 @@
             </div>
             <p id="no-match" hidden>There aren't enough questions for a match at the moment.</p>
             <p id="last-match" hidden></p>
+            <div class="training" id="training" hidden>
+              <h2>Rematches</h2>
+              <p id="training-status"></p>
+              <p id="mastered" hidden></p>
+              <button type="button" id="start-training">Start training</button>
+              <p class="error" id="training-error" role="alert"></p>
+            </div>
             <button type="button" id="rename">Rename club</button>
           </div>
 
@@ -86,6 +93,7 @@
           </div>
           <ol class="marks" id="marks" aria-hidden="true"></ol>
           <p class="match-count"><span id="match-count"></span> <span id="match-score"></span></p>
+          <p class="rematch" id="rematch" hidden></p>
           <h1 class="question" id="question" tabindex="-1"></h1>
           <ol class="options" id="options"></ol>
           <button type="button" id="show-hint" hidden>Show a hint</button>
@@ -94,18 +102,20 @@
           <div class="feedback" id="feedback" role="status" hidden>
             <p class="verdict" id="verdict"></p>
             <p id="explanation"></p>
+            <p class="rematch-news" id="rematch-news" hidden></p>
             <button type="button" class="primary" id="continue"></button>
           </div>
         </div>
 
         <div class="result" id="result" hidden>
           <h1 id="result-title" tabindex="-1"></h1>
-          <p class="scoreboard">
+          <p class="scoreboard" id="scoreboard">
             <span id="result-us"></span>
             <strong id="result-line"></strong>
             <span id="result-them"></span>
           </p>
           <p id="result-score"></p>
+          <p id="result-rematches" hidden></p>
           <button type="button" class="primary" id="result-done">Back to the club</button>
         </div>
       </section>

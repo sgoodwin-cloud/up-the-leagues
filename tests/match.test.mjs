@@ -1,8 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  createMatch, finishMatch, localDate, matchProgress, nextFixture, pickQuestions, questionsFor, resultFor,
+  createMatch, finishMatch, matchProgress, nextFixture, pickQuestions, questionsFor, resultFor,
 } from '../js/engine/match.js';
+import { localDate } from '../js/engine/dates.js';
 import { scorelineFor } from '../js/theme/football.js';
 
 const NOW = new Date(2026, 11, 23, 18).getTime();

@@ -25,6 +25,19 @@ export const RESULTS = {
   defeat: { title: 'Defeat', short: 'Lost' },
 };
 
+const DAY = new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+
+export const dayName = (day) => DAY.format(new Date(`${day}T12:00:00`));
+
+// What happens to a question next. state comes from the rematch rules.
+export function rematchNews(state, correct, wasRematch) {
+  if (!correct) return `You'll get a rematch from ${dayName(state.due)}.`;
+  if (!wasRematch) return '';
+  return state.stage === 'mastered'
+    ? "Rematch won. You've mastered this one!"
+    : `Rematch won. There's one last check from ${dayName(state.due)}.`;
+}
+
 export const scorelineFor = (score) => SCORELINES[Math.min(score, SCORELINES.length - 1)];
 
 // Works through the list, so the same match always shows the same opponent.

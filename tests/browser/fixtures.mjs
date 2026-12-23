@@ -1,3 +1,4 @@
+import { readFileSync, readdirSync } from 'node:fs';
 import { test as base, expect } from '@playwright/test';
 import { startServer } from '../../tools/serve.mjs';
 
@@ -29,4 +30,36 @@ export async function nameClub(page, name) {
   await page.getByLabel('Club name').fill(name);
   await page.getByRole('button', { name: 'Start the club' }).click();
   await expect(page.getByRole('heading', { name })).toBeVisible();
+}
+
+const packs = new URL('../../packs/', import.meta.url);
+const ANSWERS = new Map(readdirSync(packs)
+  .filter((file) => file !== 'index.json')
+  .flatMap((file) => JSON.parse(readFileSync(new URL(file, packs), 'utf8')))
+  .map(({ question, answer }) => [question, answer]));
+
+export async function kickOff(page, site) {
+  await openApp(page, site);
+  await nameClub(page, 'Harbour Rovers');
+  await page.getByRole('button', { name: 'Kick off' }).click();
+  await expect(page.locator('#match-count')).toHaveText('Question 1 of 10');
+}
+
+// Finds the option for the question on screen, right or wrong.
+export async function findOption(page, right) {
+  const answer = ANSWERS.get(await page.locator('#question').textContent());
+  const options = await page.locator('.option').evaluateAll((all) => all.map((b) => b.dataset.option));
+  return options.findIndex((option) => (option === answer) === right);
+}
+
+// Plays to the end of a match. onAnswer runs while each explanation is showing.
+export async function playMatch(page, { from = 1, right = () => true, onAnswer } = {}) {
+  for (let number = from; number <= 10; number += 1) {
+    await expect(page.locator('#match-count')).toHaveText(`Question ${number} of 10`);
+    await page.locator('.option').nth(await findOption(page, right(number))).click();
+    await expect(page.locator('#feedback')).toBeVisible();
+    await onAnswer?.(number);
+    await page.locator('#continue').click();
+  }
+  await expect(page.locator('#result')).toBeVisible();
 }

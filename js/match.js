@@ -1,7 +1,9 @@
-// The match screens: questions, feedback and the final result.
+// The match and training screens: questions, feedback and the final result.
 import { createAnswer } from './engine/answers.js';
-import { finishMatch, matchProgress, resultFor, shuffle } from './engine/match.js';
-import { DIFFICULTIES, RESULTS, SUBJECTS, scorelineFor } from './theme/football.js';
+import { finishMatch, matchProgress, resultFor } from './engine/match.js';
+import { shuffle } from './engine/pick.js';
+import { rematchStates } from './engine/rematches.js';
+import { DIFFICULTIES, RESULTS, SUBJECTS, rematchNews, scorelineFor } from './theme/football.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -19,9 +21,14 @@ export function showDifficulty(badge, difficulty) {
 
 // onLeave runs when the player goes back to the club, finished or not.
 export function startMatchScreen({ store, questions, onLeave }) {
+  const isTraining = () => match.mode === 'training';
+  const isRematch = () => Boolean(match.rematchIds?.includes(question.id));
   const byId = new Map(questions.map((question) => [question.id, question]));
+  // Training has the same shape as a match, but isn't saved as one.
   let match = null;
   let question = null;
+  // The wording on screen: the question itself or its variant.
+  let wording = null;
   // 'asking', 'saving', 'answered' or 'over'. Stops double taps counting twice.
   let stage = 'over';
 
@@ -35,11 +42,15 @@ export function startMatchScreen({ store, questions, onLeave }) {
   function askNext(answers) {
     const { marks, score, position } = matchProgress(match, answers);
     question = byId.get(match.questionIds[position]);
+    const usesVariant = Boolean(match.variantIds?.includes(question.id));
+    wording = usesVariant ? question.variant : question;
+    $('rematch').hidden = !isRematch();
+    $('rematch').textContent = `Rematch: ${SUBJECTS[question.subject]}`;
     showMarks(marks);
     $('match-count').textContent = `Question ${position + 1} of ${marks.length}`;
     $('match-score').textContent = `${score} right so far`;
-    $('question').textContent = question.question;
-    $('options').replaceChildren(...shuffle(question.options).map((option, index) => {
+    $('question').textContent = wording.question;
+    $('options').replaceChildren(...shuffle(wording.options).map((option, index) => {
       const button = element('button', 'option');
       button.type = 'button';
       button.dataset.option = option;
@@ -61,11 +72,12 @@ export function startMatchScreen({ store, questions, onLeave }) {
   }
 
   function showFeedback(chosen, answers) {
-    const correct = chosen === question.answer;
+    const { answer } = wording;
+    const correct = chosen === answer;
     for (const button of $('options').querySelectorAll('button')) {
       const { option } = button.dataset;
       button.disabled = true;
-      if (option === question.answer) {
+      if (option === answer) {
         button.classList.add('right');
         button.append(element('span', 'mark', correct ? '✓ Your answer' : '✓ Right answer'));
       } else if (option === chosen) {
@@ -77,9 +89,12 @@ export function startMatchScreen({ store, questions, onLeave }) {
     showMarks(marks);
     $('match-score').textContent = `${score} right so far`;
     $('show-hint').hidden = true;
-    $('verdict').textContent = correct ? 'Right!' : `Not this time. Right answer: ${question.answer}`;
-    $('explanation').textContent = question.explanation;
-    $('continue').textContent = complete ? 'Full time' : 'Next question';
+    $('verdict').textContent = correct ? 'Right!' : `Not this time. Right answer: ${answer}`;
+    $('explanation').textContent = wording.explanation;
+    const news = rematchNews(rematchStates(answers).get(question.id), correct, isRematch());
+    $('rematch-news').textContent = news;
+    $('rematch-news').hidden = !news;
+    $('continue').textContent = !complete ? 'Next question' : isTraining() ? 'Finish' : 'Full time';
     $('feedback').hidden = false;
     stage = 'answered';
     $('continue').focus();
@@ -91,7 +106,12 @@ export function startMatchScreen({ store, questions, onLeave }) {
     stage = 'saving';
     try {
       await store.addAnswer(createAnswer({
-        questionId: question.id, question, chosen, mode: 'match', matchId: match.id,
+        questionId: question.id,
+        question: wording,
+        chosen,
+        usedVariant: wording !== question,
+        mode: isTraining() ? 'training' : 'match',
+        matchId: match.id,
       }));
     } catch (error) {
       // Already answered, most likely in another tab. Carry on from there.
@@ -103,14 +123,23 @@ export function startMatchScreen({ store, questions, onLeave }) {
     showFeedback(chosen, await store.allAnswers());
   }
 
-  function showResult() {
-    const result = resultFor(match.score);
-    $('result').className = `result ${result}`;
-    $('result-title').textContent = RESULTS[result].title;
-    $('result-us').textContent = $('club-name').textContent;
-    $('result-line').textContent = scorelineFor(match.score);
-    $('result-them').textContent = match.opponent;
-    $('result-score').textContent = `${match.score} out of ${match.questionIds.length} right`;
+  function showResult({ score, marks }) {
+    const wrong = marks.length - score;
+    $('scoreboard').hidden = isTraining();
+    $('result-score').textContent = isTraining()
+      ? `${score} out of ${marks.length} rematches won`
+      : `${score} out of ${marks.length} right`;
+    $('result-rematches').hidden = !wrong;
+    $('result-rematches').textContent =
+      `${wrong} ${wrong === 1 ? 'question' : 'questions'} will be back for a rematch.`;
+    if (isTraining()) {
+      $('result-title').textContent = 'Training done';
+    } else {
+      $('result-title').textContent = RESULTS[resultFor(score)].title;
+      $('result-line').textContent = scorelineFor(score);
+      $('result-us').textContent = $('club-name').textContent;
+      $('result-them').textContent = match.opponent;
+    }
     $('playing').hidden = true;
     $('result').hidden = false;
     stage = 'over';
@@ -122,15 +151,22 @@ export function startMatchScreen({ store, questions, onLeave }) {
   async function open(toOpen) {
     match = toOpen;
     const answers = await store.allAnswers();
-    if (matchProgress(match, answers).complete) {
-      match = finishMatch(match, answers);
-      await store.saveMatch(match);
-      showResult();
+    const progress = matchProgress(match, answers);
+    if (progress.complete) {
+      if (!isTraining()) await store.saveMatch(finishMatch(match, answers));
+      showResult(progress);
       return;
     }
-    $('match-subject').textContent = SUBJECTS[match.subject];
-    $('match-opponent').textContent = `v ${match.opponent}`;
-    showDifficulty($('match-difficulty'), match.difficulty);
+    $('match-difficulty').hidden = isTraining();
+    if (isTraining()) {
+      $('match-subject').textContent = 'Training';
+      $('match-opponent').textContent = 'Win back the ones you missed';
+    } else {
+      $('match-subject').textContent = SUBJECTS[match.subject];
+      $('match-opponent').textContent = `v ${match.opponent}`;
+      showDifficulty($('match-difficulty'), match.difficulty);
+    }
+    $('leave').textContent = isTraining() ? 'Leave training' : 'Leave match';
     $('result').hidden = true;
     $('playing').hidden = false;
     askNext(answers);
