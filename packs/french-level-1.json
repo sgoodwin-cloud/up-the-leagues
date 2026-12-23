@@ -1,0 +1,19 @@
+[
+  {
+    "id": "french-l1-001",
+    "subject": "french",
+    "topic": "introductions",
+    "level": 1,
+    "question": "What does 'Je m'appelle Tom' mean?",
+    "options": [
+      "I really like Tom",
+      "My name is Tom",
+      "My friend is Tom",
+      "I live with Tom"
+    ],
+    "answer": "My name is Tom",
+    "explanation": "It literally means 'I call myself Tom', and it's how you give your name in French.",
+    "hint": "It's one of the first things you say when you meet someone.",
+    "checkBy": null
+  }
+]

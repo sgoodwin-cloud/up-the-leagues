@@ -1,0 +1,166 @@
+[
+  {
+    "id": "premier-league-l1-001",
+    "subject": "premier-league",
+    "topic": "rules",
+    "level": 1,
+    "question": "How many points does a team get for winning a Premier League match?",
+    "options": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+    ],
+    "answer": "Three",
+    "explanation": "It's three for a win, one for a draw and nothing for a defeat.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-002",
+    "subject": "premier-league",
+    "topic": "format",
+    "level": 1,
+    "question": "How many teams play in the Premier League each season?",
+    "options": [
+      "18",
+      "22",
+      "24",
+      "20"
+    ],
+    "answer": "20",
+    "explanation": "There have been 20 teams since the 1995/96 season. The Championship below it has 24.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l1-003",
+    "subject": "premier-league",
+    "topic": "format",
+    "level": 1,
+    "question": "How many teams are relegated from the Premier League each season?",
+    "options": [
+      "Four",
+      "Five",
+      "Three",
+      "Two"
+    ],
+    "answer": "Three",
+    "explanation": "The bottom three go down to the Championship, and three teams come up to replace them.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l1-004",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "What is Brighton & Hove Albion's nickname?",
+    "options": [
+      "The Canaries",
+      "The Seagulls",
+      "The Eagles",
+      "The Magpies"
+    ],
+    "answer": "The Seagulls",
+    "explanation": "Brighton are the Seagulls. The Eagles are their big rivals, Crystal Palace.",
+    "hint": "Watch out for your chips on the beach.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-005",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club plays home games at Anfield?",
+    "options": [
+      "Liverpool",
+      "Everton",
+      "Newcastle United",
+      "Aston Villa"
+    ],
+    "answer": "Liverpool",
+    "explanation": "Anfield has been Liverpool's home since 1892. Its most famous stand is the Kop.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-006",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which club is nicknamed the Gunners?",
+    "options": [
+      "Chelsea",
+      "West Ham United",
+      "Fulham",
+      "Arsenal"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Arsenal were started by workers at a weapons factory in Woolwich, which is why there's a cannon on the badge.",
+    "hint": "Look for a cannon on the badge.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-007",
+    "subject": "premier-league",
+    "topic": "format",
+    "level": 1,
+    "question": "How many league games does each Premier League team play in a season?",
+    "options": [
+      "36",
+      "42",
+      "38",
+      "34"
+    ],
+    "answer": "38",
+    "explanation": "Each team plays the other 19 twice, once at home and once away, and 19 x 2 = 38.",
+    "hint": "Each team plays every other team twice.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l1-008",
+    "subject": "premier-league",
+    "topic": "awards",
+    "level": 1,
+    "question": "What award goes to the Premier League's top scorer each season?",
+    "options": [
+      "The Golden Whistle",
+      "The Golden Boot",
+      "The Golden Ball",
+      "The Golden Glove"
+    ],
+    "answer": "The Golden Boot",
+    "explanation": "The Golden Boot goes to the top scorer. The Golden Glove goes to the goalkeeper with the most clean sheets.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-009",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which club has a cockerel standing on a football as its badge?",
+    "options": [
+      "Tottenham Hotspur",
+      "Crystal Palace",
+      "Nottingham Forest",
+      "Wolverhampton Wanderers"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "The Spurs cockerel comes from fighting cockerels, which used to wear spurs on their legs.",
+    "hint": "Think about what fighting cockerels wore on their legs.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-010",
+    "subject": "premier-league",
+    "topic": "derbies",
+    "level": 1,
+    "question": "Which two clubs play in the Merseyside derby?",
+    "options": [
+      "Manchester City and Manchester United",
+      "Arsenal and Tottenham",
+      "Newcastle and Sunderland",
+      "Liverpool and Everton"
+    ],
+    "answer": "Liverpool and Everton",
+    "explanation": "Liverpool and Everton are both from the city of Liverpool, on the River Mersey.",
+    "checkBy": null
+  }
+]

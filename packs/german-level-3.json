@@ -1,0 +1,36 @@
+[
+  {
+    "id": "german-l3-001",
+    "subject": "german",
+    "topic": "family",
+    "level": 3,
+    "question": "Lena says, 'Ich habe einen Bruder und zwei Schwestern.' How many brothers and sisters does she have altogether?",
+    "options": [
+      "Four",
+      "Five",
+      "Three",
+      "Two"
+    ],
+    "answer": "Three",
+    "explanation": "She has one brother (einen Bruder) and two sisters (zwei Schwestern), which makes three.",
+    "hint": "'Bruder' and 'Schwestern' look a bit like their English words.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-002",
+    "subject": "german",
+    "topic": "hobbies",
+    "level": 3,
+    "question": "Max says, 'Ich spiele gern Fußball, aber ich spiele nicht gern Tennis.' What does he mean?",
+    "options": [
+      "He doesn't like playing football or tennis",
+      "He likes playing football but not tennis",
+      "He likes playing tennis but not football",
+      "He likes playing both football and tennis"
+    ],
+    "answer": "He likes playing football but not tennis",
+    "explanation": "'Gern' shows you like doing something and 'nicht gern' shows you don't. 'Aber' means 'but'.",
+    "hint": "'Nicht' means 'not'. Which sport is it next to?",
+    "checkBy": null
+  }
+]

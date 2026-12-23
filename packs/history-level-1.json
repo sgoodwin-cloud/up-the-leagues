@@ -1,0 +1,19 @@
+[
+  {
+    "id": "history-l1-001",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 1,
+    "question": "Who won the Battle of Hastings in 1066?",
+    "options": [
+      "Harald Hardrada",
+      "Alfred the Great",
+      "William of Normandy",
+      "Harold Godwinson"
+    ],
+    "answer": "William of Normandy",
+    "explanation": "William beat Harold Godwinson and became King William I, also called William the Conqueror.",
+    "hint": "He became known as 'the Conqueror'.",
+    "checkBy": null
+  }
+]

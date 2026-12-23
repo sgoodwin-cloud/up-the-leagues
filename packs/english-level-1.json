@@ -1,0 +1,19 @@
+[
+  {
+    "id": "english-l1-001",
+    "subject": "english",
+    "topic": "language-techniques",
+    "level": 1,
+    "question": "Which technique is used in 'The wind was as sharp as a knife'?",
+    "options": [
+      "Simile",
+      "Metaphor",
+      "Onomatopoeia",
+      "Personification"
+    ],
+    "answer": "Simile",
+    "explanation": "A simile compares two things using 'like' or 'as'. A metaphor would say the wind was a knife.",
+    "hint": "Look at the word 'as'.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "science-l1-001",
+    "subject": "science",
+    "topic": "cells",
+    "level": 1,
+    "question": "Which part of a cell contains its genetic material and controls what it does?",
+    "options": [
+      "The vacuole",
+      "The nucleus",
+      "The cell membrane",
+      "The cytoplasm"
+    ],
+    "answer": "The nucleus",
+    "explanation": "The nucleus holds the DNA, which has the instructions for the cell. The membrane controls what goes in and out.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-002",
+    "subject": "science",
+    "topic": "particles",
+    "level": 1,
+    "question": "In which state of matter are particles packed in a regular pattern, vibrating on the spot?",
+    "options": [
+      "Liquid",
+      "Gas",
+      "Solid"
+    ],
+    "answer": "Solid",
+    "explanation": "Particles in a solid can't move past each other, which is why solids keep their shape.",
+    "hint": "Think of ice, water and steam.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-003",
+    "subject": "science",
+    "topic": "lab-safety",
+    "level": 1,
+    "question": "What colour is the Bunsen burner's safety flame?",
+    "options": [
+      "Blue",
+      "Green",
+      "Purple",
+      "Yellow"
+    ],
+    "answer": "Yellow",
+    "explanation": "With the air hole closed, the flame is yellow and easy to see. The blue flame is hotter and harder to spot.",
+    "hint": "It's the one that's easiest to see.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,171 @@
+[
+  {
+    "id": "premier-league-l3-001",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 3,
+    "question": "Who scored the first ever Premier League goal, in August 1992?",
+    "options": [
+      "Brian Deane",
+      "Eric Cantona",
+      "Teddy Sheringham",
+      "Mark Hughes"
+    ],
+    "answer": "Brian Deane",
+    "explanation": "Deane scored after five minutes for Sheffield United, who beat Manchester United 2-1.",
+    "hint": "He played for Sheffield United.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-002",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 3,
+    "question": "Which club won the Premier League in 1994/95?",
+    "options": [
+      "Newcastle United",
+      "Leeds United",
+      "Nottingham Forest",
+      "Blackburn Rovers"
+    ],
+    "answer": "Blackburn Rovers",
+    "explanation": "Blackburn lost at Liverpool on the final day but still won it by a point, because Manchester United only drew at West Ham.",
+    "hint": "Alan Shearer scored 34 goals for them.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-003",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Which club finished the 2007/08 season with just 11 points?",
+    "options": [
+      "Reading",
+      "Birmingham City",
+      "Derby County",
+      "Sunderland"
+    ],
+    "answer": "Derby County",
+    "explanation": "Derby won only one of their 38 games, 1-0 against Newcastle.",
+    "hint": "Their nickname is the Rams.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-004",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Who scored a hat-trick in under three minutes against Aston Villa in May 2015?",
+    "options": [
+      "Harry Kane",
+      "Sadio Mané",
+      "Robbie Fowler",
+      "Sergio Agüero"
+    ],
+    "answer": "Sadio Mané",
+    "explanation": "Mané did it for Southampton in 2 minutes 56 seconds, beating Robbie Fowler's record from 1994.",
+    "hint": "He was at Southampton then, but later starred for Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-005",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Who scored after just 7.69 seconds against Watford in April 2019?",
+    "options": [
+      "Shane Long",
+      "Jamie Vardy",
+      "Christian Eriksen",
+      "Ledley King"
+    ],
+    "answer": "Shane Long",
+    "explanation": "Long charged down a clearance and chipped the keeper for Southampton. It beat Ledley King's record of just under 10 seconds for Spurs in 2000.",
+    "hint": "His surname doesn't match how quick the goal was.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-006",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Which player has the most Premier League assists of all time?",
+    "options": [
+      "Kevin De Bruyne",
+      "Cesc Fàbregas",
+      "Wayne Rooney",
+      "Ryan Giggs"
+    ],
+    "answer": "Ryan Giggs",
+    "explanation": "Giggs set up 162 goals, all for Manchester United.",
+    "hint": "He was a Welsh winger.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l3-007",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Which team was the first to reach 100 points in a Premier League season?",
+    "options": [
+      "Chelsea in 2004/05",
+      "Manchester United in 1999/2000",
+      "Manchester City in 2017/18",
+      "Liverpool in 2019/20"
+    ],
+    "answer": "Manchester City in 2017/18",
+    "explanation": "Gabriel Jesus scored a 94th-minute winner at Southampton on the final day to take City to exactly 100. Liverpool got 99 two years later.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-008",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Which goalkeeper has kept the most Premier League clean sheets?",
+    "options": [
+      "Edwin van der Sar",
+      "Petr Čech",
+      "David James",
+      "Peter Schmeichel"
+    ],
+    "answer": "Petr Čech",
+    "explanation": "Čech kept 202 clean sheets for Chelsea and Arsenal. David James is second with 169.",
+    "hint": "He wore a protective helmet.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l3-009",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 3,
+    "question": "How many teams were in the very first Premier League season, 1992/93?",
+    "options": [
+      "22",
+      "18",
+      "20",
+      "24"
+    ],
+    "answer": "22",
+    "explanation": "There were 22 teams playing 42 games each. It was cut to 20 for 1995/96.",
+    "hint": "Each team played 42 games.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-010",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Chelsea set the record for fewest goals conceded in a season in 2004/05. How many did they let in?",
+    "options": [
+      "9",
+      "21",
+      "24",
+      "15"
+    ],
+    "answer": "15",
+    "explanation": "José Mourinho's first Chelsea team let in just 15 goals in 38 games and won the title with 95 points.",
+    "hint": "It's fewer than one every two games.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "english-l3-001",
+    "subject": "english",
+    "topic": "language-techniques",
+    "level": 3,
+    "question": "Which technique is used in 'The sun smiled down on the village'?",
+    "options": [
+      "Simile",
+      "Alliteration",
+      "Onomatopoeia",
+      "Personification"
+    ],
+    "answer": "Personification",
+    "explanation": "The sun can't really smile. Giving a human action to something that isn't human is personification.",
+    "hint": "Who or what can normally smile?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-002",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 3,
+    "question": "Three dogs each have a lead. Which sentence is punctuated correctly?",
+    "options": [
+      "The dogs leads were tangled.",
+      "The dogs's leads were tangled.",
+      "The dogs' leads were tangled.",
+      "The dog's leads were tangled."
+    ],
+    "answer": "The dogs' leads were tangled.",
+    "explanation": "There's more than one dog, so write 'dogs' first, then add the apostrophe after the s. 'Dog's' would mean just one dog.",
+    "hint": "How many dogs are there?",
+    "checkBy": null
+  }
+]

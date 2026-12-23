@@ -1,0 +1,36 @@
+[
+  {
+    "id": "history-l3-001",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 3,
+    "question": "Which battle did Harold Godwinson win less than three weeks before the Battle of Hastings?",
+    "options": [
+      "The Battle of Agincourt",
+      "The Battle of Stamford Bridge",
+      "The Battle of Fulford",
+      "The Battle of Bosworth Field"
+    ],
+    "answer": "The Battle of Stamford Bridge",
+    "explanation": "Harold beat Harald Hardrada's Vikings in Yorkshire on 25 September 1066, then had to march south to face William on 14 October.",
+    "hint": "It sounds a bit like Chelsea's ground.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-002",
+    "subject": "history",
+    "topic": "castles",
+    "level": 3,
+    "question": "In a Norman motte and bailey castle, what was the motte?",
+    "options": [
+      "The big mound of earth",
+      "The enclosed courtyard",
+      "The ditch filled with water",
+      "The wooden tower on top"
+    ],
+    "answer": "The big mound of earth",
+    "explanation": "The motte was the mound, with a wooden tower called the keep on top. The bailey was the courtyard below. It's easy to mix 'motte' up with 'moat', which is the ditch.",
+    "hint": "Don't confuse it with a moat.",
+    "checkBy": null
+  }
+]

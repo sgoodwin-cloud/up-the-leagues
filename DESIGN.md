@@ -1,0 +1,316 @@
+# Up the Leagues: design doc
+
+**Status:** design agreed, repo created, nothing built yet
+**Name:** working title, may change before launch
+**Last updated:** 23 December 2026
+
+This is the single source of truth for the design. Update it when a decision changes. Never paste app code into it.
+
+## 1. What it is
+
+A quiz game where learning runs a football club. The player starts a club at the bottom of the pyramid. Each quiz is a match, and good results earn promotion to harder divisions.
+
+It should:
+
+- make school topics worth coming back to, by giving every quiz a place in a bigger story
+- turn wrong answers into something to win back later
+- always make clear how hard a match is
+- show progress in each subject as well as overall
+
+About 75% of matches are school subjects and 25% are football knowledge. Both count fully.
+
+**Player:** one player at Key Stage 3, mainly using Chrome on a computer and sometimes a phone. The app is for short sessions, ideally after homework.
+
+## 2. Matches
+
+- A match is 10 multiple-choice questions on one subject, with up to four options each.
+- Options are shuffled every time a question appears.
+- There is no timer and no bonus for speed.
+- After each answer, the app shows whether it was right, the correct answer and a one or two-line explanation. The player continues when ready.
+- A hint is available where the question has one.
+- Leaving mid-match saves the place. A finished match can't be replayed.
+
+### Results
+
+| Match score | Result | League points |
+|---|---|---|
+| 7 or more | Win | 3 |
+| 5 or 6 | Draw | 1 |
+| 4 or fewer | Defeat | 0 |
+
+The match score is turned into a football scoreline for display:
+
+| Match score | 10+ | 9 | 8 | 7 | 6 | 5 | 4 | 3 | 0 to 2 |
+|---|---|---|---|---|---|---|---|---|---|
+| Scoreline | 5-0 | 4-1 | 3-1 | 2-1 | 2-2 | 1-1 | 1-2 | 1-3 | 0-3 |
+
+### Captain (Milestone 4)
+
+Once per match, after reading a question but before answering, the player can make it the captain. A right answer scores 2 instead of 1. A wrong one takes 1 off the match score, which never goes below 0. It rewards knowing what you know and slowing down to check.
+
+## 3. Seasons and divisions
+
+A season is 12 matches, played as three blocks of four. The player sees the fixture list and plays the matches in order.
+
+| Block | School matches | Football match |
+|---|---|---|
+| 1 | Easy, Medium, Hard | Easy |
+| 2 | Easy, Easy, Hard | Medium |
+| 3 | Easy, Easy, Medium | Hard |
+
+That makes 6 easy, 3 medium and 3 hard, with 9 school and 3 football. The order within each block is shuffled.
+
+### Subjects per season
+
+| Subject | Matches |
+|---|---|
+| Maths | 2 |
+| Science | 2 |
+| English | 1 |
+| History | 1 |
+| Geography | 1 |
+| French | 1 |
+| German | 1 |
+| Football | 3 |
+
+- The two maths matches go in different blocks, and so do the two science matches.
+- Difficulties rotate between subjects from season to season, so no subject is always the hard one.
+- The football categories are Premier League, European club football, International football and Football history. Three play each season. The one that sits out leads off the next season.
+
+### Difficulty
+
+Questions have a level from 1 to 10. There are eight divisions, and each covers three levels.
+
+| Division (1 is the lowest) | Easy | Medium | Hard |
+|---|---|---|---|
+| 1 | Level 1 | Level 2 | Level 3 |
+| 2 | Level 2 | Level 3 | Level 4 |
+| ... | ... | ... | ... |
+| 8 | Level 8 | Level 9 | Level 10 |
+
+The player never picks a difficulty. Every fixture shows a plain Easy, Medium or Hard label with its own colour, on the fixture list and throughout the match. The opponent fits the label: easy is a side near the bottom of the table, medium is mid-table and hard is a title rival. All clubs are invented.
+
+**Starting calibration:** Level 1 is basic first-term Year 7 work. Level 3 is two-step questions on the same topics.
+
+### Weaker subjects
+
+If the player gets fewer than half right over the last 20 answers in a subject, that subject's questions drop one level, never below Level 1. They return to normal at 70% or more over the last 20. The match label stays the same, because it describes difficulty for this player.
+
+### Promotion
+
+- 22 points or more earns promotion at the end of the season. Winning all six easy matches gives 18, so something is still needed from the harder ones.
+- Below 22, the player stays in the division for a new season with fresh questions.
+- There is no relegation.
+- In Division 8, reaching 22 wins the title.
+
+22 is a starting guess. Review it after the first full season.
+
+## 4. Rematches: learning from mistakes
+
+This is the most important learning feature, so it is in the first version.
+
+1. A question answered wrong joins the rematch queue.
+2. It is due again at least 2 days later.
+3. Right that time: due once more, at least 14 days later. Right again: **mastered**.
+4. Wrong at any stage: the player sees the explanation again and it goes back to step 2.
+
+For questions with a `variant`, mostly maths, the final check uses the variant: the same kind of problem with different numbers. This tests understanding as well as memory.
+
+### Where rematches appear
+
+- **In matches:** up to 3 of the 10 questions, clearly labelled as rematches. School rematches can appear in any school match, and football rematches in any football match. Waiting for the same subject could take a whole season.
+- **In training:** an optional session of up to 10 due rematches, at most once a day. Without it, the queue would grow faster than matches can clear it. Training earns club funds but no league points.
+
+The longest-overdue rematches come first. In a match they score like any other question. Winning one also earns a small club funds bonus, but never extra league points, so there's no reason to get things wrong on purpose.
+
+## 5. Squad and club
+
+**Squad (Milestone 2):** each subject and football category is a player with a rating from 1 to 99, starting at 50. A right answer adds 1, 2 or 3 for easy, medium or hard. A wrong answer takes off 1. Ratings are for display; the rule in "Weaker subjects" decides question levels.
+
+**Club building (Milestone 4):** the player names the club at the start. Club funds then buy kits, badge designs and stadium upgrades. These are cosmetic only and never make a match easier. Nothing ever costs real money.
+
+| Event | Club funds |
+|---|---|
+| Win | 100 |
+| Draw | 50 |
+| Defeat | 20 |
+| Extra for winning a hard match | 50 |
+| Rematch won | 10 |
+| Promotion | 500 |
+
+**Trophies (Milestone 5):** a trophy cabinet for promotions, cups and mastered questions; an end-of-season cup run mixing every subject; and derbies, which are bigger matches at the end of a school topic.
+
+### Deliberately left out
+
+- Daily streaks that reset
+- Leaderboards and playing against family members
+- Choosing the difficulty
+- Relegation
+- Speed bonuses
+
+## 6. Technical approach
+
+- An installable web app on GitHub Pages, in plain HTML, CSS and JavaScript with no build step.
+- **Chrome on a computer is the main target.** Phone is fully supported from the same link, and it can be added to the home screen.
+- Wide and narrow layouts. Answers work by click, tap or the 1 to 4 keys, and Enter continues.
+- It works offline after the first load.
+
+### Keep three things separate
+
+1. **Engine:** matches, seasons, rematches and saving
+2. **Theme:** football words, art and colours
+3. **Question packs:** data files only
+
+This allows a second version with a different theme later, without rewriting the engine.
+
+### Question format
+
+Packs are JSON files, one per subject and level, such as `packs/maths-level-1.json`. Each file is a list of questions. `packs/index.json` lists every pack, with its subject, group (school or football), level and question count.
+
+The 60 starter questions from the trial quizzes are already in this format: 30 school (Levels 1 and 3) and 30 Premier League (Levels 1 to 3).
+
+```json
+{
+  "id": "maths-l1-001",
+  "subject": "maths",
+  "topic": "order-of-operations",
+  "level": 1,
+  "question": "What is 3 + 4 x 2?",
+  "options": ["11", "14", "9", "24"],
+  "answer": "11",
+  "explanation": "Multiplication comes before addition, so 4 x 2 = 8, then 3 + 8 = 11.",
+  "hint": "Remember BIDMAS.",
+  "variant": {
+    "question": "What is 5 + 2 x 6?",
+    "options": ["17", "42", "13", "60"],
+    "answer": "17",
+    "explanation": "2 x 6 = 12, then 5 + 12 = 17."
+  },
+  "checkBy": null
+}
+```
+
+- IDs never change or get reused, because the player's history depends on them.
+- `hint`, `variant` and `checkBy` are optional.
+- `checkBy` is a date after which the question stops appearing until it has been reviewed. Use it for anything that can go out of date, especially football records and current players.
+- A pack checker must catch duplicate IDs, answers missing from the options, repeated options and missing explanations.
+
+### Saved data
+
+Progress is saved on the device first, in IndexedDB. Every answer is a separate record with an ID made on the device, the question ID, the time, the option chosen and whether it was right. Ratings and the rematch queue are worked out from these records.
+
+Chrome and a phone **don't share progress until Milestone 3**. Before then, use one main device. Clearing Chrome's site data or using a guest window loses progress, so Milestone 1 includes an export and import button.
+
+### Sync (Milestone 3)
+
+- Use the existing shared Supabase project, with its own schema for this app.
+- **Give the player a separate login.** The same project holds other personal data, so row-level security must limit this login to its own quiz records. Test this before sharing a signed-in device.
+- Answer records merge easily because they are only ever added. For the current season, the latest edit wins, and the app pulls the latest state before each match starts.
+
+### Privacy
+
+The repo and site are public, so the questions and answers are too. The player's name, school and results must never go in the repo. Anyone with the link can play, but only on their own device with their own progress.
+
+## 7. Making new questions
+
+1. Claude reads recent results: first from an export file, then from Supabase after Milestone 3.
+2. It drafts a pack aimed at weak topics, what school is covering and levels running low.
+3. Every fact is checked, with football records checked against a current source.
+4. The pack checker runs.
+5. A parent reviews the pack before it goes live.
+
+Wrong options should be mistakes people really make. Explanations should say why the answer is right, in language a Year 7 student would use.
+
+**How many are needed:** a season uses up to 120 questions. Single-match subjects need at least 10 at each level in the division, and maths and science need 20. Aim for half as many again, so a repeated season still feels fresh.
+
+## 8. Milestones
+
+Each milestone should be usable before the next one starts.
+
+### Milestone 1: Kick-off
+
+One good match, in Chrome and on a phone.
+
+- [ ] Repo, GitHub Pages and installable app shell
+- [ ] Name the club
+- [ ] Load the starter packs, then top up one school subject and Premier League to about 40 questions each
+- [ ] Full match, with explanations, result and scoreline
+- [ ] Rematch queue, in matches and in training
+- [ ] Mouse, touch and keyboard controls
+- [ ] Saving on the device, with export and import
+- [ ] Pack checker and update prompt
+
+**Done when:** the player can open the link in Chrome, finish a match, close the browser and find a wrong answer waiting as a rematch at least two days later.
+
+### Milestone 2: First season
+
+- [ ] All seven school subjects and four football categories, Levels 1 to 3
+- [ ] 12-match fixture list with difficulty labels
+- [ ] Points, promotion and the move to the next division
+- [ ] Squad ratings and the weaker-subject rule
+- [ ] Level 4 packs, ready for Division 2
+
+**Done when:** a full season can be played from first match to promotion or another go.
+
+### Milestone 3: Same club, any device
+
+- [ ] Separate login and tested row-level security
+- [ ] Sync between Chrome and phone
+- [ ] Results that Claude can read when writing new packs
+
+**Done when:** a match finished in Chrome shows up on the phone, and the login can't read any other data in the project.
+
+**Pause here for two weeks.** Is the player choosing to play? Which parts get talked about? Is 22 points about right? Change the plan before starting Milestone 4.
+
+### Milestone 4: Build the club
+
+- [ ] Club funds, kits, badges and stadium upgrades
+- [ ] Captain
+
+### Milestone 5: Silverware
+
+- [ ] Trophy cabinet, cup run and topic derbies
+
+### Later, maybe
+
+- A separate version with its own theme and packs for an adult player
+- A simulated league table with the other clubs' results
+- Typed answers for languages and maths
+
+## 9. Open questions
+
+- Which school topics come up each half-term? This decides the first packs.
+- Is the player's computer managed by a school? If so, check that it can open GitHub Pages and, later, Supabase.
+- Final name, and should the player choose it?
+
+## 10. Decisions log
+
+When a decision would help other apps, add an indented line under it: `- Lesson: <the rule in general terms, no app-specific names>`. Most decisions don't need one. Claude checks the App Development Best Practice playbook before starting any new feature or milestone.
+
+### Inherited lessons
+
+- Start simple and grow gradually; real use shows what matters next.
+- Share one Supabase project between small apps, with a schema each.
+- Never delete the user's data outright; make it reversible.
+- Make the device the source of truth and sync later.
+- Keep two timestamps when syncing: device edit time decides which edit wins, server received time is the cursor for pulling changes.
+- Keep every colour in one set of CSS variables, with about five colour groups.
+- Never let the page itself scroll on iPhone; use a full-height shell with one inner scrolling area.
+- Add `[hidden] { display: none !important; }` from the start.
+- Change the service worker's cache version on every release, and offer "Update" only on an app that was already installed.
+- Make "Check for update" compare against a cache-busted copy, because GitHub Pages can serve the old file for up to 10 minutes.
+- Wait for saves to finish before reloading in browser tests.
+
+### Decisions
+
+| Date | Decision | Why |
+|---|---|---|
+| 23 Dec 2026 | Football club career theme | Fits the player's interests and gives natural progression |
+| 23 Dec 2026 | 75% school, 25% football, both counting fully | School is the priority, but knowing more about an interest is worthwhile too |
+| 23 Dec 2026 | Fixed mix of 50% easy, 25% medium, 25% hard | Avoids always choosing easy matches |
+| 23 Dec 2026 | Wrong answers explained, then repeated later | The main way the app helps the player improve |
+| 23 Dec 2026 | Rematches can appear outside their own subject's match, plus a training mode | Otherwise some would wait a whole season and the queue would keep growing |
+| 23 Dec 2026 | Chrome first, phone supported | A computer is the main device |
+| 23 Dec 2026 | Sync between devices comes before the two-week pause | The trial should cover both Chrome and the phone |
+| 23 Dec 2026 | No homework check in the app | Handled at home |
+| 23 Dec 2026 | GitHub repo from day one, no artifact version first | It needs a shareable link, offline use and separate question packs |

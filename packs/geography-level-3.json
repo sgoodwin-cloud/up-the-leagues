@@ -1,0 +1,47 @@
+[
+  {
+    "id": "geography-l3-001",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 3,
+    "question": "On a 1:50,000 map, two villages are 4 cm apart. How far apart are they in real life?",
+    "options": [
+      "4 km",
+      "20 km",
+      "2 km",
+      "1 km"
+    ],
+    "answer": "2 km",
+    "explanation": "4 x 50,000 = 200,000 cm, which is 2,000 m or 2 km. On this scale, every 2 cm is 1 km.",
+    "hint": "There are 100,000 cm in a kilometre.",
+    "variant": {
+      "question": "On a 1:25,000 map, two villages are 8 cm apart. How far apart are they in real life?",
+      "options": [
+        "8 km",
+        "2 km",
+        "1 km",
+        "4 km"
+      ],
+      "answer": "2 km",
+      "explanation": "8 x 25,000 = 200,000 cm, which is 2 km. On this scale, every 4 cm is 1 km."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-002",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 3,
+    "question": "In the four-figure grid reference 3467, what does the 34 tell you?",
+    "options": [
+      "How far away the place is in km",
+      "How far across the map to go",
+      "How far up the map to go",
+      "How high the land is in metres"
+    ],
+    "answer": "How far across the map to go",
+    "explanation": "The first two digits are the easting, which tells you how far across to go. The last two are the northing, which tells you how far up.",
+    "hint": "Along the corridor, then up the stairs.",
+    "checkBy": null
+  }
+]

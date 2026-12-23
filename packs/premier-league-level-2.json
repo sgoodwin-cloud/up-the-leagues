@@ -1,0 +1,170 @@
+[
+  {
+    "id": "premier-league-l2-001",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 2,
+    "question": "Who is the Premier League's all-time top scorer?",
+    "options": [
+      "Wayne Rooney",
+      "Sergio Agüero",
+      "Alan Shearer",
+      "Harry Kane"
+    ],
+    "answer": "Alan Shearer",
+    "explanation": "Shearer scored 260 for Blackburn and Newcastle. Kane had 213 when he left Spurs for Bayern Munich.",
+    "hint": "He celebrated with one arm in the air.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l2-002",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "Which club were shock champions in 2015/16, after starting as 5,000-1 outsiders?",
+    "options": [
+      "Tottenham Hotspur",
+      "Leicester City",
+      "Southampton",
+      "West Ham United"
+    ],
+    "answer": "Leicester City",
+    "explanation": "Leicester had only just avoided relegation the season before. Jamie Vardy, Riyad Mahrez and N'Golo Kanté were the stars.",
+    "hint": "Jamie Vardy was their striker.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-003",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "Which team went through the whole 2003/04 league season unbeaten?",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester United",
+      "Liverpool"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Arsenal's 'Invincibles' won 26 and drew 12, with Thierry Henry scoring 30 goals.",
+    "hint": "Thierry Henry was their star striker.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-004",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 2,
+    "question": "How many league goals did Erling Haaland score in his first Premier League season, 2022/23?",
+    "options": [
+      "27",
+      "32",
+      "41",
+      "36"
+    ],
+    "answer": "36",
+    "explanation": "His 36 goals beat the old record of 34, shared by Andy Cole and Alan Shearer.",
+    "hint": "The old record was 34.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-005",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "Which club won the Premier League, FA Cup and Champions League in 2022/23?",
+    "options": [
+      "Chelsea",
+      "Manchester United",
+      "Manchester City",
+      "Liverpool"
+    ],
+    "answer": "Manchester City",
+    "explanation": "City matched the Treble that Manchester United won in 1998/99.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-006",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "Sergio Agüero won Manchester City the 2011/12 title with a goal in stoppage time. Who were they playing?",
+    "options": [
+      "Bolton Wanderers",
+      "Queens Park Rangers",
+      "Sunderland",
+      "Wigan Athletic"
+    ],
+    "answer": "Queens Park Rangers",
+    "explanation": "City were 2-1 down going into stoppage time. They won 3-2 and took the title from Manchester United on goal difference.",
+    "hint": "It's a west London club.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-007",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 2,
+    "question": "In which year did Brighton win promotion to the Premier League for the first time?",
+    "options": [
+      "2017",
+      "2011",
+      "2014",
+      "2020"
+    ],
+    "answer": "2017",
+    "explanation": "Chris Hughton's side went up in April 2017. Brighton had played in the top flight before, in 1979-83, but the Premier League didn't exist then.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-008",
+    "subject": "premier-league",
+    "topic": "awards",
+    "level": 2,
+    "question": "Which two players shared the 2021/22 Golden Boot with 23 goals each?",
+    "options": [
+      "Harry Kane and Jamie Vardy",
+      "Cristiano Ronaldo and Sadio Mané",
+      "Kevin De Bruyne and Diogo Jota",
+      "Son Heung-min and Mohamed Salah"
+    ],
+    "answer": "Son Heung-min and Mohamed Salah",
+    "explanation": "Son scored twice on the final day at Norwich, and none of his 23 goals were penalties.",
+    "hint": "One played for Spurs and the other for Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-009",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 2,
+    "question": "How many Premier League titles did Sir Alex Ferguson win with Manchester United?",
+    "options": [
+      "10",
+      "16",
+      "13",
+      "7"
+    ],
+    "answer": "13",
+    "explanation": "He won the first in 1992/93 and the thirteenth in 2012/13, then retired.",
+    "hint": "Some people think this number is unlucky.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-010",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 2,
+    "question": "Which manager won the 2024/25 Premier League in his first season in England?",
+    "options": [
+      "Fabian Hürzeler",
+      "Arne Slot",
+      "Enzo Maresca",
+      "Ruben Amorim"
+    ],
+    "answer": "Arne Slot",
+    "explanation": "Slot took over from Jürgen Klopp and led Liverpool to their 20th English league title.",
+    "hint": "He's Dutch.",
+    "checkBy": null
+  }
+]

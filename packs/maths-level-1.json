@@ -1,0 +1,86 @@
+[
+  {
+    "id": "maths-l1-001",
+    "subject": "maths",
+    "topic": "place-value",
+    "level": 1,
+    "question": "What is the value of the 7 in 4,725?",
+    "options": [
+      "70",
+      "7,000",
+      "700",
+      "7"
+    ],
+    "answer": "700",
+    "explanation": "The 7 is in the hundreds column, so it's worth 7 x 100 = 700.",
+    "hint": "Count the columns from the right: ones, tens...",
+    "variant": {
+      "question": "What is the value of the 3 in 8,136?",
+      "options": [
+        "3,000",
+        "30",
+        "3",
+        "300"
+      ],
+      "answer": "30",
+      "explanation": "The 3 is in the tens column, so it's worth 3 x 10 = 30."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-002",
+    "subject": "maths",
+    "topic": "order-of-operations",
+    "level": 1,
+    "question": "What is 3 + 4 x 2?",
+    "options": [
+      "24",
+      "11",
+      "9",
+      "14"
+    ],
+    "answer": "11",
+    "explanation": "Multiplication comes before addition, so work out 4 x 2 = 8 first, then 3 + 8 = 11.",
+    "hint": "Remember BIDMAS.",
+    "variant": {
+      "question": "What is 5 + 2 x 6?",
+      "options": [
+        "17",
+        "42",
+        "13",
+        "60"
+      ],
+      "answer": "17",
+      "explanation": "Work out 2 x 6 = 12 first, then 5 + 12 = 17."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-003",
+    "subject": "maths",
+    "topic": "negative-numbers",
+    "level": 1,
+    "question": "The temperature is 3°C and drops by 5 degrees. What is it now?",
+    "options": [
+      "-2°C",
+      "-8°C",
+      "2°C",
+      "8°C"
+    ],
+    "answer": "-2°C",
+    "explanation": "Dropping 3 degrees takes you to zero, then another 2 takes you to -2°C.",
+    "hint": "Picture a number line and count down past zero.",
+    "variant": {
+      "question": "The temperature is 4°C and drops by 7 degrees. What is it now?",
+      "options": [
+        "-11°C",
+        "3°C",
+        "11°C",
+        "-3°C"
+      ],
+      "answer": "-3°C",
+      "explanation": "Dropping 4 degrees takes you to zero, then another 3 takes you to -3°C."
+    },
+    "checkBy": null
+  }
+]

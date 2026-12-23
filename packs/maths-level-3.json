@@ -1,0 +1,170 @@
+[
+  {
+    "id": "maths-l3-001",
+    "subject": "maths",
+    "topic": "negative-numbers",
+    "level": 3,
+    "question": "What is -3 - (-5)?",
+    "options": [
+      "-8",
+      "-2",
+      "8",
+      "2"
+    ],
+    "answer": "2",
+    "explanation": "Subtracting a negative is the same as adding, so it becomes -3 + 5 = 2.",
+    "hint": "What happens when two minus signs sit next to each other?",
+    "variant": {
+      "question": "What is -4 - (-9)?",
+      "options": [
+        "-5",
+        "13",
+        "5",
+        "-13"
+      ],
+      "answer": "5",
+      "explanation": "Subtracting a negative is the same as adding, so it becomes -4 + 9 = 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-002",
+    "subject": "maths",
+    "topic": "multiples-and-factors",
+    "level": 3,
+    "question": "What is the lowest common multiple of 6 and 8?",
+    "options": [
+      "14",
+      "48",
+      "24",
+      "2"
+    ],
+    "answer": "24",
+    "explanation": "24 is the first number in both times tables. 48 is a common multiple too, but not the lowest, and 2 is the highest common factor.",
+    "hint": "Count up in 8s until you reach a number in the 6 times table.",
+    "variant": {
+      "question": "What is the lowest common multiple of 4 and 10?",
+      "options": [
+        "40",
+        "20",
+        "2",
+        "14"
+      ],
+      "answer": "20",
+      "explanation": "20 is the first number in both times tables. 40 is a common multiple too, but not the lowest."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-003",
+    "subject": "maths",
+    "topic": "perimeter-and-area",
+    "level": 3,
+    "question": "A rectangle has a perimeter of 26 cm and is 8 cm long. How wide is it?",
+    "options": [
+      "18 cm",
+      "5 cm",
+      "9 cm",
+      "10 cm"
+    ],
+    "answer": "5 cm",
+    "explanation": "The two long sides use up 16 cm. That leaves 10 cm for the two short sides, so each is 5 cm.",
+    "hint": "A rectangle has two long sides and two short ones.",
+    "variant": {
+      "question": "A rectangle has a perimeter of 30 cm and is 11 cm long. How wide is it?",
+      "options": [
+        "4 cm",
+        "8 cm",
+        "9.5 cm",
+        "19 cm"
+      ],
+      "answer": "4 cm",
+      "explanation": "The two long sides use up 22 cm. That leaves 8 cm for the two short sides, so each is 4 cm."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-004",
+    "subject": "maths",
+    "topic": "negative-numbers",
+    "level": 3,
+    "question": "What is -6 + 4 - 5?",
+    "options": [
+      "-7",
+      "-15",
+      "-5",
+      "3"
+    ],
+    "answer": "-7",
+    "explanation": "Work from left to right: -6 + 4 = -2, then -2 - 5 = -7.",
+    "hint": "Do it in two steps, from left to right.",
+    "variant": {
+      "question": "What is -8 + 3 - 4?",
+      "options": [
+        "-15",
+        "-1",
+        "7",
+        "-9"
+      ],
+      "answer": "-9",
+      "explanation": "Work from left to right: -8 + 3 = -5, then -5 - 4 = -9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-005",
+    "subject": "maths",
+    "topic": "multiples-and-factors",
+    "level": 3,
+    "question": "What is the highest common factor of 18 and 24?",
+    "options": [
+      "3",
+      "12",
+      "72",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "6 is the biggest number that divides exactly into both. 3 is a common factor but not the highest, 12 doesn't go into 18, and 72 is the lowest common multiple.",
+    "hint": "A factor divides into a number exactly.",
+    "variant": {
+      "question": "What is the highest common factor of 20 and 32?",
+      "options": [
+        "8",
+        "160",
+        "4",
+        "2"
+      ],
+      "answer": "4",
+      "explanation": "4 is the biggest number that divides exactly into both. 2 is a common factor but not the highest, and 8 doesn't go into 20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-006",
+    "subject": "maths",
+    "topic": "perimeter-and-area",
+    "level": 3,
+    "question": "A rectangle has an area of 42 cm² and is 6 cm wide. What is its perimeter?",
+    "options": [
+      "13 cm",
+      "48 cm",
+      "26 cm",
+      "7 cm"
+    ],
+    "answer": "26 cm",
+    "explanation": "The length is 42 ÷ 6 = 7 cm. The perimeter is then 7 + 6 + 7 + 6 = 26 cm.",
+    "hint": "Find the length first, but don't stop there.",
+    "variant": {
+      "question": "A rectangle has an area of 45 cm² and is 5 cm wide. What is its perimeter?",
+      "options": [
+        "50 cm",
+        "28 cm",
+        "9 cm",
+        "14 cm"
+      ],
+      "answer": "28 cm",
+      "explanation": "The length is 45 ÷ 5 = 9 cm. The perimeter is then 9 + 5 + 9 + 5 = 28 cm."
+    },
+    "checkBy": null
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "french-l3-001",
+    "subject": "french",
+    "topic": "age-and-numbers",
+    "level": 3,
+    "question": "How do you say 'I am twelve years old' in French?",
+    "options": [
+      "J'ai douze ans",
+      "Je suis douze ans",
+      "J'ai deux ans",
+      "Je suis deux ans"
+    ],
+    "answer": "J'ai douze ans",
+    "explanation": "In French you 'have' your age, so you use 'j'ai' (I have), not 'je suis' (I am). 'Douze' is twelve and 'deux' is two.",
+    "hint": "French people 'have' their age.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-002",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 3,
+    "question": "How do you say 'a black cat' in French?",
+    "options": [
+      "Un noir chat",
+      "Un chat blanc",
+      "Un chien noir",
+      "Un chat noir"
+    ],
+    "answer": "Un chat noir",
+    "explanation": "In French, colours go after the noun, so it's literally 'a cat black'. 'Blanc' is white and 'chien' is dog.",
+    "hint": "Where do colours go in a French sentence?",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "science-l3-001",
+    "subject": "science",
+    "topic": "cells",
+    "level": 3,
+    "question": "Which of these do plant cells have, but animal cells don't?",
+    "options": [
+      "Mitochondria",
+      "Cytoplasm",
+      "A cell wall",
+      "A cell membrane"
+    ],
+    "answer": "A cell wall",
+    "explanation": "The cell wall is made of cellulose and helps to support the plant. The other three are in both types of cell.",
+    "hint": "Plants have no skeleton, so what holds them up?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-002",
+    "subject": "science",
+    "topic": "separating-mixtures",
+    "level": 3,
+    "question": "You have some salt dissolved in water. How could you get the solid salt back?",
+    "options": [
+      "Stir it for longer",
+      "Evaporate the water",
+      "Pour it through filter paper",
+      "Use a strong magnet"
+    ],
+    "answer": "Evaporate the water",
+    "explanation": "The water turns to vapour and leaves the salt behind. Filtering doesn't work because dissolved salt passes straight through the paper.",
+    "hint": "Dissolved particles are tiny enough to fit through very small holes.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-003",
+    "subject": "science",
+    "topic": "cells",
+    "level": 3,
+    "question": "How does a root hair cell's long, thin shape help it do its job?",
+    "options": [
+      "It gives a large surface area for absorbing water",
+      "It gives a large surface area for absorbing sunlight",
+      "It carries electrical messages around the plant",
+      "It carries oxygen from the leaves to the flowers"
+    ],
+    "answer": "It gives a large surface area for absorbing water",
+    "explanation": "More surface touching the soil means more water and minerals can get in. Roots are underground, so they don't absorb sunlight.",
+    "hint": "Where are roots, and what do they take in?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-004",
+    "subject": "science",
+    "topic": "particles",
+    "level": 3,
+    "question": "Someone sprays deodorant in a corner and soon the whole changing room can smell it. What is this process called?",
+    "options": [
+      "Condensation",
+      "Filtration",
+      "Sublimation",
+      "Diffusion"
+    ],
+    "answer": "Diffusion",
+    "explanation": "In diffusion, particles spread from where there are lots of them to where there are fewer, until they're evenly mixed.",
+    "hint": "The particles are spreading out.",
+    "checkBy": null
+  }
+]

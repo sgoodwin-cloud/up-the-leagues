@@ -1,0 +1,19 @@
+[
+  {
+    "id": "geography-l1-001",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 1,
+    "question": "On a compass, which direction is directly opposite north-east?",
+    "options": [
+      "North-west",
+      "South-east",
+      "South",
+      "South-west"
+    ],
+    "answer": "South-west",
+    "explanation": "Swap both parts: the opposite of north is south, and the opposite of east is west.",
+    "hint": "Flip both halves of the direction.",
+    "checkBy": null
+  }
+]
