@@ -1,0 +1,147 @@
+[hidden] { display: none !important; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* The page never scrolls. Only .content does, which keeps iPhones steady. */
+html, body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font: 1.0625rem/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+.shell {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  height: 100dvh;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: calc(0.625rem + env(safe-area-inset-top)) calc(1rem + env(safe-area-inset-right)) 0.625rem calc(1rem + env(safe-area-inset-left));
+  background: var(--club);
+  color: var(--on-club);
+  border-bottom: 4px solid var(--accent);
+}
+
+.bar img { width: 2rem; height: 2.4rem; }
+
+.bar p {
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.update-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1rem;
+  padding: 0.625rem 1rem;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+
+.update-bar p { margin: 0; }
+
+.content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  padding: 1.5rem calc(1rem + env(safe-area-inset-right)) calc(1.5rem + env(safe-area-inset-bottom)) calc(1rem + env(safe-area-inset-left));
+}
+
+.programme {
+  display: grid;
+  max-width: 56rem;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.cover {
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  background: repeating-linear-gradient(90deg, var(--club) 0 2.5rem, var(--club-deep) 2.5rem 5rem);
+}
+
+.cover img { width: 5.5rem; height: auto; }
+
+.details { padding: 1.5rem; }
+
+h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+.details p { margin: 0 0 1rem; max-width: 34rem; }
+
+.facts {
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+
+.facts li { padding: 0.625rem 0; border-bottom: 1px solid var(--line); }
+
+.tip {
+  padding: 0.75rem 1rem;
+  background: var(--page);
+  border-radius: 0.5rem;
+}
+
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+button {
+  min-height: 2.75rem;
+  padding: 0.5rem 1.125rem;
+  border: 2px solid var(--club);
+  border-radius: 0.5rem;
+  background: var(--surface);
+  color: var(--club);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+button.primary { background: var(--club); color: var(--on-club); }
+.update-bar button { border-color: var(--ink); background: var(--ink); color: var(--on-club); }
+button:disabled { opacity: 0.6; cursor: default; }
+button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+.status { min-height: 1.5rem; margin-top: 0.75rem !important; color: var(--ink-soft); }
+
+@media (hover: hover) {
+  button:not(:disabled):hover { filter: brightness(0.94); }
+}
+
+@media (min-width: 45rem) {
+  .content { padding-top: 3rem; }
+  .programme { grid-template-columns: 2fr 3fr; }
+  .cover img { width: 11rem; }
+  .details { padding: 2.5rem; }
+}

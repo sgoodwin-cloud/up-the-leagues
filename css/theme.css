@@ -1,0 +1,18 @@
+/* Every colour in the app lives here. */
+:root {
+  color-scheme: light;
+
+  /* Page */
+  --page: #e9eef6;
+  --surface: #ffffff;
+  --line: #c9d3e3;
+  --ink: #12213d;
+  --ink-soft: #4b5a75;
+
+  /* Club */
+  --club: #1b49c4;
+  --club-deep: #12338f;
+  --on-club: #ffffff;
+  --accent: #ffd13b;
+  --on-accent: #12213d;
+}
