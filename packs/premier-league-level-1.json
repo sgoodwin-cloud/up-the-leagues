@@ -162,5 +162,71 @@
     "answer": "Liverpool and Everton",
     "explanation": "Liverpool and Everton are both from the city of Liverpool, on the River Mersey.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-011",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club plays home games at St James' Park?",
+    "options": [
+      "Leeds United",
+      "Manchester United",
+      "Newcastle United",
+      "Sunderland"
+    ],
+    "answer": "Newcastle United",
+    "explanation": "Newcastle have played there since 1892. It's close to the middle of the city.",
+    "hint": "They wear black and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-012",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which club is nicknamed the Red Devils?",
+    "options": [
+      "Nottingham Forest",
+      "Manchester United",
+      "Liverpool",
+      "Arsenal"
+    ],
+    "answer": "Manchester United",
+    "explanation": "There's a red devil holding a pitchfork on the Manchester United badge.",
+    "hint": "Look for a devil on the badge.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-013",
+    "subject": "premier-league",
+    "topic": "derbies",
+    "level": 1,
+    "question": "Which two clubs play in the North London derby?",
+    "options": [
+      "West Ham and Crystal Palace",
+      "Chelsea and Fulham",
+      "Arsenal and Chelsea",
+      "Arsenal and Tottenham"
+    ],
+    "answer": "Arsenal and Tottenham",
+    "explanation": "Arsenal moved to north London in 1913, close to Tottenham, and they've been rivals ever since.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-014",
+    "subject": "premier-league",
+    "topic": "format",
+    "level": 1,
+    "question": "Two teams finish level on points. What is checked first to decide who finishes higher?",
+    "options": [
+      "A play-off match",
+      "Goal difference",
+      "Fewest red cards",
+      "Matches between the two teams"
+    ],
+    "answer": "Goal difference",
+    "explanation": "Goal difference comes first, then goals scored. Only after that do matches between the two teams count.",
+    "checkBy": "2027-06-30"
   }
 ]

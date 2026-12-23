@@ -1,6 +1,6 @@
 # Up the Leagues: design doc
 
-**Status:** Milestone 1 under way: everything is built except the extra questions and the real-world check
+**Status:** Milestone 1 built. The real-world check on the player's computer and phone is left
 **Name:** working title, may change before launch
 **Last updated:** 23 December 2026
 
@@ -170,7 +170,7 @@ This allows a second version with a different theme later, without rewriting the
 
 Packs are JSON files, one per subject and level, such as `packs/maths-level-1.json`. Each file is a list of questions. `packs/index.json` lists every pack, with its subject, group (school or football), level and question count.
 
-The 60 starter questions from the trial quizzes are already in this format: 30 school (Levels 1 and 3) and 30 Premier League (Levels 1 to 3).
+There are 101 questions so far. Maths and Premier League have 40 each across Levels 1 to 3. The other 21 are starter questions for the remaining school subjects, held until Milestone 2.
 
 ```json
 {
@@ -247,7 +247,7 @@ There is no fixture list until Milestone 2, so matches are a repeating run of si
 
 - [x] Repo, GitHub Pages and installable app shell
 - [x] Name the club
-- [ ] Load the starter packs, then top up one school subject and Premier League to about 40 questions each
+- [x] Load the starter packs, then top up one school subject and Premier League to about 40 questions each
 - [x] Full match, with explanations, result and scoreline
 - [x] Rematch queue, in matches and in training
 - [x] Mouse, touch and keyboard controls

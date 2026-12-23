@@ -23,9 +23,9 @@ test('a full match by mouse or touch, with feedback, result and scoreline', asyn
   await expect(page.locator('#last-match')).toContainText('Won 3-1');
   // Finished for good: the next match is a different one, even after reopening.
   await expect(page.locator('#next-title')).toHaveText('Next match');
-  await expect(page.locator('#next-difficulty')).toHaveText('Medium');
+  await expect(page.locator('#next-subject')).toHaveText('Premier League');
   await page.reload();
-  await expect(page.locator('#next-difficulty')).toHaveText('Medium');
+  await expect(page.locator('#next-subject')).toHaveText('Premier League');
 });
 
 test('a full match by keyboard alone', async ({ page, site, isMobile }) => {
