@@ -7,9 +7,8 @@ const question = { options: ['1', '2', '3'], answer: '2' };
 const base = { questionId: 'maths-l1-001', question, chosen: '2', mode: 'match', matchId: 'm1', now: 1000 };
 
 test('an answer records everything the engine needs later', () => {
-  const { id, ...rest } = createAnswer(base);
-  assert.match(id, /^[0-9a-f-]{36}$/);
-  assert.deepEqual(rest, {
+  assert.deepEqual(createAnswer(base), {
+    id: 'm1:maths-l1-001',
     questionId: 'maths-l1-001',
     answeredAt: 1000,
     chosen: '2',
@@ -25,7 +24,9 @@ test('a wrong option is recorded as wrong', () => {
 });
 
 test('training answers need no match, but match answers do', () => {
-  assert.equal(createAnswer({ ...base, mode: 'training', matchId: undefined }).matchId, null);
+  const training = createAnswer({ ...base, mode: 'training', matchId: undefined });
+  assert.equal(training.matchId, null);
+  assert.match(training.id, /^[0-9a-f-]{36}$/);
   assert.throws(() => createAnswer({ ...base, matchId: undefined }), /match ID/);
 });
 

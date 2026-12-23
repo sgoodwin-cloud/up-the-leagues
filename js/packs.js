@@ -7,4 +7,8 @@ async function loadJson(file) {
   return response.json();
 }
 
-export const loadPackIndex = () => loadJson('index.json');
+// Every question from every pack, in one list.
+export async function loadQuestions() {
+  const index = await loadJson('index.json');
+  return (await Promise.all(index.map(({ file }) => loadJson(file)))).flat();
+}

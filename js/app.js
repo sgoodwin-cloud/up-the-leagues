@@ -1,7 +1,8 @@
 import { startClub } from './club.js';
 import { openStore } from './engine/store.js';
+import { startGame } from './game.js';
 import { startInstall } from './install.js';
-import { loadPackIndex } from './packs.js';
+import { loadQuestions } from './packs.js';
 import { checkForUpdate, startUpdates, useNewVersion } from './update.js';
 import { VERSION } from './version.js';
 
@@ -29,11 +30,19 @@ async function onCheckClick() {
   button.disabled = false;
 }
 
-async function showQuestionCount() {
+async function start() {
+  let store;
   try {
-    const index = await loadPackIndex();
-    const total = index.reduce((sum, pack) => sum + pack.count, 0);
-    $('question-count').textContent = `${total} questions loaded`;
+    store = await openStore();
+    await startClub(store);
+  } catch {
+    $('storage-error').hidden = false;
+    return;
+  }
+  try {
+    const questions = await loadQuestions();
+    $('question-count').textContent = `${questions.length} questions loaded`;
+    await startGame({ store, questions });
   } catch {
     $('question-count').textContent = "The questions didn't load. Check your connection and reopen the app.";
   }
@@ -46,11 +55,8 @@ $('update-now').addEventListener('click', () => {
   useNewVersion();
 });
 
-openStore().then(startClub).catch(() => {
-  $('storage-error').hidden = false;
-});
 startInstall({ button: $('install'), tip: $('install-tip') });
-showQuestionCount();
+start();
 startUpdates({
   onUpdateReady: showUpdateBar,
   onOfflineReady: () => {

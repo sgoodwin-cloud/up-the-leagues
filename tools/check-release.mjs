@@ -42,6 +42,18 @@ if (base) {
   } catch {
     // The live branch has no service worker yet, so there's nothing to compare.
   }
+
+  // The player's history and unfinished matches refer to questions by ID.
+  const ids = (text) => JSON.parse(text).map((question) => question.id);
+  const kept = new Set(readdirSync(join(root, 'packs'))
+    .filter((file) => file !== 'index.json')
+    .flatMap((file) => ids(readFileSync(join(root, 'packs', file), 'utf8'))));
+  for (const file of git('ls-tree', '--name-only', base, 'packs/').trim().split('\n')) {
+    if (file === 'packs/index.json') continue;
+    for (const id of ids(git('show', `${base}:${file}`))) {
+      if (!kept.has(id)) errors.push(`${id} has been removed. Question IDs must never change or go`);
+    }
+  }
   if (liveSw && readVersion(liveSw) === version) {
     const changed = git('diff', '--name-only', base, '--', 'sw.js', ...appFiles).trim();
     if (changed) errors.push(`These changed but the version is still ${version}:\n  ${changed.replaceAll('\n', '\n  ')}`);

@@ -3,7 +3,7 @@
 
 // Other apps can share this web address, so the name must be this app's own.
 const DATABASE = 'up-the-leagues';
-const VERSION = 1;
+const VERSION = 2;
 
 function finished(transaction) {
   return new Promise((resolve, reject) => {
@@ -21,9 +21,13 @@ function result(request) {
 
 function openDatabase() {
   const request = indexedDB.open(DATABASE, VERSION);
-  request.onupgradeneeded = () => {
-    request.result.createObjectStore('answers', { keyPath: 'id' });
-    request.result.createObjectStore('settings', { keyPath: 'key' });
+  // Each version adds to the one before, so nobody loses what they have.
+  request.onupgradeneeded = ({ oldVersion }) => {
+    if (oldVersion < 1) {
+      request.result.createObjectStore('answers', { keyPath: 'id' });
+      request.result.createObjectStore('settings', { keyPath: 'key' });
+    }
+    if (oldVersion < 2) request.result.createObjectStore('matches', { keyPath: 'id' });
   };
   return result(request);
 }
@@ -47,6 +51,10 @@ export async function openStore() {
     // Answers are the player's history. add() refuses to overwrite one.
     addAnswer: (answer) => write('answers', 'add', answer),
     allAnswers: () => result(read('answers').getAll()),
+
+    // A match is saved when it starts and again when it finishes.
+    saveMatch: (match, now = Date.now()) => write('matches', 'put', { ...match, updatedAt: now }),
+    allMatches: () => result(read('matches').getAll()),
 
     async getSetting(key) {
       return (await result(read('settings').get(key)))?.value;

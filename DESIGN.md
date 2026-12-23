@@ -1,6 +1,6 @@
 # Up the Leagues: design doc
 
-**Status:** Milestone 1 under way: the pack checker, app shell and on-device saving are built
+**Status:** Milestone 1 under way: matches can be played, rematches come next
 **Name:** working title, may change before launch
 **Last updated:** 23 December 2026
 
@@ -191,7 +191,7 @@ The 60 starter questions from the trial quizzes are already in this format: 30 s
 }
 ```
 
-- IDs never change or get reused, because the player's history depends on them.
+- IDs never change, go or get reused, because the player's history depends on them. The release check stops a pull request that removes one.
 - `hint`, `variant` and `checkBy` are optional.
 - `checkBy` is a date after which the question stops appearing until it has been reviewed. Use it for anything that can go out of date, especially football records and current players.
 - A pack checker must catch duplicate IDs, answers missing from the options, repeated options and missing explanations.
@@ -240,14 +240,14 @@ Each milestone should be usable before the next one starts.
 
 One good match, in Chrome and on a phone.
 
-There is no fixture list until Milestone 2, so matches are a repeating run of six friendlies: maths then Premier League, at easy, medium, then hard. Maths is the first school subject to be topped up. The 75/25 split starts in Milestone 2, and training shows a score but pays no club funds until Milestone 4.
+There is no fixture list until Milestone 2, so matches are a repeating run of six friendlies: maths then Premier League, at easy, medium, then hard. A friendly is skipped while its level has fewer than 10 questions. Maths is the first school subject to be topped up. The 75/25 split starts in Milestone 2, and training shows a score but pays no club funds until Milestone 4.
 
 - [x] Repo, GitHub Pages and installable app shell
 - [x] Name the club
 - [ ] Load the starter packs, then top up one school subject and Premier League to about 40 questions each
-- [ ] Full match, with explanations, result and scoreline
+- [x] Full match, with explanations, result and scoreline
 - [ ] Rematch queue, in matches and in training
-- [ ] Mouse, touch and keyboard controls
+- [x] Mouse, touch and keyboard controls
 - [ ] Saving on the device, with export and import
 - [x] Pack checker and update prompt
 
