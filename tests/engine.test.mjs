@@ -23,11 +23,9 @@ test('a wrong option is recorded as wrong', () => {
   assert.equal(createAnswer({ ...base, chosen: '3' }).correct, false);
 });
 
-test('training answers need no match, but match answers do', () => {
-  const training = createAnswer({ ...base, mode: 'training', matchId: undefined });
-  assert.equal(training.matchId, null);
-  assert.match(training.id, /^[0-9a-f-]{36}$/);
-  assert.throws(() => createAnswer({ ...base, matchId: undefined }), /match ID/);
+test('every answer needs a match or training session', () => {
+  assert.equal(createAnswer({ ...base, mode: 'training', matchId: 't1' }).id, 't1:maths-l1-001');
+  assert.throws(() => createAnswer({ ...base, matchId: undefined }), /match or training/);
 });
 
 test('refuses an option that was never offered', () => {

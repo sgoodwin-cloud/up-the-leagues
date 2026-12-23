@@ -1,27 +1,6 @@
-import { readFileSync, readdirSync } from 'node:fs';
-import { expect, nameClub, openApp, test } from './fixtures.mjs';
-
-const packs = new URL('../../packs/', import.meta.url);
-const ANSWERS = new Map(readdirSync(packs)
-  .filter((file) => file !== 'index.json')
-  .flatMap((file) => JSON.parse(readFileSync(new URL(file, packs), 'utf8')))
-  .map(({ question, answer }) => [question, answer]));
+import { expect, findOption, kickOff, openApp, test } from './fixtures.mjs';
 
 const press = (page, isMobile, locator) => (isMobile ? locator.tap() : locator.click());
-
-async function kickOff(page, site) {
-  await openApp(page, site);
-  await nameClub(page, 'Harbour Rovers');
-  await page.getByRole('button', { name: 'Kick off' }).click();
-  await expect(page.locator('#match-count')).toHaveText('Question 1 of 10');
-}
-
-// Finds the option for the question on screen, right or wrong.
-async function findOption(page, right) {
-  const answer = ANSWERS.get(await page.locator('#question').textContent());
-  const options = await page.locator('.option').evaluateAll((all) => all.map((b) => b.dataset.option));
-  return options.findIndex((option) => (option === answer) === right);
-}
 
 test('a full match by mouse or touch, with feedback, result and scoreline', async ({ page, site, isMobile }) => {
   await kickOff(page, site);

@@ -1,6 +1,6 @@
 # Up the Leagues: design doc
 
-**Status:** Milestone 1 under way: matches can be played, rematches come next
+**Status:** Milestone 1 under way: matches, rematches and training can be played. Export, import and more questions come next
 **Name:** working title, may change before launch
 **Last updated:** 23 December 2026
 
@@ -29,7 +29,7 @@ About 75% of matches are school subjects and 25% are football knowledge. Both co
 - After each answer, the app shows whether it was right, the correct answer and a one or two-line explanation. The player continues when ready.
 - A hint is available where the question has one.
 - Leaving mid-match saves the place. A finished match can't be replayed.
-- New questions come first, then the ones seen longest ago. Questions in the rematch queue are kept out of the normal picks.
+- New questions come first, then the ones seen longest ago. Questions in the rematch queue are kept out of the normal picks, unless a level has too few others to fill a match.
 
 ### Results
 
@@ -115,12 +115,14 @@ This is the most important learning feature, so it is in the first version.
 3. Right that time: due once more, at least 14 days later. Right again: **mastered**.
 4. Wrong at any stage: the player sees the explanation again and it goes back to step 2.
 
+A right answer before the due date doesn't count towards mastering. A mastered question answered wrong later goes back to step 2.
+
 For questions with a `variant`, mostly maths, the final check uses the variant: the same kind of problem with different numbers. This tests understanding as well as memory.
 
 ### Where rematches appear
 
 - **In matches:** up to 3 of the 10 questions, clearly labelled as rematches. School rematches can appear in any school match, and football rematches in any football match. Waiting for the same subject could take a whole season.
-- **In training:** an optional session of up to 10 due rematches, at most once a day. Without it, the queue would grow faster than matches can clear it. Training earns club funds but no league points.
+- **In training:** an optional session of up to 10 due rematches, at most once a day. Leaving early keeps the rest for later that day. Without it, the queue would grow faster than matches can clear it. Training earns club funds but no league points.
 
 The longest-overdue rematches come first. In a match they score like any other question. Winning one also earns a small club funds bonus, but never extra league points, so there's no reason to get things wrong on purpose.
 
@@ -246,7 +248,7 @@ There is no fixture list until Milestone 2, so matches are a repeating run of si
 - [x] Name the club
 - [ ] Load the starter packs, then top up one school subject and Premier League to about 40 questions each
 - [x] Full match, with explanations, result and scoreline
-- [ ] Rematch queue, in matches and in training
+- [x] Rematch queue, in matches and in training
 - [x] Mouse, touch and keyboard controls
 - [ ] Saving on the device, with export and import
 - [x] Pack checker and update prompt
