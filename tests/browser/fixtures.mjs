@@ -33,10 +33,15 @@ export async function nameClub(page, name) {
 }
 
 const packs = new URL('../../packs/', import.meta.url);
-const ANSWERS = new Map(readdirSync(packs)
-  .filter((file) => file !== 'index.json')
-  .flatMap((file) => JSON.parse(readFileSync(new URL(file, packs), 'utf8')))
-  .map(({ question, answer }) => [question, answer]));
+// Every right answer, by wording. A question and its variant can share a wording.
+const ANSWERS = new Map();
+for (const file of readdirSync(packs).filter((name) => name !== 'index.json')) {
+  for (const question of JSON.parse(readFileSync(new URL(file, packs), 'utf8'))) {
+    for (const { question: wording, answer } of [question, question.variant ?? question]) {
+      ANSWERS.set(wording, [...(ANSWERS.get(wording) ?? []), answer]);
+    }
+  }
+}
 
 export async function kickOff(page, site) {
   await openApp(page, site);
@@ -47,9 +52,9 @@ export async function kickOff(page, site) {
 
 // Finds the option for the question on screen, right or wrong.
 export async function findOption(page, right) {
-  const answer = ANSWERS.get(await page.locator('#question').textContent());
+  const answers = ANSWERS.get(await page.locator('#question').textContent());
   const options = await page.locator('.option').evaluateAll((all) => all.map((b) => b.dataset.option));
-  return options.findIndex((option) => (option === answer) === right);
+  return options.findIndex((option) => answers.includes(option) === right);
 }
 
 // Plays to the end of a match. onAnswer runs while each explanation is showing.

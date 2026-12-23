@@ -1,0 +1,366 @@
+[
+  {
+    "id": "maths-l2-001",
+    "subject": "maths",
+    "topic": "order-of-operations",
+    "level": 2,
+    "question": "What is (6 + 2) x 5 - 4?",
+    "options": [
+      "44",
+      "12",
+      "8",
+      "36"
+    ],
+    "answer": "36",
+    "explanation": "Do the brackets first: 6 + 2 = 8. Then 8 x 5 = 40, and 40 - 4 = 36.",
+    "hint": "Brackets first, then multiply, then subtract.",
+    "variant": {
+      "question": "What is (3 + 4) x 6 - 2?",
+      "options": [
+        "28",
+        "40",
+        "44",
+        "25"
+      ],
+      "answer": "40",
+      "explanation": "Do the brackets first: 3 + 4 = 7. Then 7 x 6 = 42, and 42 - 2 = 40."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-002",
+    "subject": "maths",
+    "topic": "decimals",
+    "level": 2,
+    "question": "What is 3.7 + 1.45?",
+    "options": [
+      "1.82",
+      "5.15",
+      "4.52",
+      "4.15"
+    ],
+    "answer": "5.15",
+    "explanation": "Line up the decimal points and write 3.7 as 3.70. Then 3.70 + 1.45 = 5.15.",
+    "hint": "3.7 is the same as 3.70.",
+    "variant": {
+      "question": "What is 2.6 + 3.75?",
+      "options": [
+        "5.35",
+        "5.81",
+        "4.01",
+        "6.35"
+      ],
+      "answer": "6.35",
+      "explanation": "Line up the decimal points and write 2.6 as 2.60. Then 2.60 + 3.75 = 6.35."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-003",
+    "subject": "maths",
+    "topic": "subtraction",
+    "level": 2,
+    "question": "What is 504 - 168?",
+    "options": [
+      "336",
+      "464",
+      "346",
+      "446"
+    ],
+    "answer": "336",
+    "explanation": "Check by adding back: 336 + 168 = 504. You get 464 if you take the smaller digit from the bigger one in every column.",
+    "hint": "Check your answer by adding it to 168.",
+    "variant": {
+      "question": "What is 602 - 247?",
+      "options": [
+        "355",
+        "445",
+        "365",
+        "455"
+      ],
+      "answer": "355",
+      "explanation": "Check by adding back: 355 + 247 = 602."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-004",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 2,
+    "question": "What is 2/7 + 3/7?",
+    "options": [
+      "6/7",
+      "5/14",
+      "6/49",
+      "5/7"
+    ],
+    "answer": "5/7",
+    "explanation": "The bottoms are the same, so just add the tops: 2 + 3 = 5 sevenths. The size of the pieces doesn't change.",
+    "hint": "You're adding sevenths, so what stays the same?",
+    "variant": {
+      "question": "What is 4/9 + 1/9?",
+      "options": [
+        "5/18",
+        "5/9",
+        "4/9",
+        "4/81"
+      ],
+      "answer": "5/9",
+      "explanation": "The bottoms are the same, so just add the tops: 4 + 1 = 5 ninths."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-005",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 2,
+    "question": "What is 3/5 of 40?",
+    "options": [
+      "37",
+      "8",
+      "120",
+      "24"
+    ],
+    "answer": "24",
+    "explanation": "One fifth is 40 ÷ 5 = 8, so three fifths are 3 x 8 = 24.",
+    "hint": "Find one fifth first.",
+    "variant": {
+      "question": "What is 2/3 of 27?",
+      "options": [
+        "18",
+        "54",
+        "9",
+        "25"
+      ],
+      "answer": "18",
+      "explanation": "One third is 27 ÷ 3 = 9, so two thirds are 2 x 9 = 18."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-006",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 2,
+    "question": "What is 25% of 80?",
+    "options": [
+      "60",
+      "25",
+      "20",
+      "40"
+    ],
+    "answer": "20",
+    "explanation": "25% is a quarter, and 80 ÷ 4 = 20. 60 is what's left over.",
+    "hint": "What fraction is the same as 25%?",
+    "variant": {
+      "question": "What is 20% of 60?",
+      "options": [
+        "20",
+        "48",
+        "12",
+        "30"
+      ],
+      "answer": "12",
+      "explanation": "10% is 60 ÷ 10 = 6, so 20% is 2 x 6 = 12. 48 is what's left over."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-007",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 2,
+    "question": "Two angles in a triangle are 50° and 70°. What is the third?",
+    "options": [
+      "120°",
+      "240°",
+      "60°",
+      "20°"
+    ],
+    "answer": "60°",
+    "explanation": "Angles in a triangle add up to 180°. 50 + 70 = 120, and 180 - 120 = 60.",
+    "hint": "What do the angles in a triangle add up to?",
+    "variant": {
+      "question": "Two angles in a triangle are 40° and 85°. What is the third?",
+      "options": [
+        "125°",
+        "45°",
+        "55°",
+        "235°"
+      ],
+      "answer": "55°",
+      "explanation": "Angles in a triangle add up to 180°. 40 + 85 = 125, and 180 - 125 = 55."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-008",
+    "subject": "maths",
+    "topic": "simplifying",
+    "level": 2,
+    "question": "Simplify 3a + 2b + 4a.",
+    "options": [
+      "7a + 2b",
+      "7a² + 2b",
+      "9ab",
+      "5ab + 4a"
+    ],
+    "answer": "7a + 2b",
+    "explanation": "Only add terms with the same letter: 3a + 4a = 7a. The 2b stays as it is.",
+    "hint": "Collect the a terms together.",
+    "variant": {
+      "question": "Simplify 5x + 3y - 2x.",
+      "options": [
+        "7x + 3y",
+        "6xy",
+        "3x² + 3y",
+        "3x + 3y"
+      ],
+      "answer": "3x + 3y",
+      "explanation": "Only combine terms with the same letter: 5x - 2x = 3x. The 3y stays as it is."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-009",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 2,
+    "question": "Solve x + 7 = 15.",
+    "options": [
+      "x = 8",
+      "x = 22",
+      "x = 7",
+      "x = 9"
+    ],
+    "answer": "x = 8",
+    "explanation": "Take 7 from both sides: 15 - 7 = 8. Check it: 8 + 7 = 15.",
+    "hint": "What's the opposite of adding 7?",
+    "variant": {
+      "question": "Solve x - 6 = 11.",
+      "options": [
+        "x = 17",
+        "x = 16",
+        "x = 6",
+        "x = 5"
+      ],
+      "answer": "x = 17",
+      "explanation": "Add 6 to both sides: 11 + 6 = 17. Check it: 17 - 6 = 11."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-010",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 2,
+    "question": "What is the mean of 5, 9, 2 and 8?",
+    "options": [
+      "6",
+      "7",
+      "24",
+      "6.5"
+    ],
+    "answer": "6",
+    "explanation": "Add them up and divide by how many there are: 24 ÷ 4 = 6. 7 is the range and 6.5 is the median.",
+    "hint": "Add them all up, then share equally.",
+    "variant": {
+      "question": "What is the mean of 3, 11, 4 and 10?",
+      "options": [
+        "11",
+        "8",
+        "7",
+        "28"
+      ],
+      "answer": "7",
+      "explanation": "Add them up and divide by how many there are: 28 ÷ 4 = 7. 8 is the range."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-011",
+    "subject": "maths",
+    "topic": "perimeter-and-area",
+    "level": 2,
+    "question": "What is the area of a rectangle 9 cm long and 6 cm wide?",
+    "options": [
+      "54 cm",
+      "15 cm²",
+      "54 cm²",
+      "30 cm²"
+    ],
+    "answer": "54 cm²",
+    "explanation": "Area is length x width: 9 x 6 = 54. Area is measured in squares, so the unit is cm².",
+    "hint": "Check the units as well as the number.",
+    "variant": {
+      "question": "What is the area of a rectangle 8 cm long and 7 cm wide?",
+      "options": [
+        "15 cm²",
+        "56 cm",
+        "56 cm²",
+        "30 cm²"
+      ],
+      "answer": "56 cm²",
+      "explanation": "Area is length x width: 8 x 7 = 56. Area is measured in squares, so the unit is cm²."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-012",
+    "subject": "maths",
+    "topic": "time",
+    "level": 2,
+    "question": "A film starts at 17:45 and lasts 95 minutes. When does it end?",
+    "options": [
+      "19:20",
+      "19:10",
+      "18:20",
+      "18:40"
+    ],
+    "answer": "19:20",
+    "explanation": "95 minutes is 1 hour 35 minutes. An hour after 17:45 is 18:45, and 35 minutes more is 19:20.",
+    "hint": "Turn 95 minutes into hours and minutes.",
+    "variant": {
+      "question": "A train leaves at 14:35 and takes 80 minutes. When does it arrive?",
+      "options": [
+        "15:45",
+        "15:15",
+        "16:05",
+        "15:55"
+      ],
+      "answer": "15:55",
+      "explanation": "80 minutes is 1 hour 20 minutes. An hour after 14:35 is 15:35, and 20 minutes more is 15:55."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-013",
+    "subject": "maths",
+    "topic": "prime-numbers",
+    "level": 2,
+    "question": "Which of these is a prime number?",
+    "options": [
+      "29",
+      "27",
+      "1",
+      "39"
+    ],
+    "answer": "29",
+    "explanation": "29 only divides by 1 and itself. 27 = 3 x 9 and 39 = 3 x 13. 1 isn't prime because it has only one factor.",
+    "hint": "A prime number has exactly two factors.",
+    "variant": {
+      "question": "Which of these is a prime number?",
+      "options": [
+        "9",
+        "31",
+        "51",
+        "33"
+      ],
+      "answer": "31",
+      "explanation": "31 only divides by 1 and itself. 33 = 3 x 11, 51 = 3 x 17 and 9 = 3 x 3."
+    },
+    "checkBy": null
+  }
+]

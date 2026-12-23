@@ -67,35 +67,42 @@
     "subject": "maths",
     "group": "school",
     "level": 1,
-    "count": 3
+    "count": 14
+  },
+  {
+    "file": "maths-level-2.json",
+    "subject": "maths",
+    "group": "school",
+    "level": 2,
+    "count": 13
   },
   {
     "file": "maths-level-3.json",
     "subject": "maths",
     "group": "school",
     "level": 3,
-    "count": 6
+    "count": 13
   },
   {
     "file": "premier-league-level-1.json",
     "subject": "premier-league",
     "group": "football",
     "level": 1,
-    "count": 10
+    "count": 14
   },
   {
     "file": "premier-league-level-2.json",
     "subject": "premier-league",
     "group": "football",
     "level": 2,
-    "count": 10
+    "count": 13
   },
   {
     "file": "premier-league-level-3.json",
     "subject": "premier-league",
     "group": "football",
     "level": 3,
-    "count": 10
+    "count": 13
   },
   {
     "file": "science-level-1.json",

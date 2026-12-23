@@ -166,5 +166,56 @@
     "explanation": "Slot took over from Jürgen Klopp and led Liverpool to their 20th English league title.",
     "hint": "He's Dutch.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-011",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 2,
+    "question": "Which ground did Everton leave in 2025, after 133 years?",
+    "options": [
+      "Anfield",
+      "Goodison Park",
+      "Highbury",
+      "Maine Road"
+    ],
+    "answer": "Goodison Park",
+    "explanation": "Everton moved to the new Hill Dickinson Stadium, by the River Mersey. Before Goodison Park they played at Anfield.",
+    "hint": "It's less than a mile from Anfield.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-012",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 2,
+    "question": "Whose record did James Milner break in February 2026, for most Premier League appearances?",
+    "options": [
+      "Gareth Barry",
+      "Ryan Giggs",
+      "Emile Heskey",
+      "Frank Lampard"
+    ],
+    "answer": "Gareth Barry",
+    "explanation": "Milner played his 654th match in Brighton's 2-0 win at Brentford. He had passed Ryan Giggs two years earlier.",
+    "hint": "He was a midfielder for Aston Villa, Manchester City and Everton.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-013",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "Which club won the 2019/20 Premier League, their first league title for 30 years?",
+    "options": [
+      "Chelsea",
+      "Liverpool",
+      "Leicester City",
+      "Manchester City"
+    ],
+    "answer": "Liverpool",
+    "explanation": "Jürgen Klopp's Liverpool finished with 99 points. Their last title had been in 1990, before the Premier League began.",
+    "hint": "Jürgen Klopp was their manager.",
+    "checkBy": null
   }
 ]

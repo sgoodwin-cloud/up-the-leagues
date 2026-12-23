@@ -167,5 +167,56 @@
     "explanation": "José Mourinho's first Chelsea team let in just 15 goals in 38 games and won the title with 95 points.",
     "hint": "It's fewer than one every two games.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-011",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Andy Cole scored five times when Manchester United won 9-0 in March 1995. Who were they playing?",
+    "options": [
+      "Southampton",
+      "Ipswich Town",
+      "Bournemouth",
+      "Norwich City"
+    ],
+    "answer": "Ipswich Town",
+    "explanation": "It was the first 9-0 win in the Premier League. United also beat Southampton 9-0, but that was in 2021.",
+    "hint": "The club is from Suffolk.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-012",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Which team lost 7-4 at Portsmouth in 2007, in the highest-scoring Premier League match?",
+    "options": [
+      "Wigan Athletic",
+      "Bolton Wanderers",
+      "Reading",
+      "Derby County"
+    ],
+    "answer": "Reading",
+    "explanation": "Eleven goals went in at Fratton Park on 29 September 2007. No other Premier League match has had more than ten.",
+    "hint": "Their nickname is the Royals.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l3-013",
+    "subject": "premier-league",
+    "topic": "awards",
+    "level": 3,
+    "question": "Which Manchester United striker shared the 2010/11 Golden Boot with Carlos Tevez?",
+    "options": [
+      "Javier Hernández",
+      "Michael Owen",
+      "Dimitar Berbatov",
+      "Wayne Rooney"
+    ],
+    "answer": "Dimitar Berbatov",
+    "explanation": "Berbatov and Tevez both scored 20. Five of Berbatov's came in one match, a 7-1 win against Blackburn.",
+    "hint": "He played for Bulgaria.",
+    "checkBy": null
   }
 ]

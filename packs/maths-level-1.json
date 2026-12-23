@@ -82,5 +82,313 @@
       "explanation": "Dropping 4 degrees takes you to zero, then another 3 takes you to -3°C."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l1-004",
+    "subject": "maths",
+    "topic": "rounding",
+    "level": 1,
+    "question": "What is 3,482 rounded to the nearest 100?",
+    "options": [
+      "3,000",
+      "3,400",
+      "3,500",
+      "3,480"
+    ],
+    "answer": "3,500",
+    "explanation": "3,482 is between 3,400 and 3,500. The tens digit is 8, so it rounds up to 3,500.",
+    "hint": "Look at the tens digit. Is it 5 or more?",
+    "variant": {
+      "question": "What is 6,739 rounded to the nearest 100?",
+      "options": [
+        "6,800",
+        "6,740",
+        "7,000",
+        "6,700"
+      ],
+      "answer": "6,700",
+      "explanation": "6,739 is between 6,700 and 6,800. The tens digit is 3, so it rounds down to 6,700."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-005",
+    "subject": "maths",
+    "topic": "decimals",
+    "level": 1,
+    "question": "Which of these numbers is the largest?",
+    "options": [
+      "0.45",
+      "0.5",
+      "0.405",
+      "0.08"
+    ],
+    "answer": "0.5",
+    "explanation": "Compare the tenths first. 0.5 has 5 tenths and the others have 4 or none. A longer decimal isn't always bigger.",
+    "hint": "Compare the first digit after the decimal point.",
+    "variant": {
+      "question": "Which of these numbers is the largest?",
+      "options": [
+        "0.608",
+        "0.09",
+        "0.7",
+        "0.65"
+      ],
+      "answer": "0.7",
+      "explanation": "Compare the tenths first. 0.7 has 7 tenths and the others have 6 or none."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-006",
+    "subject": "maths",
+    "topic": "powers-of-ten",
+    "level": 1,
+    "question": "What is 3.6 x 100?",
+    "options": [
+      "36",
+      "360",
+      "3.600",
+      "3,600"
+    ],
+    "answer": "360",
+    "explanation": "Multiplying by 100 moves each digit two places to the left, so 3.6 becomes 360. Just adding two zeros doesn't work with decimals.",
+    "hint": "Multiply by 10, then by 10 again.",
+    "variant": {
+      "question": "What is 0.47 x 10?",
+      "options": [
+        "47",
+        "0.047",
+        "4.7",
+        "0.470"
+      ],
+      "answer": "4.7",
+      "explanation": "Multiplying by 10 moves each digit one place to the left, so 0.47 becomes 4.7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-007",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 1,
+    "question": "Two angles make a straight line. One is 65°. What is the other?",
+    "options": [
+      "25°",
+      "125°",
+      "295°",
+      "115°"
+    ],
+    "answer": "115°",
+    "explanation": "Angles on a straight line add up to 180°, and 180 - 65 = 115.",
+    "hint": "How many degrees are there on a straight line?",
+    "variant": {
+      "question": "Two angles make a straight line. One is 48°. What is the other?",
+      "options": [
+        "142°",
+        "132°",
+        "312°",
+        "42°"
+      ],
+      "answer": "132°",
+      "explanation": "Angles on a straight line add up to 180°, and 180 - 48 = 132."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-008",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 1,
+    "question": "What comes next in this sequence? 5, 9, 13, 17, ...",
+    "options": [
+      "20",
+      "22",
+      "21",
+      "25"
+    ],
+    "answer": "21",
+    "explanation": "The numbers go up by 4 each time, and 17 + 4 = 21.",
+    "hint": "How much does it go up by each time?",
+    "variant": {
+      "question": "What comes next in this sequence? 4, 11, 18, 25, ...",
+      "options": [
+        "31",
+        "36",
+        "33",
+        "32"
+      ],
+      "answer": "32",
+      "explanation": "The numbers go up by 7 each time, and 25 + 7 = 32."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-009",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 1,
+    "question": "Which fraction is equal to 2/3?",
+    "options": [
+      "2/6",
+      "4/6",
+      "3/4",
+      "4/3"
+    ],
+    "answer": "4/6",
+    "explanation": "Multiply the top and bottom by the same number. Doubling both turns 2/3 into 4/6. Adding 1 to both changes its value.",
+    "hint": "Do the same multiplication to the top and the bottom.",
+    "variant": {
+      "question": "Which fraction is equal to 3/4?",
+      "options": [
+        "3/8",
+        "4/5",
+        "6/4",
+        "6/8"
+      ],
+      "answer": "6/8",
+      "explanation": "Doubling the top and bottom turns 3/4 into 6/8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-010",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 1,
+    "question": "What is 1/4 of 36?",
+    "options": [
+      "18",
+      "12",
+      "9",
+      "4"
+    ],
+    "answer": "9",
+    "explanation": "Finding a quarter means dividing by 4, and 36 ÷ 4 = 9.",
+    "hint": "Split 36 into four equal parts.",
+    "variant": {
+      "question": "What is 1/5 of 40?",
+      "options": [
+        "5",
+        "10",
+        "8",
+        "35"
+      ],
+      "answer": "8",
+      "explanation": "Finding a fifth means dividing by 5, and 40 ÷ 5 = 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-011",
+    "subject": "maths",
+    "topic": "perimeter-and-area",
+    "level": 1,
+    "question": "A rectangle is 7 cm long and 4 cm wide. What is its perimeter?",
+    "options": [
+      "11 cm",
+      "18 cm",
+      "28 cm",
+      "22 cm"
+    ],
+    "answer": "22 cm",
+    "explanation": "The perimeter is the distance all the way round: 7 + 4 + 7 + 4 = 22 cm. 28 is the area.",
+    "hint": "Go all the way round the outside.",
+    "variant": {
+      "question": "A rectangle is 9 cm long and 5 cm wide. What is its perimeter?",
+      "options": [
+        "28 cm",
+        "14 cm",
+        "45 cm",
+        "23 cm"
+      ],
+      "answer": "28 cm",
+      "explanation": "The distance all the way round is 9 + 5 + 9 + 5 = 28 cm. 45 is the area."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-012",
+    "subject": "maths",
+    "topic": "coordinates",
+    "level": 1,
+    "question": "Start at (0, 0). Go 4 right and 2 up. Where are you?",
+    "options": [
+      "(4, 2)",
+      "(6, 0)",
+      "(2, 4)",
+      "(4, -2)"
+    ],
+    "answer": "(4, 2)",
+    "explanation": "The first number is how far across you go and the second is how far up, so it's (4, 2).",
+    "hint": "Across comes first, then up.",
+    "variant": {
+      "question": "Start at (0, 0). Go 3 left and 5 up. Where are you?",
+      "options": [
+        "(-3, -5)",
+        "(-3, 5)",
+        "(5, -3)",
+        "(3, 5)"
+      ],
+      "answer": "(-3, 5)",
+      "explanation": "Across comes first, and going left is negative. Going up is positive, so it's (-3, 5)."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-013",
+    "subject": "maths",
+    "topic": "multiples-and-factors",
+    "level": 1,
+    "question": "Which of these is a factor of 12?",
+    "options": [
+      "36",
+      "4",
+      "5",
+      "24"
+    ],
+    "answer": "4",
+    "explanation": "A factor divides in exactly, and 12 ÷ 4 = 3. 24 and 36 are multiples of 12, not factors.",
+    "hint": "Which number divides into 12 exactly?",
+    "variant": {
+      "question": "Which of these is a factor of 20?",
+      "options": [
+        "60",
+        "40",
+        "8",
+        "5"
+      ],
+      "answer": "5",
+      "explanation": "A factor divides in exactly, and 20 ÷ 5 = 4. 40 and 60 are multiples of 20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-014",
+    "subject": "maths",
+    "topic": "algebra-notation",
+    "level": 1,
+    "question": "What does 4n mean?",
+    "options": [
+      "4 x n",
+      "n ÷ 4",
+      "4 + n",
+      "n x n x n x n"
+    ],
+    "answer": "4 x n",
+    "explanation": "When a number is written next to a letter, they're multiplied. So 4n is 4 lots of n.",
+    "hint": "We leave out the sign between the 4 and the n. Which sign is it?",
+    "variant": {
+      "question": "If n = 5, what is 3n?",
+      "options": [
+        "35",
+        "15",
+        "2",
+        "8"
+      ],
+      "answer": "15",
+      "explanation": "3n means 3 x n, so it's 3 x 5 = 15."
+    },
+    "checkBy": null
   }
 ]
