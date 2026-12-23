@@ -30,8 +30,31 @@
       <section class="programme">
         <div class="cover"><img src="icons/crest.svg" alt=""></div>
         <div class="details">
-          <h1>Kick-off soon</h1>
-          <p>Every quiz is a match. Win enough of them and your club goes up a division. The first match is still being built.</p>
+          <div id="storage-error" role="alert" hidden>
+            <h1>Can't save here</h1>
+            <p>This browser won't let the app save your progress. If this is a private or guest window, open the app in a normal one.</p>
+          </div>
+
+          <div id="naming" hidden>
+            <h1 id="name-title">Name your club</h1>
+            <p>You're starting at the bottom of the pyramid. Pick any name you like, and change it whenever you want. It stays on this device.</p>
+            <form id="name-form" novalidate>
+              <label for="name-input">Club name</label>
+              <input id="name-input" type="text" maxlength="24" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" aria-describedby="name-error">
+              <p class="error" id="name-error" role="alert"></p>
+              <div class="actions">
+                <button type="submit" class="primary" id="save-name">Start the club</button>
+                <button type="button" id="cancel-name" hidden>Cancel</button>
+              </div>
+            </form>
+          </div>
+
+          <div id="home" hidden>
+            <h1 id="club-name"></h1>
+            <p>Every quiz is a match. Win enough of them and your club goes up a division. The first match is still being built.</p>
+            <button type="button" id="rename">Rename club</button>
+          </div>
+
           <ul class="facts">
             <li id="question-count">Loading questions...</li>
             <li id="offline-status">Saving for offline use...</li>

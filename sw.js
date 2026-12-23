@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it works offline.
 // Raise VERSION here and in js/version.js on every release.
-const VERSION = '0.1.0';
+const VERSION = '0.2.0';
 
 // Other apps can share this web address, so only touch caches with this prefix.
 const PREFIX = 'up-the-leagues-';
@@ -17,6 +17,10 @@ const FILES = [
   'icons/icon-512.png',
   'icons/icon-maskable-512.png',
   'js/app.js',
+  'js/club.js',
+  'js/engine/answers.js',
+  'js/engine/names.js',
+  'js/engine/store.js',
   'js/install.js',
   'js/packs.js',
   'js/update.js',
