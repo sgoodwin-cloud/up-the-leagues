@@ -8,7 +8,6 @@
   --line: #c9d3e3;
   --ink: #12213d;
   --ink-soft: #4b5a75;
-  --problem: #b3261e;
 
   /* Club */
   --club: #1b49c4;
@@ -16,4 +15,16 @@
   --on-club: #ffffff;
   --accent: #ffd13b;
   --on-accent: #12213d;
+
+  /* Answers */
+  --right: #17723b;
+  --right-soft: #e2f4e8;
+  --wrong: #b3261e;
+  --wrong-soft: #fbe7e5;
+
+  /* Difficulty, always shown with its label */
+  --easy: #0b7285;
+  --medium: #a14f00;
+  --hard: #86195a;
+  --on-difficulty: #ffffff;
 }

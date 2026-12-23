@@ -26,8 +26,8 @@
       <button type="button" id="update-now">Update</button>
     </div>
 
-    <main class="content">
-      <section class="programme">
+    <main class="content" id="content">
+      <section class="programme" id="club">
         <div class="cover"><img src="icons/crest.svg" alt=""></div>
         <div class="details">
           <div id="storage-error" role="alert" hidden>
@@ -51,7 +51,15 @@
 
           <div id="home" hidden>
             <h1 id="club-name"></h1>
-            <p>Every quiz is a match. Win enough of them and your club goes up a division. The first match is still being built.</p>
+            <div class="fixture" id="next-match" hidden>
+              <h2 id="next-title">Next match</h2>
+              <p class="fixture-subject"><span id="next-subject"></span> <span id="next-difficulty"></span></p>
+              <p id="next-opponent"></p>
+              <button type="button" class="primary" id="kick-off">Kick off</button>
+              <p class="error" id="kick-off-error" role="alert"></p>
+            </div>
+            <p id="no-match" hidden>There aren't enough questions for a match at the moment.</p>
+            <p id="last-match" hidden></p>
             <button type="button" id="rename">Rename club</button>
           </div>
 
@@ -66,6 +74,39 @@
             <button type="button" id="check-update">Check for update</button>
           </div>
           <p class="status" id="update-status" role="status"></p>
+        </div>
+      </section>
+
+      <section class="match" id="match" hidden>
+        <div id="playing">
+          <div class="match-head">
+            <p><strong id="match-subject"></strong> <span id="match-difficulty"></span></p>
+            <p id="match-opponent"></p>
+            <button type="button" id="leave">Leave match</button>
+          </div>
+          <ol class="marks" id="marks" aria-hidden="true"></ol>
+          <p class="match-count"><span id="match-count"></span> <span id="match-score"></span></p>
+          <h1 class="question" id="question" tabindex="-1"></h1>
+          <ol class="options" id="options"></ol>
+          <button type="button" id="show-hint" hidden>Show a hint</button>
+          <p class="tip" id="hint" role="status" hidden></p>
+          <p class="error" id="match-error" role="alert"></p>
+          <div class="feedback" id="feedback" role="status" hidden>
+            <p class="verdict" id="verdict"></p>
+            <p id="explanation"></p>
+            <button type="button" class="primary" id="continue"></button>
+          </div>
+        </div>
+
+        <div class="result" id="result" hidden>
+          <h1 id="result-title" tabindex="-1"></h1>
+          <p class="scoreboard">
+            <span id="result-us"></span>
+            <strong id="result-line"></strong>
+            <span id="result-them"></span>
+          </p>
+          <p id="result-score"></p>
+          <button type="button" class="primary" id="result-done">Back to the club</button>
         </div>
       </section>
     </main>

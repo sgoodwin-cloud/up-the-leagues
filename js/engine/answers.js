@@ -9,7 +9,8 @@ export function createAnswer({ questionId, question, chosen, usedVariant = false
   if (mode === 'match' && !matchId) throw new Error('A match answer needs a match ID');
 
   return {
-    id: crypto.randomUUID(),
+    // A match question can only be answered once, even with the app open twice.
+    id: mode === 'match' ? `${matchId}:${questionId}` : crypto.randomUUID(),
     questionId,
     answeredAt: now,
     chosen,

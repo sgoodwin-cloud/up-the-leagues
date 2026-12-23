@@ -2,7 +2,7 @@
 
 A football club career game powered by quizzes. Each quiz is a match, and good results earn promotion.
 
-Play it at https://sgoodwin-cloud.github.io/up-the-leagues/. The first match is still being built.
+Play it at https://sgoodwin-cloud.github.io/up-the-leagues/.
 
 Start with [DESIGN.md](DESIGN.md). The questions are in `packs/`.
 
