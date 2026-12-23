@@ -208,6 +208,11 @@ h1:focus { outline: none; }
 .match .rematch + .question { margin-top: 0.625rem; }
 .feedback .rematch-news { margin-top: 0.625rem; font-weight: 700; }
 
+/* Backup */
+.backup { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.backup h2 { margin: 0 0 0.25rem; font-size: 1.125rem; }
+.backup .status:empty { display: none; }
+
 /* Match */
 .match {
   max-width: 44rem;

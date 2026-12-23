@@ -41,5 +41,11 @@ export async function startClub(store) {
   // iPhones can leave the page shifted after the keyboard closes.
   $('name-input').addEventListener('blur', () => scrollTo(0, 0));
 
+  async function refresh() {
+    name = await store.getSetting('club-name');
+    show(!name);
+  }
+
   show(!name);
+  return { refresh };
 }

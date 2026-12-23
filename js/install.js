@@ -3,7 +3,7 @@ const isInstalled = () =>
   matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 
 // iPads can describe themselves as Macs, but Macs don't have touchscreens.
-const isAppleTouch = () =>
+export const isAppleTouch = () =>
   /iPhone|iPad|iPod/.test(navigator.userAgent) ||
   (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 

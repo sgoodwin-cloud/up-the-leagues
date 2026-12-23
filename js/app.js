@@ -1,3 +1,4 @@
+import { startBackup } from './backup.js';
 import { startClub } from './club.js';
 import { openStore } from './engine/store.js';
 import { startGame } from './game.js';
@@ -32,9 +33,21 @@ async function onCheckClick() {
 
 async function start() {
   let store;
+  let club;
+  let game;
+  let backup;
   try {
     store = await openStore();
-    await startClub(store);
+    club = await startClub(store);
+    backup = startBackup({
+      store,
+      onLoaded: async () => {
+        await club.refresh();
+        await game?.refresh();
+      },
+    });
+    await backup.refresh();
+    $('backup').hidden = false;
   } catch {
     $('storage-error').hidden = false;
     return;
@@ -42,7 +55,7 @@ async function start() {
   try {
     const questions = await loadQuestions();
     $('question-count').textContent = `${questions.length} questions loaded`;
-    await startGame({ store, questions });
+    game = await startGame({ store, questions, onHome: backup.refresh });
   } catch {
     $('question-count').textContent = "The questions didn't load. Check your connection and reopen the app.";
   }

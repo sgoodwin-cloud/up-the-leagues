@@ -1,9 +1,11 @@
 // Saves everything on this device, using the browser's own database.
 // Records are only added or updated, never deleted.
+import { mergeBackup } from './backup.js';
 
 // Other apps can share this web address, so the name must be this app's own.
 const DATABASE = 'up-the-leagues';
 const VERSION = 2;
+const STORES = ['answers', 'matches', 'settings'];
 
 function finished(transaction) {
   return new Promise((resolve, reject) => {
@@ -39,6 +41,11 @@ export async function openStore() {
 
   const read = (name) => database.transaction(name).objectStore(name);
 
+  async function readAll(transaction) {
+    const lists = await Promise.all(STORES.map((name) => result(transaction.objectStore(name).getAll())));
+    return Object.fromEntries(STORES.map((name, index) => [name, lists[index]]));
+  }
+
   // Resolves only once the record is safely saved.
   async function write(name, method, record) {
     const transaction = database.transaction(name, 'readwrite');
@@ -62,6 +69,21 @@ export async function openStore() {
     // The edit time lets the latest change win when copies are merged.
     setSetting: (key, value, now = Date.now()) =>
       write('settings', 'put', { key, value, updatedAt: now }),
+
+    allRecords: () => readAll(database.transaction(STORES)),
+
+    // Adds a backup's records in one go, so a failure changes nothing.
+    // Returns how many of each were added or updated.
+    async mergeRecords(backup) {
+      const transaction = database.transaction(STORES, 'readwrite');
+      const done = finished(transaction);
+      const changes = mergeBackup(await readAll(transaction), backup);
+      for (const name of STORES) {
+        for (const record of changes[name]) transaction.objectStore(name).put(record);
+      }
+      await done;
+      return Object.fromEntries(STORES.map((name) => [name, changes[name].length]));
+    },
   };
 }
 
