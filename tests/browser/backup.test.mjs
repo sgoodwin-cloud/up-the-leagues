@@ -22,6 +22,7 @@ test('a backup moves everything to another device, and loading it twice is harml
   await page.getByRole('button', { name: 'Back to the club' }).click();
   // Leave the second match after one answer.
   await page.getByRole('button', { name: 'Kick off' }).click();
+  await expect(page.locator('#match-count')).toHaveText('Question 1 of 10');
   await page.locator('.option').nth(await findOption(page, true)).click();
   await page.locator('#continue').click();
   await page.getByRole('button', { name: 'Leave match' }).click();
