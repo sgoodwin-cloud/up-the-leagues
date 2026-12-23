@@ -1,3 +1,5 @@
+import { startClub } from './club.js';
+import { openStore } from './engine/store.js';
 import { startInstall } from './install.js';
 import { loadPackIndex } from './packs.js';
 import { checkForUpdate, startUpdates, useNewVersion } from './update.js';
@@ -44,6 +46,9 @@ $('update-now').addEventListener('click', () => {
   useNewVersion();
 });
 
+openStore().then(startClub).catch(() => {
+  $('storage-error').hidden = false;
+});
 startInstall({ button: $('install'), tip: $('install-tip') });
 showQuestionCount();
 startUpdates({

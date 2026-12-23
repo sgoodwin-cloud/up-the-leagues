@@ -1,0 +1,67 @@
+// Saves everything on this device, using the browser's own database.
+// Records are only added or updated, never deleted.
+
+// Other apps can share this web address, so the name must be this app's own.
+const DATABASE = 'up-the-leagues';
+const VERSION = 1;
+
+function finished(transaction) {
+  return new Promise((resolve, reject) => {
+    transaction.oncomplete = () => resolve();
+    transaction.onabort = () => reject(transaction.error);
+  });
+}
+
+function result(request) {
+  return new Promise((resolve, reject) => {
+    request.onsuccess = () => resolve(request.result);
+    request.onerror = () => reject(request.error);
+  });
+}
+
+function openDatabase() {
+  const request = indexedDB.open(DATABASE, VERSION);
+  request.onupgradeneeded = () => {
+    request.result.createObjectStore('answers', { keyPath: 'id' });
+    request.result.createObjectStore('settings', { keyPath: 'key' });
+  };
+  return result(request);
+}
+
+export async function openStore() {
+  const database = await openDatabase();
+  // Lets another tab with a newer version of the app upgrade the database.
+  database.onversionchange = () => database.close();
+
+  const read = (name) => database.transaction(name).objectStore(name);
+
+  // Resolves only once the record is safely saved.
+  async function write(name, method, record) {
+    const transaction = database.transaction(name, 'readwrite');
+    const done = finished(transaction);
+    transaction.objectStore(name)[method](record);
+    await done;
+  }
+
+  return {
+    // Answers are the player's history. add() refuses to overwrite one.
+    addAnswer: (answer) => write('answers', 'add', answer),
+    allAnswers: () => result(read('answers').getAll()),
+
+    async getSetting(key) {
+      return (await result(read('settings').get(key)))?.value;
+    },
+    // The edit time lets the latest change win when copies are merged.
+    setSetting: (key, value, now = Date.now()) =>
+      write('settings', 'put', { key, value, updatedAt: now }),
+  };
+}
+
+// Asks the browser not to clear the data by itself. It may say no.
+export async function protectStorage() {
+  try {
+    return (await navigator.storage?.persist?.()) ?? false;
+  } catch {
+    return false;
+  }
+}

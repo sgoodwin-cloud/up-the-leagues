@@ -1,6 +1,6 @@
 # Up the Leagues: design doc
 
-**Status:** Milestone 1 under way: the pack checker and app shell are built
+**Status:** Milestone 1 under way: the pack checker, app shell and on-device saving are built
 **Name:** working title, may change before launch
 **Last updated:** 23 December 2026
 
@@ -208,7 +208,7 @@ Chrome and a phone **don't share progress until Milestone 3**. Before then, use 
 ### Releases
 
 - Raise the version in both `sw.js` and `js/version.js` on every release, and add any new app file to the list in `sw.js`.
-- `npm test` and `npm run check` cover the packs and the release. GitHub runs both on every pull request, and fails it if app files changed but the version didn't.
+- `npm test`, `npm run check` and `npm run test:browser` cover the engine, the packs, the release and the app in Chrome at computer and phone sizes. GitHub runs them all on every pull request, and fails it if app files changed but the version didn't.
 
 ### Sync (Milestone 3)
 
@@ -243,7 +243,7 @@ One good match, in Chrome and on a phone.
 There is no fixture list until Milestone 2, so matches are a repeating run of six friendlies: maths then Premier League, at easy, medium, then hard. Maths is the first school subject to be topped up. The 75/25 split starts in Milestone 2, and training shows a score but pays no club funds until Milestone 4.
 
 - [x] Repo, GitHub Pages and installable app shell
-- [ ] Name the club
+- [x] Name the club
 - [ ] Load the starter packs, then top up one school subject and Premier League to about 40 questions each
 - [ ] Full match, with explanations, result and scoreline
 - [ ] Rematch queue, in matches and in training
