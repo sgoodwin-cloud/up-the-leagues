@@ -15,15 +15,15 @@
     "explanation": "4 x 50,000 = 200,000 cm, which is 2,000 m or 2 km. On this scale, every 2 cm is 1 km.",
     "hint": "There are 100,000 cm in a kilometre.",
     "variant": {
-      "question": "On a 1:25,000 map, two villages are 8 cm apart. How far apart are they in real life?",
+      "question": "On a 1:25,000 map, two villages are 12 cm apart. How far apart are they in real life?",
       "options": [
-        "8 km",
-        "2 km",
-        "1 km",
-        "4 km"
+        "12 km",
+        "6 km",
+        "1.5 km",
+        "3 km"
       ],
-      "answer": "2 km",
-      "explanation": "8 x 25,000 = 200,000 cm, which is 2 km. On this scale, every 4 cm is 1 km."
+      "answer": "3 km",
+      "explanation": "12 x 25,000 = 300,000 cm, which is 3,000 m or 3 km. On this scale, every 4 cm is 1 km."
     },
     "checkBy": null
   },

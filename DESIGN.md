@@ -1,6 +1,6 @@
 # Up the Leagues: design doc
 
-**Status:** design agreed, repo created, nothing built yet
+**Status:** Milestone 1 under way: the pack checker and app shell are built
 **Name:** working title, may change before launch
 **Last updated:** 23 December 2026
 
@@ -29,6 +29,7 @@ About 75% of matches are school subjects and 25% are football knowledge. Both co
 - After each answer, the app shows whether it was right, the correct answer and a one or two-line explanation. The player continues when ready.
 - A hint is available where the question has one.
 - Leaving mid-match saves the place. A finished match can't be replayed.
+- New questions come first, then the ones seen longest ago. Questions in the rematch queue are kept out of the normal picks.
 
 ### Results
 
@@ -110,7 +111,7 @@ If the player gets fewer than half right over the last 20 answers in a subject, 
 This is the most important learning feature, so it is in the first version.
 
 1. A question answered wrong joins the rematch queue.
-2. It is due again at least 2 days later.
+2. It is due again at least 2 days later. This counts dates, not hours: a question missed on Monday evening is due any time on Wednesday.
 3. Right that time: due once more, at least 14 days later. Right again: **mastered**.
 4. Wrong at any stage: the player sees the explanation again and it goes back to step 2.
 
@@ -197,9 +198,17 @@ The 60 starter questions from the trial quizzes are already in this format: 30 s
 
 ### Saved data
 
-Progress is saved on the device first, in IndexedDB. Every answer is a separate record with an ID made on the device, the question ID, the time, the option chosen and whether it was right. Ratings and the rematch queue are worked out from these records.
+Progress is saved on the device first, in IndexedDB. Every answer is a separate record with an ID made on the device, the question ID, the time, the option chosen, whether it was right, whether the variant was used, whether it was in a match or training, and which match. Ratings and the rematch queue are worked out from these records.
 
 Chrome and a phone **don't share progress until Milestone 3**. Before then, use one main device. Clearing Chrome's site data or using a guest window loses progress, so Milestone 1 includes an export and import button.
+
+- Other apps on the same GitHub Pages address share the browser's storage, so this app's database and offline files start with `up-the-leagues`, and it only cleans up its own.
+- Safari can delete a site's data after seven days without use, so the app asks the browser to keep it and reminds the player to export if there's no recent backup.
+
+### Releases
+
+- Raise the version in both `sw.js` and `js/version.js` on every release, and add any new app file to the list in `sw.js`.
+- `npm test` and `npm run check` cover the packs and the release. GitHub runs both on every pull request, and fails it if app files changed but the version didn't.
 
 ### Sync (Milestone 3)
 
@@ -231,14 +240,16 @@ Each milestone should be usable before the next one starts.
 
 One good match, in Chrome and on a phone.
 
-- [ ] Repo, GitHub Pages and installable app shell
+There is no fixture list until Milestone 2, so matches are a repeating run of six friendlies: maths then Premier League, at easy, medium, then hard. Maths is the first school subject to be topped up. The 75/25 split starts in Milestone 2, and training shows a score but pays no club funds until Milestone 4.
+
+- [x] Repo, GitHub Pages and installable app shell
 - [ ] Name the club
 - [ ] Load the starter packs, then top up one school subject and Premier League to about 40 questions each
 - [ ] Full match, with explanations, result and scoreline
 - [ ] Rematch queue, in matches and in training
 - [ ] Mouse, touch and keyboard controls
 - [ ] Saving on the device, with export and import
-- [ ] Pack checker and update prompt
+- [x] Pack checker and update prompt
 
 **Done when:** the player can open the link in Chrome, finish a match, close the browser and find a wrong answer waiting as a rematch at least two days later.
 
@@ -279,8 +290,8 @@ One good match, in Chrome and on a phone.
 
 ## 9. Open questions
 
-- Which school topics come up each half-term? This decides the first packs.
-- Is the player's computer managed by a school? If so, check that it can open GitHub Pages and, later, Supabase.
+- Which school topics come up each half-term? The first maths packs use general Year 7 topics instead.
+- Can the player's computer open Supabase? It can open GitHub Pages. Check before Milestone 3.
 - Final name, and should the player choose it?
 
 ## 10. Decisions log
@@ -314,3 +325,9 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 23 Dec 2026 | Sync between devices comes before the two-week pause | The trial should cover both Chrome and the phone |
 | 23 Dec 2026 | No homework check in the app | Handled at home |
 | 23 Dec 2026 | GitHub repo from day one, no artifact version first | It needs a shareable link, offline use and separate question packs |
+| 23 Dec 2026 | Maths first, using general Year 7 topics | It has the most starter questions, and all of them have variants |
+| 23 Dec 2026 | Milestone 1 plays a set run of six friendlies | There is no fixture list until Milestone 2, and the player never picks the difficulty |
+| 23 Dec 2026 | Rematch gaps count dates, not hours | Homework finishes at different times each day |
+| 23 Dec 2026 | Storage names start with `up-the-leagues` | Apps on the same GitHub Pages address share one storage area |
+
+- Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.

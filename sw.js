@@ -1,0 +1,84 @@
+// Keeps a copy of the app on the device so it works offline.
+// Raise VERSION here and in js/version.js on every release.
+const VERSION = '0.1.0';
+
+// Other apps can share this web address, so only touch caches with this prefix.
+const PREFIX = 'up-the-leagues-';
+const CACHE = PREFIX + VERSION;
+
+const FILES = [
+  'index.html',
+  'manifest.webmanifest',
+  'css/app.css',
+  'css/theme.css',
+  'icons/apple-touch-icon.png',
+  'icons/crest.svg',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'icons/icon-maskable-512.png',
+  'js/app.js',
+  'js/install.js',
+  'js/packs.js',
+  'js/update.js',
+  'js/version.js',
+  'packs/english-level-1.json',
+  'packs/english-level-3.json',
+  'packs/french-level-1.json',
+  'packs/french-level-3.json',
+  'packs/geography-level-1.json',
+  'packs/geography-level-3.json',
+  'packs/german-level-3.json',
+  'packs/history-level-1.json',
+  'packs/history-level-3.json',
+  'packs/index.json',
+  'packs/maths-level-1.json',
+  'packs/maths-level-3.json',
+  'packs/premier-league-level-1.json',
+  'packs/premier-league-level-2.json',
+  'packs/premier-league-level-3.json',
+  'packs/science-level-1.json',
+  'packs/science-level-3.json',
+];
+
+const scope = self.registration.scope;
+const home = new URL('index.html', scope).href;
+
+async function saveFiles() {
+  const cache = await caches.open(CACHE);
+  await Promise.all(FILES.map(async (file) => {
+    // The version in the address avoids GitHub Pages handing over an old copy.
+    const response = await fetch(new URL(`${file}?v=${VERSION}`, scope), { cache: 'no-store' });
+    if (!response.ok) throw new Error(`Could not save ${file}: ${response.status}`);
+    await cache.put(new URL(file, scope).href, response);
+  }));
+}
+
+async function removeOldCopies() {
+  const names = await caches.keys();
+  const old = names.filter((name) => name.startsWith(PREFIX) && name !== CACHE);
+  await Promise.all(old.map((name) => caches.delete(name)));
+}
+
+async function respond(request) {
+  const cache = await caches.open(CACHE);
+  const isHome = request.url.split(/[?#]/)[0] === scope;
+  const saved = await cache.match(isHome ? home : request, { ignoreSearch: true });
+  return saved ?? fetch(request);
+}
+
+self.addEventListener('install', (event) => event.waitUntil(saveFiles()));
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil(removeOldCopies().then(() => self.clients.claim()));
+});
+
+self.addEventListener('message', (event) => {
+  if (event.data === 'use-new-version') self.skipWaiting();
+});
+
+self.addEventListener('fetch', (event) => {
+  const { request } = event;
+  if (request.method === 'GET' && request.url.startsWith(scope)) {
+    event.respondWith(respond(request));
+  }
+});

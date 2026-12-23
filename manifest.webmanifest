@@ -1,0 +1,17 @@
+{
+  "id": "/up-the-leagues/",
+  "name": "Up the Leagues",
+  "short_name": "Up the Leagues",
+  "description": "A football club career game powered by quizzes.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9eef6",
+  "theme_color": "#1b49c4",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
