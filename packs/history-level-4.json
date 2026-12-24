@@ -123,16 +123,16 @@
     "subject": "history",
     "topic": "chronology",
     "level": 4,
-    "question": "The Battle of Hastings was in 1066. Which century is that?",
+    "question": "One Roman coin is from 50 BC and another is from AD 100. About how many years apart are they?",
     "options": [
-      "The 11th century",
-      "The 12th century",
-      "The 10th century",
-      "The 1st century"
+      "50 years",
+      "150 years",
+      "100 years",
+      "200 years"
     ],
-    "answer": "The 11th century",
-    "explanation": "The years 1001 to 1100 are the 11th century, because the 1st century was years 1 to 100.",
-    "hint": "It's one more than the first two digits.",
+    "answer": "150 years",
+    "explanation": "BC years count down to the start of AD, then AD years count up. So it's 50 years plus 100 years.",
+    "hint": "Picture a timeline with BC on the left and AD on the right.",
     "checkBy": null
   },
   {
