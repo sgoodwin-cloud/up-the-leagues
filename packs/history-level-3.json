@@ -32,5 +32,141 @@
     "explanation": "The motte was the mound, with a wooden tower called the keep on top. The bailey was the courtyard below. It's easy to mix 'motte' up with 'moat', which is the ditch.",
     "hint": "Don't confuse it with a moat.",
     "checkBy": null
+  },
+  {
+    "id": "history-l3-003",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 3,
+    "question": "What was the Harrying of the North?",
+    "options": [
+      "A heavy new tax on northern farmers",
+      "Vikings raiding York and nearby towns",
+      "Harold's army marching to Hastings",
+      "William's army destroying villages and crops"
+    ],
+    "answer": "William's army destroying villages and crops",
+    "explanation": "In the winter of 1069 to 1070, William punished northern rebels. Many thousands of people starved.",
+    "hint": "William was punishing rebels.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-004",
+    "subject": "history",
+    "topic": "wars-of-the-roses",
+    "level": 3,
+    "question": "Which battle in 1485 made Henry Tudor king?",
+    "options": [
+      "The Battle of Naseby",
+      "The Battle of Agincourt",
+      "The Battle of Hastings",
+      "The Battle of Bosworth Field"
+    ],
+    "answer": "The Battle of Bosworth Field",
+    "explanation": "Henry beat Richard III, who was killed. He became Henry VII, the first Tudor king.",
+    "hint": "Richard III died there.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-005",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 3,
+    "question": "What happened to King Charles I in 1649?",
+    "options": [
+      "He escaped to France",
+      "He won the Civil War",
+      "He was executed",
+      "He was crowned"
+    ],
+    "answer": "He was executed",
+    "explanation": "Parliament tried him for treason and he was beheaded. England then had no king until 1660.",
+    "hint": "Afterwards, England had no king for 11 years.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-006",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 3,
+    "question": "What was the Dissolution of the Monasteries?",
+    "options": [
+      "Mary I building new abbeys across England",
+      "Henry VIII closing them and taking their wealth",
+      "A fire that destroyed Canterbury Cathedral",
+      "Monks leaving their homes to fight in a war"
+    ],
+    "answer": "Henry VIII closing them and taking their wealth",
+    "explanation": "It happened between 1536 and 1541. The land and money went to the king, who sold much of it.",
+    "hint": "'Dissolution' means closing down.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-007",
+    "subject": "history",
+    "topic": "slave-trade",
+    "level": 3,
+    "question": "What did the 1807 Act of Parliament do?",
+    "options": [
+      "It banned the slave trade in the British Empire",
+      "It stopped children working in factories",
+      "It gave all men in Britain the vote",
+      "It freed every enslaved person in the world"
+    ],
+    "answer": "It banned the slave trade in the British Empire",
+    "explanation": "Buying and selling people was banned, but slavery itself carried on. The law to end that came in 1833.",
+    "hint": "Trading and owning are different things.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-008",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 3,
+    "question": "Why did barons force King John to accept Magna Carta?",
+    "options": [
+      "He gave peasants the vote",
+      "High taxes and lost wars",
+      "He refused to marry",
+      "He left the Catholic Church"
+    ],
+    "answer": "High taxes and lost wars",
+    "explanation": "John had lost most of his land in France and kept raising taxes to win it back.",
+    "hint": "He had lost land in France.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-009",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 3,
+    "question": "Why is Mary I remembered as 'Bloody Mary'?",
+    "options": [
+      "She lost a lot of blood when she died",
+      "She had her own husband killed",
+      "She had about 280 Protestants burned",
+      "She led her army into many battles"
+    ],
+    "answer": "She had about 280 Protestants burned",
+    "explanation": "Mary wanted England to be Catholic again. She burned people who refused, as rulers in other countries did at the time.",
+    "hint": "It was about religion.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-010",
+    "subject": "history",
+    "topic": "sources",
+    "level": 3,
+    "question": "Why might a historian be careful with a king's own account of a battle?",
+    "options": [
+      "Only photos can be trusted",
+      "Old accounts are always lies",
+      "He may want to look good",
+      "Kings couldn't write"
+    ],
+    "answer": "He may want to look good",
+    "explanation": "This is called bias. A biased source is still useful, because it shows what someone wanted people to think.",
+    "hint": "What would he want people to think?",
+    "checkBy": null
   }
 ]

@@ -32,5 +32,141 @@
     "explanation": "'Gern' shows you like doing something and 'nicht gern' shows you don't. 'Aber' means 'but'.",
     "hint": "'Nicht' means 'not'. Which sport is it next to?",
     "checkBy": null
+  },
+  {
+    "id": "german-l3-003",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 3,
+    "question": "Which sentence is correct for 'Today I'm playing football'?",
+    "options": [
+      "Heute Fußball ich spiele",
+      "Heute ich spiele Fußball",
+      "Heute spiele ich Fußball",
+      "Ich heute spiele Fußball"
+    ],
+    "answer": "Heute spiele ich Fußball",
+    "explanation": "The verb must be the second idea in the sentence. If you start with 'heute', then 'spiele' comes next and 'ich' follows.",
+    "hint": "The verb comes second.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-004",
+    "subject": "german",
+    "topic": "negatives",
+    "level": 3,
+    "question": "How do you say 'I don't have a dog' in German?",
+    "options": [
+      "Ich nicht habe einen Hund",
+      "Ich habe keinen Hund",
+      "Ich habe nicht Hund",
+      "Ich bin kein Hund"
+    ],
+    "answer": "Ich habe keinen Hund",
+    "explanation": "'Kein' means 'not a' or 'no', and it becomes 'keinen' here. 'Ich bin kein Hund' means 'I'm not a dog'.",
+    "hint": "'Not a' is one word in German.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-005",
+    "subject": "german",
+    "topic": "past",
+    "level": 3,
+    "question": "What does 'Ich habe Pizza gegessen' mean?",
+    "options": [
+      "I have to eat pizza",
+      "I ate pizza",
+      "I'm going to eat pizza",
+      "I'm eating pizza"
+    ],
+    "answer": "I ate pizza",
+    "explanation": "'Ich habe' plus 'gegessen' makes the past tense. 'I'm eating pizza' is 'ich esse Pizza'.",
+    "hint": "Words starting with 'ge' are often in the past.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-006",
+    "subject": "german",
+    "topic": "future",
+    "level": 3,
+    "question": "What does 'Ich werde nach Berlin fahren' mean?",
+    "options": [
+      "I want to travel to Berlin",
+      "I travelled to Berlin",
+      "I often travel to Berlin",
+      "I will travel to Berlin"
+    ],
+    "answer": "I will travel to Berlin",
+    "explanation": "'Werde' shows the future. 'I want to' would be 'ich will', which looks like 'I will' but isn't.",
+    "hint": "'Will' in German means 'want to', so it isn't that.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-007",
+    "subject": "german",
+    "topic": "plurals",
+    "level": 3,
+    "question": "What is the plural of 'das Buch' (the book)?",
+    "options": [
+      "das Bücher",
+      "die Buchen",
+      "die Bücher",
+      "die Buchs"
+    ],
+    "answer": "die Bücher",
+    "explanation": "Many German plurals change the vowel and add an ending, and 'the' is always 'die' for a plural.",
+    "hint": "The u gets an umlaut.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-008",
+    "subject": "german",
+    "topic": "comparisons",
+    "level": 3,
+    "question": "What does 'Lena ist größer als Tim' mean?",
+    "options": [
+      "Lena is as tall as Tim",
+      "Lena is taller than Tim",
+      "Lena is shorter than Tim",
+      "Lena is the tallest"
+    ],
+    "answer": "Lena is taller than Tim",
+    "explanation": "'Größer als' means 'taller than' or 'bigger than'. 'Shorter than' is 'kleiner als'.",
+    "hint": "'Groß' means tall or big.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-009",
+    "subject": "german",
+    "topic": "prepositions",
+    "level": 3,
+    "question": "Your friend says, 'Das Buch ist unter dem Tisch.' Where is the book?",
+    "options": [
+      "Next to the table",
+      "Under the table",
+      "On the table",
+      "Behind the table"
+    ],
+    "answer": "Under the table",
+    "explanation": "'Unter' is under. 'Auf' is on, 'neben' is next to and 'hinter' is behind.",
+    "hint": "It looks a lot like the English word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-010",
+    "subject": "german",
+    "topic": "directions",
+    "level": 3,
+    "question": "What does 'Gehen Sie nach links' tell you to do?",
+    "options": [
+      "Go left",
+      "Go right",
+      "Go back",
+      "Go straight on"
+    ],
+    "answer": "Go left",
+    "explanation": "'Links' is left and 'rechts' is right. 'Geradeaus' is straight on.",
+    "hint": "The opposite is 'rechts'.",
+    "checkBy": null
   }
 ]

@@ -43,5 +43,141 @@
     "explanation": "The first two digits are the easting, which tells you how far across to go. The last two are the northing, which tells you how far up.",
     "hint": "Along the corridor, then up the stairs.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l3-003",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 3,
+    "question": "What is the inside of a river bend like, where the water moves slowly?",
+    "options": [
+      "Deep, with a waterfall at one end",
+      "Deep, with a steep river cliff above it",
+      "Shallow, with a gentle beach of sand",
+      "Exactly the same as the outside"
+    ],
+    "answer": "Shallow, with a gentle beach of sand",
+    "explanation": "Slow water drops its sand and stones on the inside bend. Fast water on the outside wears away the bank.",
+    "hint": "Slow water drops what it's carrying.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-004",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 3,
+    "question": "A waterfall wears its way back upstream over many years. What does it leave behind?",
+    "options": [
+      "A gorge",
+      "A delta",
+      "A meander",
+      "A spit"
+    ],
+    "answer": "A gorge",
+    "explanation": "The hard rock on top keeps collapsing and the waterfall moves back, leaving a steep-sided valley called a gorge.",
+    "hint": "It's a narrow valley with steep sides.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-005",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 3,
+    "question": "What happens at a constructive plate boundary?",
+    "options": [
+      "One plate melts completely",
+      "Two plates crash together",
+      "Two plates slide past each other",
+      "Two plates move apart"
+    ],
+    "answer": "Two plates move apart",
+    "explanation": "Magma rises to fill the gap and makes new crust. Iceland is on a boundary like this.",
+    "hint": "'Constructive' means new land is being built.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-006",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 3,
+    "question": "What does a six-figure grid reference show that a four-figure one doesn't?",
+    "options": [
+      "The distance to the next town",
+      "A more exact spot within the square",
+      "Which country it's in",
+      "The height of the land"
+    ],
+    "answer": "A more exact spot within the square",
+    "explanation": "Four figures pick out a 1 km square. Six figures pinpoint a spot to within 100 metres.",
+    "hint": "More figures means more detail.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-007",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 3,
+    "question": "What is longshore drift?",
+    "options": [
+      "The sea level slowly rising over time",
+      "Boats being blown off course by the wind",
+      "Waves moving sand and pebbles along the coast",
+      "Cliffs falling into the sea during storms"
+    ],
+    "answer": "Waves moving sand and pebbles along the coast",
+    "explanation": "Waves come in at an angle and roll straight back, so material zigzags along the beach. Groynes are built to slow it down.",
+    "hint": "It moves things along the shore.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-008",
+    "subject": "geography",
+    "topic": "biomes",
+    "level": 3,
+    "question": "Why do most rainforest trees grow so tall?",
+    "options": [
+      "To reach the rain",
+      "To keep cool",
+      "To escape floods",
+      "To reach the sunlight"
+    ],
+    "answer": "To reach the sunlight",
+    "explanation": "Trees compete for light, and very little gets down to the forest floor.",
+    "hint": "It's very dark on the forest floor.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-009",
+    "subject": "geography",
+    "topic": "development",
+    "level": 3,
+    "question": "What does life expectancy measure?",
+    "options": [
+      "How many people live in a country",
+      "How many children go to school",
+      "How long people live on average",
+      "How much people earn"
+    ],
+    "answer": "How long people live on average",
+    "explanation": "It's often used to compare how developed countries are. Better food, water and health care all raise it.",
+    "hint": "Break it into its two words.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-010",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 3,
+    "question": "Why is it colder at the poles than at the Equator?",
+    "options": [
+      "The Sun's rays are spread over a larger area",
+      "The poles have no atmosphere",
+      "The poles are much further from the Sun",
+      "The Sun never shines there"
+    ],
+    "answer": "The Sun's rays are spread over a larger area",
+    "explanation": "Because the Earth is curved, sunlight hits the poles at a low angle. The same energy is spread out more thinly.",
+    "hint": "Think about the angle of the sunlight.",
+    "checkBy": null
   }
 ]

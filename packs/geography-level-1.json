@@ -15,5 +15,158 @@
     "explanation": "Swap both parts: the opposite of north is south, and the opposite of east is west.",
     "hint": "Flip both halves of the direction.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l1-002",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 1,
+    "question": "What do you call the list that explains the symbols on a map?",
+    "options": [
+      "The key",
+      "The index",
+      "The grid",
+      "The scale"
+    ],
+    "answer": "The key",
+    "explanation": "The key, also called a legend, shows what each symbol means. The scale tells you about distance.",
+    "hint": "It unlocks the map's meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-003",
+    "subject": "geography",
+    "topic": "continents",
+    "level": 1,
+    "question": "Which continent is Brazil in?",
+    "options": [
+      "South America",
+      "Africa",
+      "Europe",
+      "North America"
+    ],
+    "answer": "South America",
+    "explanation": "Brazil is the biggest country in South America. It covers almost half of the continent.",
+    "hint": "The Amazon rainforest is there too.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-004",
+    "subject": "geography",
+    "topic": "oceans",
+    "level": 1,
+    "question": "Which is the largest ocean in the world?",
+    "options": [
+      "The Atlantic",
+      "The Indian",
+      "The Arctic",
+      "The Pacific"
+    ],
+    "answer": "The Pacific",
+    "explanation": "The Pacific covers about a third of the Earth's surface. The Atlantic is second.",
+    "hint": "It lies between Asia and the Americas.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-005",
+    "subject": "geography",
+    "topic": "uk",
+    "level": 1,
+    "question": "What is the capital city of Wales?",
+    "options": [
+      "Swansea",
+      "Belfast",
+      "Cardiff",
+      "Edinburgh"
+    ],
+    "answer": "Cardiff",
+    "explanation": "Cardiff has been the capital of Wales since 1955. Edinburgh is Scotland's capital and Belfast is Northern Ireland's.",
+    "hint": "Its club plays in blue and is nicknamed the Bluebirds.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-006",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 1,
+    "question": "What is the imaginary line around the middle of the Earth called?",
+    "options": [
+      "The Prime Meridian",
+      "The Arctic Circle",
+      "The Equator",
+      "The Tropic of Cancer"
+    ],
+    "answer": "The Equator",
+    "explanation": "The Equator divides the Earth into the northern and southern hemispheres. The Prime Meridian runs from north to south.",
+    "hint": "It's hot there all year.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-007",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 1,
+    "question": "What is the place where a river begins called?",
+    "options": [
+      "The bank",
+      "The bed",
+      "The source",
+      "The mouth"
+    ],
+    "answer": "The source",
+    "explanation": "A river starts at its source, often in hills. It ends at its mouth, where it meets the sea or a lake.",
+    "hint": "It isn't the mouth. That's the other end.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-008",
+    "subject": "geography",
+    "topic": "settlements",
+    "level": 1,
+    "question": "Which of these is the smallest type of settlement?",
+    "options": [
+      "A village",
+      "A hamlet",
+      "A city",
+      "A town"
+    ],
+    "answer": "A hamlet",
+    "explanation": "A hamlet is just a few homes, often with no shop or church. Then come villages, towns and cities.",
+    "hint": "It's also the name of a Shakespeare play.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-009",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 1,
+    "question": "What wears away the cliffs at the coast?",
+    "options": [
+      "Waves",
+      "Sand dunes",
+      "Seaweed",
+      "Fishing boats"
+    ],
+    "answer": "Waves",
+    "explanation": "Waves hit the cliffs and wear them away. This is called erosion.",
+    "hint": "It's caused by moving water.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-010",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 1,
+    "question": "What does a rain gauge measure?",
+    "options": [
+      "How much rain has fallen",
+      "How cloudy it is",
+      "How hot it is",
+      "How fast the wind is"
+    ],
+    "answer": "How much rain has fallen",
+    "explanation": "Rainfall is measured in millimetres. An anemometer measures wind speed and a thermometer measures temperature.",
+    "hint": "The clue is in the name.",
+    "checkBy": null
   }
 ]

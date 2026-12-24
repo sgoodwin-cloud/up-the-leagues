@@ -15,5 +15,158 @@
     "explanation": "William beat Harold Godwinson and became King William I, also called William the Conqueror.",
     "hint": "He became known as 'the Conqueror'.",
     "checkBy": null
+  },
+  {
+    "id": "history-l1-002",
+    "subject": "history",
+    "topic": "romans",
+    "level": 1,
+    "question": "What did the Romans build across the north of England to guard the edge of their empire?",
+    "options": [
+      "The Tower of London",
+      "Offa's Dyke",
+      "Stonehenge",
+      "Hadrian's Wall"
+    ],
+    "answer": "Hadrian's Wall",
+    "explanation": "Emperor Hadrian ordered it in AD 122. It ran for 73 miles, from coast to coast.",
+    "hint": "It's named after an emperor.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-003",
+    "subject": "history",
+    "topic": "chronology",
+    "level": 1,
+    "question": "Which century is the year 1066 in?",
+    "options": [
+      "The 16th century",
+      "The 11th century",
+      "The 12th century",
+      "The 10th century"
+    ],
+    "answer": "The 11th century",
+    "explanation": "The first century was years 1 to 100, so the 1000s are the 11th century.",
+    "hint": "It's always one more than you'd expect.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-004",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 1,
+    "question": "How many wives did Henry VIII have?",
+    "options": [
+      "Six",
+      "Two",
+      "Eight",
+      "Four"
+    ],
+    "answer": "Six",
+    "explanation": "They were Catherine of Aragon, Anne Boleyn, Jane Seymour, Anne of Cleves, Catherine Howard and Catherine Parr.",
+    "hint": "Divorced, beheaded, died...",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-005",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 1,
+    "question": "What disease killed huge numbers of people in England from 1348?",
+    "options": [
+      "Cholera",
+      "Smallpox",
+      "The Black Death",
+      "Spanish flu"
+    ],
+    "answer": "The Black Death",
+    "explanation": "The Black Death was a plague. It killed at least a third of England's people.",
+    "hint": "It's named after a colour.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-006",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 1,
+    "question": "What did Guy Fawkes and the plotters try to blow up in 1605?",
+    "options": [
+      "Westminster Abbey",
+      "The Houses of Parliament",
+      "The Tower of London",
+      "Buckingham Palace"
+    ],
+    "answer": "The Houses of Parliament",
+    "explanation": "They hid gunpowder in a cellar to kill King James I. It's why we have Bonfire Night on 5 November.",
+    "hint": "It's where laws are made.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-007",
+    "subject": "history",
+    "topic": "sources",
+    "level": 1,
+    "question": "What is a primary source?",
+    "options": [
+      "Something written by a teacher",
+      "Something from the time being studied",
+      "The most important book on a topic",
+      "A website about history"
+    ],
+    "answer": "Something from the time being studied",
+    "explanation": "A diary, coin or photo from the time is a primary source. A modern textbook is a secondary source.",
+    "hint": "A soldier's diary is one.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-008",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 1,
+    "question": "Who was at the top of the feudal system?",
+    "options": [
+      "The knights",
+      "The peasants",
+      "The king",
+      "The barons"
+    ],
+    "answer": "The king",
+    "explanation": "The king owned all the land and gave some to barons in return for loyalty and soldiers.",
+    "hint": "He wore a crown.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-009",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 1,
+    "question": "In which year was the Great Fire of London?",
+    "options": [
+      "1566",
+      "1066",
+      "1666",
+      "1766"
+    ],
+    "answer": "1666",
+    "explanation": "It began in a bakery on Pudding Lane in September 1666, a year after the Great Plague.",
+    "hint": "The last three digits are the same.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-010",
+    "subject": "history",
+    "topic": "chronology",
+    "level": 1,
+    "question": "What do the letters BC mean after a date?",
+    "options": [
+      "Before Christ",
+      "Before Castles",
+      "British Calendar",
+      "Bronze Century"
+    ],
+    "answer": "Before Christ",
+    "explanation": "BC dates count backwards, so 500 BC is earlier than 100 BC. BCE means the same thing.",
+    "hint": "It's about when Jesus was born.",
+    "checkBy": null
   }
 ]

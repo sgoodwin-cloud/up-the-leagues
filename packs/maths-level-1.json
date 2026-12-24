@@ -390,5 +390,173 @@
       "explanation": "3n means 3 x n, so it's 3 x 5 = 15."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l1-015",
+    "subject": "maths",
+    "topic": "decimals",
+    "level": 1,
+    "question": "Which decimal is the same as 1/4?",
+    "options": [
+      "0.25",
+      "0.4",
+      "1.4",
+      "0.14"
+    ],
+    "answer": "0.25",
+    "explanation": "1/4 means 1 ÷ 4, which is 0.25. Think of a quarter of £1: it's 25p, or £0.25.",
+    "hint": "What is a quarter of £1?",
+    "variant": {
+      "question": "Which decimal is the same as 3/4?",
+      "options": [
+        "3.4",
+        "0.75",
+        "0.34",
+        "0.7"
+      ],
+      "answer": "0.75",
+      "explanation": "1/4 is 0.25, so 3/4 is 3 x 0.25 = 0.75."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-016",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 1,
+    "question": "What is 50% of 46?",
+    "options": [
+      "23",
+      "26",
+      "92",
+      "50"
+    ],
+    "answer": "23",
+    "explanation": "50% is the same as a half, and half of 46 is 23.",
+    "hint": "What fraction is the same as 50%?",
+    "variant": {
+      "question": "What is 10% of 70?",
+      "options": [
+        "60",
+        "0.7",
+        "7",
+        "10"
+      ],
+      "answer": "7",
+      "explanation": "10% is the same as a tenth, and 70 ÷ 10 = 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-017",
+    "subject": "maths",
+    "topic": "square-numbers",
+    "level": 1,
+    "question": "What is 6²?",
+    "options": [
+      "12",
+      "18",
+      "36",
+      "62"
+    ],
+    "answer": "36",
+    "explanation": "6² means 6 x 6, which is 36. It doesn't mean 6 x 2.",
+    "hint": "The small 2 means multiply 6 by itself.",
+    "variant": {
+      "question": "What is 9²?",
+      "options": [
+        "72",
+        "18",
+        "92",
+        "81"
+      ],
+      "answer": "81",
+      "explanation": "9² means 9 x 9, which is 81."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-018",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 1,
+    "question": "What is the mode of 3, 7, 7, 2 and 6?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "2"
+    ],
+    "answer": "7",
+    "explanation": "The mode is the number that appears most often. 7 appears twice. 6 is the median and 5 is the mean.",
+    "hint": "Mode means most common.",
+    "variant": {
+      "question": "What is the mode of 4, 9, 1, 4 and 7?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "4"
+      ],
+      "answer": "4",
+      "explanation": "The mode is the number that appears most often, and 4 appears twice. 5 is the mean."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-019",
+    "subject": "maths",
+    "topic": "negative-numbers",
+    "level": 1,
+    "question": "Which of these numbers is the smallest?",
+    "options": [
+      "-3",
+      "0",
+      "2",
+      "-8"
+    ],
+    "answer": "-8",
+    "explanation": "On a number line, -8 is furthest to the left, so it's the smallest. -3 is closer to zero, so it's bigger.",
+    "hint": "Which one would be the coldest temperature?",
+    "variant": {
+      "question": "Which of these numbers is the smallest?",
+      "options": [
+        "4",
+        "-9",
+        "-5",
+        "1"
+      ],
+      "answer": "-9",
+      "explanation": "On a number line, -9 is furthest to the left, so it's the smallest."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-020",
+    "subject": "maths",
+    "topic": "units",
+    "level": 1,
+    "question": "How many metres are there in 3.5 km?",
+    "options": [
+      "3,500",
+      "35",
+      "350",
+      "35,000"
+    ],
+    "answer": "3,500",
+    "explanation": "There are 1,000 metres in a kilometre, and 3.5 x 1,000 = 3,500.",
+    "hint": "Kilo means a thousand.",
+    "variant": {
+      "question": "How many grams are there in 2.4 kg?",
+      "options": [
+        "24,000",
+        "2,400",
+        "24",
+        "240"
+      ],
+      "answer": "2,400",
+      "explanation": "There are 1,000 grams in a kilogram, and 2.4 x 1,000 = 2,400."
+    },
+    "checkBy": null
   }
 ]

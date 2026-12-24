@@ -218,5 +218,124 @@
     "explanation": "Berbatov and Tevez both scored 20. Five of Berbatov's came in one match, a 7-1 win against Blackburn.",
     "hint": "He played for Bulgaria.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-014",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Which goalkeeper headed a stoppage-time winner at West Brom in May 2021?",
+    "options": [
+      "Ederson",
+      "Jordan Pickford",
+      "David de Gea",
+      "Alisson"
+    ],
+    "answer": "Alisson",
+    "explanation": "Alisson was the first goalkeeper to score with a header in the Premier League, and the first to score a winning goal.",
+    "hint": "He played for Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-015",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 3,
+    "question": "Who managed Blackburn Rovers when they won the 1994/95 title?",
+    "options": [
+      "Roy Hodgson",
+      "Kenny Dalglish",
+      "Graeme Souness",
+      "Kevin Keegan"
+    ],
+    "answer": "Kenny Dalglish",
+    "explanation": "Blackburn lost 2-1 at Dalglish's old club Liverpool on the final day. They still won the title by one point, because Manchester United only drew.",
+    "hint": "He had been a star player and manager at Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-016",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 3,
+    "question": "Which club led the 1995/96 Premier League by 12 points but didn't win it?",
+    "options": [
+      "Liverpool",
+      "Blackburn Rovers",
+      "Newcastle United",
+      "Aston Villa"
+    ],
+    "answer": "Newcastle United",
+    "explanation": "Kevin Keegan's Newcastle were overtaken by Manchester United, who won the title by four points.",
+    "hint": "Kevin Keegan was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-017",
+    "subject": "premier-league",
+    "topic": "awards",
+    "level": 3,
+    "question": "Who won his fourth Golden Boot in 2024/25, matching Thierry Henry's record?",
+    "options": [
+      "Harry Kane",
+      "Erling Haaland",
+      "Alexander Isak",
+      "Mohamed Salah"
+    ],
+    "answer": "Mohamed Salah",
+    "explanation": "Salah scored 29 as Liverpool won the title. His other Golden Boots came in 2017/18, 2018/19 and 2021/22.",
+    "hint": "He plays for Egypt.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-018",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 3,
+    "question": "Which was the first Welsh club to play in the Premier League?",
+    "options": [
+      "Wrexham",
+      "Swansea City",
+      "Cardiff City",
+      "Newport County"
+    ],
+    "answer": "Swansea City",
+    "explanation": "Swansea were promoted in 2011 by beating Reading 4-2 in the play-off final. Cardiff followed in 2013.",
+    "hint": "Their nickname is the Swans.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-019",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Who became the youngest ever Premier League player in September 2022, aged 15 years and 181 days?",
+    "options": [
+      "Harvey Elliott",
+      "Max Dowman",
+      "Jeremy Monga",
+      "Ethan Nwaneri"
+    ],
+    "answer": "Ethan Nwaneri",
+    "explanation": "Nwaneri came on for Arsenal in a 3-0 win at Brentford. He beat the record held by Harvey Elliott, who was 16.",
+    "hint": "He was playing for Arsenal.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-020",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 3,
+    "question": "Eric Cantona joined Manchester United in 1992 from which club?",
+    "options": [
+      "Newcastle United",
+      "Leeds United",
+      "Liverpool",
+      "Sheffield Wednesday"
+    ],
+    "answer": "Leeds United",
+    "explanation": "United paid Leeds about £1.2 million, a few months after he had helped Leeds win the league.",
+    "hint": "The club is from Yorkshire.",
+    "checkBy": null
   }
 ]

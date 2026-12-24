@@ -32,5 +32,141 @@
     "explanation": "In French, colours go after the noun, so it's literally 'a cat black'. 'Blanc' is white and 'chien' is dog.",
     "hint": "Where do colours go in a French sentence?",
     "checkBy": null
+  },
+  {
+    "id": "french-l3-003",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 3,
+    "question": "How do you say 'they are' when talking about a group of boys?",
+    "options": [
+      "ils ont",
+      "elles sont",
+      "ils sont",
+      "ils est"
+    ],
+    "answer": "ils sont",
+    "explanation": "'Ils' is 'they' for boys or a mixed group, and 'sont' means 'are'. 'Ils ont' means 'they have'.",
+    "hint": "Don't mix up 'are' and 'have'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-004",
+    "subject": "french",
+    "topic": "future",
+    "level": 3,
+    "question": "What does 'Je vais manger une pizza' mean?",
+    "options": [
+      "I want a pizza",
+      "I ate a pizza",
+      "I'm going to eat a pizza",
+      "I often eat pizza"
+    ],
+    "answer": "I'm going to eat a pizza",
+    "explanation": "'Je vais' plus a verb like 'manger' means you're going to do something. It's called the near future.",
+    "hint": "'Je vais' means 'I'm going'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-005",
+    "subject": "french",
+    "topic": "past",
+    "level": 3,
+    "question": "What does 'J'ai regardé un film' mean?",
+    "options": [
+      "I like watching films",
+      "I'm watching a film",
+      "I'm going to watch a film",
+      "I watched a film"
+    ],
+    "answer": "I watched a film",
+    "explanation": "'J'ai' plus 'regardé' makes the past tense, called the perfect tense. 'Je regarde' would be 'I watch'.",
+    "hint": "The é on the end is a clue.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-006",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 3,
+    "question": "Which is correct for 'a small girl'?",
+    "options": [
+      "une fille petite",
+      "un petit fille",
+      "une petit fille",
+      "une petite fille"
+    ],
+    "answer": "une petite fille",
+    "explanation": "'Fille' is feminine, so it needs 'une' and 'petite' with an e. 'Petit' is one of the few adjectives that goes before the noun.",
+    "hint": "The adjective has to be feminine too.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-007",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 3,
+    "question": "Which number is 'quatre-vingt-dix'?",
+    "options": [
+      "24",
+      "70",
+      "90",
+      "80"
+    ],
+    "answer": "90",
+    "explanation": "It literally means 'four twenties and ten', which is 80 + 10. 'Quatre-vingts' is 80 and 'soixante-dix' is 70.",
+    "hint": "Four twenties, plus ten.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-008",
+    "subject": "french",
+    "topic": "possessives",
+    "level": 3,
+    "question": "Which is correct for 'my parents'?",
+    "options": [
+      "mes parents",
+      "mon parents",
+      "ses parents",
+      "ma parents"
+    ],
+    "answer": "mes parents",
+    "explanation": "'Mes' is 'my' for more than one thing. 'Mon' and 'ma' are for one, and 'ses' means 'his' or 'her'.",
+    "hint": "There's more than one parent.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-009",
+    "subject": "french",
+    "topic": "prepositions",
+    "level": 3,
+    "question": "Your friend says, 'Le chat est sous la table.' Where is the cat?",
+    "options": [
+      "Next to the table",
+      "Behind the table",
+      "On the table",
+      "Under the table"
+    ],
+    "answer": "Under the table",
+    "explanation": "'Sous' is under. 'Sur' is on, and the two are easy to mix up. 'Derrière' is behind.",
+    "hint": "It isn't 'sur'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-010",
+    "subject": "french",
+    "topic": "comparisons",
+    "level": 3,
+    "question": "What does 'Paul est plus grand que Luc' mean?",
+    "options": [
+      "Paul is taller than Luc",
+      "Paul is shorter than Luc",
+      "Paul is as tall as Luc",
+      "Paul is the tallest"
+    ],
+    "answer": "Paul is taller than Luc",
+    "explanation": "'Plus ... que' means 'more ... than'. 'Moins ... que' would mean 'less ... than'.",
+    "hint": "'Plus' means more.",
+    "checkBy": null
   }
 ]

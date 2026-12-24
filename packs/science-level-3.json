@@ -66,5 +66,107 @@
     "explanation": "In diffusion, particles spread from where there are lots of them to where there are fewer, until they're evenly mixed.",
     "hint": "The particles are spreading out.",
     "checkBy": null
+  },
+  {
+    "id": "science-l3-005",
+    "subject": "science",
+    "topic": "speed",
+    "level": 3,
+    "question": "A cyclist travels 120 metres in 20 seconds. What is their average speed?",
+    "options": [
+      "100 m/s",
+      "2,400 m/s",
+      "6 m/s",
+      "0.17 m/s"
+    ],
+    "answer": "6 m/s",
+    "explanation": "Speed is distance ÷ time, and 120 ÷ 20 = 6 metres per second.",
+    "hint": "Speed is distance divided by time.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-006",
+    "subject": "science",
+    "topic": "chemical-changes",
+    "level": 3,
+    "question": "Which of these is a chemical change?",
+    "options": [
+      "Iron rusting",
+      "Ice melting",
+      "Water boiling",
+      "Sugar dissolving in tea"
+    ],
+    "answer": "Iron rusting",
+    "explanation": "Rusting makes a new substance, iron oxide, and it's hard to reverse. The others are physical changes.",
+    "hint": "Which one makes a completely new substance?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-007",
+    "subject": "science",
+    "topic": "respiration",
+    "level": 3,
+    "question": "Where in a cell does aerobic respiration mostly happen?",
+    "options": [
+      "In the vacuole",
+      "In the cell wall",
+      "In the nucleus",
+      "In the mitochondria"
+    ],
+    "answer": "In the mitochondria",
+    "explanation": "Mitochondria use glucose and oxygen to release energy. Muscle cells have lots of them.",
+    "hint": "It's often called the powerhouse of the cell.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-008",
+    "subject": "science",
+    "topic": "compounds",
+    "level": 3,
+    "question": "Which of these is a compound?",
+    "options": [
+      "Air",
+      "Carbon dioxide",
+      "Oxygen",
+      "Gold"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "A compound has different elements chemically joined, here carbon and oxygen. Air is a mixture, and the other two are elements.",
+    "hint": "Its name mentions two elements.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-009",
+    "subject": "science",
+    "topic": "gravity",
+    "level": 3,
+    "question": "An astronaut goes to the Moon. What happens to their mass and weight?",
+    "options": [
+      "Both go down",
+      "Both stay the same",
+      "Mass stays the same, weight goes down",
+      "Weight stays the same, mass goes down"
+    ],
+    "answer": "Mass stays the same, weight goes down",
+    "explanation": "Mass is how much matter you're made of, so it doesn't change. Weight depends on gravity, which is weaker on the Moon.",
+    "hint": "One depends on gravity and the other doesn't.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-010",
+    "subject": "science",
+    "topic": "food-chains",
+    "level": 3,
+    "question": "In the food chain grass, rabbit, fox, what is the grass?",
+    "options": [
+      "The prey",
+      "The predator",
+      "The primary consumer",
+      "The producer"
+    ],
+    "answer": "The producer",
+    "explanation": "Producers make their own food using sunlight, and they start almost every food chain. The rabbit is the primary consumer.",
+    "hint": "It makes its own food.",
+    "checkBy": null
   }
 ]

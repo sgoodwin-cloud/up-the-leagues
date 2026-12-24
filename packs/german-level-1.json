@@ -1,0 +1,171 @@
+[
+  {
+    "id": "german-l1-001",
+    "subject": "german",
+    "topic": "greetings",
+    "level": 1,
+    "question": "What does 'Guten Morgen' mean?",
+    "options": [
+      "Good night",
+      "Goodbye",
+      "Good evening",
+      "Good morning"
+    ],
+    "answer": "Good morning",
+    "explanation": "'Morgen' is morning. 'Gute Nacht' is good night and 'guten Abend' is good evening.",
+    "hint": "It sounds a lot like the English.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-002",
+    "subject": "german",
+    "topic": "introductions",
+    "level": 1,
+    "question": "What does 'Ich heiße Anna' mean?",
+    "options": [
+      "I like Anna",
+      "I'm looking for Anna",
+      "My name is Anna",
+      "I live with Anna"
+    ],
+    "answer": "My name is Anna",
+    "explanation": "'Ich heiße' literally means 'I am called'. The ß sounds like 'ss'.",
+    "hint": "You'd say it when you meet someone.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-003",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 1,
+    "question": "Which number is 'drei'?",
+    "options": [
+      "13",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": "3",
+    "explanation": "'Drei' is three. 'Zwei' is two, 'vier' is four and 'dreizehn' is thirteen.",
+    "hint": "Eins, zwei...",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-004",
+    "subject": "german",
+    "topic": "colours",
+    "level": 1,
+    "question": "What colour is 'blau'?",
+    "options": [
+      "Black",
+      "Blue",
+      "Brown",
+      "Green"
+    ],
+    "answer": "Blue",
+    "explanation": "'Blau' is blue. Black is 'schwarz', brown is 'braun' and green is 'grün'.",
+    "hint": "It's the colour of the sky.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-005",
+    "subject": "german",
+    "topic": "days",
+    "level": 1,
+    "question": "Which day is 'Freitag'?",
+    "options": [
+      "Sunday",
+      "Friday",
+      "Thursday",
+      "Tuesday"
+    ],
+    "answer": "Friday",
+    "explanation": "'Tag' means day. 'Dienstag' is Tuesday, 'Donnerstag' is Thursday and 'Sonntag' is Sunday.",
+    "hint": "It's the last day of the school week.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-006",
+    "subject": "german",
+    "topic": "animals",
+    "level": 1,
+    "question": "What is 'ein Hund'?",
+    "options": [
+      "A horse",
+      "A rabbit",
+      "A cat",
+      "A dog"
+    ],
+    "answer": "A dog",
+    "explanation": "'Hund' is a dog, and it's related to the English word 'hound'. A cat is 'eine Katze'.",
+    "hint": "Think of the English word 'hound'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-007",
+    "subject": "german",
+    "topic": "politeness",
+    "level": 1,
+    "question": "How do you say 'thank you' in German?",
+    "options": [
+      "Tschüss",
+      "Hallo",
+      "Danke",
+      "Bitte"
+    ],
+    "answer": "Danke",
+    "explanation": "'Danke' is thank you. 'Bitte' is please or you're welcome, and 'tschüss' is bye.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-008",
+    "subject": "german",
+    "topic": "family",
+    "level": 1,
+    "question": "What does 'meine Mutter' mean?",
+    "options": [
+      "My father",
+      "My aunt",
+      "My mother",
+      "My sister"
+    ],
+    "answer": "My mother",
+    "explanation": "'Mutter' is mother. Father is 'Vater' and sister is 'Schwester'.",
+    "hint": "It looks a bit like the English word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-009",
+    "subject": "german",
+    "topic": "food",
+    "level": 1,
+    "question": "What is 'das Brot'?",
+    "options": [
+      "Milk",
+      "Bread",
+      "Broth",
+      "Cheese"
+    ],
+    "answer": "Bread",
+    "explanation": "'Brot' is bread. Milk is 'Milch' and cheese is 'Käse'.",
+    "hint": "You'd use it to make a sandwich.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-010",
+    "subject": "german",
+    "topic": "school",
+    "level": 1,
+    "question": "What is 'die Schule'?",
+    "options": [
+      "Shower",
+      "Shelf",
+      "School",
+      "Shoe"
+    ],
+    "answer": "School",
+    "explanation": "'Schule' is school. A shoe is 'der Schuh', which looks a bit similar.",
+    "hint": "You go there five days a week.",
+    "checkBy": null
+  }
+]

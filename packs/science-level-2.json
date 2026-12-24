@@ -1,0 +1,172 @@
+[
+  {
+    "id": "science-l2-001",
+    "subject": "science",
+    "topic": "cells",
+    "level": 2,
+    "question": "Where in a plant cell does photosynthesis happen?",
+    "options": [
+      "In the vacuole",
+      "In the chloroplasts",
+      "In the nucleus",
+      "In the cell wall"
+    ],
+    "answer": "In the chloroplasts",
+    "explanation": "Chloroplasts contain a green substance called chlorophyll, which absorbs light.",
+    "hint": "It's the part that makes leaves look green.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-002",
+    "subject": "science",
+    "topic": "photosynthesis",
+    "level": 2,
+    "question": "Which gas do plants take in from the air for photosynthesis?",
+    "options": [
+      "Nitrogen",
+      "Hydrogen",
+      "Carbon dioxide",
+      "Oxygen"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "Plants use carbon dioxide, water and light to make glucose. Oxygen is given out, not taken in.",
+    "hint": "It's a gas that we breathe out.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-003",
+    "subject": "science",
+    "topic": "acids-and-alkalis",
+    "level": 2,
+    "question": "A solution has a pH of 2. What does that tell you about it?",
+    "options": [
+      "It's pure water",
+      "It's an acid",
+      "It's neutral",
+      "It's an alkali"
+    ],
+    "answer": "It's an acid",
+    "explanation": "Anything below pH 7 is an acid, and the lower the number, the stronger it is. Pure water is neutral, at pH 7.",
+    "hint": "Neutral is pH 7. Is 2 above or below it?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-004",
+    "subject": "science",
+    "topic": "elements",
+    "level": 2,
+    "question": "What is the chemical symbol for sodium?",
+    "options": [
+      "Na",
+      "S",
+      "Sd",
+      "So"
+    ],
+    "answer": "Na",
+    "explanation": "Na comes from natrium, the Latin name for sodium. S is the symbol for sulfur.",
+    "hint": "It comes from the Latin name, natrium.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-005",
+    "subject": "science",
+    "topic": "forces",
+    "level": 2,
+    "question": "What unit is force measured in?",
+    "options": [
+      "Newtons",
+      "Kilograms",
+      "Watts",
+      "Joules"
+    ],
+    "answer": "Newtons",
+    "explanation": "Force is measured in newtons (N). Kilograms measure mass and joules measure energy.",
+    "hint": "It's named after a scientist who studied gravity.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-006",
+    "subject": "science",
+    "topic": "separating-mixtures",
+    "level": 2,
+    "question": "Which method separates sand from water?",
+    "options": [
+      "Evaporating the sand",
+      "Using a magnet",
+      "Chromatography",
+      "Filtration"
+    ],
+    "answer": "Filtration",
+    "explanation": "The water passes through the filter paper, but the grains of sand are too big and get left behind.",
+    "hint": "You'd use a funnel and some paper.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-007",
+    "subject": "science",
+    "topic": "energy",
+    "level": 2,
+    "question": "What type of energy is stored in food?",
+    "options": [
+      "Chemical energy",
+      "Kinetic energy",
+      "Sound energy",
+      "Elastic energy"
+    ],
+    "answer": "Chemical energy",
+    "explanation": "Food is a store of chemical energy, and so are fuel and batteries. Kinetic energy is the energy of moving things.",
+    "hint": "Batteries and petrol store it too.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-008",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 2,
+    "question": "Which blood vessels carry blood away from the heart?",
+    "options": [
+      "Nerves",
+      "Capillaries",
+      "Arteries",
+      "Veins"
+    ],
+    "answer": "Arteries",
+    "explanation": "Arteries carry blood away from the heart, at high pressure. Veins bring it back.",
+    "hint": "It starts with the same letter as 'away'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-009",
+    "subject": "science",
+    "topic": "sound",
+    "level": 2,
+    "question": "Why can't sound travel through space?",
+    "options": [
+      "It's too cold for sound waves",
+      "There are no particles to vibrate",
+      "Space is too big for echoes",
+      "There's no light to carry it"
+    ],
+    "answer": "There are no particles to vibrate",
+    "explanation": "Sound travels by making particles vibrate. Space is almost a vacuum, so there's nearly nothing to pass it on.",
+    "hint": "What does sound need to travel through?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-010",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 2,
+    "question": "What happens in a simple series circuit if you add another bulb?",
+    "options": [
+      "The bulbs get brighter",
+      "Only the new bulb lights up",
+      "Nothing changes",
+      "The bulbs get dimmer"
+    ],
+    "answer": "The bulbs get dimmer",
+    "explanation": "Another bulb adds resistance, so less current flows and every bulb is dimmer.",
+    "hint": "The same battery now has more to do.",
+    "checkBy": null
+  }
+]

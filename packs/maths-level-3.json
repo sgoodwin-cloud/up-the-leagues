@@ -362,5 +362,201 @@
       "explanation": "3a means 3 x 5 = 15. Adding -2 is the same as taking away 2, so 15 - 2 = 13."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l3-014",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 3,
+    "question": "Sam scores 18 out of 40 in a test. What percentage is that?",
+    "options": [
+      "58%",
+      "45%",
+      "22%",
+      "18%"
+    ],
+    "answer": "45%",
+    "explanation": "18/40 is the same as 45/100, so it's 45%.",
+    "hint": "10% of 40 is 4. How many 4s make 18?",
+    "variant": {
+      "question": "Asha scores 21 out of 60 in a test. What percentage is that?",
+      "options": [
+        "39%",
+        "21%",
+        "65%",
+        "35%"
+      ],
+      "answer": "35%",
+      "explanation": "10% of 60 is 6 and 5% is 3. 30% + 5% makes 18 + 3 = 21, so it's 35%."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-015",
+    "subject": "maths",
+    "topic": "perimeter-and-area",
+    "level": 3,
+    "question": "A triangle has a base of 12 cm and a height of 7 cm. What is its area?",
+    "options": [
+      "84 cm²",
+      "19 cm²",
+      "42 cm²",
+      "38 cm²"
+    ],
+    "answer": "42 cm²",
+    "explanation": "A triangle is half of the rectangle around it. 12 x 7 = 84, and half of 84 is 42.",
+    "hint": "It's half of a rectangle.",
+    "variant": {
+      "question": "A triangle has a base of 10 cm and a height of 9 cm. What is its area?",
+      "options": [
+        "90 cm²",
+        "45 cm²",
+        "19 cm²",
+        "38 cm²"
+      ],
+      "answer": "45 cm²",
+      "explanation": "A triangle is half of the rectangle around it. 10 x 9 = 90, and half of 90 is 45."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-016",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 3,
+    "question": "What is 2/3 x 4/5?",
+    "options": [
+      "8/15",
+      "10/12",
+      "8/8",
+      "6/8"
+    ],
+    "answer": "8/15",
+    "explanation": "Multiply the tops and multiply the bottoms: 2 x 4 = 8 and 3 x 5 = 15.",
+    "hint": "Tops together, then bottoms together.",
+    "variant": {
+      "question": "What is 3/4 x 1/5?",
+      "options": [
+        "4/20",
+        "15/4",
+        "4/9",
+        "3/20"
+      ],
+      "answer": "3/20",
+      "explanation": "Multiply the tops and multiply the bottoms: 3 x 1 = 3 and 4 x 5 = 20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-017",
+    "subject": "maths",
+    "topic": "expanding-brackets",
+    "level": 3,
+    "question": "Expand 3(x + 4).",
+    "options": [
+      "x + 12",
+      "3x + 7",
+      "3x + 12",
+      "3x + 4"
+    ],
+    "answer": "3x + 12",
+    "explanation": "Multiply everything in the bracket by 3: 3 x x = 3x and 3 x 4 = 12.",
+    "hint": "The 3 multiplies both parts of the bracket.",
+    "variant": {
+      "question": "Expand 5(x - 2).",
+      "options": [
+        "5x - 2",
+        "5x + 3",
+        "5x - 10",
+        "x - 10"
+      ],
+      "answer": "5x - 10",
+      "explanation": "Multiply everything in the bracket by 5: 5 x x = 5x and 5 x -2 = -10."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-018",
+    "subject": "maths",
+    "topic": "volume",
+    "level": 3,
+    "question": "A box is 5 cm long, 4 cm wide and 3 cm high. What is its volume?",
+    "options": [
+      "94 cm³",
+      "60 cm³",
+      "60 cm²",
+      "12 cm³"
+    ],
+    "answer": "60 cm³",
+    "explanation": "Volume is length x width x height: 5 x 4 x 3 = 60. It's measured in cubes, so the unit is cm³.",
+    "hint": "Check the units as well as the number.",
+    "variant": {
+      "question": "A box is 6 cm long, 5 cm wide and 3 cm high. What is its volume?",
+      "options": [
+        "14 cm³",
+        "126 cm³",
+        "90 cm²",
+        "90 cm³"
+      ],
+      "answer": "90 cm³",
+      "explanation": "Volume is length x width x height: 6 x 5 x 3 = 90. It's measured in cubes, so the unit is cm³."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-019",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 3,
+    "question": "Four numbers have a mean of 7. Three of them are 5, 8 and 6. What is the fourth?",
+    "options": [
+      "19",
+      "9",
+      "7",
+      "6"
+    ],
+    "answer": "9",
+    "explanation": "Four numbers with a mean of 7 add up to 4 x 7 = 28. The three you know add up to 19, and 28 - 19 = 9.",
+    "hint": "What must all four numbers add up to?",
+    "variant": {
+      "question": "Four numbers have a mean of 6. Three of them are 4, 9 and 3. What is the fourth?",
+      "options": [
+        "8",
+        "5",
+        "6",
+        "16"
+      ],
+      "answer": "8",
+      "explanation": "Four numbers with a mean of 6 add up to 4 x 6 = 24. The three you know add up to 16, and 24 - 16 = 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-020",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 3,
+    "question": "The probability of rain tomorrow is 0.35. What is the probability that it doesn't rain?",
+    "options": [
+      "0.35",
+      "0.75",
+      "-0.35",
+      "0.65"
+    ],
+    "answer": "0.65",
+    "explanation": "It either rains or it doesn't, so the two probabilities add up to 1. 1 - 0.35 = 0.65.",
+    "hint": "The two probabilities add up to 1.",
+    "variant": {
+      "question": "The probability of winning a raffle prize is 0.08. What is the probability of not winning?",
+      "options": [
+        "1.08",
+        "0.92",
+        "0.08",
+        "0.2"
+      ],
+      "answer": "0.92",
+      "explanation": "You either win or you don't, so the two probabilities add up to 1. 1 - 0.08 = 0.92."
+    },
+    "checkBy": null
   }
 ]

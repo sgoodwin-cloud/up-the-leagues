@@ -1,0 +1,172 @@
+[
+  {
+    "id": "french-l2-001",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 2,
+    "question": "Which number is 'quinze'?",
+    "options": [
+      "50",
+      "15",
+      "5",
+      "14"
+    ],
+    "answer": "15",
+    "explanation": "'Quinze' is 15. 'Cinq' is 5, 'quatorze' is 14 and 'cinquante' is 50.",
+    "hint": "It comes just after 'quatorze'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-002",
+    "subject": "french",
+    "topic": "hobbies",
+    "level": 2,
+    "question": "What does 'J'aime jouer au foot' mean?",
+    "options": [
+      "I like watching football",
+      "I like playing football",
+      "I don't like football",
+      "I play football every day"
+    ],
+    "answer": "I like playing football",
+    "explanation": "'J'aime' is 'I like' and 'jouer' is 'to play'. Watching would be 'regarder'.",
+    "hint": "'Jouer' means 'to play'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-003",
+    "subject": "french",
+    "topic": "time",
+    "level": 2,
+    "question": "What time is 'trois heures et demie'?",
+    "options": [
+      "3:15",
+      "3:45",
+      "2:30",
+      "3:30"
+    ],
+    "answer": "3:30",
+    "explanation": "'Trois heures' is three o'clock and 'et demie' means 'and a half'. Quarter past would be 'et quart'.",
+    "hint": "'Demie' means half.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-004",
+    "subject": "french",
+    "topic": "school",
+    "level": 2,
+    "question": "What does 'Ma matière préférée est l'histoire' mean?",
+    "options": [
+      "My favourite story is long",
+      "My history teacher is great",
+      "I find history difficult",
+      "My favourite subject is history"
+    ],
+    "answer": "My favourite subject is history",
+    "explanation": "'Matière' is a school subject and 'préférée' is favourite.",
+    "hint": "'Préférée' looks a bit like 'preferred'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-005",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 2,
+    "question": "Which word completes the sentence? 'Nous ___ à Paris.' (We live in Paris.)",
+    "options": [
+      "habite",
+      "habitent",
+      "habitons",
+      "habitez"
+    ],
+    "answer": "habitons",
+    "explanation": "With 'nous', regular -er verbs end in -ons. 'Vous' goes with 'habitez' and 'ils' goes with 'habitent'.",
+    "hint": "What ending goes with 'nous'?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-006",
+    "subject": "french",
+    "topic": "weather",
+    "level": 2,
+    "question": "What does 'Il pleut' mean?",
+    "options": [
+      "It's cold",
+      "It's sunny",
+      "It's snowing",
+      "It's raining"
+    ],
+    "answer": "It's raining",
+    "explanation": "'Il pleut' means it's raining. 'Il neige' is it's snowing and 'il fait froid' is it's cold.",
+    "hint": "You'd need an umbrella.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-007",
+    "subject": "french",
+    "topic": "articles",
+    "level": 2,
+    "question": "Which is the correct way to say 'the house' in French?",
+    "options": [
+      "l'maison",
+      "le maison",
+      "les maison",
+      "la maison"
+    ],
+    "answer": "la maison",
+    "explanation": "'Maison' is a feminine noun, so it uses 'la'. 'Le' is for masculine nouns and 'les' is for plurals.",
+    "hint": "It's a feminine noun.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-008",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 2,
+    "question": "How do you say 'I don't like cheese' in French?",
+    "options": [
+      "Je n'aime pas le fromage",
+      "J'aime le fromage",
+      "Je n'aime le fromage",
+      "Je pas aime le fromage"
+    ],
+    "answer": "Je n'aime pas le fromage",
+    "explanation": "'Ne' and 'pas' go either side of the verb. 'Ne' becomes 'n'' before a vowel.",
+    "hint": "You need two parts, one on each side of the verb.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-009",
+    "subject": "french",
+    "topic": "months",
+    "level": 2,
+    "question": "Which month is 'août'?",
+    "options": [
+      "April",
+      "October",
+      "July",
+      "August"
+    ],
+    "answer": "August",
+    "explanation": "'Août' is August. April is 'avril', October is 'octobre' and July is 'juillet'.",
+    "hint": "It's in the summer holidays.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-010",
+    "subject": "french",
+    "topic": "town",
+    "level": 2,
+    "question": "What would you find at 'la gare'?",
+    "options": [
+      "Paintings",
+      "Swimming pools",
+      "Trains",
+      "Books to borrow"
+    ],
+    "answer": "Trains",
+    "explanation": "'La gare' is the railway station. Don't mix it up with 'la guerre', which means war.",
+    "hint": "You'd go there to travel.",
+    "checkBy": null
+  }
+]

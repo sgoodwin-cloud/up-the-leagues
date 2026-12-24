@@ -15,5 +15,158 @@
     "explanation": "A simile compares two things using 'like' or 'as'. A metaphor would say the wind was a knife.",
     "hint": "Look at the word 'as'.",
     "checkBy": null
+  },
+  {
+    "id": "english-l1-002",
+    "subject": "english",
+    "topic": "word-classes",
+    "level": 1,
+    "question": "Which word is a noun in 'The quick dog barked loudly'?",
+    "options": [
+      "barked",
+      "dog",
+      "loudly",
+      "quick"
+    ],
+    "answer": "dog",
+    "explanation": "A noun names a person, place or thing. 'Quick' is an adjective, 'barked' is a verb and 'loudly' is an adverb.",
+    "hint": "Which word names a thing or an animal?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-003",
+    "subject": "english",
+    "topic": "word-classes",
+    "level": 1,
+    "question": "Which word is the verb in 'Maya kicked the muddy ball'?",
+    "options": [
+      "muddy",
+      "ball",
+      "Maya",
+      "kicked"
+    ],
+    "answer": "kicked",
+    "explanation": "A verb is a doing or being word. 'Kicked' tells you what Maya did.",
+    "hint": "What did Maya do?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-004",
+    "subject": "english",
+    "topic": "language-techniques",
+    "level": 1,
+    "question": "Which technique is used in 'Peter Piper picked a peck'?",
+    "options": [
+      "Simile",
+      "Rhyme",
+      "Alliteration",
+      "Personification"
+    ],
+    "answer": "Alliteration",
+    "explanation": "Alliteration is when words close together start with the same sound. Here it's the 'p' sound.",
+    "hint": "Listen to how each word starts.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-005",
+    "subject": "english",
+    "topic": "language-techniques",
+    "level": 1,
+    "question": "Which of these words is an example of onomatopoeia?",
+    "options": [
+      "Window",
+      "Sizzle",
+      "Gentle",
+      "Quickly"
+    ],
+    "answer": "Sizzle",
+    "explanation": "Onomatopoeia is a word that sounds like what it describes, such as sizzle, bang or buzz.",
+    "hint": "Say each one out loud.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-006",
+    "subject": "english",
+    "topic": "homophones",
+    "level": 1,
+    "question": "Which word completes the sentence? 'They left ___ bags on the bus.'",
+    "options": [
+      "thier",
+      "they're",
+      "their",
+      "there"
+    ],
+    "answer": "their",
+    "explanation": "'Their' means belonging to them. 'There' is a place and 'they're' is short for 'they are'.",
+    "hint": "The bags belong to them.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-007",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 1,
+    "question": "Which punctuation mark ends a sentence that asks something?",
+    "options": [
+      "A colon",
+      "A question mark",
+      "An exclamation mark",
+      "A comma"
+    ],
+    "answer": "A question mark",
+    "explanation": "A question mark shows that the sentence is a direct question.",
+    "hint": "The clue is in 'asks'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-008",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 1,
+    "question": "Which word is the opposite of 'ancient'?",
+    "options": [
+      "Old",
+      "Modern",
+      "Huge",
+      "Historic"
+    ],
+    "answer": "Modern",
+    "explanation": "'Ancient' means very old, so its opposite is 'modern'. A word with the opposite meaning is called an antonym.",
+    "hint": "'Ancient' means very old.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-009",
+    "subject": "english",
+    "topic": "spelling",
+    "level": 1,
+    "question": "Which of these words is spelled correctly?",
+    "options": [
+      "neccesary",
+      "neccessary",
+      "necessary",
+      "necesary"
+    ],
+    "answer": "necessary",
+    "explanation": "It has one c and two s's. Remember that a shirt has one collar and two sleeves.",
+    "hint": "One collar, two sleeves.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-010",
+    "subject": "english",
+    "topic": "text-types",
+    "level": 1,
+    "question": "What do you call a person's own story of their life?",
+    "options": [
+      "A biography",
+      "A novel",
+      "An autobiography",
+      "A diary entry"
+    ],
+    "answer": "An autobiography",
+    "explanation": "'Auto' means self, so an autobiography is written by the person it's about. A biography is written by someone else.",
+    "hint": "'Auto' means self.",
+    "checkBy": null
   }
 ]

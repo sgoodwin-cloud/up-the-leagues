@@ -228,5 +228,107 @@
     "answer": "Goal difference",
     "explanation": "Goal difference comes first, then goals scored. Only after that do matches between the two teams count.",
     "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l1-015",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club plays home games at Old Trafford?",
+    "options": [
+      "Everton",
+      "Manchester City",
+      "Aston Villa",
+      "Manchester United"
+    ],
+    "answer": "Manchester United",
+    "explanation": "Old Trafford has been Manchester United's home since 1910. It's nicknamed the Theatre of Dreams.",
+    "hint": "They play in red.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-016",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club plays home games at Stamford Bridge?",
+    "options": [
+      "Chelsea",
+      "Fulham",
+      "Crystal Palace",
+      "Tottenham Hotspur"
+    ],
+    "answer": "Chelsea",
+    "explanation": "Chelsea have played at Stamford Bridge, in west London, since the club began in 1905.",
+    "hint": "They play in blue.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-017",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which club is nicknamed the Hammers?",
+    "options": [
+      "West Ham United",
+      "Newcastle United",
+      "Sheffield United",
+      "Wolverhampton Wanderers"
+    ],
+    "answer": "West Ham United",
+    "explanation": "West Ham began as a team of workers from the Thames Ironworks. The badge still has two crossed hammers.",
+    "hint": "The club is from east London.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-018",
+    "subject": "premier-league",
+    "topic": "rules",
+    "level": 1,
+    "question": "How many points does each team get for a draw in the Premier League?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "None"
+    ],
+    "answer": "One",
+    "explanation": "It's one point each for a draw, three for a win and none for a defeat.",
+    "hint": "A win is worth three times as much.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-019",
+    "subject": "premier-league",
+    "topic": "awards",
+    "level": 1,
+    "question": "What award goes to the goalkeeper with the most Premier League clean sheets in a season?",
+    "options": [
+      "The Golden Ball",
+      "The Golden Glove",
+      "The Golden Save",
+      "The Golden Boot"
+    ],
+    "answer": "The Golden Glove",
+    "explanation": "A clean sheet means not letting in a goal. The Golden Boot is for the top scorer.",
+    "hint": "Think about what goalkeepers wear.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-020",
+    "subject": "premier-league",
+    "topic": "format",
+    "level": 1,
+    "question": "The top four Premier League teams all qualify for which European competition?",
+    "options": [
+      "The Super Cup",
+      "The Champions League",
+      "The Conference League",
+      "The Europa League"
+    ],
+    "answer": "The Champions League",
+    "explanation": "The top four go into the Champions League. Fifth place sometimes earns a spot too.",
+    "hint": "It's the biggest club competition in Europe.",
+    "checkBy": "2027-06-30"
   }
 ]

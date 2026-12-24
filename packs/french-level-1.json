@@ -15,5 +15,157 @@
     "explanation": "It literally means 'I call myself Tom', and it's how you give your name in French.",
     "hint": "It's one of the first things you say when you meet someone.",
     "checkBy": null
+  },
+  {
+    "id": "french-l1-002",
+    "subject": "french",
+    "topic": "greetings",
+    "level": 1,
+    "question": "What does 'Bonjour' mean?",
+    "options": [
+      "Goodbye",
+      "Hello",
+      "Thank you",
+      "Please"
+    ],
+    "answer": "Hello",
+    "explanation": "'Bonjour' literally means 'good day'. Goodbye is 'au revoir'.",
+    "hint": "You say it when you meet someone.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-003",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 1,
+    "question": "Which number is 'sept'?",
+    "options": [
+      "8",
+      "7",
+      "17",
+      "6"
+    ],
+    "answer": "7",
+    "explanation": "'Sept' is seven. 'Six' is six and 'huit' is eight.",
+    "hint": "It comes just after 'six'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-004",
+    "subject": "french",
+    "topic": "colours",
+    "level": 1,
+    "question": "What colour is 'rouge'?",
+    "options": [
+      "Pink",
+      "Red",
+      "Blue",
+      "Yellow"
+    ],
+    "answer": "Red",
+    "explanation": "'Rouge' is red. Pink is 'rose', blue is 'bleu' and yellow is 'jaune'.",
+    "hint": "It's the colour of a post box in the UK.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-005",
+    "subject": "french",
+    "topic": "days",
+    "level": 1,
+    "question": "Which day is 'lundi'?",
+    "options": [
+      "Thursday",
+      "Tuesday",
+      "Sunday",
+      "Monday"
+    ],
+    "answer": "Monday",
+    "explanation": "'Lundi' is Monday. 'Mardi' is Tuesday, 'jeudi' is Thursday and 'dimanche' is Sunday.",
+    "hint": "It's usually the first day of the school week.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-006",
+    "subject": "french",
+    "topic": "family",
+    "level": 1,
+    "question": "What does 'ma sœur' mean?",
+    "options": [
+      "My sister",
+      "My aunt",
+      "My brother",
+      "My mother"
+    ],
+    "answer": "My sister",
+    "explanation": "'Sœur' is sister. Brother is 'frère' and mother is 'mère'.",
+    "hint": "It starts with the same letter in English.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-007",
+    "subject": "french",
+    "topic": "animals",
+    "level": 1,
+    "question": "What is 'un chien'?",
+    "options": [
+      "A cat",
+      "A chicken",
+      "A horse",
+      "A dog"
+    ],
+    "answer": "A dog",
+    "explanation": "'Un chien' is a dog. A cat is 'un chat' and a horse is 'un cheval'.",
+    "hint": "It's the animal that barks.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-008",
+    "subject": "french",
+    "topic": "politeness",
+    "level": 1,
+    "question": "How do you say 'thank you' in French?",
+    "options": [
+      "Au revoir",
+      "Merci",
+      "Pardon",
+      "S'il vous plaît"
+    ],
+    "answer": "Merci",
+    "explanation": "'Merci' is thank you. 'S'il vous plaît' is please and 'pardon' is sorry or excuse me.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-009",
+    "subject": "french",
+    "topic": "food",
+    "level": 1,
+    "question": "What is 'le pain'?",
+    "options": [
+      "Bread",
+      "Cake",
+      "Butter",
+      "Pasta"
+    ],
+    "answer": "Bread",
+    "explanation": "'Le pain' is bread. It has nothing to do with the English word 'pain'.",
+    "hint": "A baguette is a type of it.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-010",
+    "subject": "french",
+    "topic": "introductions",
+    "level": 1,
+    "question": "What is the question 'Comment ça va?' asking?",
+    "options": [
+      "How are you?",
+      "Where do you live?",
+      "What's your name?",
+      "How old are you?"
+    ],
+    "answer": "How are you?",
+    "explanation": "You could answer 'Ça va bien, merci', which means 'I'm fine, thanks'.",
+    "hint": "A good answer is 'Ça va bien'.",
+    "checkBy": null
   }
 ]
