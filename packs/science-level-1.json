@@ -47,5 +47,124 @@
     "explanation": "With the air hole closed, the flame is yellow and easy to see. The blue flame is hotter and harder to spot.",
     "hint": "It's the one that's easiest to see.",
     "checkBy": null
+  },
+  {
+    "id": "science-l1-004",
+    "subject": "science",
+    "topic": "states-of-matter",
+    "level": 1,
+    "question": "What is it called when a liquid turns into a solid?",
+    "options": [
+      "Melting",
+      "Evaporating",
+      "Freezing",
+      "Condensing"
+    ],
+    "answer": "Freezing",
+    "explanation": "Water freezes into ice at 0°C. Melting is the opposite change, from solid to liquid.",
+    "hint": "Think of water turning into ice.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-005",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 1,
+    "question": "Which organ pumps blood around the body?",
+    "options": [
+      "The heart",
+      "The brain",
+      "The lungs",
+      "The liver"
+    ],
+    "answer": "The heart",
+    "explanation": "The heart is a muscle that pushes blood through your blood vessels. The lungs put oxygen into that blood.",
+    "hint": "You can feel it beating.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-006",
+    "subject": "science",
+    "topic": "forces",
+    "level": 1,
+    "question": "Which force pulls objects towards the centre of the Earth?",
+    "options": [
+      "Friction",
+      "Air resistance",
+      "Gravity",
+      "Magnetism"
+    ],
+    "answer": "Gravity",
+    "explanation": "Gravity gives things their weight and makes them fall. Friction slows down things that rub together.",
+    "hint": "It's why a dropped ball falls.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-007",
+    "subject": "science",
+    "topic": "plants",
+    "level": 1,
+    "question": "Which part of a plant takes in most of its water?",
+    "options": [
+      "The stem",
+      "The roots",
+      "The leaves",
+      "The flowers"
+    ],
+    "answer": "The roots",
+    "explanation": "Roots take in water from the soil. The stem then carries it up to the leaves and flowers.",
+    "hint": "It's underground.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-008",
+    "subject": "science",
+    "topic": "space",
+    "level": 1,
+    "question": "What does the Earth travel around once a year?",
+    "options": [
+      "The Sun",
+      "The North Star",
+      "Mars",
+      "The Moon"
+    ],
+    "answer": "The Sun",
+    "explanation": "One full trip around the Sun takes about 365 and a quarter days. The Moon travels around the Earth.",
+    "hint": "It gives us light and heat.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-009",
+    "subject": "science",
+    "topic": "lab-equipment",
+    "level": 1,
+    "question": "Which piece of equipment measures the volume of a liquid most accurately?",
+    "options": [
+      "A beaker",
+      "A test tube",
+      "A conical flask",
+      "A measuring cylinder"
+    ],
+    "answer": "A measuring cylinder",
+    "explanation": "A measuring cylinder is narrow with lots of close markings. The lines on a beaker are only a rough guide.",
+    "hint": "It's tall and thin.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-010",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 1,
+    "question": "Which of these materials is a good electrical conductor?",
+    "options": [
+      "Rubber",
+      "Copper",
+      "Plastic",
+      "Wood"
+    ],
+    "answer": "Copper",
+    "explanation": "Metals such as copper let electricity flow easily, so copper is used in wires. The others are insulators.",
+    "hint": "Which one is a metal?",
+    "checkBy": null
   }
 ]

@@ -4,118 +4,167 @@
     "subject": "english",
     "group": "school",
     "level": 1,
-    "count": 1
+    "count": 10
+  },
+  {
+    "file": "english-level-2.json",
+    "subject": "english",
+    "group": "school",
+    "level": 2,
+    "count": 10
   },
   {
     "file": "english-level-3.json",
     "subject": "english",
     "group": "school",
     "level": 3,
-    "count": 2
+    "count": 10
   },
   {
     "file": "french-level-1.json",
     "subject": "french",
     "group": "school",
     "level": 1,
-    "count": 1
+    "count": 10
+  },
+  {
+    "file": "french-level-2.json",
+    "subject": "french",
+    "group": "school",
+    "level": 2,
+    "count": 10
   },
   {
     "file": "french-level-3.json",
     "subject": "french",
     "group": "school",
     "level": 3,
-    "count": 2
+    "count": 10
   },
   {
     "file": "geography-level-1.json",
     "subject": "geography",
     "group": "school",
     "level": 1,
-    "count": 1
+    "count": 10
+  },
+  {
+    "file": "geography-level-2.json",
+    "subject": "geography",
+    "group": "school",
+    "level": 2,
+    "count": 10
   },
   {
     "file": "geography-level-3.json",
     "subject": "geography",
     "group": "school",
     "level": 3,
-    "count": 2
+    "count": 10
+  },
+  {
+    "file": "german-level-1.json",
+    "subject": "german",
+    "group": "school",
+    "level": 1,
+    "count": 10
+  },
+  {
+    "file": "german-level-2.json",
+    "subject": "german",
+    "group": "school",
+    "level": 2,
+    "count": 10
   },
   {
     "file": "german-level-3.json",
     "subject": "german",
     "group": "school",
     "level": 3,
-    "count": 2
+    "count": 10
   },
   {
     "file": "history-level-1.json",
     "subject": "history",
     "group": "school",
     "level": 1,
-    "count": 1
+    "count": 10
+  },
+  {
+    "file": "history-level-2.json",
+    "subject": "history",
+    "group": "school",
+    "level": 2,
+    "count": 10
   },
   {
     "file": "history-level-3.json",
     "subject": "history",
     "group": "school",
     "level": 3,
-    "count": 2
+    "count": 10
   },
   {
     "file": "maths-level-1.json",
     "subject": "maths",
     "group": "school",
     "level": 1,
-    "count": 14
+    "count": 20
   },
   {
     "file": "maths-level-2.json",
     "subject": "maths",
     "group": "school",
     "level": 2,
-    "count": 13
+    "count": 20
   },
   {
     "file": "maths-level-3.json",
     "subject": "maths",
     "group": "school",
     "level": 3,
-    "count": 13
+    "count": 20
   },
   {
     "file": "premier-league-level-1.json",
     "subject": "premier-league",
     "group": "football",
     "level": 1,
-    "count": 14
+    "count": 20
   },
   {
     "file": "premier-league-level-2.json",
     "subject": "premier-league",
     "group": "football",
     "level": 2,
-    "count": 13
+    "count": 20
   },
   {
     "file": "premier-league-level-3.json",
     "subject": "premier-league",
     "group": "football",
     "level": 3,
-    "count": 13
+    "count": 20
   },
   {
     "file": "science-level-1.json",
     "subject": "science",
     "group": "school",
     "level": 1,
-    "count": 3
+    "count": 10
+  },
+  {
+    "file": "science-level-2.json",
+    "subject": "science",
+    "group": "school",
+    "level": 2,
+    "count": 10
   },
   {
     "file": "science-level-3.json",
     "subject": "science",
     "group": "school",
     "level": 3,
-    "count": 4
+    "count": 10
   }
 ]

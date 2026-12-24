@@ -243,11 +243,11 @@ Each milestone should be usable before the next one starts.
 
 One good match, in Chrome and on a phone.
 
-There is no fixture list until Milestone 2, so matches are a repeating run of six friendlies: maths then Premier League, at easy, medium, then hard. A friendly is skipped while its level has fewer than 10 questions. Maths is the first school subject to be topped up. The 75/25 split starts in Milestone 2, and training shows a score but pays no club funds until Milestone 4.
+There is no fixture list until Milestone 2, so matches are a repeating run of 30 friendlies. The first six are maths then Premier League, at easy, medium, then hard. After that, every subject plays once at each difficulty. A friendly is skipped while its level has fewer than 10 questions. With 20 questions a level for maths and Premier League and 10 for the others, one full run never repeats a question answered correctly. The 75/25 split starts in Milestone 2, and training shows a score but pays no club funds until Milestone 4.
 
 - [x] Repo, GitHub Pages and installable app shell
 - [x] Name the club
-- [x] Load the starter packs, then top up one school subject and Premier League to about 40 questions each
+- [x] Load the starter packs, then top up maths and Premier League to 60 questions each and the other six school subjects to 30
 - [x] Full match, with explanations, result and scoreline
 - [x] Rematch queue, in matches and in training
 - [x] Mouse, touch and keyboard controls
@@ -332,5 +332,6 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 23 Dec 2026 | Milestone 1 plays a set run of six friendlies | There is no fixture list until Milestone 2, and the player never picks the difficulty |
 | 23 Dec 2026 | Rematch gaps count dates, not hours | Homework finishes at different times each day |
 | 23 Dec 2026 | Storage names start with `up-the-leagues` | Apps on the same GitHub Pages address share one storage area |
+| 24 Dec 2026 | 300 questions before testing starts, and all eight subjects in the friendlies | Enough for 30 matches without repeating a right answer |
 
 - Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.

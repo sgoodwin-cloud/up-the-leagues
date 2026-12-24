@@ -32,5 +32,141 @@
     "explanation": "There's more than one dog, so write 'dogs' first, then add the apostrophe after the s. 'Dog's' would mean just one dog.",
     "hint": "How many dogs are there?",
     "checkBy": null
+  },
+  {
+    "id": "english-l3-003",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 3,
+    "question": "Which sentence uses a semicolon correctly?",
+    "options": [
+      "It was; late we went home.",
+      "It was late; we went home.",
+      "It was late; and, home.",
+      "It was late we; went home."
+    ],
+    "answer": "It was late; we went home.",
+    "explanation": "A semicolon can join two closely linked sentences. Each side must make sense by itself.",
+    "hint": "Each side should work as a sentence.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-004",
+    "subject": "english",
+    "topic": "sentences",
+    "level": 3,
+    "question": "What is the subordinate clause in 'We stayed inside because it was raining'?",
+    "options": [
+      "We stayed inside",
+      "stayed inside because",
+      "because it was raining",
+      "it was"
+    ],
+    "answer": "because it was raining",
+    "explanation": "A subordinate clause doesn't make sense by itself. 'We stayed inside' does, so that's the main clause.",
+    "hint": "Which part can't stand alone?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-005",
+    "subject": "english",
+    "topic": "sentences",
+    "level": 3,
+    "question": "Which sentence is in the passive voice?",
+    "options": [
+      "The window was broken by the ball.",
+      "The ball is breaking the window.",
+      "The ball will break the window.",
+      "The ball broke the window."
+    ],
+    "answer": "The window was broken by the ball.",
+    "explanation": "In the passive voice, the thing being acted on comes first. In the active voice, the ball does the breaking.",
+    "hint": "Which one starts with the thing that got broken?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-006",
+    "subject": "english",
+    "topic": "language-techniques",
+    "level": 3,
+    "question": "What is an oxymoron?",
+    "options": [
+      "A question that needs no answer",
+      "A huge exaggeration",
+      "Two opposite words put together",
+      "A word that sounds like a noise"
+    ],
+    "answer": "Two opposite words put together",
+    "explanation": "'Deafening silence' is an oxymoron. An exaggeration is hyperbole, and a question that needs no answer is rhetorical.",
+    "hint": "An example is 'deafening silence'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-007",
+    "subject": "english",
+    "topic": "language-techniques",
+    "level": 3,
+    "question": "Which technique is used in 'I've told you a million times'?",
+    "options": [
+      "Simile",
+      "Hyperbole",
+      "Personification",
+      "Oxymoron"
+    ],
+    "answer": "Hyperbole",
+    "explanation": "Hyperbole is exaggerating on purpose to make a point. Nobody has really counted a million times.",
+    "hint": "Is it really true?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-008",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 3,
+    "question": "In a play, what is a soliloquy?",
+    "options": [
+      "A speech where a character thinks aloud",
+      "A song that comes at the end",
+      "A note telling an actor how to move",
+      "A conversation between two characters"
+    ],
+    "answer": "A speech where a character thinks aloud",
+    "explanation": "A soliloquy lets the audience hear what a character is really thinking. A note telling actors what to do is a stage direction.",
+    "hint": "It has the same start as 'solo'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-009",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 3,
+    "question": "Which word is closest in meaning to 'reluctant'?",
+    "options": [
+      "Unwilling",
+      "Excited",
+      "Careless",
+      "Grateful"
+    ],
+    "answer": "Unwilling",
+    "explanation": "If you're reluctant to do something, you don't really want to do it.",
+    "hint": "Think of someone who doesn't want to go to bed.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-010",
+    "subject": "english",
+    "topic": "persuasive-writing",
+    "level": 3,
+    "question": "What is a rhetorical question?",
+    "options": [
+      "A question asked by a character in a story",
+      "A question that the writer can't answer",
+      "A question with two right answers",
+      "A question asked for effect, not for an answer"
+    ],
+    "answer": "A question asked for effect, not for an answer",
+    "explanation": "'Do we want to live in a dirty town?' is rhetorical. The writer wants you to think, not reply.",
+    "hint": "Speeches and adverts use them a lot.",
+    "checkBy": null
   }
 ]

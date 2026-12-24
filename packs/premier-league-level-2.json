@@ -217,5 +217,124 @@
     "explanation": "Jürgen Klopp's Liverpool finished with 99 points. Their last title had been in 1990, before the Premier League began.",
     "hint": "Jürgen Klopp was their manager.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-014",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 2,
+    "question": "Who is second on the Premier League's all-time scoring list, with 213 goals?",
+    "options": [
+      "Sergio Agüero",
+      "Harry Kane",
+      "Andy Cole",
+      "Wayne Rooney"
+    ],
+    "answer": "Harry Kane",
+    "explanation": "Kane scored all 213 for Tottenham before joining Bayern Munich in 2023. Only Alan Shearer, with 260, has more.",
+    "hint": "He has captained England.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l2-015",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 2,
+    "question": "Which manager called himself \"a special one\" when he joined Chelsea in 2004?",
+    "options": [
+      "Claudio Ranieri",
+      "José Mourinho",
+      "Carlo Ancelotti",
+      "Rafael Benítez"
+    ],
+    "answer": "José Mourinho",
+    "explanation": "Mourinho had just won the Champions League with Porto. He then won the league in each of his first two seasons at Chelsea.",
+    "hint": "He's from Portugal.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-016",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "Which club was the first to win the English league four times in a row, from 2021 to 2024?",
+    "options": [
+      "Manchester United",
+      "Liverpool",
+      "Manchester City",
+      "Chelsea"
+    ],
+    "answer": "Manchester City",
+    "explanation": "Pep Guardiola's City sealed the fourth by beating West Ham 3-1 on the final day. No club had ever won four in a row before.",
+    "hint": "Pep Guardiola was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-017",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 2,
+    "question": "Who scored in 11 Premier League matches in a row in 2015?",
+    "options": [
+      "Sergio Agüero",
+      "Harry Kane",
+      "Romelu Lukaku",
+      "Jamie Vardy"
+    ],
+    "answer": "Jamie Vardy",
+    "explanation": "Vardy broke Ruud van Nistelrooy's record of ten in a row, and Leicester went on to win the title that season.",
+    "hint": "He played for Leicester City.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-018",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "Who was the captain of Leicester City when they won the 2015/16 title?",
+    "options": [
+      "Wes Morgan",
+      "N'Golo Kanté",
+      "Kasper Schmeichel",
+      "Jamie Vardy"
+    ],
+    "answer": "Wes Morgan",
+    "explanation": "Morgan was a centre-back who played every minute of the season. Claudio Ranieri was the manager.",
+    "hint": "He was a centre-back who played for Jamaica.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-019",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 2,
+    "question": "Who managed Arsenal's Invincibles in 2003/04?",
+    "options": [
+      "Arsène Wenger",
+      "Unai Emery",
+      "George Graham",
+      "Mikel Arteta"
+    ],
+    "answer": "Arsène Wenger",
+    "explanation": "Wenger managed Arsenal for 22 years. His Invincibles won 26 and drew 12 of their 38 league games.",
+    "hint": "He's from France.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-020",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 2,
+    "question": "Which club made Alan Shearer the world's most expensive player in 1996?",
+    "options": [
+      "Manchester United",
+      "Newcastle United",
+      "Liverpool",
+      "Blackburn Rovers"
+    ],
+    "answer": "Newcastle United",
+    "explanation": "Newcastle, his home-town club, paid Blackburn £15 million for him. He stayed for ten years.",
+    "hint": "He grew up in the same city.",
+    "checkBy": null
   }
 ]

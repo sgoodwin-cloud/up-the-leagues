@@ -1,0 +1,172 @@
+[
+  {
+    "id": "geography-l2-001",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 2,
+    "question": "What is the longest river in the UK?",
+    "options": [
+      "The Thames",
+      "The Severn",
+      "The Trent",
+      "The Mersey"
+    ],
+    "answer": "The Severn",
+    "explanation": "The Severn is about 354 km long and flows from Wales to the Bristol Channel. The Thames is a close second.",
+    "hint": "It starts in Wales.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-002",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 2,
+    "question": "On an Ordnance Survey map, what do contour lines join?",
+    "options": [
+      "Places of equal height",
+      "Footpaths and roads",
+      "Places with equal rainfall",
+      "Towns and villages"
+    ],
+    "answer": "Places of equal height",
+    "explanation": "Contour lines show the shape of the land. When they're close together, the slope is steep.",
+    "hint": "They help you find the hills.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-003",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 2,
+    "question": "What is the hot, liquid rock below a volcano called?",
+    "options": [
+      "Crust",
+      "Ash",
+      "Lava",
+      "Magma"
+    ],
+    "answer": "Magma",
+    "explanation": "It's called magma while it's underground, and lava once it reaches the surface.",
+    "hint": "It has a different name once it comes out.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-004",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 2,
+    "question": "What is it called when water vapour cools and turns back into liquid?",
+    "options": [
+      "Evaporation",
+      "Condensation",
+      "Transpiration",
+      "Precipitation"
+    ],
+    "answer": "Condensation",
+    "explanation": "Condensation is how clouds form. Precipitation is water falling as rain, snow, sleet or hail.",
+    "hint": "It's what happens on a cold bathroom mirror.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-005",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 2,
+    "question": "What is the difference between weather and climate?",
+    "options": [
+      "Climate is only about temperature",
+      "There's no difference",
+      "Climate is the average weather over many years",
+      "Weather is the average over many years"
+    ],
+    "answer": "Climate is the average weather over many years",
+    "explanation": "Weather is what's happening today. Climate is the usual pattern, normally measured over about 30 years.",
+    "hint": "One can change by lunchtime.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-006",
+    "subject": "geography",
+    "topic": "biomes",
+    "level": 2,
+    "question": "Which type of environment gets less than 250 mm of rain a year?",
+    "options": [
+      "Grassland",
+      "Desert",
+      "Tropical rainforest",
+      "Deciduous woodland"
+    ],
+    "answer": "Desert",
+    "explanation": "Deserts are the driest places on Earth. They aren't always hot: much of Antarctica is a desert.",
+    "hint": "It's very dry.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-007",
+    "subject": "geography",
+    "topic": "population",
+    "level": 2,
+    "question": "What is migration?",
+    "options": [
+      "The number of people in a country",
+      "People going abroad on holiday",
+      "The number of babies born each year",
+      "People moving from one place to another to live"
+    ],
+    "answer": "People moving from one place to another to live",
+    "explanation": "Migration means moving home, either within a country or to a new one. A holiday doesn't count.",
+    "hint": "Some birds do it every year too.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-008",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 2,
+    "question": "How is a beach made?",
+    "options": [
+      "Rivers dry up",
+      "Waves wear away the cliffs",
+      "Waves drop sand and pebbles",
+      "Volcanoes erupt under the sea"
+    ],
+    "answer": "Waves drop sand and pebbles",
+    "explanation": "When waves lose energy, they drop what they're carrying. This is called deposition.",
+    "hint": "It's the opposite of erosion.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-009",
+    "subject": "geography",
+    "topic": "economy",
+    "level": 2,
+    "question": "Which of these jobs is in the primary sector?",
+    "options": [
+      "Shop assistant",
+      "Teacher",
+      "Farmer",
+      "Car factory worker"
+    ],
+    "answer": "Farmer",
+    "explanation": "Primary jobs get raw materials from the land or sea. Making things is secondary, and services are tertiary.",
+    "hint": "It's about getting things from the land.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-010",
+    "subject": "geography",
+    "topic": "continents",
+    "level": 2,
+    "question": "Which mountain range is Mount Everest in?",
+    "options": [
+      "The Rockies",
+      "The Alps",
+      "The Andes",
+      "The Himalayas"
+    ],
+    "answer": "The Himalayas",
+    "explanation": "Everest is on the border between Nepal and China, and it's about 8,849 metres high.",
+    "hint": "It's in Asia.",
+    "checkBy": null
+  }
+]

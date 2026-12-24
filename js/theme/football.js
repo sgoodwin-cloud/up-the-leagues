@@ -1,6 +1,12 @@
 // The football words. Another theme could replace this file and css/theme.css.
 export const SUBJECTS = {
   maths: 'Maths',
+  science: 'Science',
+  english: 'English',
+  history: 'History',
+  geography: 'Geography',
+  french: 'French',
+  german: 'German',
   'premier-league': 'Premier League',
 };
 

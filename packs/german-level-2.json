@@ -1,0 +1,172 @@
+[
+  {
+    "id": "german-l2-001",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 2,
+    "question": "Which number is 'einundzwanzig'?",
+    "options": [
+      "20",
+      "21",
+      "12",
+      "120"
+    ],
+    "answer": "21",
+    "explanation": "It literally means 'one and twenty'. German says the ones before the tens.",
+    "hint": "It literally means 'one and twenty'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-002",
+    "subject": "german",
+    "topic": "age-and-numbers",
+    "level": 2,
+    "question": "How do you say 'I am twelve years old' in German?",
+    "options": [
+      "Ich heiße zwölf Jahre",
+      "Ich bin zwölf Jahre alt",
+      "Ich bin zwanzig Jahre alt",
+      "Ich habe zwölf Jahre"
+    ],
+    "answer": "Ich bin zwölf Jahre alt",
+    "explanation": "German uses 'ich bin' (I am), just like English. 'Zwanzig' is twenty.",
+    "hint": "It works just like English.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-003",
+    "subject": "german",
+    "topic": "introductions",
+    "level": 2,
+    "question": "What does 'Ich wohne in Berlin' mean?",
+    "options": [
+      "I was in Berlin",
+      "I work in Berlin",
+      "I live in Berlin",
+      "I want to go to Berlin"
+    ],
+    "answer": "I live in Berlin",
+    "explanation": "'Wohnen' means to live. 'I work' would be 'ich arbeite'.",
+    "hint": "'Wohnen' is about your home.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-004",
+    "subject": "german",
+    "topic": "weather",
+    "level": 2,
+    "question": "What does 'Es regnet' mean?",
+    "options": [
+      "It's snowing",
+      "It's raining",
+      "It's windy",
+      "It's sunny"
+    ],
+    "answer": "It's raining",
+    "explanation": "'Es regnet' is it's raining. 'Es schneit' is it's snowing and 'es ist sonnig' is it's sunny.",
+    "hint": "It sounds a bit like the English.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-005",
+    "subject": "german",
+    "topic": "time",
+    "level": 2,
+    "question": "What time is 'halb drei'?",
+    "options": [
+      "2:15",
+      "3:30",
+      "3:00",
+      "2:30"
+    ],
+    "answer": "2:30",
+    "explanation": "It means 'half to three', not 'half past three'. So 'halb drei' is 2:30.",
+    "hint": "It's half way to three.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-006",
+    "subject": "german",
+    "topic": "spelling",
+    "level": 2,
+    "question": "What do all German nouns start with?",
+    "options": [
+      "A vowel",
+      "The letter D",
+      "An umlaut",
+      "A capital letter"
+    ],
+    "answer": "A capital letter",
+    "explanation": "Every noun has a capital, even in the middle of a sentence, such as 'der Hund' or 'die Schule'.",
+    "hint": "Look at 'der Hund' and 'die Schule'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-007",
+    "subject": "german",
+    "topic": "articles",
+    "level": 2,
+    "question": "Which word completes '___ Katze ist klein' (The cat is small)?",
+    "options": [
+      "Das",
+      "Der",
+      "Den",
+      "Die"
+    ],
+    "answer": "Die",
+    "explanation": "'Katze' is feminine, so 'the' is 'die'. 'Der' is masculine and 'das' is neuter.",
+    "hint": "It's a feminine noun.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-008",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 2,
+    "question": "Which word completes the sentence? 'Du ___ Tennis.' (You play tennis.)",
+    "options": [
+      "spiele",
+      "spielst",
+      "spielen",
+      "spielt"
+    ],
+    "answer": "spielst",
+    "explanation": "With 'du', regular verbs end in -st. 'Ich' goes with 'spiele' and 'er' goes with 'spielt'.",
+    "hint": "What ending goes with 'du'?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-009",
+    "subject": "german",
+    "topic": "school",
+    "level": 2,
+    "question": "What does 'Mathe ist langweilig' mean?",
+    "options": [
+      "Maths is boring",
+      "Maths is easy",
+      "Maths is difficult",
+      "Maths is great"
+    ],
+    "answer": "Maths is boring",
+    "explanation": "'Langweilig' is boring. Easy is 'einfach' and difficult is 'schwierig'.",
+    "hint": "It literally describes a long while.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-010",
+    "subject": "german",
+    "topic": "home",
+    "level": 2,
+    "question": "Where would you find 'der Kühlschrank'?",
+    "options": [
+      "In the garage",
+      "In the bathroom",
+      "In the kitchen",
+      "In the garden"
+    ],
+    "answer": "In the kitchen",
+    "explanation": "'Kühl' means cool and 'Schrank' means cupboard, so it's a fridge. German loves joining words together.",
+    "hint": "'Kühl' means cool.",
+    "checkBy": null
+  }
+]

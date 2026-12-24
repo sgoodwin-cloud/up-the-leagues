@@ -1,0 +1,172 @@
+[
+  {
+    "id": "english-l2-001",
+    "subject": "english",
+    "topic": "language-techniques",
+    "level": 2,
+    "question": "Which technique is used in 'The classroom was a zoo'?",
+    "options": [
+      "Alliteration",
+      "Onomatopoeia",
+      "Simile",
+      "Metaphor"
+    ],
+    "answer": "Metaphor",
+    "explanation": "A metaphor says one thing is another. A simile would say the classroom was like a zoo.",
+    "hint": "There's no 'like' or 'as'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-002",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 2,
+    "question": "Which sentence uses a comma correctly?",
+    "options": [
+      "After lunch, we played football.",
+      "After lunch we, played football.",
+      "After lunch we played, football.",
+      "After, lunch we played football."
+    ],
+    "answer": "After lunch, we played football.",
+    "explanation": "'After lunch' is a fronted adverbial. The comma goes after it, before the main part of the sentence.",
+    "hint": "Where would you pause?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-003",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 2,
+    "question": "Which one is the correct short form of 'it is'?",
+    "options": [
+      "it is'",
+      "its'",
+      "it's",
+      "its"
+    ],
+    "answer": "it's",
+    "explanation": "The apostrophe shows a missing letter. 'Its' without one means belonging to it.",
+    "hint": "The apostrophe replaces a missing letter.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-004",
+    "subject": "english",
+    "topic": "word-classes",
+    "level": 2,
+    "question": "Which word is an adverb in 'She carefully opened the old box'?",
+    "options": [
+      "box",
+      "carefully",
+      "old",
+      "opened"
+    ],
+    "answer": "carefully",
+    "explanation": "An adverb can tell you how something is done. 'Carefully' describes how she opened it.",
+    "hint": "How did she open it?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-005",
+    "subject": "english",
+    "topic": "sentences",
+    "level": 2,
+    "question": "Which of these is a compound sentence?",
+    "options": [
+      "Running through the park.",
+      "I was very tired.",
+      "I was tired, but I kept running.",
+      "Because I was tired."
+    ],
+    "answer": "I was tired, but I kept running.",
+    "explanation": "A compound sentence joins two main clauses with a word like 'and', 'but' or 'or'. Each half could be a sentence by itself.",
+    "hint": "Look for two sentences joined together.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-006",
+    "subject": "english",
+    "topic": "prefixes",
+    "level": 2,
+    "question": "What does the prefix 'mis' mean in 'misunderstand'?",
+    "options": [
+      "Before",
+      "Not enough",
+      "Wrongly",
+      "Again"
+    ],
+    "answer": "Wrongly",
+    "explanation": "To misunderstand is to understand wrongly. 'Re' means again and 'pre' means before.",
+    "hint": "Think of 'misspell' and 'misbehave'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-007",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 2,
+    "question": "Which sentence is written in the first person?",
+    "options": [
+      "I opened the door slowly.",
+      "You opened the door slowly.",
+      "They opened the door slowly.",
+      "She opened the door slowly."
+    ],
+    "answer": "I opened the door slowly.",
+    "explanation": "First person uses 'I' or 'we'. 'You' is second person, and 'she' or 'they' is third person.",
+    "hint": "The person telling the story is in it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-008",
+    "subject": "english",
+    "topic": "homophones",
+    "level": 2,
+    "question": "Which word completes the sentence? 'The cold weather will ___ our plans.'",
+    "options": [
+      "affect",
+      "infect",
+      "afect",
+      "effect"
+    ],
+    "answer": "affect",
+    "explanation": "'Affect' is usually the verb, meaning to change something. 'Effect' is usually the noun, as in 'the effect of the cold'.",
+    "hint": "You need the verb.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-009",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 2,
+    "question": "What is a group of lines in a poem called?",
+    "options": [
+      "A paragraph",
+      "A scene",
+      "A chapter",
+      "A stanza"
+    ],
+    "answer": "A stanza",
+    "explanation": "Poems are divided into stanzas, which are sometimes called verses. Paragraphs are for prose.",
+    "hint": "It's another word for a verse.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-010",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 2,
+    "question": "What is the name for a play with a sad ending, such as Romeo and Juliet?",
+    "options": [
+      "A tragedy",
+      "A fable",
+      "A comedy",
+      "A sonnet"
+    ],
+    "answer": "A tragedy",
+    "explanation": "In Shakespeare's tragedies, the main characters usually die. His comedies usually end with a wedding.",
+    "hint": "A very sad event has the same name.",
+    "checkBy": null
+  }
+]

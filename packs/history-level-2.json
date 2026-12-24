@@ -1,0 +1,172 @@
+[
+  {
+    "id": "history-l2-001",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 2,
+    "question": "What was the Domesday Book?",
+    "options": [
+      "A survey of the land and property in England",
+      "A story about the end of the world",
+      "A Norman book of prayers",
+      "A list of the soldiers at Hastings"
+    ],
+    "answer": "A survey of the land and property in England",
+    "explanation": "William I ordered it in 1085 to find out who owned what, and how much tax they could pay.",
+    "hint": "William wanted to know about taxes.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-002",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 2,
+    "question": "Which document did King John agree to in 1215?",
+    "options": [
+      "The Act of Union",
+      "Magna Carta",
+      "The Bill of Rights",
+      "The Domesday Book"
+    ],
+    "answer": "Magna Carta",
+    "explanation": "The barons forced him to accept limits on his power. It said that even the king had to follow the law.",
+    "hint": "Its name is Latin for 'Great Charter'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-003",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 2,
+    "question": "Which archbishop was murdered in Canterbury Cathedral in 1170?",
+    "options": [
+      "Thomas Cranmer",
+      "Thomas Cromwell",
+      "Thomas Becket",
+      "Thomas More"
+    ],
+    "answer": "Thomas Becket",
+    "explanation": "Four knights killed him after his long quarrel with Henry II over the power of the Church.",
+    "hint": "He had once been Henry II's close friend.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-004",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 2,
+    "question": "What does the Bayeux Tapestry show?",
+    "options": [
+      "The Norman conquest of England",
+      "The Crusades",
+      "The Black Death",
+      "The life of Henry VIII"
+    ],
+    "answer": "The Norman conquest of England",
+    "explanation": "It tells the story up to the Battle of Hastings in about 70 metres of embroidery.",
+    "hint": "It includes a famous scene with an arrow.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-005",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 2,
+    "question": "Why did Henry VIII break away from the Catholic Church?",
+    "options": [
+      "He wanted to become the Pope",
+      "The Pope wouldn't end his first marriage",
+      "He had stopped believing in God",
+      "He wanted to move to France"
+    ],
+    "answer": "The Pope wouldn't end his first marriage",
+    "explanation": "He wanted a son and wanted to marry Anne Boleyn, so he made himself head of the Church of England.",
+    "hint": "It was about Catherine of Aragon.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-006",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 2,
+    "question": "Which fleet did Elizabeth I's navy defeat in 1588?",
+    "options": [
+      "The Viking fleet",
+      "The French Armada",
+      "The Spanish Armada",
+      "The Dutch fleet"
+    ],
+    "answer": "The Spanish Armada",
+    "explanation": "Philip II of Spain sent about 130 ships to invade. English fire ships and storms helped to beat them.",
+    "hint": "It was sent by Philip II.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-007",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 2,
+    "question": "Who were the two sides in the English Civil War?",
+    "options": [
+      "Royalists and Parliamentarians",
+      "English and Spanish",
+      "Yorkists and Lancastrians",
+      "Saxons and Normans"
+    ],
+    "answer": "Royalists and Parliamentarians",
+    "explanation": "Royalists, or Cavaliers, fought for King Charles I. Parliamentarians, or Roundheads, fought for Parliament.",
+    "hint": "Cavaliers and Roundheads are their nicknames.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-008",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 2,
+    "question": "What were the Peasants' Revolt protesters angry about in 1381?",
+    "options": [
+      "The Norman invasion",
+      "The price of castles",
+      "The loss of the monasteries",
+      "A new poll tax"
+    ],
+    "answer": "A new poll tax",
+    "explanation": "It hit poor people the hardest. Wat Tyler led the rebels to London.",
+    "hint": "It was about money.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-009",
+    "subject": "history",
+    "topic": "industrial-revolution",
+    "level": 2,
+    "question": "What powered most of the machines in Britain's factories by the middle of the 1800s?",
+    "options": [
+      "Wind",
+      "Petrol",
+      "Electricity",
+      "Steam"
+    ],
+    "answer": "Steam",
+    "explanation": "Coal was burned to boil water, and the steam drove the engines. Electricity came later.",
+    "hint": "It comes from boiling water.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-010",
+    "subject": "history",
+    "topic": "romans",
+    "level": 2,
+    "question": "What was the Roman name for London?",
+    "options": [
+      "Camulodunum",
+      "Eboracum",
+      "Aquae Sulis",
+      "Londinium"
+    ],
+    "answer": "Londinium",
+    "explanation": "Eboracum was York, Camulodunum was Colchester and Aquae Sulis was Bath.",
+    "hint": "It's very close to the modern name.",
+    "checkBy": null
+  }
+]

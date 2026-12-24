@@ -362,5 +362,201 @@
       "explanation": "31 only divides by 1 and itself. 33 = 3 x 11, 51 = 3 x 17 and 9 = 3 x 3."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l2-014",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 2,
+    "question": "Which percentage is the same as 3/5?",
+    "options": [
+      "53%",
+      "60%",
+      "35%",
+      "30%"
+    ],
+    "answer": "60%",
+    "explanation": "Turn the bottom into 100. 3/5 = 60/100, which is 60%.",
+    "hint": "How many hundredths make one fifth?",
+    "variant": {
+      "question": "Which percentage is the same as 7/10?",
+      "options": [
+        "710%",
+        "17%",
+        "7%",
+        "70%"
+      ],
+      "answer": "70%",
+      "explanation": "Turn the bottom into 100. 7/10 = 70/100, which is 70%."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-015",
+    "subject": "maths",
+    "topic": "negative-numbers",
+    "level": 2,
+    "question": "What is -4 x 6?",
+    "options": [
+      "24",
+      "-24",
+      "2",
+      "-10"
+    ],
+    "answer": "-24",
+    "explanation": "4 x 6 = 24, and a negative times a positive is negative. So the answer is -24.",
+    "hint": "Think of it as six lots of -4.",
+    "variant": {
+      "question": "What is 5 x -7?",
+      "options": [
+        "-12",
+        "-35",
+        "35",
+        "-2"
+      ],
+      "answer": "-35",
+      "explanation": "5 x 7 = 35, and a positive times a negative is negative. So the answer is -35."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-016",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 2,
+    "question": "What is 18/24 in its simplest form?",
+    "options": [
+      "9/12",
+      "6/8",
+      "3/4",
+      "2/3"
+    ],
+    "answer": "3/4",
+    "explanation": "Divide the top and bottom by 6 to get 3/4. 9/12 and 6/8 are equal to it, but they can still be made simpler.",
+    "hint": "What is the biggest number that goes into both 18 and 24?",
+    "variant": {
+      "question": "What is 20/30 in its simplest form?",
+      "options": [
+        "4/6",
+        "1/2",
+        "10/15",
+        "2/3"
+      ],
+      "answer": "2/3",
+      "explanation": "Divide the top and bottom by 10 to get 2/3. 10/15 and 4/6 are equal to it, but they can still be made simpler."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-017",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 2,
+    "question": "A bag has 3 red, 5 blue and 2 green balls. What is the probability of picking a red one?",
+    "options": [
+      "7/10",
+      "3/10",
+      "3/7",
+      "1/3"
+    ],
+    "answer": "3/10",
+    "explanation": "There are 3 + 5 + 2 = 10 balls and 3 are red, so it's 3/10. 3/7 compares red with the others instead of with all of them.",
+    "hint": "How many balls are there altogether?",
+    "variant": {
+      "question": "A bag has 4 red, 3 blue and 4 green balls. What is the probability of picking a blue one?",
+      "options": [
+        "3/8",
+        "8/11",
+        "1/3",
+        "3/11"
+      ],
+      "answer": "3/11",
+      "explanation": "There are 4 + 3 + 4 = 11 balls and 3 are blue, so it's 3/11."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-018",
+    "subject": "maths",
+    "topic": "ratio",
+    "level": 2,
+    "question": "What is 12:18 in its simplest form?",
+    "options": [
+      "4:6",
+      "3:2",
+      "2:3",
+      "6:9"
+    ],
+    "answer": "2:3",
+    "explanation": "Divide both sides by 6 to get 2:3. 6:9 and 4:6 can still be made simpler, and 3:2 is the wrong way round.",
+    "hint": "What is the biggest number that goes into both sides?",
+    "variant": {
+      "question": "What is 20:15 in its simplest form?",
+      "options": [
+        "4:3",
+        "10:5",
+        "3:4",
+        "5:3"
+      ],
+      "answer": "4:3",
+      "explanation": "Divide both sides by 5 to get 4:3. 3:4 is the wrong way round."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-019",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 2,
+    "question": "What is the median of 8, 3, 11, 5 and 4?",
+    "options": [
+      "11",
+      "6.2",
+      "5",
+      "8"
+    ],
+    "answer": "5",
+    "explanation": "Put them in order first: 3, 4, 5, 8, 11. The middle one is 5. 11 is in the middle only if you forget to put them in order.",
+    "hint": "Put them in order first.",
+    "variant": {
+      "question": "What is the median of 9, 2, 12, 7 and 6?",
+      "options": [
+        "10",
+        "7",
+        "12",
+        "7.2"
+      ],
+      "answer": "7",
+      "explanation": "Put them in order first: 2, 6, 7, 9, 12. The middle one is 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-020",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 2,
+    "question": "Three angles meet at a point. Two are 120° and 90°. What is the third?",
+    "options": [
+      "210°",
+      "150°",
+      "-30°",
+      "30°"
+    ],
+    "answer": "150°",
+    "explanation": "Angles around a point add up to 360°. 120 + 90 = 210, and 360 - 210 = 150.",
+    "hint": "How many degrees are in a full turn?",
+    "variant": {
+      "question": "Three angles meet at a point. Two are 100° and 140°. What is the third?",
+      "options": [
+        "60°",
+        "240°",
+        "120°",
+        "130°"
+      ],
+      "answer": "120°",
+      "explanation": "Angles around a point add up to 360°. 100 + 140 = 240, and 360 - 240 = 120."
+    },
+    "checkBy": null
   }
 ]
