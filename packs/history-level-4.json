@@ -21,15 +21,15 @@
     "subject": "history",
     "topic": "norman-conquest",
     "level": 4,
-    "question": "Why did King Harold's army arrive at Hastings tired?",
+    "question": "Why was King Harold's army far away when William landed on the south coast in 1066?",
     "options": [
-      "It had crossed the Channel",
-      "It had been besieging London",
-      "It had been building castles",
-      "It had just marched from a battle in the north"
+      "It was besieging London",
+      "It was fighting Vikings in the north",
+      "It was invading Normandy",
+      "It was building castles in Wales"
     ],
-    "answer": "It had just marched from a battle in the north",
-    "explanation": "Harold beat a Viking army at Stamford Bridge, near York, then had to rush south to face William.",
+    "answer": "It was fighting Vikings in the north",
+    "explanation": "Harold beat a Viking army at Stamford Bridge, near York, on 25 September. William landed three days later, so Harold had to rush south.",
     "hint": "Remember Stamford Bridge.",
     "checkBy": null
   },
