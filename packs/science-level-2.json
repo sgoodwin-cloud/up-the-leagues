@@ -168,5 +168,175 @@
     "explanation": "Another bulb adds resistance, so less current flows and every bulb is dimmer.",
     "hint": "The same battery now has more to do.",
     "checkBy": null
+  },
+  {
+    "id": "science-l2-011",
+    "subject": "science",
+    "topic": "acids-and-alkalis",
+    "level": 2,
+    "question": "What is the pH of a neutral solution, such as pure water?",
+    "options": [
+      "1",
+      "0",
+      "7",
+      "14"
+    ],
+    "answer": "7",
+    "explanation": "Below 7 is acidic and above 7 is alkaline.",
+    "hint": "It's in the middle of the scale from 0 to 14.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-012",
+    "subject": "science",
+    "topic": "elements",
+    "level": 2,
+    "question": "What is the chemical symbol for iron?",
+    "options": [
+      "Fe",
+      "I",
+      "In",
+      "Ir"
+    ],
+    "answer": "Fe",
+    "explanation": "Fe comes from ferrum, the Latin name for iron. I is iodine.",
+    "hint": "It comes from the Latin name, ferrum.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-013",
+    "subject": "science",
+    "topic": "cells",
+    "level": 2,
+    "question": "Which part of a cell controls what goes in and out?",
+    "options": [
+      "The cytoplasm",
+      "The cell membrane",
+      "The vacuole",
+      "The nucleus"
+    ],
+    "answer": "The cell membrane",
+    "explanation": "The membrane is a thin layer around the cell. It lets some substances through and keeps others out.",
+    "hint": "It's round the outside.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-014",
+    "subject": "science",
+    "topic": "forces",
+    "level": 2,
+    "question": "Which force slows down a ball rolling along the grass?",
+    "options": [
+      "Upthrust",
+      "Friction",
+      "Magnetism",
+      "Gravity"
+    ],
+    "answer": "Friction",
+    "explanation": "Friction happens when two surfaces rub together, and it acts against the movement.",
+    "hint": "It acts between surfaces that rub together.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-015",
+    "subject": "science",
+    "topic": "separating-mixtures",
+    "level": 2,
+    "question": "Which method separates the different dyes in an ink?",
+    "options": [
+      "Sieving",
+      "Chromatography",
+      "Filtration",
+      "Using a magnet"
+    ],
+    "answer": "Chromatography",
+    "explanation": "The dyes travel different distances up the paper, so they spread out into separate spots.",
+    "hint": "It's done with a strip of paper.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-016",
+    "subject": "science",
+    "topic": "energy",
+    "level": 2,
+    "question": "What type of energy is stored in a stretched elastic band?",
+    "options": [
+      "Chemical energy",
+      "Elastic energy",
+      "Sound energy",
+      "Nuclear energy"
+    ],
+    "answer": "Elastic energy",
+    "explanation": "Let go and the stored energy turns into movement.",
+    "hint": "The clue is in the type of band.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-017",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 2,
+    "question": "Where in the body is most digested food absorbed into the blood?",
+    "options": [
+      "The mouth",
+      "The large intestine",
+      "The stomach",
+      "The small intestine"
+    ],
+    "answer": "The small intestine",
+    "explanation": "The small intestine has millions of tiny villi, which give it a large surface area. The large intestine mostly absorbs water.",
+    "hint": "It's a very long, narrow tube.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-018",
+    "subject": "science",
+    "topic": "sound",
+    "level": 2,
+    "question": "What happens to a sound when its vibrations get bigger?",
+    "options": [
+      "It gets louder",
+      "It gets higher",
+      "It gets faster",
+      "It gets lower"
+    ],
+    "answer": "It gets louder",
+    "explanation": "The size of the vibration sets the loudness. How often it vibrates sets the pitch.",
+    "hint": "Think about hitting a drum harder.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-019",
+    "subject": "science",
+    "topic": "space",
+    "level": 2,
+    "question": "What causes day and night on Earth?",
+    "options": [
+      "The Sun travelling round the Earth",
+      "The Earth travelling round the Sun",
+      "The Earth spinning on its axis",
+      "The Moon blocking the Sun"
+    ],
+    "answer": "The Earth spinning on its axis",
+    "explanation": "The Earth spins once every 24 hours, so your side faces towards the Sun and then away from it.",
+    "hint": "It takes 24 hours.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-020",
+    "subject": "science",
+    "topic": "photosynthesis",
+    "level": 2,
+    "question": "Which gas do plants give out during photosynthesis?",
+    "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Nitrogen",
+      "Oxygen"
+    ],
+    "answer": "Oxygen",
+    "explanation": "Plants use carbon dioxide and water to make glucose, and oxygen is released.",
+    "hint": "It's the gas we need to breathe in.",
+    "checkBy": null
   }
 ]

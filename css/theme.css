@@ -22,6 +22,11 @@
   --wrong: #b3261e;
   --wrong-soft: #fbe7e5;
 
+  /* Squad */
+  --pitch: #1d6b3c;
+  --pitch-stripe: #1f7341;
+  --on-pitch: #ffffff;
+
   /* Difficulty, always shown with its label */
   --easy: #0b7285;
   --medium: #a14f00;

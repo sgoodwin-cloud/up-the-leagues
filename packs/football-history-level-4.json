@@ -1,0 +1,172 @@
+[
+  {
+    "id": "football-history-l4-001",
+    "subject": "football-history",
+    "topic": "internationals",
+    "level": 4,
+    "question": "Which team beat England 6-3 at Wembley in 1953 and changed how the English saw football?",
+    "options": [
+      "Brazil",
+      "West Germany",
+      "Austria",
+      "Hungary"
+    ],
+    "answer": "Hungary",
+    "explanation": "England had never lost at home to a team from outside Britain and Ireland before. Hungary won the return match 7-1.",
+    "hint": "They were known as the Mighty Magyars.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-002",
+    "subject": "football-history",
+    "topic": "pioneers",
+    "level": 4,
+    "question": "Who is widely recognised as the first Black professional footballer?",
+    "options": [
+      "Walter Tull",
+      "Arthur Wharton",
+      "Viv Anderson",
+      "Cyrille Regis"
+    ],
+    "answer": "Arthur Wharton",
+    "explanation": "Born in what is now Ghana, he was a goalkeeper for Preston and Rotherham in the 1880s and 1890s. He was a champion sprinter too.",
+    "hint": "He was a goalkeeper in the 1880s.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-003",
+    "subject": "football-history",
+    "topic": "pioneers",
+    "level": 4,
+    "question": "Who was the first Black player to win a full cap for the England men's senior team, in 1978?",
+    "options": [
+      "Viv Anderson",
+      "John Barnes",
+      "Ian Wright",
+      "Laurie Cunningham"
+    ],
+    "answer": "Viv Anderson",
+    "explanation": "The right-back was playing for Nottingham Forest, who won the European Cup that same season.",
+    "hint": "He played for Nottingham Forest.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-004",
+    "subject": "football-history",
+    "topic": "transfers",
+    "level": 4,
+    "question": "What did the Bosman ruling of 1995 let players do?",
+    "options": [
+      "Choose their own shirt number",
+      "Leave for free when their contract ends",
+      "Move at any time in the season",
+      "Play for two clubs at once"
+    ],
+    "answer": "Leave for free when their contract ends",
+    "explanation": "Before Jean-Marc Bosman won his court case, clubs could ask for a fee even after a contract had run out.",
+    "hint": "It's why some players move on a free transfer.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-005",
+    "subject": "football-history",
+    "topic": "money",
+    "level": 4,
+    "question": "What was scrapped in English football in 1961?",
+    "options": [
+      "The offside rule",
+      "The maximum wage",
+      "Transfer fees",
+      "Relegation"
+    ],
+    "answer": "The maximum wage",
+    "explanation": "Clubs couldn't pay a player more than £20 a week before then. Johnny Haynes was soon on £100.",
+    "hint": "It was £20 a week.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-006",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 4,
+    "question": "Which goalkeeper played on with a broken neck in the 1956 FA Cup final?",
+    "options": [
+      "Bert Trautmann",
+      "Gordon Banks",
+      "Lev Yashin",
+      "Frank Swift"
+    ],
+    "answer": "Bert Trautmann",
+    "explanation": "Manchester City beat Birmingham 3-1. The German keeper only found out about the break days later.",
+    "hint": "He was German and played for Manchester City.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-007",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 4,
+    "question": "Which manager built title-winning teams at both Huddersfield Town and Arsenal between the wars?",
+    "options": [
+      "Herbert Chapman",
+      "Matt Busby",
+      "Bill Shankly",
+      "Brian Clough"
+    ],
+    "answer": "Herbert Chapman",
+    "explanation": "He also pushed new ideas such as floodlights and numbered shirts, years before they were allowed in league matches.",
+    "hint": "There's a statue of him outside the Emirates Stadium.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-008",
+    "subject": "football-history",
+    "topic": "womens-football",
+    "level": 4,
+    "question": "Where was the first official Women's World Cup held, in 1991?",
+    "options": [
+      "China",
+      "Germany",
+      "USA",
+      "England"
+    ],
+    "answer": "China",
+    "explanation": "The USA won it, beating Norway 2-1 in the final.",
+    "hint": "It's in Asia.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-009",
+    "subject": "football-history",
+    "topic": "tactics",
+    "level": 4,
+    "question": "What was the Dutch style of the 1970s called, where players kept swapping positions?",
+    "options": [
+      "Tiki-taka",
+      "Total Football",
+      "Catenaccio",
+      "Route One"
+    ],
+    "answer": "Total Football",
+    "explanation": "Tiki-taka is Spain's short passing game, and catenaccio is an Italian defensive system.",
+    "hint": "Everyone did a bit of everything.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-010",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 4,
+    "question": "What did the Taylor Report lead to at England's biggest grounds in the 1990s?",
+    "options": [
+      "Closed roofs",
+      "Plastic pitches",
+      "All-seater stadiums",
+      "Bigger goals"
+    ],
+    "answer": "All-seater stadiums",
+    "explanation": "It followed the 1989 Hillsborough disaster, in which 97 Liverpool fans lost their lives. Standing terraces were replaced with seats.",
+    "hint": "It changed how fans watched matches.",
+    "checkBy": null
+  }
+]

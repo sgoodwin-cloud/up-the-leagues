@@ -1,0 +1,172 @@
+[
+  {
+    "id": "international-football-l2-001",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "Which country has won the most men's World Cups?",
+    "options": [
+      "Italy",
+      "Germany",
+      "Brazil",
+      "Argentina"
+    ],
+    "answer": "Brazil",
+    "explanation": "Brazil have won five. Germany and Italy have four each.",
+    "hint": "Their last win was in 2002.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l2-002",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "Who won the 2026 men's World Cup?",
+    "options": [
+      "Brazil",
+      "France",
+      "Spain",
+      "Argentina"
+    ],
+    "answer": "Spain",
+    "explanation": "Spain beat Argentina 1-0 after extra time. Substitute Ferran Torres got the goal.",
+    "hint": "They're also the 2024 European champions.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-003",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 2,
+    "question": "Who beat England in the final of Euro 2024?",
+    "options": [
+      "Italy",
+      "France",
+      "Germany",
+      "Spain"
+    ],
+    "answer": "Spain",
+    "explanation": "Spain won 2-1 in Berlin with a late goal from Mikel Oyarzabal. Italy beat England in the final before that.",
+    "hint": "They won the World Cup two years later.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-004",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 2,
+    "question": "Who did the Lionesses beat on penalties in the final of Euro 2025?",
+    "options": [
+      "Sweden",
+      "Spain",
+      "France",
+      "Germany"
+    ],
+    "answer": "Spain",
+    "explanation": "It finished 1-1, then England won the shoot-out 3-1 to keep the trophy they'd won in 2022.",
+    "hint": "They were the world champions at the time.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-005",
+    "subject": "international-football",
+    "topic": "awards",
+    "level": 2,
+    "question": "What award goes to the top scorer at a World Cup?",
+    "options": [
+      "The Golden Ball",
+      "The Golden Boot",
+      "The Golden Glove",
+      "The Ballon d'Or"
+    ],
+    "answer": "The Golden Boot",
+    "explanation": "The Golden Ball is for the best player and the Golden Glove is for the best goalkeeper.",
+    "hint": "You'd wear it on your foot.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-006",
+    "subject": "international-football",
+    "topic": "records",
+    "level": 2,
+    "question": "Who is the England men's team's all-time top scorer?",
+    "options": [
+      "Wayne Rooney",
+      "Gary Lineker",
+      "Harry Kane",
+      "Bobby Charlton"
+    ],
+    "answer": "Harry Kane",
+    "explanation": "Kane had 91 goals by October 2026. He passed Wayne Rooney's record of 53 in 2023.",
+    "hint": "He's also been England captain.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l2-007",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "How many teams played in the 2026 men's World Cup?",
+    "options": [
+      "64",
+      "48",
+      "24",
+      "32"
+    ],
+    "answer": "48",
+    "explanation": "It went up from 32 teams in 2022 to 48 in 2026.",
+    "hint": "It was 16 more than in 2022.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-008",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "Which country hosted the 2018 men's World Cup?",
+    "options": [
+      "Brazil",
+      "South Africa",
+      "Russia",
+      "Qatar"
+    ],
+    "answer": "Russia",
+    "explanation": "South Africa hosted in 2010, Brazil in 2014 and Qatar in 2022.",
+    "hint": "The final was in Moscow.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-009",
+    "subject": "international-football",
+    "topic": "managers",
+    "level": 2,
+    "question": "Which manager took England's men to two European Championship finals in a row?",
+    "options": [
+      "Gareth Southgate",
+      "Roy Hodgson",
+      "Sven-Göran Eriksson",
+      "Thomas Tuchel"
+    ],
+    "answer": "Gareth Southgate",
+    "explanation": "England lost to Italy on penalties in 2021 and to Spain in 2024.",
+    "hint": "He missed a penalty as a player at Euro 96.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-010",
+    "subject": "international-football",
+    "topic": "competitions",
+    "level": 2,
+    "question": "What is the name of the main men's tournament for African national teams?",
+    "options": [
+      "Gold Cup",
+      "Copa América",
+      "Asian Cup",
+      "Africa Cup of Nations"
+    ],
+    "answer": "Africa Cup of Nations",
+    "explanation": "It's often shortened to AFCON. The Gold Cup is for North and Central America and the Caribbean.",
+    "hint": "It's often called AFCON.",
+    "checkBy": null
+  }
+]

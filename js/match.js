@@ -3,7 +3,8 @@ import { createAnswer } from './engine/answers.js';
 import { finishMatch, matchProgress, resultFor } from './engine/match.js';
 import { shuffle } from './engine/pick.js';
 import { rematchStates } from './engine/rematches.js';
-import { DIFFICULTIES, RESULTS, SUBJECTS, rematchNews, scorelineFor } from './theme/football.js';
+import { POINTS } from './engine/season.js';
+import { DIFFICULTIES, RESULTS, SUBJECTS, pointsText, rematchNews, scorelineFor } from './theme/football.js';
 
 const $ = (id) => document.getElementById(id);
 
@@ -126,6 +127,12 @@ export function startMatchScreen({ store, questions, onLeave }) {
   function showResult({ score, marks }) {
     const wrong = marks.length - score;
     $('scoreboard').hidden = isTraining();
+    // Matches from before there were seasons have no points either.
+    const forPoints = match.season !== undefined && !match.friendly;
+    $('result-points').hidden = isTraining();
+    $('result-points').textContent = forPoints
+      ? pointsText(POINTS[resultFor(score)])
+      : 'It was a friendly, so there are no points.';
     $('result-score').textContent = isTraining()
       ? `${score} out of ${marks.length} rematches won`
       : `${score} out of ${marks.length} right`;
@@ -162,7 +169,7 @@ export function startMatchScreen({ store, questions, onLeave }) {
       $('match-subject').textContent = 'Training';
       $('match-opponent').textContent = 'Win back the ones you missed';
     } else {
-      $('match-subject').textContent = SUBJECTS[match.subject];
+      $('match-subject').textContent = `${match.friendly ? 'Friendly: ' : ''}${SUBJECTS[match.subject]}`;
       $('match-opponent').textContent = `v ${match.opponent}`;
       showDifficulty($('match-difficulty'), match.difficulty);
     }

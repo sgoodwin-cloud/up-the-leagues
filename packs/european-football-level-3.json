@@ -1,0 +1,172 @@
+[
+  {
+    "id": "european-football-l3-001",
+    "subject": "european-football",
+    "topic": "firsts",
+    "level": 3,
+    "question": "Which was the first British club to win the European Cup, in 1967?",
+    "options": [
+      "Liverpool",
+      "Celtic",
+      "Rangers",
+      "Manchester United"
+    ],
+    "answer": "Celtic",
+    "explanation": "Celtic beat Inter 2-1 in Lisbon, so that team is known as the Lisbon Lions.",
+    "hint": "They're from Glasgow.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-002",
+    "subject": "european-football",
+    "topic": "firsts",
+    "level": 3,
+    "question": "Which was the first English club to win the European Cup, in 1968?",
+    "options": [
+      "Leeds United",
+      "Nottingham Forest",
+      "Liverpool",
+      "Manchester United"
+    ],
+    "answer": "Manchester United",
+    "explanation": "They beat Benfica 4-1 after extra time at Wembley, ten years after the Munich air disaster.",
+    "hint": "George Best and Bobby Charlton both scored.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-003",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 3,
+    "question": "How many times have Nottingham Forest won the European Cup?",
+    "options": [
+      "Once",
+      "Twice",
+      "Never",
+      "Three times"
+    ],
+    "answer": "Twice",
+    "explanation": "Brian Clough's team won it in 1979 and again in 1980.",
+    "hint": "Brian Clough was their manager.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l3-004",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 3,
+    "question": "Who scored Manchester United's stoppage-time winner in the 1999 Champions League final?",
+    "options": [
+      "Ole Gunnar Solskjær",
+      "David Beckham",
+      "Teddy Sheringham",
+      "Andy Cole"
+    ],
+    "answer": "Ole Gunnar Solskjær",
+    "explanation": "Sheringham equalised in stoppage time, then Solskjær scored moments later to beat Bayern Munich 2-1.",
+    "hint": "He came on as a substitute, and later managed the club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-005",
+    "subject": "european-football",
+    "topic": "records",
+    "level": 3,
+    "question": "Who is the Champions League's all-time top scorer?",
+    "options": [
+      "Robert Lewandowski",
+      "Cristiano Ronaldo",
+      "Karim Benzema",
+      "Lionel Messi"
+    ],
+    "answer": "Cristiano Ronaldo",
+    "explanation": "Ronaldo scored 140 goals. Messi is second with 129.",
+    "hint": "He also holds the record for one season, with 17.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l3-006",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 3,
+    "question": "Real Madrid won the first European Cup in 1956. How many did they win in a row?",
+    "options": [
+      "Two",
+      "Four",
+      "Three",
+      "Five"
+    ],
+    "answer": "Five",
+    "explanation": "They won every one from 1956 to 1960. Nobody has matched that run.",
+    "hint": "They won every final until 1961.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-007",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 3,
+    "question": "Which club did Aston Villa beat in the 1982 European Cup final?",
+    "options": [
+      "Juventus",
+      "Bayern Munich",
+      "Real Madrid",
+      "Hamburg"
+    ],
+    "answer": "Bayern Munich",
+    "explanation": "Peter Withe scored the only goal in Rotterdam.",
+    "hint": "They're a German club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-008",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 3,
+    "question": "Who scored the only goal when Manchester City beat Inter in the 2023 Champions League final?",
+    "options": [
+      "Kevin De Bruyne",
+      "Phil Foden",
+      "Erling Haaland",
+      "Rodri"
+    ],
+    "answer": "Rodri",
+    "explanation": "The midfielder scored in the second half to complete City's treble.",
+    "hint": "He's a Spanish midfielder.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-009",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 3,
+    "question": "Who managed Bayer Leverkusen when they won the 2023/24 Bundesliga without losing a match?",
+    "options": [
+      "Julian Nagelsmann",
+      "Xabi Alonso",
+      "Jürgen Klopp",
+      "Thomas Tuchel"
+    ],
+    "answer": "Xabi Alonso",
+    "explanation": "It was Leverkusen's first league title, and the first unbeaten Bundesliga season by any team.",
+    "hint": "He won the Champions League as a player with Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-010",
+    "subject": "european-football",
+    "topic": "comebacks",
+    "level": 3,
+    "question": "Barcelona lost 4-0 away in the 2016/17 Champions League, then won the second leg 6-1. Who were they playing?",
+    "options": [
+      "Juventus",
+      "Chelsea",
+      "Bayern Munich",
+      "Paris Saint-Germain"
+    ],
+    "answer": "Paris Saint-Germain",
+    "explanation": "Barcelona scored three times after the 87th minute to go through 6-5 on aggregate.",
+    "hint": "Neymar joined them later that year.",
+    "checkBy": null
+  }
+]

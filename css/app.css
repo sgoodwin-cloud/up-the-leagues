@@ -155,6 +155,87 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--ink); outli
 
 h1:focus { outline: none; }
 
+/* Tabs sit along the bottom on phones and under the header on computers. */
+.tabs {
+  display: flex;
+  order: 1;
+  padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+
+.tabs button {
+  flex: 1;
+  min-height: 3.25rem;
+  border: 0;
+  border-top: 4px solid transparent;
+  border-radius: 0;
+  color: var(--ink-soft);
+}
+
+.tabs button[aria-current] { border-top-color: var(--club); color: var(--club); }
+.tabs button:focus-visible { outline-offset: -4px; }
+
+/* Season */
+.season { margin-bottom: 1rem; }
+.details .season p { margin: 0; }
+.progress { height: 0.75rem; margin: 0.5rem 0; overflow: hidden; background: var(--page); border-radius: 1rem; }
+.progress span { display: block; height: 100%; background: var(--club); border-radius: 1rem; }
+
+.panel {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+}
+
+.panel p { margin: 0 0 1rem; }
+
+.fixture-list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+
+.fixture-list li {
+  display: grid;
+  grid-template-columns: 1.75rem 1fr auto;
+  align-items: center;
+  gap: 0 0.5rem;
+  padding: 0.625rem 0.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.fixture-list .next { box-shadow: inset 4px 0 var(--club); }
+.fixture-list .number { grid-row: 1 / span 2; color: var(--ink-soft); text-align: center; font-variant-numeric: tabular-nums; }
+.fixture-list .opponent { grid-column: 2; color: var(--ink-soft); }
+.fixture-list .outcome { grid-row: 1 / span 2; grid-column: 3; font-weight: 700; text-align: right; }
+.fixture-list .points { display: block; color: var(--ink-soft); font-size: 0.9375rem; font-weight: 400; }
+
+/* Squad */
+.pitch {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.25rem 0.5rem;
+  border-radius: 0.5rem;
+  background: repeating-linear-gradient(var(--pitch) 0 3rem, var(--pitch-stripe) 3rem 6rem);
+  color: var(--on-pitch);
+}
+
+.pitch ul { display: flex; justify-content: space-around; margin: 0; padding: 0; list-style: none; }
+.pitch li { display: flex; flex: 0 1 8rem; min-width: 0; flex-direction: column; align-items: center; text-align: center; }
+
+.pitch strong {
+  width: 3.25rem;
+  border-radius: 0.375rem;
+  background: var(--club);
+  color: var(--on-club);
+  border-bottom: 4px solid var(--accent);
+  font-size: 1.5rem;
+  line-height: 2.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.pitch li span { margin-top: 0.25rem; font-size: 0.875rem; font-weight: 700; line-height: 1.2; }
+
 /* Next match */
 .fixture {
   margin-bottom: 1rem;
@@ -181,6 +262,14 @@ h1:focus { outline: none; }
 .badge.easy { background: var(--easy); }
 .badge.medium { background: var(--medium); }
 .badge.hard { background: var(--hard); }
+
+.friendly { margin-bottom: 1.5rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: 0.5rem; }
+.friendly h2 { margin: 0; font-size: 1.125rem; }
+.details .friendly p { margin-bottom: 0.5rem; }
+.friendly .error:empty { display: none; }
+
+#new-season h2 { font-size: 1.5rem; color: var(--ink); }
+#new-season h2:focus { outline: none; }
 
 /* Rematches */
 .training {
@@ -354,7 +443,10 @@ h1:focus { outline: none; }
 
 @media (min-width: 45rem) {
   .content { padding-top: 3rem; }
-  .match { padding: 2rem; }
+  .match, .panel { padding: 2rem; }
+  .tabs { order: 0; justify-content: center; border-top: 0; border-bottom: 1px solid var(--line); }
+  .tabs button { flex: 0 1 10rem; border-top: 0; border-bottom: 4px solid transparent; }
+  .tabs button[aria-current] { border-bottom-color: var(--club); }
   .programme { grid-template-columns: 2fr 3fr; }
   .cover img { width: 11rem; }
   .details { padding: 2.5rem; }

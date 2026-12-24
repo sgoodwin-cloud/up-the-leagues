@@ -15,13 +15,13 @@ test('a wrong answer waits 2 days, then 14, then is mastered', async ({ page, co
   await page.getByRole('button', { name: 'Back to the club' }).click();
   await expect(page.locator('#training-status')).toHaveText('1 rematch to come, from Friday 25 December.');
   await expect(page.locator('#start-training')).toBeHidden();
-  // Maths rematches never appear in the football match that comes next.
+  // School rematches never appear in the football match that comes next.
   await page.clock.setFixedTime(later(0.05));
   await page.getByRole('button', { name: 'Kick off' }).click();
   await playMatch(page, { onAnswer: () => expect(page.locator('#rematch')).toBeHidden() });
   await page.close();
 
-  // Two days later, with the browser closed in between, it's in the next maths match.
+  // Two days later, with the browser closed in between, it's in the next school match.
   const second = await context.newPage();
   await second.clock.setFixedTime(later(2));
   await openApp(second, site);
@@ -32,7 +32,7 @@ test('a wrong answer waits 2 days, then 14, then is mastered', async ({ page, co
     onAnswer: async () => {
       if (await second.locator('#rematch').isHidden()) return;
       rematches.push(await second.locator('#question').textContent());
-      await expect(second.locator('#rematch')).toHaveText('Rematch: Maths');
+      await expect(second.locator('#rematch')).toHaveText('Rematch: German');
       await expect(second.locator('#rematch-news')).toHaveText(
         "Rematch won. There's one last check from Friday 8 January.");
     },
@@ -40,7 +40,7 @@ test('a wrong answer waits 2 days, then 14, then is mastered', async ({ page, co
   expect(rematches).toEqual([missed]);
   await second.close();
 
-  // Fourteen days after that, it's won for good in training, with different numbers.
+  // Fourteen days after that, it's won for good in training.
   const third = await context.newPage();
   await third.clock.setFixedTime(later(16));
   await openApp(third, site);
@@ -70,7 +70,7 @@ test('leaving training keeps the rest, and training never counts as a match', as
   await page.locator('#continue').click();
   await page.getByRole('button', { name: 'Leave training' }).click();
   await expect(page.locator('#training-status')).toContainText('2 rematches ready');
-  await expect(page.locator('#next-title')).toHaveText('Next match');
+  await expect(page.locator('#next-title')).toHaveText('Match 2 of 12');
   await expect(page.locator('#next-subject')).toHaveText('Premier League');
 });
 

@@ -168,5 +168,219 @@
     "explanation": "Producers make their own food using sunlight, and they start almost every food chain. The rabbit is the primary consumer.",
     "hint": "It makes its own food.",
     "checkBy": null
+  },
+  {
+    "id": "science-l3-011",
+    "subject": "science",
+    "topic": "gravity",
+    "level": 3,
+    "question": "Gravity on Earth is about 10 N/kg. What is the weight of a 6 kg bag?",
+    "options": [
+      "16 N",
+      "0.6 N",
+      "6 N",
+      "60 N"
+    ],
+    "answer": "60 N",
+    "explanation": "Weight = mass x gravity, so 6 x 10 = 60 newtons.",
+    "hint": "Weight = mass x gravity.",
+    "variant": {
+      "question": "Gravity on Earth is about 10 N/kg. What is the weight of a 4 kg cat?",
+      "options": [
+        "14 N",
+        "0.4 N",
+        "40 N",
+        "4 N"
+      ],
+      "answer": "40 N",
+      "explanation": "Weight = mass x gravity, so 4 x 10 = 40 newtons."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-012",
+    "subject": "science",
+    "topic": "forces",
+    "level": 3,
+    "question": "A box is pushed right with 12 N, and friction pushes left with 5 N. What is the resultant force?",
+    "options": [
+      "17 N to the right",
+      "7 N to the left",
+      "5 N to the left",
+      "7 N to the right"
+    ],
+    "answer": "7 N to the right",
+    "explanation": "The forces act in opposite directions, so take one from the other: 12 - 5 = 7. The bigger push wins.",
+    "hint": "The forces are in opposite directions.",
+    "variant": {
+      "question": "A sledge is pulled left with 20 N, and friction pushes right with 8 N. What is the resultant force?",
+      "options": [
+        "28 N to the left",
+        "12 N to the left",
+        "12 N to the right",
+        "8 N to the right"
+      ],
+      "answer": "12 N to the left",
+      "explanation": "The forces act in opposite directions, so 20 - 8 = 12. The bigger pull wins."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-013",
+    "subject": "science",
+    "topic": "density",
+    "level": 3,
+    "question": "A block has a mass of 40 g and a volume of 10 cm³. What is its density?",
+    "options": [
+      "4 g/cm³",
+      "400 g/cm³",
+      "0.25 g/cm³",
+      "30 g/cm³"
+    ],
+    "answer": "4 g/cm³",
+    "explanation": "Density = mass ÷ volume, so 40 ÷ 10 = 4.",
+    "hint": "Density = mass ÷ volume.",
+    "variant": {
+      "question": "A stone has a mass of 60 g and a volume of 20 cm³. What is its density?",
+      "options": [
+        "40 g/cm³",
+        "3 g/cm³",
+        "0.33 g/cm³",
+        "1,200 g/cm³"
+      ],
+      "answer": "3 g/cm³",
+      "explanation": "Density = mass ÷ volume, so 60 ÷ 20 = 3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-014",
+    "subject": "science",
+    "topic": "acids-and-alkalis",
+    "level": 3,
+    "question": "What is made when an acid reacts with an alkali?",
+    "options": [
+      "A stronger acid",
+      "A salt and water",
+      "A salt and oxygen",
+      "Only water"
+    ],
+    "answer": "A salt and water",
+    "explanation": "This is called neutralisation. Hydrochloric acid and sodium hydroxide make sodium chloride, or table salt, and water.",
+    "hint": "The reaction is called neutralisation.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-015",
+    "subject": "science",
+    "topic": "food-chains",
+    "level": 3,
+    "question": "In the food chain grass, rabbit, fox, a disease kills most of the rabbits. What is likely to happen first?",
+    "options": [
+      "The foxes have less to eat and the grass grows more",
+      "The foxes have more to eat and the grass grows more",
+      "Nothing changes",
+      "The foxes have less to eat and the grass dies"
+    ],
+    "answer": "The foxes have less to eat and the grass grows more",
+    "explanation": "Foxes lose their food, while the grass has fewer rabbits eating it.",
+    "hint": "Think about what rabbits eat, and what eats rabbits.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-016",
+    "subject": "science",
+    "topic": "chemical-changes",
+    "level": 3,
+    "question": "A gas turns limewater cloudy. Which gas is it?",
+    "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "This is the standard test for carbon dioxide. Your breath will do it too.",
+    "hint": "You breathe it out.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-017",
+    "subject": "science",
+    "topic": "separating-mixtures",
+    "level": 3,
+    "question": "How could you collect pure water from salty water?",
+    "options": [
+      "Distillation",
+      "Sieving",
+      "Filtration",
+      "Chromatography"
+    ],
+    "answer": "Distillation",
+    "explanation": "Boil it so the water evaporates, then cool the steam to turn it back into water. The salt gets left behind.",
+    "hint": "It uses evaporating and then condensing.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-018",
+    "subject": "science",
+    "topic": "cells",
+    "level": 3,
+    "question": "A red blood cell has no nucleus. How does that help it do its job?",
+    "options": [
+      "It lets the cell divide faster",
+      "It leaves more room to carry oxygen",
+      "It makes the cell heavier",
+      "It helps the cell fight disease"
+    ],
+    "answer": "It leaves more room to carry oxygen",
+    "explanation": "The space is filled with haemoglobin, the substance that carries oxygen.",
+    "hint": "Think about what red blood cells carry.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-019",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 3,
+    "question": "Two bulbs are connected in parallel. One of them breaks. What happens to the other?",
+    "options": [
+      "It breaks too",
+      "It goes out",
+      "It stays lit",
+      "It gets much dimmer"
+    ],
+    "answer": "It stays lit",
+    "explanation": "Each bulb in a parallel circuit has its own path to the battery. In a series circuit, both would go out.",
+    "hint": "Each bulb has its own path to the battery.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-020",
+    "subject": "science",
+    "topic": "light",
+    "level": 3,
+    "question": "A ray of light hits a flat mirror at an angle of incidence of 35°. What is the angle of reflection?",
+    "options": [
+      "35°",
+      "145°",
+      "55°",
+      "70°"
+    ],
+    "answer": "35°",
+    "explanation": "The angle of reflection always equals the angle of incidence. Both are measured from the normal.",
+    "hint": "The two angles follow a simple rule.",
+    "variant": {
+      "question": "A ray of light hits a flat mirror at an angle of incidence of 20°. What is the angle of reflection?",
+      "options": [
+        "70°",
+        "40°",
+        "160°",
+        "20°"
+      ],
+      "answer": "20°",
+      "explanation": "The angle of reflection always equals the angle of incidence, so both are 20°."
+    },
+    "checkBy": null
   }
 ]

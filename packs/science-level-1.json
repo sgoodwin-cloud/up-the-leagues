@@ -166,5 +166,175 @@
     "explanation": "Metals such as copper let electricity flow easily, so copper is used in wires. The others are insulators.",
     "hint": "Which one is a metal?",
     "checkBy": null
+  },
+  {
+    "id": "science-l1-011",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 1,
+    "question": "Which organs take in oxygen from the air you breathe?",
+    "options": [
+      "The stomach",
+      "The lungs",
+      "The kidneys",
+      "The liver"
+    ],
+    "answer": "The lungs",
+    "explanation": "Oxygen passes from the lungs into the blood, which carries it around the body.",
+    "hint": "You have two of them in your chest.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-012",
+    "subject": "science",
+    "topic": "food-chains",
+    "level": 1,
+    "question": "What do you call an animal that only eats plants?",
+    "options": [
+      "An omnivore",
+      "A predator",
+      "A herbivore",
+      "A carnivore"
+    ],
+    "answer": "A herbivore",
+    "explanation": "Carnivores eat other animals and omnivores eat both.",
+    "hint": "A cow is one.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-013",
+    "subject": "science",
+    "topic": "magnets",
+    "level": 1,
+    "question": "Which of these would a magnet attract?",
+    "options": [
+      "A plastic ruler",
+      "A wooden spoon",
+      "A gold ring",
+      "An iron nail"
+    ],
+    "answer": "An iron nail",
+    "explanation": "Iron is magnetic, and so are nickel and cobalt. Most other metals aren't.",
+    "hint": "Only a few metals are magnetic.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-014",
+    "subject": "science",
+    "topic": "states-of-matter",
+    "level": 1,
+    "question": "At what temperature does pure water boil at sea level?",
+    "options": [
+      "100°C",
+      "0°C",
+      "50°C",
+      "1,000°C"
+    ],
+    "answer": "100°C",
+    "explanation": "Water freezes at 0°C and boils at 100°C.",
+    "hint": "It's a round number.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-015",
+    "subject": "science",
+    "topic": "light",
+    "level": 1,
+    "question": "Which of these makes its own light?",
+    "options": [
+      "The Moon",
+      "A window",
+      "A mirror",
+      "The Sun"
+    ],
+    "answer": "The Sun",
+    "explanation": "The Moon looks bright only because it reflects light from the Sun.",
+    "hint": "It's a star.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-016",
+    "subject": "science",
+    "topic": "space",
+    "level": 1,
+    "question": "Which planet is closest to the Sun?",
+    "options": [
+      "Mercury",
+      "Mars",
+      "Venus",
+      "Earth"
+    ],
+    "answer": "Mercury",
+    "explanation": "The order is Mercury, Venus, Earth, Mars, then the giant planets.",
+    "hint": "It shares its name with a liquid metal.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-017",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 1,
+    "question": "What is one main job of the skeleton?",
+    "options": [
+      "To make sweat",
+      "To pump blood",
+      "To support the body",
+      "To digest food"
+    ],
+    "answer": "To support the body",
+    "explanation": "The skeleton also protects organs, helps you move and makes blood cells.",
+    "hint": "Think what you'd be like without one.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-018",
+    "subject": "science",
+    "topic": "plants",
+    "level": 1,
+    "question": "Which part of a plant makes most of its food?",
+    "options": [
+      "The seeds",
+      "The roots",
+      "The flowers",
+      "The leaves"
+    ],
+    "answer": "The leaves",
+    "explanation": "Leaves are full of chlorophyll, which takes in light for photosynthesis.",
+    "hint": "They're usually green.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-019",
+    "subject": "science",
+    "topic": "lab-equipment",
+    "level": 1,
+    "question": "What do you use to measure temperature in an experiment?",
+    "options": [
+      "A thermometer",
+      "A stopwatch",
+      "A balance",
+      "A ruler"
+    ],
+    "answer": "A thermometer",
+    "explanation": "A balance measures mass and a stopwatch measures time.",
+    "hint": "Thermal means to do with heat.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-020",
+    "subject": "science",
+    "topic": "states-of-matter",
+    "level": 1,
+    "question": "What is it called when a gas turns into a liquid?",
+    "options": [
+      "Condensing",
+      "Melting",
+      "Evaporating",
+      "Freezing"
+    ],
+    "answer": "Condensing",
+    "explanation": "You see it when steam from a shower turns into drops of water on a cold mirror.",
+    "hint": "It happens on a cold bathroom mirror.",
+    "checkBy": null
   }
 ]

@@ -26,6 +26,12 @@
       <button type="button" id="update-now">Update</button>
     </div>
 
+    <nav class="tabs" id="tabs" aria-label="Main" hidden>
+      <button type="button" data-tab="club" aria-current="page">Club</button>
+      <button type="button" data-tab="fixtures">Fixtures</button>
+      <button type="button" data-tab="squad">Squad</button>
+    </nav>
+
     <main class="content" id="content">
       <section class="programme" id="club">
         <div class="cover"><img src="icons/crest.svg" alt=""></div>
@@ -51,6 +57,19 @@
 
           <div id="home" hidden>
             <h1 id="club-name"></h1>
+            <div class="season" id="season" hidden>
+              <p><strong id="season-name"></strong></p>
+              <p id="season-points"></p>
+              <div class="progress" aria-hidden="true"><span id="season-progress"></span></div>
+              <p id="season-target"></p>
+            </div>
+            <div class="fixture" id="new-season" hidden>
+              <h2 id="new-season-title" tabindex="-1"></h2>
+              <p id="season-record" hidden></p>
+              <p id="new-season-text"></p>
+              <button type="button" class="primary" id="start-season"></button>
+              <p class="error" id="season-error" role="alert"></p>
+            </div>
             <div class="fixture" id="next-match" hidden>
               <h2 id="next-title">Next match</h2>
               <p class="fixture-subject"><span id="next-subject"></span> <span id="next-difficulty"></span></p>
@@ -60,6 +79,12 @@
             </div>
             <p id="no-match" hidden>There aren't enough questions for a match at the moment.</p>
             <p id="last-match" hidden></p>
+            <div class="friendly" id="friendly" hidden>
+              <h2>Friendly</h2>
+              <p><span id="friendly-match"></span> There's one friendly each season, and it doesn't count for points.</p>
+              <button type="button" id="play-friendly">Play the friendly</button>
+              <p class="error" id="friendly-error" role="alert"></p>
+            </div>
             <div class="training" id="training" hidden>
               <h2>Rematches</h2>
               <p id="training-status"></p>
@@ -96,6 +121,18 @@
         </div>
       </section>
 
+      <section class="panel" id="fixtures" hidden>
+        <h1>Fixtures</h1>
+        <p id="fixtures-season"></p>
+        <ol class="fixture-list" id="fixture-list"></ol>
+      </section>
+
+      <section class="panel" id="squad" hidden>
+        <h1>Squad</h1>
+        <p>Every subject is a player. Right answers push a rating up, and more so in harder matches. Wrong ones bring it down by 1.</p>
+        <div class="pitch" id="pitch"></div>
+      </section>
+
       <section class="match" id="match" hidden>
         <div id="playing">
           <div class="match-head">
@@ -126,6 +163,7 @@
             <strong id="result-line"></strong>
             <span id="result-them"></span>
           </p>
+          <p id="result-points" hidden></p>
           <p id="result-score"></p>
           <p id="result-rematches" hidden></p>
           <button type="button" class="primary" id="result-done">Back to the club</button>

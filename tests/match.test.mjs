@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import {
-  createMatch, finishMatch, matchProgress, nextFixture, pickQuestions, questionsFor, resultFor,
+  createMatch, finishMatch, matchProgress, pickQuestions, questionsFor, resultFor,
 } from '../js/engine/match.js';
 import { localDate } from '../js/engine/dates.js';
 import { scorelineFor } from '../js/theme/football.js';
@@ -48,20 +48,6 @@ test('a question is dropped the day after its checkBy date', () => {
     { id: 'd', subject: 'maths', level: 2 },
   ];
   assert.deepEqual(questionsFor(questions, { subject: 'maths', level: 1 }, NOW).map((q) => q.id), ['b', 'c']);
-});
-
-test('fixtures follow the run, skip any short of questions, and start again', () => {
-  const run = [
-    { subject: 'maths', level: 1 },
-    { subject: 'maths', level: 2 },
-    { subject: 'maths', level: 3 },
-  ];
-  const questions = [...makeQuestions(10), ...makeQuestions(9, 'maths', 2), ...makeQuestions(10, 'maths', 3)];
-  const next = (matches) => nextFixture(run, matches, questions, NOW)?.fixture;
-  assert.equal(next([]), 0);
-  assert.equal(next([{ fixture: 0, finishedAt: 5 }]), 2);
-  assert.equal(next([{ fixture: 2, finishedAt: 9 }, { fixture: 0, finishedAt: 5 }]), 0);
-  assert.equal(nextFixture(run, [], makeQuestions(9), NOW), null);
 });
 
 test('progress is worked out from the saved answers for that match only', () => {

@@ -2,19 +2,21 @@
 import { addDays, localDate } from './dates.js';
 
 const APP = 'up-the-leagues';
-const FORMAT = 1;
+// Format 2 added seasons.
+const FORMAT = 2;
 const REMIND_AFTER = 7;
 
 // Only means something on the device it was saved on, so it stays out of backups.
 export const LAST_BACKUP = 'last-backup';
 
-export function createBackup({ answers, matches, settings }, now = Date.now()) {
+export function createBackup({ answers, matches, seasons, settings }, now = Date.now()) {
   return JSON.stringify({
     app: APP,
     format: FORMAT,
     savedAt: now,
     answers,
     matches,
+    seasons,
     settings: settings.filter(({ key }) => key !== LAST_BACKUP),
   });
 }
@@ -29,9 +31,16 @@ const isAnswer = (answer) =>
 
 const isMatch = (match) =>
   isText(match?.id) && isText(match.subject) && isText(match.difficulty) && isText(match.opponent) &&
-  Number.isInteger(match.fixture) && isTime(match.startedAt) && isTime(match.updatedAt) &&
+  Number.isInteger(match.fixture) && (match.season === undefined || Number.isInteger(match.season)) && isTime(match.startedAt) && isTime(match.updatedAt) &&
   Array.isArray(match.questionIds) && match.questionIds.every(isText) &&
   (match.finishedAt === null || (isTime(match.finishedAt) && Number.isInteger(match.score)));
+
+const isSeason = (season) =>
+  Number.isInteger(season?.number) && season.id === `season-${season.number}` &&
+  Number.isInteger(season.division) && isTime(season.startedAt) &&
+  Array.isArray(season.fixtures) && season.fixtures.length > 0 &&
+  season.fixtures.every((fixture) =>
+    isText(fixture?.subject) && isText(fixture.difficulty) && isText(fixture.opponent));
 
 const isSetting = (setting) =>
   isText(setting?.key) && isTime(setting.updatedAt) &&
@@ -48,16 +57,17 @@ export function readBackup(text) {
   }
   if (backup?.app !== APP) throw refuse('unreadable');
   if (backup.format > FORMAT) throw refuse('newer');
-  const { answers, matches, settings } = backup;
+  const { answers, matches, seasons = [], settings } = backup;
   const all = (list, check) => Array.isArray(list) && list.every(check);
-  if (!all(answers, isAnswer) || !all(matches, isMatch) || !all(settings, isSetting)) {
+  if (!all(answers, isAnswer) || !all(matches, isMatch) || !all(seasons, isSeason) || !all(settings, isSetting)) {
     throw refuse('unreadable');
   }
-  return { answers, matches, settings: settings.filter(({ key }) => key !== LAST_BACKUP) };
+  return { answers, matches, seasons, settings: settings.filter(({ key }) => key !== LAST_BACKUP) };
 }
 
 // The records to save so that nothing on the device is lost. A finished match
-// beats an unfinished one, and otherwise the latest edit wins.
+// beats an unfinished one, the first start of a season wins, and otherwise the
+// latest edit wins.
 export function mergeBackup(current, incoming) {
   const missingOrBeaten = (key, beats) => {
     const mine = new Map(current[key].map((record) => [record.id ?? record.key, record]));
@@ -72,6 +82,7 @@ export function mergeBackup(current, incoming) {
       Boolean(theirs.finishedAt) === Boolean(mine.finishedAt)
         ? theirs.updatedAt > mine.updatedAt
         : Boolean(theirs.finishedAt)),
+    seasons: missingOrBeaten('seasons', (theirs, mine) => theirs.startedAt < mine.startedAt),
     settings: missingOrBeaten('settings', (theirs, mine) => theirs.updatedAt > mine.updatedAt),
   };
 }

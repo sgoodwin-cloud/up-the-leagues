@@ -18,11 +18,12 @@ test('a full match by mouse or touch, with feedback, result and scoreline', asyn
   await expect(page.locator('#result-title')).toHaveText('You win!');
   await expect(page.locator('#result-line')).toHaveText('3-1');
   await expect(page.locator('#result-score')).toHaveText('8 out of 10 right');
+  await expect(page.locator('#result-points')).toHaveText('3 points');
 
   await page.getByRole('button', { name: 'Back to the club' }).click();
   await expect(page.locator('#last-match')).toContainText('Won 3-1');
   // Finished for good: the next match is a different one, even after reopening.
-  await expect(page.locator('#next-title')).toHaveText('Next match');
+  await expect(page.locator('#next-title')).toHaveText('Match 2 of 12');
   await expect(page.locator('#next-subject')).toHaveText('Premier League');
   await page.reload();
   await expect(page.locator('#next-subject')).toHaveText('Premier League');
@@ -114,5 +115,5 @@ test('a club made in version 0.2.0 carries over', async ({ page, site }) => {
   }));
   await openApp(page, site);
   await expect(page.getByRole('heading', { name: 'Quayside Town' })).toBeVisible();
-  await expect(page.getByRole('button', { name: 'Kick off' })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Start Season 1' })).toBeVisible();
 });

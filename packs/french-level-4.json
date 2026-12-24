@@ -1,0 +1,172 @@
+[
+  {
+    "id": "french-l4-001",
+    "subject": "french",
+    "topic": "tenses",
+    "level": 4,
+    "question": "What does 'Hier, je suis allé au cinéma avec mes amis' mean?",
+    "options": [
+      "Yesterday I went to the cinema with my friends",
+      "I often go to the cinema with my friends",
+      "Tomorrow I'm going to the cinema with my friends",
+      "Yesterday I saw my friends at the cinema"
+    ],
+    "answer": "Yesterday I went to the cinema with my friends",
+    "explanation": "'Hier' means yesterday, and 'je suis allé' means 'I went'.",
+    "hint": "'Hier' tells you when.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-002",
+    "subject": "french",
+    "topic": "tenses",
+    "level": 4,
+    "question": "How do you say 'We are going to play tennis' in French?",
+    "options": [
+      "Nous avons joué au tennis",
+      "Nous jouons au tennis",
+      "Nous allons jouer au tennis",
+      "Nous allons jouons au tennis"
+    ],
+    "answer": "Nous allons jouer au tennis",
+    "explanation": "Use the right part of 'aller', then the infinitive 'jouer'.",
+    "hint": "It's 'aller' plus an infinitive.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-003",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 4,
+    "question": "Which is correct for 'two white houses'?",
+    "options": [
+      "deux maisons blancs",
+      "deux maison blanche",
+      "deux maisons blanches",
+      "deux blanches maisons"
+    ],
+    "answer": "deux maisons blanches",
+    "explanation": "'Maison' is feminine and there are two, so 'blanc' becomes 'blanches'. Most colours go after the noun.",
+    "hint": "Think feminine, plural and word order.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-004",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 4,
+    "question": "What does 'Je ne joue jamais au foot le lundi' mean?",
+    "options": [
+      "I don't like football on Mondays",
+      "I never play football on Mondays",
+      "I only play football on Mondays",
+      "I always play football on Mondays"
+    ],
+    "answer": "I never play football on Mondays",
+    "explanation": "'Ne ... jamais' goes round the verb and means 'never'.",
+    "hint": "'Jamais' is the key word.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-005",
+    "subject": "french",
+    "topic": "reading",
+    "level": 4,
+    "question": "Léa dit : 'J'ai deux frères, mais je n'ai pas de sœur.' What do you know about Léa?",
+    "options": [
+      "She has two brothers and no sisters",
+      "She doesn't have any brothers or sisters",
+      "She has two brothers and a sister",
+      "She has two sisters and no brothers"
+    ],
+    "answer": "She has two brothers and no sisters",
+    "explanation": "'Frères' are brothers, and 'je n'ai pas de' means 'I don't have any'.",
+    "hint": "'Pas de' means 'not any'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-006",
+    "subject": "french",
+    "topic": "articles",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Je vais ___ piscine.' (I'm going to the swimming pool.)",
+    "options": [
+      "à la",
+      "au",
+      "aux",
+      "à le"
+    ],
+    "answer": "à la",
+    "explanation": "'Piscine' is feminine, so it's 'à la'. For masculine words, 'à' and 'le' join up to make 'au'.",
+    "hint": "'Piscine' is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-007",
+    "subject": "french",
+    "topic": "time",
+    "level": 4,
+    "question": "The film starts at 'neuf heures moins le quart'. What time is that?",
+    "options": [
+      "9:15",
+      "9:45",
+      "8:45",
+      "8:15"
+    ],
+    "answer": "8:45",
+    "explanation": "'Moins le quart' means 'minus a quarter', so it's a quarter to nine.",
+    "hint": "'Moins' means minus.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-008",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 4,
+    "question": "Which sentence is correct?",
+    "options": [
+      "Ils finir leurs devoirs",
+      "Ils finissons leurs devoirs",
+      "Ils finissent leurs devoirs",
+      "Ils finit leurs devoirs"
+    ],
+    "answer": "Ils finissent leurs devoirs",
+    "explanation": "'Finir' is an -ir verb, and the 'ils' form ends in -issent.",
+    "hint": "Which ending goes with 'ils'?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-009",
+    "subject": "french",
+    "topic": "opinions",
+    "level": 4,
+    "question": "What does 'Je préfère l'anglais parce que c'est plus facile' mean?",
+    "options": [
+      "I'm English because it's easier",
+      "I prefer English because it's more fun",
+      "I prefer English because it's easier",
+      "I like English but it's hard"
+    ],
+    "answer": "I prefer English because it's easier",
+    "explanation": "'Plus facile' means 'more easy', or easier.",
+    "hint": "'Facile' is the opposite of 'difficile'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-010",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 4,
+    "question": "A jumper costs 'soixante-quinze euros'. How much is that?",
+    "options": [
+      "€65",
+      "€70",
+      "€75",
+      "€95"
+    ],
+    "answer": "€75",
+    "explanation": "'Soixante-quinze' is 60 + 15. French builds the seventies by adding to sixty.",
+    "hint": "Add the two numbers together.",
+    "checkBy": null
+  }
+]

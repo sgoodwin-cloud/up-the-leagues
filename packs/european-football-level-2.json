@@ -1,0 +1,172 @@
+[
+  {
+    "id": "european-football-l2-001",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 2,
+    "question": "Which club has won the European Cup and Champions League the most times?",
+    "options": [
+      "Liverpool",
+      "Real Madrid",
+      "AC Milan",
+      "Bayern Munich"
+    ],
+    "answer": "Real Madrid",
+    "explanation": "Real Madrid have won it 15 times. AC Milan are next with seven.",
+    "hint": "They won the first five.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l2-002",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 2,
+    "question": "Which English club has won the European Cup and Champions League the most times?",
+    "options": [
+      "Chelsea",
+      "Nottingham Forest",
+      "Liverpool",
+      "Manchester United"
+    ],
+    "answer": "Liverpool",
+    "explanation": "Liverpool have won it six times, twice as many as Manchester United.",
+    "hint": "They won it in Istanbul in 2005.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l2-003",
+    "subject": "european-football",
+    "topic": "derbies",
+    "level": 2,
+    "question": "Which two clubs play in El Clásico?",
+    "options": [
+      "Sevilla and Real Betis",
+      "Atlético Madrid and Real Madrid",
+      "Barcelona and Real Madrid",
+      "Barcelona and Valencia"
+    ],
+    "answer": "Barcelona and Real Madrid",
+    "explanation": "El Clásico means 'the classic'. It's the biggest match in Spanish club football.",
+    "hint": "They're Spain's two most successful clubs.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-004",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 2,
+    "question": "Which city are Ajax from?",
+    "options": [
+      "Copenhagen",
+      "Brussels",
+      "Rotterdam",
+      "Amsterdam"
+    ],
+    "answer": "Amsterdam",
+    "explanation": "Ajax are the biggest club in the Dutch capital. Their main rivals, Feyenoord, are from Rotterdam.",
+    "hint": "It's the capital of the Netherlands.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-005",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 2,
+    "question": "Which club's fans form a huge standing terrace called the Yellow Wall?",
+    "options": [
+      "Borussia Dortmund",
+      "Villarreal",
+      "Fenerbahçe",
+      "Bayern Munich"
+    ],
+    "answer": "Borussia Dortmund",
+    "explanation": "About 25,000 Dortmund fans stand in one end of the ground, all in yellow.",
+    "hint": "They play in Germany's Bundesliga.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-006",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 2,
+    "question": "Liverpool came back from 3-0 down to win the 2005 Champions League final. Who were they playing?",
+    "options": [
+      "AC Milan",
+      "Barcelona",
+      "Juventus",
+      "Bayern Munich"
+    ],
+    "answer": "AC Milan",
+    "explanation": "Liverpool scored three times in six minutes to make it 3-3, then won on penalties in Istanbul.",
+    "hint": "They're an Italian club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-007",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 2,
+    "question": "Which club won the Champions League in both 2025 and 2026?",
+    "options": [
+      "Inter",
+      "Arsenal",
+      "Paris Saint-Germain",
+      "Real Madrid"
+    ],
+    "answer": "Paris Saint-Germain",
+    "explanation": "PSG had never won it before 2025. In 2026 they kept it by beating Arsenal on penalties.",
+    "hint": "They're from the French capital.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-008",
+    "subject": "european-football",
+    "topic": "leagues",
+    "level": 2,
+    "question": "Ligue 1 is the top division in which country?",
+    "options": [
+      "Belgium",
+      "Switzerland",
+      "France",
+      "Italy"
+    ],
+    "answer": "France",
+    "explanation": "Marseille, Lyon and Paris Saint-Germain all play in Ligue 1.",
+    "hint": "Marseille and Lyon play in it.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-009",
+    "subject": "european-football",
+    "topic": "competitions",
+    "level": 2,
+    "question": "Which European club competition ranks just below the Champions League?",
+    "options": [
+      "Super Cup",
+      "Nations League",
+      "Conference League",
+      "Europa League"
+    ],
+    "answer": "Europa League",
+    "explanation": "The Europa League is second and the Conference League is third.",
+    "hint": "It used to be called the UEFA Cup.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l2-010",
+    "subject": "european-football",
+    "topic": "derbies",
+    "level": 2,
+    "question": "What is the match between Celtic and Rangers known as?",
+    "options": [
+      "The Old Firm",
+      "The Tartan derby",
+      "The Highland derby",
+      "The Auld Enemy"
+    ],
+    "answer": "The Old Firm",
+    "explanation": "Celtic and Rangers are the two biggest clubs in Glasgow. The Auld Enemy is a name for England against Scotland.",
+    "hint": "It has the word 'old' in it, spelled the English way.",
+    "checkBy": null
+  }
+]

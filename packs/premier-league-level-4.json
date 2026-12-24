@@ -1,0 +1,172 @@
+[
+  {
+    "id": "premier-league-l4-001",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 4,
+    "question": "Who scored the first ever Premier League hat-trick, in August 1992?",
+    "options": [
+      "Alan Shearer",
+      "Ian Wright",
+      "Eric Cantona",
+      "Mark Hughes"
+    ],
+    "answer": "Eric Cantona",
+    "explanation": "He scored it for Leeds against Tottenham, three months before moving to Manchester United.",
+    "hint": "He scored it for Leeds United.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-002",
+    "subject": "premier-league",
+    "topic": "survival",
+    "level": 4,
+    "question": "Which club was the first to be bottom at Christmas and still stay up, in 2004/05?",
+    "options": [
+      "Wigan Athletic",
+      "Sunderland",
+      "Leicester City",
+      "West Bromwich Albion"
+    ],
+    "answer": "West Bromwich Albion",
+    "explanation": "It's known as the Great Escape. Bryan Robson's team survived on the final day by beating Portsmouth.",
+    "hint": "Bryan Robson was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-003",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 4,
+    "question": "Which goalkeeper scored from his own penalty area after 13 seconds in 2013?",
+    "options": [
+      "Asmir Begović",
+      "Paul Robinson",
+      "Tim Howard",
+      "Peter Schmeichel"
+    ],
+    "answer": "Asmir Begović",
+    "explanation": "His long clearance for Stoke bounced over Southampton's keeper with help from the wind.",
+    "hint": "He was playing for Stoke City.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-004",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 4,
+    "question": "Which club conceded 100 goals in 1993/94, their only Premier League season?",
+    "options": [
+      "Oldham Athletic",
+      "Bradford City",
+      "Barnsley",
+      "Swindon Town"
+    ],
+    "answer": "Swindon Town",
+    "explanation": "They won only five of their 42 matches and finished bottom.",
+    "hint": "They're from Wiltshire.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l4-005",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 4,
+    "question": "How many points did Liverpool get in 2018/19 without winning the title?",
+    "options": [
+      "97",
+      "99",
+      "87",
+      "91"
+    ],
+    "answer": "97",
+    "explanation": "Manchester City finished on 98. Liverpool lost only one match all season.",
+    "hint": "They missed out by one point.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-006",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Alan Shearer scored 260 Premier League goals. Which two clubs were they for?",
+    "options": [
+      "Southampton and Newcastle",
+      "Newcastle and Leeds",
+      "Blackburn and Southampton",
+      "Blackburn and Newcastle"
+    ],
+    "answer": "Blackburn and Newcastle",
+    "explanation": "He scored 112 for Blackburn and 148 for Newcastle. He was at Southampton before the Premier League began.",
+    "hint": "He won the title with one of them.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-007",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Chris Sutton and Alan Shearer were Blackburn's strikers when they won the title. What were they nicknamed?",
+    "options": [
+      "The A-Team",
+      "Double Trouble",
+      "The SAS",
+      "The Dynamic Duo"
+    ],
+    "answer": "The SAS",
+    "explanation": "It stands for Shearer and Sutton. They scored 49 league goals between them in 1994/95.",
+    "hint": "It uses their initials.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-008",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which seaside club played its only Premier League season in 2010/11?",
+    "options": [
+      "Blackpool",
+      "Southend United",
+      "Brighton & Hove Albion",
+      "Bournemouth"
+    ],
+    "answer": "Blackpool",
+    "explanation": "Ian Holloway's team won at Liverpool but went down on the final day.",
+    "hint": "It has a famous tower.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l4-009",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 4,
+    "question": "Leicester City won the 2015/16 title. Which club finished second, ten points behind?",
+    "options": [
+      "Chelsea",
+      "Arsenal",
+      "Tottenham Hotspur",
+      "Manchester City"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Tottenham had chased Leicester for months, but Arsenal overtook them on the final day.",
+    "hint": "It wasn't the club that chased them for months.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-010",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 4,
+    "question": "Which club lost 9-0 in the Premier League in both 2019 and 2021?",
+    "options": [
+      "Bournemouth",
+      "Ipswich Town",
+      "Southampton",
+      "Norwich City"
+    ],
+    "answer": "Southampton",
+    "explanation": "They lost to Leicester at home, then to Manchester United away.",
+    "hint": "They play at St Mary's.",
+    "checkBy": null
+  }
+]
