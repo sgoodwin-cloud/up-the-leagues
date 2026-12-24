@@ -1,0 +1,282 @@
+[
+  {
+    "id": "maths-l4-001",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 4,
+    "question": "A shop puts £60 trainers up by 10%, then takes 10% off the new price. What do they cost now?",
+    "options": [
+      "£54",
+      "£59.40",
+      "£66",
+      "£60"
+    ],
+    "answer": "£59.40",
+    "explanation": "Up 10% makes £66. Then 10% of £66 is £6.60, so they cost £66 - £6.60 = £59.40. The two changes don't cancel out.",
+    "hint": "Work out the new price before taking 10% off.",
+    "variant": {
+      "question": "A shop puts an £80 coat up by 10%, then takes 10% off the new price. What does it cost now?",
+      "options": [
+        "£72",
+        "£79.20",
+        "£80",
+        "£88"
+      ],
+      "answer": "£79.20",
+      "explanation": "Up 10% makes £88. Then 10% of £88 is £8.80, so it costs £88 - £8.80 = £79.20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-002",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 4,
+    "question": "Solve 5x - 3 = 2x + 9.",
+    "options": [
+      "x = 2",
+      "x = 3",
+      "x = 6",
+      "x = 4"
+    ],
+    "answer": "x = 4",
+    "explanation": "Take 2x from both sides to get 3x - 3 = 9. Add 3 to get 3x = 12, so x = 4.",
+    "hint": "Get all the x terms on one side first.",
+    "variant": {
+      "question": "Solve 7x - 5 = 3x + 15.",
+      "options": [
+        "x = 5",
+        "x = 1",
+        "x = 2.5",
+        "x = 10"
+      ],
+      "answer": "x = 5",
+      "explanation": "Take 3x from both sides to get 4x - 5 = 15. Add 5 to get 4x = 20, so x = 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-003",
+    "subject": "maths",
+    "topic": "ratio",
+    "level": 4,
+    "question": "Ana and Ben share some money in the ratio 3:5. Ben gets £12 more than Ana. How much is there altogether?",
+    "options": [
+      "£60",
+      "£32",
+      "£96",
+      "£48"
+    ],
+    "answer": "£48",
+    "explanation": "The difference is 2 parts, so 2 parts are £12 and 1 part is £6. There are 8 parts, and 8 x 6 = 48.",
+    "hint": "How many parts is the £12 difference worth?",
+    "variant": {
+      "question": "Ana and Ben share some money in the ratio 2:5. Ben gets £15 more than Ana. How much is there altogether?",
+      "options": [
+        "£25",
+        "£105",
+        "£35",
+        "£45"
+      ],
+      "answer": "£35",
+      "explanation": "The difference is 3 parts, so 3 parts are £15 and 1 part is £5. There are 7 parts, and 7 x 5 = 35."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-004",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 4,
+    "question": "Maya spends 1/3 of her money, then 1/4 of what's left. What fraction of her money does she still have?",
+    "options": [
+      "5/12",
+      "1/6",
+      "1/2",
+      "1/4"
+    ],
+    "answer": "1/2",
+    "explanation": "She has 2/3 left after the first part. She spends a quarter of that and keeps three quarters: 3/4 x 2/3 = 6/12 = 1/2.",
+    "hint": "The second fraction is of what's left, not the whole amount.",
+    "variant": {
+      "question": "Maya spends 1/5 of her money, then 1/4 of what's left. What fraction of her money does she still have?",
+      "options": [
+        "2/5",
+        "3/5",
+        "11/20",
+        "1/5"
+      ],
+      "answer": "3/5",
+      "explanation": "She has 4/5 left after the first part. She keeps three quarters of that: 3/4 x 4/5 = 12/20 = 3/5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-005",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 4,
+    "question": "Five players have a mean height of 160 cm. A sixth joins who is 172 cm tall. What is the new mean?",
+    "options": [
+      "162 cm",
+      "164 cm",
+      "160 cm",
+      "166 cm"
+    ],
+    "answer": "162 cm",
+    "explanation": "The first five add up to 5 x 160 = 800. Add 172 to get 972, then 972 ÷ 6 = 162.",
+    "hint": "Start with the total height of the first five.",
+    "variant": {
+      "question": "Four players have a mean height of 150 cm. A fifth joins who is 170 cm tall. What is the new mean?",
+      "options": [
+        "150 cm",
+        "160 cm",
+        "154 cm",
+        "155 cm"
+      ],
+      "answer": "154 cm",
+      "explanation": "The first four add up to 4 x 150 = 600. Add 170 to get 770, then 770 ÷ 5 = 154."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-006",
+    "subject": "maths",
+    "topic": "area",
+    "level": 4,
+    "question": "A 10 cm by 8 cm rectangle has a 3 cm by 3 cm square cut out of one corner. What area is left?",
+    "options": [
+      "80 cm²",
+      "71 cm²",
+      "74 cm²",
+      "68 cm²"
+    ],
+    "answer": "71 cm²",
+    "explanation": "The rectangle is 10 x 8 = 80 cm² and the square is 3 x 3 = 9 cm², so 80 - 9 = 71.",
+    "hint": "Find both areas, then subtract.",
+    "variant": {
+      "question": "A 12 cm by 7 cm rectangle has a 4 cm by 4 cm square cut out of one corner. What area is left?",
+      "options": [
+        "76 cm²",
+        "80 cm²",
+        "68 cm²",
+        "84 cm²"
+      ],
+      "answer": "68 cm²",
+      "explanation": "The rectangle is 12 x 7 = 84 cm² and the square is 4 x 4 = 16 cm², so 84 - 16 = 68."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-007",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 4,
+    "question": "The angles in a triangle are x, 2x and 3x. What is the largest angle?",
+    "options": [
+      "120°",
+      "30°",
+      "90°",
+      "60°"
+    ],
+    "answer": "90°",
+    "explanation": "x + 2x + 3x = 6x, and the angles add up to 180°, so x = 30°. The largest is 3 x 30 = 90°.",
+    "hint": "Add up the x terms and make them equal 180.",
+    "variant": {
+      "question": "The angles in a triangle are x, 3x and 5x. What is the largest angle?",
+      "options": [
+        "90°",
+        "60°",
+        "20°",
+        "100°"
+      ],
+      "answer": "100°",
+      "explanation": "x + 3x + 5x = 9x, and the angles add up to 180°, so x = 20°. The largest is 5 x 20 = 100°."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-008",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 4,
+    "question": "The nth term of a sequence is 4n - 1. Which of these numbers is in the sequence?",
+    "options": [
+      "39",
+      "41",
+      "42",
+      "40"
+    ],
+    "answer": "39",
+    "explanation": "4n - 1 = 39 means 4n = 40, so n = 10. The others don't give a whole number for n.",
+    "hint": "Add 1 to each number. Which one is then in the 4 times table?",
+    "variant": {
+      "question": "The nth term of a sequence is 5n + 2. Which of these numbers is in the sequence?",
+      "options": [
+        "47",
+        "50",
+        "45",
+        "48"
+      ],
+      "answer": "47",
+      "explanation": "5n + 2 = 47 means 5n = 45, so n = 9. The others don't give a whole number for n."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-009",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 4,
+    "question": "A bag has red, blue and green counters. The probability of red is 0.3 and blue is 0.45. There are 40 counters. How many are green?",
+    "options": [
+      "12",
+      "18",
+      "10",
+      "25"
+    ],
+    "answer": "10",
+    "explanation": "The probabilities add up to 1, so green is 1 - 0.75 = 0.25. Then 0.25 x 40 = 10.",
+    "hint": "Work out the probability of green first.",
+    "variant": {
+      "question": "A bag has red, blue and green counters. The probability of red is 0.5 and blue is 0.35. There are 60 counters. How many are green?",
+      "options": [
+        "15",
+        "21",
+        "9",
+        "30"
+      ],
+      "answer": "9",
+      "explanation": "The probabilities add up to 1, so green is 1 - 0.85 = 0.15. Then 0.15 x 60 = 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-010",
+    "subject": "maths",
+    "topic": "volume",
+    "level": 4,
+    "question": "A tank is 50 cm long, 20 cm wide and 30 cm high. How many litres of water fill it? (1 litre = 1,000 cm³)",
+    "options": [
+      "300 litres",
+      "100 litres",
+      "3 litres",
+      "30 litres"
+    ],
+    "answer": "30 litres",
+    "explanation": "The volume is 50 x 20 x 30 = 30,000 cm³. Divide by 1,000 to get 30 litres.",
+    "hint": "Find the volume in cm³ first.",
+    "variant": {
+      "question": "A tank is 40 cm long, 25 cm wide and 20 cm high. How many litres of water fill it? (1 litre = 1,000 cm³)",
+      "options": [
+        "20 litres",
+        "2 litres",
+        "85 litres",
+        "200 litres"
+      ],
+      "answer": "20 litres",
+      "explanation": "The volume is 40 x 25 x 20 = 20,000 cm³. Divide by 1,000 to get 20 litres."
+    },
+    "checkBy": null
+  }
+]

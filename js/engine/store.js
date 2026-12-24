@@ -4,8 +4,8 @@ import { mergeBackup } from './backup.js';
 
 // Other apps can share this web address, so the name must be this app's own.
 const DATABASE = 'up-the-leagues';
-const VERSION = 2;
-const STORES = ['answers', 'matches', 'settings'];
+const VERSION = 3;
+const STORES = ['answers', 'matches', 'seasons', 'settings'];
 
 function finished(transaction) {
   return new Promise((resolve, reject) => {
@@ -30,6 +30,7 @@ function openDatabase() {
       request.result.createObjectStore('settings', { keyPath: 'key' });
     }
     if (oldVersion < 2) request.result.createObjectStore('matches', { keyPath: 'id' });
+    if (oldVersion < 3) request.result.createObjectStore('seasons', { keyPath: 'id' });
   };
   return result(request);
 }
@@ -62,6 +63,10 @@ export async function openStore() {
     // A match is saved when it starts and again when it finishes.
     saveMatch: (match, now = Date.now()) => write('matches', 'put', { ...match, updatedAt: now }),
     allMatches: () => result(read('matches').getAll()),
+
+    // A season is saved once, when it starts. add() refuses to overwrite one.
+    addSeason: (season) => write('seasons', 'add', season),
+    allSeasons: () => result(read('seasons').getAll()),
 
     async getSetting(key) {
       return (await result(read('settings').get(key)))?.value;

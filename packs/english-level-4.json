@@ -1,0 +1,172 @@
+[
+  {
+    "id": "english-l4-001",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 4,
+    "question": "Which sentence is punctuated correctly?",
+    "options": [
+      "\"Come here, said Dad, and bring your boots.\"",
+      "\"Come here,\" said Dad, \"And bring your boots\".",
+      "\"Come here\" said Dad, \"and bring your boots.\"",
+      "\"Come here,\" said Dad, \"and bring your boots.\""
+    ],
+    "answer": "\"Come here,\" said Dad, \"and bring your boots.\"",
+    "explanation": "The comma goes inside the speech marks, and the second part has a small letter because it carries on the same sentence.",
+    "hint": "Look at where the commas and capital letters go.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-002",
+    "subject": "english",
+    "topic": "inference",
+    "level": 4,
+    "question": "'Tom checked his phone again, sighed, and looked at the empty road.' What can you infer?",
+    "options": [
+      "He's learning to drive",
+      "He's lost his phone",
+      "He's waiting for someone who's late",
+      "He's excited about a trip"
+    ],
+    "answer": "He's waiting for someone who's late",
+    "explanation": "Checking again, sighing and an empty road all suggest waiting. Inferring means working out what isn't said directly.",
+    "hint": "Why would someone keep checking and sighing?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-003",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 4,
+    "question": "Which sentence is grammatically correct?",
+    "options": [
+      "Neither of the players weren't injured.",
+      "Neither of the player was injured.",
+      "Neither of the players were injure.",
+      "Neither of the players was injured."
+    ],
+    "answer": "Neither of the players was injured.",
+    "explanation": "'Neither' means 'not one', so it takes the singular verb 'was'. Adding 'not' would make a double negative.",
+    "hint": "Neither means 'not one'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-004",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 4,
+    "question": "Which technique is used in 'the silver snake of the river slid through the valley'?",
+    "options": [
+      "Onomatopoeia",
+      "Metaphor",
+      "Simile",
+      "Hyperbole"
+    ],
+    "answer": "Metaphor",
+    "explanation": "The river is said to be a snake, without 'like' or 'as'. There's also sibilance in the repeated S sounds.",
+    "hint": "It doesn't use 'like' or 'as'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-005",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 4,
+    "question": "A character says 'What lovely weather!' while standing in a storm. What is this an example of?",
+    "options": [
+      "A pun",
+      "Irony",
+      "Alliteration",
+      "Foreshadowing"
+    ],
+    "answer": "Irony",
+    "explanation": "They mean the opposite of what they say. Said to mock somebody, it would be sarcasm.",
+    "hint": "They mean the opposite.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-006",
+    "subject": "english",
+    "topic": "structure",
+    "level": 4,
+    "question": "What does foreshadowing do in a story?",
+    "options": [
+      "Goes back to an earlier time",
+      "Hints at something that will happen later",
+      "Ends on an unanswered question",
+      "Describes the weather"
+    ],
+    "answer": "Hints at something that will happen later",
+    "explanation": "A dark cloud or a nervous comment early on can prepare the reader for trouble. Going back in time is a flashback.",
+    "hint": "Look at the first part of the word.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-007",
+    "subject": "english",
+    "topic": "clauses",
+    "level": 4,
+    "question": "What does the relative clause tell you in 'My cousin, who lives in Leeds, plays the drums'?",
+    "options": [
+      "Who the speaker is",
+      "What the cousin plays",
+      "Where the cousin lives",
+      "How old the cousin is"
+    ],
+    "answer": "Where the cousin lives",
+    "explanation": "The relative clause is 'who lives in Leeds'. You could take it out and the sentence would still work.",
+    "hint": "It starts with 'who'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-008",
+    "subject": "english",
+    "topic": "spelling",
+    "level": 4,
+    "question": "Which sentence uses every word correctly?",
+    "options": [
+      "They're over there with their dog.",
+      "There over their with they're dog.",
+      "They're over their with there dog.",
+      "Their over there with they're dog."
+    ],
+    "answer": "They're over there with their dog.",
+    "explanation": "They're means 'they are', there is a place, and their means belonging to them.",
+    "hint": "Try swapping in 'they are'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-009",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 4,
+    "question": "What is it called when a sentence in a poem runs on past the end of a line without a pause?",
+    "options": [
+      "Rhyme",
+      "Enjambment",
+      "A refrain",
+      "Assonance"
+    ],
+    "answer": "Enjambment",
+    "explanation": "Poets use it to speed up the rhythm or make you want to read the next line.",
+    "hint": "It comes from a French word for striding over.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-010",
+    "subject": "english",
+    "topic": "persuasion",
+    "level": 4,
+    "question": "Which technique does 'Safer, cleaner, greener streets' use?",
+    "options": [
+      "A statistic",
+      "A rhetorical question",
+      "A list of three",
+      "An anecdote"
+    ],
+    "answer": "A list of three",
+    "explanation": "Three similar words in a row are memorable. You'll spot it in adverts and speeches.",
+    "hint": "Count the describing words.",
+    "checkBy": null
+  }
+]

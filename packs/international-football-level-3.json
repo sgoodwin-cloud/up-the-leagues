@@ -1,0 +1,172 @@
+[
+  {
+    "id": "international-football-l3-001",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Who scored a hat-trick for England in the 1966 World Cup final?",
+    "options": [
+      "Jimmy Greaves",
+      "Bobby Charlton",
+      "Geoff Hurst",
+      "Martin Peters"
+    ],
+    "answer": "Geoff Hurst",
+    "explanation": "Hurst scored three and Martin Peters got the other in a 4-2 win.",
+    "hint": "He played for West Ham.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-002",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Who was the England captain who lifted the World Cup in 1966?",
+    "options": [
+      "Gordon Banks",
+      "Bobby Moore",
+      "Geoff Hurst",
+      "Bobby Charlton"
+    ],
+    "answer": "Bobby Moore",
+    "explanation": "Moore was a West Ham defender. His statue stands outside Wembley.",
+    "hint": "His statue stands outside Wembley.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-003",
+    "subject": "international-football",
+    "topic": "awards",
+    "level": 3,
+    "question": "Who won the Golden Boot at the 2018 World Cup, with six goals?",
+    "options": [
+      "Romelu Lukaku",
+      "Kylian Mbappé",
+      "Cristiano Ronaldo",
+      "Harry Kane"
+    ],
+    "answer": "Harry Kane",
+    "explanation": "Kane was the first England player to win it since Gary Lineker in 1986.",
+    "hint": "England reached the semi-finals that year.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-004",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "What was the score when Germany beat the hosts, Brazil, in the 2014 World Cup semi-final?",
+    "options": [
+      "3-0",
+      "5-2",
+      "7-1",
+      "4-1"
+    ],
+    "answer": "7-1",
+    "explanation": "Germany were 5-0 up inside half an hour. They went on to win the tournament.",
+    "hint": "Germany were 5-0 up after half an hour.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-005",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 3,
+    "question": "Which country were surprise winners of Euro 2004?",
+    "options": [
+      "Greece",
+      "Czech Republic",
+      "Turkey",
+      "Denmark"
+    ],
+    "answer": "Greece",
+    "explanation": "Greece beat the hosts, Portugal, 1-0 in the final. They had never won a match at a major tournament before.",
+    "hint": "They beat Portugal in the final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-006",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Which country hosted the first World Cup, in 1930?",
+    "options": [
+      "Italy",
+      "Uruguay",
+      "England",
+      "Brazil"
+    ],
+    "answer": "Uruguay",
+    "explanation": "Uruguay won it too, beating Argentina 4-2 in the final.",
+    "hint": "It's in South America, and the hosts won.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-007",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Who scored a hat-trick in the 2022 World Cup final but still lost?",
+    "options": [
+      "Lionel Messi",
+      "Kylian Mbappé",
+      "Neymar",
+      "Olivier Giroud"
+    ],
+    "answer": "Kylian Mbappé",
+    "explanation": "It finished 3-3, then Argentina beat France on penalties.",
+    "hint": "He plays for France.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-008",
+    "subject": "international-football",
+    "topic": "records",
+    "level": 3,
+    "question": "Just Fontaine set the record for goals at one World Cup in 1958. How many did he score?",
+    "options": [
+      "8",
+      "13",
+      "10",
+      "16"
+    ],
+    "answer": "13",
+    "explanation": "The France striker did it in only six matches. No one has beaten it since.",
+    "hint": "It's an unlucky number.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l3-009",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Which team was Diego Maradona's 'Hand of God' goal scored against in 1986?",
+    "options": [
+      "Brazil",
+      "England",
+      "West Germany",
+      "Belgium"
+    ],
+    "answer": "England",
+    "explanation": "Maradona punched it in during the quarter-final. Four minutes later he dribbled past half the team and scored again.",
+    "hint": "Peter Shilton was in goal.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-010",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 3,
+    "question": "Who scored England's extra-time winner in the final of the Women's Euros in 2022?",
+    "options": [
+      "Ella Toone",
+      "Beth Mead",
+      "Chloe Kelly",
+      "Alessia Russo"
+    ],
+    "answer": "Chloe Kelly",
+    "explanation": "England beat Germany 2-1 at Wembley. Ella Toone scored their first goal.",
+    "hint": "She also scored the winning penalty in the 2025 final.",
+    "checkBy": null
+  }
+]

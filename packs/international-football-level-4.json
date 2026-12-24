@@ -1,0 +1,172 @@
+[
+  {
+    "id": "international-football-l4-001",
+    "subject": "international-football",
+    "topic": "firsts",
+    "level": 4,
+    "question": "Which was the first African team to reach a men's World Cup semi-final?",
+    "options": [
+      "Senegal",
+      "Morocco",
+      "Cameroon",
+      "Ghana"
+    ],
+    "answer": "Morocco",
+    "explanation": "They beat Spain and Portugal on the way in 2022, then lost to France.",
+    "hint": "They did it in 2022.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-002",
+    "subject": "international-football",
+    "topic": "shocks",
+    "level": 4,
+    "question": "Which country shocked England 1-0 at the 1950 World Cup?",
+    "options": [
+      "Northern Ireland",
+      "USA",
+      "Iceland",
+      "South Korea"
+    ],
+    "answer": "USA",
+    "explanation": "Joe Gaetjens scored the goal in Belo Horizonte. The American team was mostly part-timers.",
+    "hint": "Football isn't that country's most popular sport.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-003",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Who won the World Cup as France's captain in 1998 and as their manager in 2018?",
+    "options": [
+      "Arsène Wenger",
+      "Didier Deschamps",
+      "Zinedine Zidane",
+      "Laurent Blanc"
+    ],
+    "answer": "Didier Deschamps",
+    "explanation": "Only Mário Zagallo of Brazil and Franz Beckenbauer of Germany had won it both ways before him.",
+    "hint": "He was a defensive midfielder.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-004",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 4,
+    "question": "Which country won Euro 1992 after being called up at the last minute?",
+    "options": [
+      "Sweden",
+      "Denmark",
+      "Czechoslovakia",
+      "Netherlands"
+    ],
+    "answer": "Denmark",
+    "explanation": "They took the place of Yugoslavia, who were banned because of war, and beat Germany 2-0 in the final.",
+    "hint": "It's in Scandinavia.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-005",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 4,
+    "question": "Who beat England 1-0 in the 2023 Women's World Cup final?",
+    "options": [
+      "Germany",
+      "Australia",
+      "USA",
+      "Spain"
+    ],
+    "answer": "Spain",
+    "explanation": "Olga Carmona scored in Sydney. It was Spain's first Women's World Cup.",
+    "hint": "England got revenge in the Euro 2025 final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-006",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Who is the youngest player to score in a men's World Cup final?",
+    "options": [
+      "Pelé",
+      "Kylian Mbappé",
+      "Michael Owen",
+      "Lionel Messi"
+    ],
+    "answer": "Pelé",
+    "explanation": "He was 17 when he scored twice for Brazil against Sweden in 1958. Mbappé was 19 in 2018.",
+    "hint": "It happened in 1958.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l4-007",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Which player was sent off for a headbutt in the 2006 World Cup final?",
+    "options": [
+      "Francesco Totti",
+      "Marco Materazzi",
+      "Zinedine Zidane",
+      "Thierry Henry"
+    ],
+    "answer": "Zinedine Zidane",
+    "explanation": "It was his last ever match. Italy went on to beat France on penalties.",
+    "hint": "It was the last match of his career.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-008",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Which England player famously cried after a yellow card in the 1990 World Cup semi-final?",
+    "options": [
+      "Gary Lineker",
+      "Chris Waddle",
+      "Stuart Pearce",
+      "Paul Gascoigne"
+    ],
+    "answer": "Paul Gascoigne",
+    "explanation": "The booking meant he'd miss the final. England lost to West Germany on penalties, so there wasn't one to miss.",
+    "hint": "His nickname was Gazza.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-009",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Whose header did Gordon Banks save in 1970, in what many call the greatest save ever?",
+    "options": [
+      "Jairzinho",
+      "Eusébio",
+      "Gerd Müller",
+      "Pelé"
+    ],
+    "answer": "Pelé",
+    "explanation": "Pelé had already started to celebrate. Brazil still won the group match 1-0.",
+    "hint": "He played for Brazil and wore number 10.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-010",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Whose deliberate handball on the line stopped Ghana reaching the 2010 World Cup semi-finals?",
+    "options": [
+      "Edinson Cavani",
+      "Thierry Henry",
+      "Luis Suárez",
+      "Diego Forlán"
+    ],
+    "answer": "Luis Suárez",
+    "explanation": "He was sent off, but Ghana missed the penalty in the last minute of extra time. Uruguay won the shoot-out.",
+    "hint": "He later played for Liverpool.",
+    "checkBy": null
+  }
+]

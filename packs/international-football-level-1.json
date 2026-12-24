@@ -1,0 +1,172 @@
+[
+  {
+    "id": "international-football-l1-001",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 1,
+    "question": "How often is the men's World Cup held?",
+    "options": [
+      "Every four years",
+      "Every year",
+      "Every five years",
+      "Every two years"
+    ],
+    "answer": "Every four years",
+    "explanation": "It's been every four years since 1930, apart from 1942 and 1946 because of the Second World War.",
+    "hint": "It was held in 2018, 2022 and 2026.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-002",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 1,
+    "question": "What is the England men's team's nickname?",
+    "options": [
+      "The Bulldogs",
+      "The Red Dragons",
+      "The Three Crowns",
+      "The Three Lions"
+    ],
+    "answer": "The Three Lions",
+    "explanation": "It comes from the three lions on the England badge.",
+    "hint": "Look at the badge.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-003",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 1,
+    "question": "What is the England women's team's nickname?",
+    "options": [
+      "The Roses",
+      "The Matildas",
+      "The Lionesses",
+      "The Queens"
+    ],
+    "answer": "The Lionesses",
+    "explanation": "It's a version of the men's nickname, the Three Lions. The Matildas are Australia.",
+    "hint": "It's a female animal.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-004",
+    "subject": "international-football",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Where do the England men's team play most of their home games?",
+    "options": [
+      "Twickenham",
+      "Villa Park",
+      "Old Trafford",
+      "Wembley Stadium"
+    ],
+    "answer": "Wembley Stadium",
+    "explanation": "The new Wembley opened in 2007 and has about 90,000 seats.",
+    "hint": "It has a giant arch.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l1-005",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 1,
+    "question": "What colour is Brazil's home shirt?",
+    "options": [
+      "Green",
+      "Yellow",
+      "Blue",
+      "White"
+    ],
+    "answer": "Yellow",
+    "explanation": "Brazil wear yellow shirts with green trim and blue shorts, all colours from their flag.",
+    "hint": "It's a colour in the middle of their flag.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-006",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 1,
+    "question": "Which country did Lionel Messi win the World Cup with?",
+    "options": [
+      "Portugal",
+      "Argentina",
+      "Spain",
+      "Brazil"
+    ],
+    "answer": "Argentina",
+    "explanation": "Messi was captain when Argentina won in 2022. He spent most of his club career in Spain, at Barcelona.",
+    "hint": "They play in light blue and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-007",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 1,
+    "question": "What colour do the Netherlands traditionally play in?",
+    "options": [
+      "Red",
+      "Orange",
+      "Yellow",
+      "Green"
+    ],
+    "answer": "Orange",
+    "explanation": "Orange is the colour of the Dutch royal family, the House of Orange.",
+    "hint": "It's also a fruit.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-008",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 1,
+    "question": "Who won the men's World Cup in 1966?",
+    "options": [
+      "Italy",
+      "West Germany",
+      "England",
+      "Brazil"
+    ],
+    "answer": "England",
+    "explanation": "England beat West Germany 4-2 at Wembley. It's still the only time they've won it.",
+    "hint": "The final was at Wembley.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-009",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 1,
+    "question": "What is the main tournament for Europe's national teams called?",
+    "options": [
+      "The Euros",
+      "The Six Nations",
+      "The Copa América",
+      "The Champions League"
+    ],
+    "answer": "The Euros",
+    "explanation": "Its full name is the European Championship. The Copa América is for South American teams.",
+    "hint": "It's short for European Championship.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-010",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 1,
+    "question": "Three countries hosted the 2026 men's World Cup together. Which three?",
+    "options": [
+      "USA, Brazil and Mexico",
+      "USA, Canada and Mexico",
+      "England, Scotland and Wales",
+      "Spain, Portugal and Morocco"
+    ],
+    "answer": "USA, Canada and Mexico",
+    "explanation": "It was the first World Cup shared by three countries. The final was near New York.",
+    "hint": "They're all in North America.",
+    "checkBy": null
+  }
+]

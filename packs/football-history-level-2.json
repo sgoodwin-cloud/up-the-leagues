@@ -1,0 +1,172 @@
+[
+  {
+    "id": "football-history-l2-001",
+    "subject": "football-history",
+    "topic": "organisations",
+    "level": 2,
+    "question": "In which year was the Football Association formed?",
+    "options": [
+      "1992",
+      "1066",
+      "1863",
+      "1930"
+    ],
+    "answer": "1863",
+    "explanation": "Clubs met in a London pub to agree one set of rules. The World Cup started in 1930 and the Premier League in 1992.",
+    "hint": "It was during Queen Victoria's reign.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-002",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 2,
+    "question": "How many points did a team get for a win in England before 1981?",
+    "options": [
+      "One",
+      "Three",
+      "Two",
+      "Four"
+    ],
+    "answer": "Two",
+    "explanation": "It went up to three in 1981 to encourage teams to attack instead of settling for a draw.",
+    "hint": "It's fewer than now, but more than for a draw.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-003",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 2,
+    "question": "The first Wembley final, in 1923, is named after the police animal that helped clear the pitch. What was it?",
+    "options": [
+      "A grey donkey",
+      "A brown horse",
+      "A white horse",
+      "A black dog"
+    ],
+    "answer": "A white horse",
+    "explanation": "Far too many fans got in and spilled onto the pitch. PC George Scorey and his horse Billie helped move them back.",
+    "hint": "The police officer was riding it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-004",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 2,
+    "question": "Which club's young team of the 1950s was known as the Busby Babes?",
+    "options": [
+      "Manchester United",
+      "Liverpool",
+      "Leeds United",
+      "Wolves"
+    ],
+    "answer": "Manchester United",
+    "explanation": "They were named after their manager, Matt Busby. Eight of the players died in the Munich air disaster in 1958.",
+    "hint": "Their manager was Matt Busby.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-005",
+    "subject": "football-history",
+    "topic": "internationals",
+    "level": 2,
+    "question": "Which two countries played the first official international, in 1872?",
+    "options": [
+      "England and Wales",
+      "France and Germany",
+      "England and Ireland",
+      "Scotland and England"
+    ],
+    "answer": "Scotland and England",
+    "explanation": "It was played in Glasgow and finished 0-0.",
+    "hint": "It was played in Glasgow.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-006",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 2,
+    "question": "What have goalkeepers not been allowed to do since 1992?",
+    "options": [
+      "Take goal kicks",
+      "Leave the penalty area",
+      "Throw the ball past halfway",
+      "Pick up a deliberate back-pass from a team-mate's foot"
+    ],
+    "answer": "Pick up a deliberate back-pass from a team-mate's foot",
+    "explanation": "Before that, teams could waste time by passing back to the keeper over and over again.",
+    "hint": "It stopped teams wasting time.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-007",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "The World Cup trophy was stolen in London in 1966. Who found it?",
+    "options": [
+      "A schoolgirl called Mary",
+      "A cat called Whiskers",
+      "A dog called Pickles",
+      "A bus driver called Ken"
+    ],
+    "answer": "A dog called Pickles",
+    "explanation": "Pickles sniffed it out on a walk in south London. It was wrapped in newspaper.",
+    "hint": "It was found on a walk.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-008",
+    "subject": "football-history",
+    "topic": "equipment",
+    "level": 2,
+    "question": "What was stretched between the posts before goals had crossbars?",
+    "options": [
+      "Barbed wire",
+      "A net",
+      "A wooden plank",
+      "Tape"
+    ],
+    "answer": "Tape",
+    "explanation": "Tape was added in 1866, and crossbars came along about nine years later.",
+    "hint": "It's thin, and you might stick a parcel with it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-009",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 2,
+    "question": "What was added to football's rules in 1891 to punish fouls near the goal?",
+    "options": [
+      "The corner kick",
+      "The penalty kick",
+      "The red card",
+      "The sin bin"
+    ],
+    "answer": "The penalty kick",
+    "explanation": "It came in after a run of deliberate fouls and handballs that stopped certain goals.",
+    "hint": "It's now taken from 12 yards.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-010",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "What was the first World Cup trophy named after?",
+    "options": [
+      "Henri Delaunay, a French referee",
+      "Pelé, a Brazilian striker",
+      "Uruguay, the first hosts",
+      "Jules Rimet, a FIFA president"
+    ],
+    "answer": "Jules Rimet, a FIFA president",
+    "explanation": "Brazil were given it for good in 1970 after winning their third World Cup.",
+    "hint": "It was named after a person who ran FIFA.",
+    "checkBy": null
+  }
+]

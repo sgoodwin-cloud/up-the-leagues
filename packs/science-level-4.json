@@ -1,0 +1,183 @@
+[
+  {
+    "id": "science-l4-001",
+    "subject": "science",
+    "topic": "speed",
+    "level": 4,
+    "question": "A runner goes 200 m in 40 s, rests for 10 s, then runs another 200 m in 30 s. What is their average speed for the whole time?",
+    "options": [
+      "6 m/s",
+      "5 m/s",
+      "4 m/s",
+      "5.7 m/s"
+    ],
+    "answer": "5 m/s",
+    "explanation": "Average speed is total distance ÷ total time, including the rest: 400 ÷ 80 = 5.",
+    "hint": "Don't leave out the rest.",
+    "variant": {
+      "question": "A cyclist goes 300 m in 40 s, stops for 20 s, then rides another 300 m in 40 s. What is their average speed for the whole time?",
+      "options": [
+        "5 m/s",
+        "3 m/s",
+        "7.5 m/s",
+        "6 m/s"
+      ],
+      "answer": "6 m/s",
+      "explanation": "Average speed is total distance ÷ total time, including the stop: 600 ÷ 100 = 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-002",
+    "subject": "science",
+    "topic": "density",
+    "level": 4,
+    "question": "Water has a density of 1 g/cm³. A block has a mass of 90 g and a volume of 100 cm³. What will it do in water?",
+    "options": [
+      "Sink, because it's heavier than 1 g",
+      "Float, because its density is less than water's",
+      "Sink, because its density is more than water's",
+      "Float, because it's bigger than 1 cm³"
+    ],
+    "answer": "Float, because its density is less than water's",
+    "explanation": "Its density is 90 ÷ 100 = 0.9 g/cm³. Anything less dense than water floats.",
+    "hint": "Work out the block's density first.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-003",
+    "subject": "science",
+    "topic": "forces",
+    "level": 4,
+    "question": "A car is driving at a steady 30 mph in a straight line. What do you know about the forces on it?",
+    "options": [
+      "They're balanced",
+      "Friction is bigger",
+      "There are no forces on it",
+      "The forward force is bigger"
+    ],
+    "answer": "They're balanced",
+    "explanation": "Steady speed in a straight line means no resultant force. The engine's push is matched by friction and air resistance.",
+    "hint": "It isn't speeding up or slowing down.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-004",
+    "subject": "science",
+    "topic": "separating-mixtures",
+    "level": 4,
+    "question": "You have a mixture of sand and salt. What's the right order to get both back, dry?",
+    "options": [
+      "Evaporate, dissolve, filter",
+      "Dissolve, filter, evaporate",
+      "Dissolve, evaporate, filter",
+      "Filter, dissolve, evaporate"
+    ],
+    "answer": "Dissolve, filter, evaporate",
+    "explanation": "Only the salt dissolves in water. Filtering catches the sand, then evaporating the water leaves the salt.",
+    "hint": "Only one of them dissolves in water.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-005",
+    "subject": "science",
+    "topic": "experiments",
+    "level": 4,
+    "question": "A class tests whether light affects how fast cress grows. What should they keep the same?",
+    "options": [
+      "The amount of light",
+      "Nothing at all",
+      "The height of the cress",
+      "The water and temperature"
+    ],
+    "answer": "The water and temperature",
+    "explanation": "In a fair test you change one thing, here the light, and keep everything else the same. The height is what they measure.",
+    "hint": "It's about making a fair test.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-006",
+    "subject": "science",
+    "topic": "plants",
+    "level": 4,
+    "question": "A plant is kept in the dark for two days, then one of its leaves is tested for starch. There is none. Why?",
+    "options": [
+      "It took in too much oxygen",
+      "It couldn't photosynthesise, so it used up its starch",
+      "Starch turns green in the dark",
+      "Its roots stopped taking in water"
+    ],
+    "answer": "It couldn't photosynthesise, so it used up its starch",
+    "explanation": "Plants make glucose in the light and store some as starch. In the dark they use up what they've stored.",
+    "hint": "What do plants need light for?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-007",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 4,
+    "question": "What happens to your heart rate when you sprint, and why?",
+    "options": [
+      "It goes up, to cool your muscles",
+      "It stays the same, but you breathe faster",
+      "It goes down, to save energy",
+      "It goes up, to get more oxygen to your muscles"
+    ],
+    "answer": "It goes up, to get more oxygen to your muscles",
+    "explanation": "Working muscles need more oxygen and glucose for respiration, and the blood carries both.",
+    "hint": "Think about what muscles need for respiration.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-008",
+    "subject": "science",
+    "topic": "chemical-changes",
+    "level": 4,
+    "question": "Magnesium burns in air and the ash weighs more than the metal did. Why?",
+    "options": [
+      "Smoke has settled on it",
+      "Oxygen has joined on to it",
+      "Heat adds mass",
+      "The metal has melted"
+    ],
+    "answer": "Oxygen has joined on to it",
+    "explanation": "Magnesium reacts with oxygen to make magnesium oxide. The extra mass is the oxygen.",
+    "hint": "What does it react with in the air?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-009",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 4,
+    "question": "A series circuit has one battery and two bulbs. The current next to the battery is 0.4 A. What is it between the bulbs?",
+    "options": [
+      "0.8 A",
+      "0 A",
+      "0.2 A",
+      "0.4 A"
+    ],
+    "answer": "0.4 A",
+    "explanation": "Current is the same all the way round a series circuit. It doesn't get used up.",
+    "hint": "Current doesn't get used up.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-010",
+    "subject": "science",
+    "topic": "space",
+    "level": 4,
+    "question": "Why is it summer in the UK in July?",
+    "options": [
+      "The UK is tilted towards the Sun",
+      "The Earth is closest to the Sun",
+      "The Earth spins more slowly",
+      "The Sun gives out more heat"
+    ],
+    "answer": "The UK is tilted towards the Sun",
+    "explanation": "The tilt gives longer days and more direct sunlight. The Earth is actually furthest from the Sun in early July.",
+    "hint": "It has nothing to do with distance.",
+    "checkBy": null
+  }
+]

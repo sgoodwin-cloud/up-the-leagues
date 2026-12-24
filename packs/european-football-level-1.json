@@ -1,0 +1,172 @@
+[
+  {
+    "id": "european-football-l1-001",
+    "subject": "european-football",
+    "topic": "competitions",
+    "level": 1,
+    "question": "Which competition do Europe's best club teams play in each season?",
+    "options": [
+      "Carabao Cup",
+      "Champions League",
+      "Nations League",
+      "World Cup"
+    ],
+    "answer": "Champions League",
+    "explanation": "Clubs qualify for the Champions League by finishing near the top of their own country's league.",
+    "hint": "It used to be called the European Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-002",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which country do Real Madrid play in?",
+    "options": [
+      "Italy",
+      "Spain",
+      "Portugal",
+      "Argentina"
+    ],
+    "answer": "Spain",
+    "explanation": "Madrid is the capital of Spain, and Real Madrid play in its top division, La Liga.",
+    "hint": "Barcelona are their biggest rivals.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-003",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which country do Bayern Munich play in?",
+    "options": [
+      "Austria",
+      "Switzerland",
+      "Netherlands",
+      "Germany"
+    ],
+    "answer": "Germany",
+    "explanation": "Munich is a city in southern Germany. Bayern is the German name for the region around it, Bavaria.",
+    "hint": "Their league is the Bundesliga.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-004",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which country do Juventus play in?",
+    "options": [
+      "Italy",
+      "Spain",
+      "France",
+      "Portugal"
+    ],
+    "answer": "Italy",
+    "explanation": "Juventus are from Turin, in the north of Italy.",
+    "hint": "Their league is Serie A.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-005",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club's home ground is the Camp Nou?",
+    "options": [
+      "Benfica",
+      "Real Madrid",
+      "AC Milan",
+      "Barcelona"
+    ],
+    "answer": "Barcelona",
+    "explanation": "Camp Nou means 'new ground' in Catalan, the language spoken in Barcelona.",
+    "hint": "They wear blue and dark red stripes.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l1-006",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "What colour is Real Madrid's traditional home shirt?",
+    "options": [
+      "Red",
+      "Yellow",
+      "White",
+      "Blue"
+    ],
+    "answer": "White",
+    "explanation": "Their all-white kit is why they're nicknamed Los Blancos, which means 'the whites'.",
+    "hint": "Their nickname is Los Blancos.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-007",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which city are PSG from?",
+    "options": [
+      "Prague",
+      "Pisa",
+      "Paris",
+      "Porto"
+    ],
+    "answer": "Paris",
+    "explanation": "PSG is short for Paris Saint-Germain. Saint-Germain-en-Laye is a town just outside Paris.",
+    "hint": "It's what the P stands for.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-008",
+    "subject": "european-football",
+    "topic": "leagues",
+    "level": 1,
+    "question": "What is the top division in Spain called?",
+    "options": [
+      "Ligue 1",
+      "La Liga",
+      "Serie A",
+      "Bundesliga"
+    ],
+    "answer": "La Liga",
+    "explanation": "La Liga simply means 'the league' in Spanish.",
+    "hint": "It's Spanish for 'the league'.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-009",
+    "subject": "european-football",
+    "topic": "leagues",
+    "level": 1,
+    "question": "What is the top division in Germany called?",
+    "options": [
+      "Bundesliga",
+      "Serie A",
+      "Eredivisie",
+      "La Liga"
+    ],
+    "answer": "Bundesliga",
+    "explanation": "Bundesliga means 'federal league' in German.",
+    "hint": "Borussia Dortmund play in it.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-010",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which two clubs share the San Siro stadium?",
+    "options": [
+      "Real Madrid and Atlético Madrid",
+      "Roma and Lazio",
+      "AC Milan and Inter",
+      "Juventus and Torino"
+    ],
+    "answer": "AC Milan and Inter",
+    "explanation": "Both Milan clubs play home games there, so either of them can be the home team in the derby.",
+    "hint": "They're both from the same Italian city.",
+    "checkBy": "2027-06-30"
+  }
+]

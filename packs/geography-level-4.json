@@ -1,0 +1,183 @@
+[
+  {
+    "id": "geography-l4-001",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 4,
+    "question": "On a 1:25,000 map, a footpath is 6 cm long. How long is it in real life?",
+    "options": [
+      "2.5 km",
+      "1.5 km",
+      "6 km",
+      "15 km"
+    ],
+    "answer": "1.5 km",
+    "explanation": "6 x 25,000 = 150,000 cm. That's 1,500 m, which is 1.5 km.",
+    "hint": "1 cm on this map is 250 m.",
+    "variant": {
+      "question": "On a 1:25,000 map, a footpath is 10 cm long. How long is it in real life?",
+      "options": [
+        "1 km",
+        "25 km",
+        "10 km",
+        "2.5 km"
+      ],
+      "answer": "2.5 km",
+      "explanation": "10 x 25,000 = 250,000 cm. That's 2,500 m, which is 2.5 km."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-002",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 4,
+    "question": "The contour lines on one side of a hill are very close together. What does that tell you?",
+    "options": [
+      "That side is flat",
+      "That side is lower",
+      "That side is steep",
+      "That side is wooded"
+    ],
+    "answer": "That side is steep",
+    "explanation": "Each line is a change in height, so lots of lines in a short distance means a steep slope.",
+    "hint": "Each line is a step up in height.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-003",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 4,
+    "question": "What happens on the outside of a river bend?",
+    "options": [
+      "Fast water wears the bank away",
+      "The river gets shallower",
+      "Nothing changes",
+      "Slow water drops sand"
+    ],
+    "answer": "Fast water wears the bank away",
+    "explanation": "Fast water on the outside erodes the bank into a river cliff. Slow water on the inside drops sand and stones.",
+    "hint": "The water moves fastest there.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-004",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 4,
+    "question": "Trees are cut down on the hills above a town. Why might flooding get worse?",
+    "options": [
+      "The river gets deeper",
+      "Rain reaches the river faster",
+      "Trees hold back the wind",
+      "It rains more often"
+    ],
+    "answer": "Rain reaches the river faster",
+    "explanation": "Leaves catch rain and roots soak it up. Without them, more water runs straight off the land into the river.",
+    "hint": "Think about what trees do with rain.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-005",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 4,
+    "question": "Put these in the order they form from a headland: arch, cave, stack.",
+    "options": [
+      "Arch, cave, stack",
+      "Cave, arch, stack",
+      "Cave, stack, arch",
+      "Stack, arch, cave"
+    ],
+    "answer": "Cave, arch, stack",
+    "explanation": "Waves cut a cave, which breaks through to make an arch. When the top falls in, a stack is left standing.",
+    "hint": "It starts with a hole.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-006",
+    "subject": "geography",
+    "topic": "development",
+    "level": 4,
+    "question": "Why isn't income alone a good way to judge how developed a country is?",
+    "options": [
+      "Income never changes",
+      "It hides health, education and inequality",
+      "Every country earns the same",
+      "It's impossible to measure"
+    ],
+    "answer": "It hides health, education and inequality",
+    "explanation": "An average can look high even if most people are poor, so measures like life expectancy and literacy are used too.",
+    "hint": "Think about what money doesn't show.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-007",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 4,
+    "question": "Why do some people choose to live near volcanoes?",
+    "options": [
+      "Eruptions never happen twice",
+      "The soil is fertile for farming",
+      "It's always warmer",
+      "There are no earthquakes there"
+    ],
+    "answer": "The soil is fertile for farming",
+    "explanation": "Volcanic ash breaks down into rich soil. Tourism and geothermal energy bring jobs too.",
+    "hint": "Think about farming.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-008",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 4,
+    "question": "Why is the west of the UK usually wetter than the east?",
+    "options": [
+      "The east is nearer the Equator",
+      "The west has more rivers",
+      "Damp air from the Atlantic rises over the western hills",
+      "The sun is weaker in the west"
+    ],
+    "answer": "Damp air from the Atlantic rises over the western hills",
+    "explanation": "The air cools as it rises, so the water in it condenses and falls as rain. The east gets drier air.",
+    "hint": "Most of the UK's wind comes from the Atlantic.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-009",
+    "subject": "geography",
+    "topic": "population",
+    "level": 4,
+    "question": "A town has 500 births, 300 deaths, 100 people moving in and 250 moving out this year. What happens to its population?",
+    "options": [
+      "It goes up by 50",
+      "It goes up by 350",
+      "It goes up by 200",
+      "It goes down by 150"
+    ],
+    "answer": "It goes up by 50",
+    "explanation": "Births minus deaths is +200. People moving in minus moving out is -150. Together that's +50.",
+    "hint": "Do births and deaths first, then moving in and out.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-010",
+    "subject": "geography",
+    "topic": "climate-change",
+    "level": 4,
+    "question": "Which of these makes up most of the extra greenhouse gas people add to the air?",
+    "options": [
+      "Nitrogen from the soil",
+      "Carbon dioxide from burning fossil fuels",
+      "Oxygen from trees",
+      "Steam from kettles"
+    ],
+    "answer": "Carbon dioxide from burning fossil fuels",
+    "explanation": "Burning coal, oil and gas releases carbon that was locked underground for millions of years.",
+    "hint": "Think about coal, oil and gas.",
+    "checkBy": null
+  }
+]

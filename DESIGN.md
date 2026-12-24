@@ -1,8 +1,8 @@
 # Up the Leagues: design doc
 
-**Status:** Milestone 1 built. The real-world check on the player's computer and phone is left
+**Status:** Milestones 1 and 2 built. The real-world checks on the player's computer and phone are left
 **Name:** working title, may change before launch
-**Last updated:** 23 December 2026
+**Last updated:** 24 December 2026
 
 This is the single source of truth for the design. Update it when a decision changes. Never paste app code into it.
 
@@ -75,8 +75,13 @@ That makes 6 easy, 3 medium and 3 hard, with 9 school and 3 football. The order 
 | Football | 3 |
 
 - The two maths matches go in different blocks, and so do the two science matches.
-- Difficulties rotate between subjects from season to season, so no subject is always the hard one.
+- Difficulties rotate from season to season, so no subject is always the hard one. Maths and science each get one easy match and one harder one, and the harder one swaps between medium and hard. The other five subjects go medium, hard, easy, easy, easy over five seasons.
 - The football categories are Premier League, European club football, International football and Football history. Three play each season. The one that sits out leads off the next season.
+- The fixture list is worked out from the season number, so the same season always has the same fixtures on any device.
+
+### Friendlies
+
+There is one optional friendly per season. It is an easy match in the football category that sits out that season, so it doesn't use up any of that season's questions. It earns no league points, but it counts for ratings and rematches like any other match. If the player isn't promoted, that category's easy match next season can repeat the friendly's questions.
 
 ### Difficulty
 
@@ -95,7 +100,7 @@ The player never picks a difficulty. Every fixture shows a plain Easy, Medium or
 
 ### Weaker subjects
 
-If the player gets fewer than half right over the last 20 answers in a subject, that subject's questions drop one level, never below Level 1. They return to normal at 70% or more over the last 20. The match label stays the same, because it describes difficulty for this player.
+Once a subject has at least 10 answers, if the player gets fewer than half right over the last 20, that subject's questions drop one level, never below Level 1. They return to normal at 70% or more over the last 20, counting only answers since the drop and needing at least 10 of them. The match label stays the same, because it describes difficulty for this player.
 
 ### Promotion
 
@@ -104,7 +109,9 @@ If the player gets fewer than half right over the last 20 answers in a subject, 
 - There is no relegation.
 - In Division 8, reaching 22 wins the title.
 
-22 is a starting guess. Review it after the first full season.
+22 is a starting guess. In a simulation of whole seasons, players of four different strengths were promoted 2%, 47%, 83% and 98% of the time. Review it after the first full season.
+
+If a level has fewer than 10 usable questions, the match uses the nearest lower level that has enough. Divisions 3 and up need more packs before they are properly harder.
 
 ## 4. Rematches: learning from mistakes
 
@@ -128,7 +135,7 @@ The longest-overdue rematches come first. In a match they score like any other q
 
 ## 5. Squad and club
 
-**Squad (Milestone 2):** each subject and football category is a player with a rating from 1 to 99, starting at 50. A right answer adds 1, 2 or 3 for easy, medium or hard. A wrong answer takes off 1. Ratings are for display; the rule in "Weaker subjects" decides question levels.
+**Squad (Milestone 2):** each subject and football category is a player with a rating from 1 to 99, starting at 50. A right answer adds 1, 2 or 3 for easy, medium or hard. A wrong answer takes off 1. A right answer in training adds 1. Ratings count from the start of Season 1. They are for display; the rule in "Weaker subjects" decides question levels.
 
 **Club building (Milestone 4):** the player names the club at the start. Club funds then buy kits, badge designs and stadium upgrades. These are cosmetic only and never make a match easier. Nothing ever costs real money.
 
@@ -170,7 +177,7 @@ This allows a second version with a different theme later, without rewriting the
 
 Packs are JSON files, one per subject and level, such as `packs/maths-level-1.json`. Each file is a list of questions. `packs/index.json` lists every pack, with its subject, group (school or football), level and question count.
 
-There are 101 questions so far. Maths and Premier League have 40 each across Levels 1 to 3. The other 21 are starter questions for the remaining school subjects, held until Milestone 2.
+There are 530 questions so far. At each of Levels 1 to 3, maths, science and Premier League have 20 and the other eight subjects and categories have 10. Level 4 has 10 for each of the eleven.
 
 ```json
 {
@@ -200,13 +207,13 @@ There are 101 questions so far. Maths and Premier League have 40 each across Lev
 
 ### Saved data
 
-Progress is saved on the device first, in IndexedDB. Every answer is a separate record with an ID made on the device, the question ID, the time, the option chosen, whether it was right, whether the variant was used, whether it was in a match or training, and which match. Ratings and the rematch queue are worked out from these records.
+Progress is saved on the device first, in IndexedDB. Every answer is a separate record with an ID made on the device, the question ID, the time, the option chosen, whether it was right, whether the variant was used, whether it was in a match or training, and which match. Ratings, points and the rematch queue are worked out from these records and the finished matches. Each season is saved with its number, division and fixture list.
 
 Chrome and a phone **don't share progress until Milestone 3**. Before then, use one main device. Clearing Chrome's site data or using a guest window loses progress, so Milestone 1 includes an export and import button.
 
 - Other apps on the same GitHub Pages address share the browser's storage, so this app's database and offline files start with `up-the-leagues`, and it only cleans up its own.
 - Safari can delete a site's data after seven days without use, so the app asks the browser to keep it and reminds the player to export once results have gone a week without a backup.
-- Importing a backup only ever adds. Answers are merged by ID, a finished match beats an unfinished one, and otherwise the latest edit wins.
+- Importing a backup only ever adds. Answers are merged by ID, a finished match beats an unfinished one, the earliest start wins for a season, and otherwise the latest edit wins. Backups made before seasons existed still load.
 
 ### Releases
 
@@ -243,7 +250,7 @@ Each milestone should be usable before the next one starts.
 
 One good match, in Chrome and on a phone.
 
-There is no fixture list until Milestone 2, so matches are a repeating run of 30 friendlies. The first six are maths then Premier League, at easy, medium, then hard. After that, every subject plays once at each difficulty. A friendly is skipped while its level has fewer than 10 questions. With 20 questions a level for maths and Premier League and 10 for the others, one full run never repeats a question answered correctly. The 75/25 split starts in Milestone 2, and training shows a score but pays no club funds until Milestone 4.
+There was no fixture list until Milestone 2, so matches were a repeating run of 30 friendlies. Those matches stay in the player's history but don't count towards seasons or ratings. Training shows a score but pays no club funds until Milestone 4.
 
 - [x] Repo, GitHub Pages and installable app shell
 - [x] Name the club
@@ -258,11 +265,11 @@ There is no fixture list until Milestone 2, so matches are a repeating run of 30
 
 ### Milestone 2: First season
 
-- [ ] All seven school subjects and four football categories, Levels 1 to 3
-- [ ] 12-match fixture list with difficulty labels
-- [ ] Points, promotion and the move to the next division
-- [ ] Squad ratings and the weaker-subject rule
-- [ ] Level 4 packs, ready for Division 2
+- [x] All seven school subjects and four football categories, Levels 1 to 3
+- [x] 12-match fixture list with difficulty labels
+- [x] Points, promotion and the move to the next division
+- [x] Squad ratings and the weaker-subject rule
+- [x] Level 4 packs, ready for Division 2
 
 **Done when:** a full season can be played from first match to promotion or another go.
 
@@ -333,5 +340,9 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 23 Dec 2026 | Rematch gaps count dates, not hours | Homework finishes at different times each day |
 | 23 Dec 2026 | Storage names start with `up-the-leagues` | Apps on the same GitHub Pages address share one storage area |
 | 24 Dec 2026 | 300 questions before testing starts, and all eight subjects in the friendlies | Enough for 30 matches without repeating a right answer |
+| 24 Dec 2026 | One friendly a season, in the football category that sits out | Extra matches shouldn't use up the season's questions |
+| 24 Dec 2026 | The weaker-subject rule waits for 10 answers | A couple of early mistakes shouldn't make a subject easier |
+| 24 Dec 2026 | Build Milestone 2 before the Milestone 1 device checks finish | Any problem they find can be fixed alongside it |
 
 - Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.
+- Lesson: Work out scores and progress from saved records instead of storing running totals, so that merging a backup can't leave them wrong.

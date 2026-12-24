@@ -1,0 +1,172 @@
+[
+  {
+    "id": "german-l4-001",
+    "subject": "german",
+    "topic": "tenses",
+    "level": 4,
+    "question": "What does 'Gestern habe ich mit meinem Bruder Tennis gespielt' mean?",
+    "options": [
+      "Yesterday I watched tennis with my brother",
+      "I often play tennis with my brother",
+      "Yesterday I played tennis with my brother",
+      "Tomorrow I'm playing tennis with my brother"
+    ],
+    "answer": "Yesterday I played tennis with my brother",
+    "explanation": "'Gestern' means yesterday. The past participle 'gespielt' goes at the end.",
+    "hint": "'Gestern' tells you when.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-002",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 4,
+    "question": "Which sentence is correct for 'I like maths because it's easy'?",
+    "options": [
+      "Ich mag Mathe, weil es einfach ist",
+      "Ich mag Mathe, weil es ist einfach",
+      "Ich mag Mathe, weil ist es einfach",
+      "Ich Mathe mag, weil es einfach ist"
+    ],
+    "answer": "Ich mag Mathe, weil es einfach ist",
+    "explanation": "'Weil' sends the verb to the end of its part of the sentence.",
+    "hint": "Where does the verb go after 'weil'?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-003",
+    "subject": "german",
+    "topic": "cases",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Ich sehe ___ Hund.' (I see the dog.)",
+    "options": [
+      "der",
+      "dem",
+      "das",
+      "den"
+    ],
+    "answer": "den",
+    "explanation": "'Hund' is masculine. It's the thing being seen, so 'der' changes to 'den'.",
+    "hint": "'Hund' is masculine, and it's the object here.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-004",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 4,
+    "question": "What does 'Ich muss heute meine Hausaufgaben machen' mean?",
+    "options": [
+      "I can't do my homework today",
+      "I did my homework today",
+      "I want to do my homework today",
+      "I have to do my homework today"
+    ],
+    "answer": "I have to do my homework today",
+    "explanation": "'Muss' means 'must' or 'have to', and it sends 'machen' to the end.",
+    "hint": "'Muss' looks a lot like an English word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-005",
+    "subject": "german",
+    "topic": "time",
+    "level": 4,
+    "question": "The train leaves at 'Viertel vor acht'. What time is that?",
+    "options": [
+      "8:45",
+      "7:15",
+      "7:45",
+      "8:15"
+    ],
+    "answer": "7:45",
+    "explanation": "'Vor' means before, so it's a quarter before eight.",
+    "hint": "'Vor' means before.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-006",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 4,
+    "question": "Which sentence is correct for 'He travels to Berlin'?",
+    "options": [
+      "Er fahrt nach Berlin",
+      "Er fahren nach Berlin",
+      "Er fahre nach Berlin",
+      "Er fährt nach Berlin"
+    ],
+    "answer": "Er fährt nach Berlin",
+    "explanation": "'Fahren' changes its vowel to ä in the 'du' and 'er' forms.",
+    "hint": "The vowel changes.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-007",
+    "subject": "german",
+    "topic": "reading",
+    "level": 4,
+    "question": "Jan sagt: 'Am Wochenende stehe ich spät auf.' What does Jan do at the weekend?",
+    "options": [
+      "Stays out late",
+      "Gets up late",
+      "Goes to bed late",
+      "Gets up early"
+    ],
+    "answer": "Gets up late",
+    "explanation": "'Aufstehen' means to get up. It splits in two, and 'auf' goes to the end.",
+    "hint": "The verb is 'aufstehen'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-008",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 4,
+    "question": "A jacket costs 'achtundfünfzig Euro'. How much is that?",
+    "options": [
+      "€50",
+      "€85",
+      "€48",
+      "€58"
+    ],
+    "answer": "€58",
+    "explanation": "German says the units first: eight-and-fifty.",
+    "hint": "The units come first.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-009",
+    "subject": "german",
+    "topic": "negatives",
+    "level": 4,
+    "question": "Which sentence means 'I have no time'?",
+    "options": [
+      "Ich habe kein Zeit",
+      "Ich habe nicht Zeit",
+      "Ich habe keine Zeit",
+      "Ich nicht habe Zeit"
+    ],
+    "answer": "Ich habe keine Zeit",
+    "explanation": "Use 'kein' to say 'no' or 'not a' with a noun. 'Zeit' is feminine, so it's 'keine'.",
+    "hint": "'Zeit' is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-010",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 4,
+    "question": "Which sentence is correct for 'At the weekend we go swimming'?",
+    "options": [
+      "Am Wochenende schwimmen gehen wir",
+      "Am Wochenende wir gehen schwimmen",
+      "Am Wochenende gehen wir schwimmen",
+      "Wir am Wochenende gehen schwimmen"
+    ],
+    "answer": "Am Wochenende gehen wir schwimmen",
+    "explanation": "The verb is always the second idea in a German sentence, so 'gehen' comes straight after 'Am Wochenende'.",
+    "hint": "The verb has to come second.",
+    "checkBy": null
+  }
+]

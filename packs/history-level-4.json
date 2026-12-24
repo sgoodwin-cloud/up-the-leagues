@@ -1,0 +1,172 @@
+[
+  {
+    "id": "history-l4-001",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 4,
+    "question": "Put these in order, earliest first: Battle of Hastings, Domesday Book, Harrying of the North.",
+    "options": [
+      "Domesday, Hastings, Harrying",
+      "Hastings, Domesday, Harrying",
+      "Hastings, Harrying, Domesday",
+      "Harrying, Hastings, Domesday"
+    ],
+    "answer": "Hastings, Harrying, Domesday",
+    "explanation": "Hastings was in 1066, the Harrying of the North in 1069 to 1070, and the Domesday survey in 1086.",
+    "hint": "William had to win the throne first.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-002",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 4,
+    "question": "Why did King Harold's army arrive at Hastings tired?",
+    "options": [
+      "It had crossed the Channel",
+      "It had been besieging London",
+      "It had been building castles",
+      "It had just marched from a battle in the north"
+    ],
+    "answer": "It had just marched from a battle in the north",
+    "explanation": "Harold beat a Viking army at Stamford Bridge, near York, then had to rush south to face William.",
+    "hint": "Remember Stamford Bridge.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-003",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 4,
+    "question": "In the feudal system, what did barons give the king in return for land?",
+    "options": [
+      "A weekly wage",
+      "Knights and loyalty",
+      "Their castles",
+      "Votes in elections"
+    ],
+    "answer": "Knights and loyalty",
+    "explanation": "The king gave land to the barons, who promised to be loyal and send knights when he needed them.",
+    "hint": "A king needed an army.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-004",
+    "subject": "history",
+    "topic": "medieval-life",
+    "level": 4,
+    "question": "Why did many peasants' wages go up after the Black Death?",
+    "options": [
+      "The king gave them a pay rise",
+      "So many people had died that workers were scarce",
+      "Food was free",
+      "They had learned to read"
+    ],
+    "answer": "So many people had died that workers were scarce",
+    "explanation": "With perhaps a third or more of the population dead, landowners had to compete for workers.",
+    "hint": "Think about how many workers were left.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-005",
+    "subject": "history",
+    "topic": "sources",
+    "level": 4,
+    "question": "A Norman monk writes that William was chosen by God to be king. What does this source tell a historian best?",
+    "options": [
+      "That God chose William",
+      "How the battle was fought",
+      "How Normans wanted the conquest to be seen",
+      "What English people thought"
+    ],
+    "answer": "How Normans wanted the conquest to be seen",
+    "explanation": "A biased source can still be useful. It shows what the writer believed or wanted others to believe.",
+    "hint": "Think about who wrote it.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-006",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 4,
+    "question": "Put these Tudor rulers in order, earliest first: Elizabeth I, Henry VIII, Mary I.",
+    "options": [
+      "Elizabeth I, Mary I, Henry VIII",
+      "Henry VIII, Mary I, Elizabeth I",
+      "Mary I, Henry VIII, Elizabeth I",
+      "Henry VIII, Elizabeth I, Mary I"
+    ],
+    "answer": "Henry VIII, Mary I, Elizabeth I",
+    "explanation": "Mary and Elizabeth were both Henry's daughters. Mary was older and ruled first, from 1553 to 1558.",
+    "hint": "Two of them were his daughters.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-007",
+    "subject": "history",
+    "topic": "civil-war",
+    "level": 4,
+    "question": "Which of these was a cause of the English Civil War?",
+    "options": [
+      "The Spanish Armada",
+      "The Great Fire of London",
+      "Charles I trying to rule without Parliament",
+      "The Black Death"
+    ],
+    "answer": "Charles I trying to rule without Parliament",
+    "explanation": "Charles ruled for 11 years without calling Parliament and raised taxes without its agreement. The Armada was 1588 and the Fire was 1666.",
+    "hint": "It was an argument about power.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-008",
+    "subject": "history",
+    "topic": "chronology",
+    "level": 4,
+    "question": "The Battle of Hastings was in 1066. Which century is that?",
+    "options": [
+      "The 11th century",
+      "The 12th century",
+      "The 10th century",
+      "The 1st century"
+    ],
+    "answer": "The 11th century",
+    "explanation": "The years 1001 to 1100 are the 11th century, because the 1st century was years 1 to 100.",
+    "hint": "It's one more than the first two digits.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-009",
+    "subject": "history",
+    "topic": "industrial-revolution",
+    "level": 4,
+    "question": "Why did towns like Manchester grow so quickly in the Industrial Revolution?",
+    "options": [
+      "Farming needed more workers",
+      "The king ordered them to",
+      "They were safer from invasion",
+      "People moved there for factory work"
+    ],
+    "answer": "People moved there for factory work",
+    "explanation": "New machines meant fewer jobs on farms and more in factories, so families moved to the towns.",
+    "hint": "Think about where the jobs were.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-010",
+    "subject": "history",
+    "topic": "civil-war",
+    "level": 4,
+    "question": "What was unusual about how England was ruled from 1649 to 1660?",
+    "options": [
+      "It had two kings",
+      "It was ruled by France",
+      "It had no king or queen",
+      "Women could vote"
+    ],
+    "answer": "It had no king or queen",
+    "explanation": "After Charles I was executed, England became a republic. Oliver Cromwell led it as Lord Protector from 1653 to 1658.",
+    "hint": "Think about what happened to Charles I in 1649.",
+    "checkBy": null
+  }
+]

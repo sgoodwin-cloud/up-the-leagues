@@ -43,9 +43,17 @@ for (const file of readdirSync(packs).filter((name) => name !== 'index.json')) {
   }
 }
 
-export async function kickOff(page, site) {
+// Names the club and starts the first season. Its first three matches are
+// German, Premier League and maths.
+export async function startSeason(page, site) {
   await openApp(page, site);
   await nameClub(page, 'Harbour Rovers');
+  await page.getByRole('button', { name: 'Start Season 1' }).click();
+  await expect(page.locator('#next-title')).toHaveText('Match 1 of 12');
+}
+
+export async function kickOff(page, site) {
+  await startSeason(page, site);
   await page.getByRole('button', { name: 'Kick off' }).click();
   await expect(page.locator('#match-count')).toHaveText('Question 1 of 10');
 }

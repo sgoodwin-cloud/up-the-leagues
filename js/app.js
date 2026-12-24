@@ -58,6 +58,7 @@ async function start() {
     game = await startGame({ store, questions, onHome: backup.refresh });
   } catch {
     $('question-count').textContent = "The questions didn't load. Check your connection and reopen the app.";
+    $('tabs').hidden = true;
   }
 }
 

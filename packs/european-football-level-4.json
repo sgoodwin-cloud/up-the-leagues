@@ -1,0 +1,172 @@
+[
+  {
+    "id": "european-football-l4-001",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 4,
+    "question": "Who is the only player to win the Champions League with three different clubs?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Samuel Eto'o",
+      "Zlatan Ibrahimović",
+      "Clarence Seedorf"
+    ],
+    "answer": "Clarence Seedorf",
+    "explanation": "The Dutch midfielder won it with Ajax, Real Madrid and AC Milan.",
+    "hint": "He was a Dutch midfielder.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l4-002",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 4,
+    "question": "Real Madrid beat Eintracht Frankfurt 7-3 in the 1960 European Cup final. Who scored four of the goals?",
+    "options": [
+      "Ferenc Puskás",
+      "Alfredo Di Stéfano",
+      "Francisco Gento",
+      "Raymond Kopa"
+    ],
+    "answer": "Ferenc Puskás",
+    "explanation": "Di Stéfano got the other three. The match was at Hampden Park in Glasgow.",
+    "hint": "He was Hungarian.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-003",
+    "subject": "european-football",
+    "topic": "firsts",
+    "level": 4,
+    "question": "Which was the first club from Eastern Europe to win the European Cup, in 1986?",
+    "options": [
+      "Red Star Belgrade",
+      "Legia Warsaw",
+      "Dynamo Kyiv",
+      "Steaua Bucharest"
+    ],
+    "answer": "Steaua Bucharest",
+    "explanation": "They beat Barcelona on penalties. Their goalkeeper, Helmut Duckadam, saved all four he faced.",
+    "hint": "They're from Romania.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-004",
+    "subject": "european-football",
+    "topic": "firsts",
+    "level": 4,
+    "question": "Which was the first French club to win the Champions League, in 1993?",
+    "options": [
+      "Marseille",
+      "Lyon",
+      "Paris Saint-Germain",
+      "Monaco"
+    ],
+    "answer": "Marseille",
+    "explanation": "They beat AC Milan 1-0. PSG had to wait until 2025.",
+    "hint": "They play in a port on the south coast.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-005",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 4,
+    "question": "With which club did José Mourinho first win the Champions League, in 2004?",
+    "options": [
+      "Benfica",
+      "Inter",
+      "Porto",
+      "Chelsea"
+    ],
+    "answer": "Porto",
+    "explanation": "Porto beat Monaco 3-0 in the final, and he joined Chelsea that summer. He won it again with Inter in 2010.",
+    "hint": "It's a Portuguese club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-006",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 4,
+    "question": "Which country's clubs have won the most European Cups and Champions Leagues?",
+    "options": [
+      "Germany",
+      "England",
+      "Italy",
+      "Spain"
+    ],
+    "answer": "Spain",
+    "explanation": "Real Madrid have 15 and Barcelona have five. England is second.",
+    "hint": "Only two of its clubs have won it.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l4-007",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 4,
+    "question": "Which club won three European Cups in a row from 1971 to 1973, with Johan Cruyff in the team?",
+    "options": [
+      "Ajax",
+      "Feyenoord",
+      "Barcelona",
+      "Bayern Munich"
+    ],
+    "answer": "Ajax",
+    "explanation": "They were famous for Total Football, where players swapped positions. Bayern Munich won the next three.",
+    "hint": "They're a Dutch club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-008",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 4,
+    "question": "Two English clubs met in the 2019 Champions League final. Liverpool won it. Who lost?",
+    "options": [
+      "Tottenham Hotspur",
+      "Chelsea",
+      "Manchester City",
+      "Arsenal"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "Liverpool won 2-0 in Madrid. Spurs had scored a last-gasp winner against Ajax in the semi-final.",
+    "hint": "They'd knocked out Ajax in the semi-final.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-009",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 4,
+    "question": "Who did Chelsea beat on penalties to win their first Champions League, in 2012?",
+    "options": [
+      "Real Madrid",
+      "Barcelona",
+      "Bayern Munich",
+      "Juventus"
+    ],
+    "answer": "Bayern Munich",
+    "explanation": "The final was in Bayern's own stadium. Didier Drogba equalised late on and scored the winning penalty.",
+    "hint": "The final was in the losing team's own stadium.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-010",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 4,
+    "question": "Who scored a famous left-foot volley to win the 2002 Champions League final for Real Madrid?",
+    "options": [
+      "Zinedine Zidane",
+      "Raúl",
+      "Ronaldo",
+      "Luís Figo"
+    ],
+    "answer": "Zinedine Zidane",
+    "explanation": "Real Madrid beat Bayer Leverkusen 2-1 in Glasgow. Zidane later won it three times as their manager.",
+    "hint": "He later managed the club.",
+    "checkBy": null
+  }
+]

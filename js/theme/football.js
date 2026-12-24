@@ -8,7 +8,18 @@ export const SUBJECTS = {
   french: 'French',
   german: 'German',
   'premier-league': 'Premier League',
+  'european-football': 'European football',
+  'international-football': 'International football',
+  'football-history': 'Football history',
 };
+
+// The eleven subjects as a team, from the front row to the goalkeeper.
+export const LINE_UP = [
+  ['european-football', 'premier-league', 'international-football'],
+  ['science', 'maths', 'football-history'],
+  ['geography', 'french', 'german', 'history'],
+  ['english'],
+];
 
 export const DIFFICULTIES = {
   easy: { label: 'Easy', opponent: 'near the bottom of the table' },
@@ -16,12 +27,19 @@ export const DIFFICULTIES = {
   hard: { label: 'Hard', opponent: 'title rivals' },
 };
 
-// All invented.
-const OPPONENTS = {
-  easy: ['Pebbleford Town', 'Old Quarry', 'Saltmarsh Athletic', 'Foxhollow Rangers'],
+// All invented. A season needs six easy, three medium and three hard. Divisions
+// take turns with these lists.
+const OPPONENTS = [{
+  easy: ['Pebbleford Town', 'Old Quarry', 'Saltmarsh Athletic', 'Foxhollow Rangers', 'Mudlark Rovers', 'Gorsebank'],
   medium: ['Thistlewick United', 'Gullhaven Town', 'Netherwick Albion', 'Cinder Vale'],
   hard: ['Copperstone City', 'Brackenmoor United', 'Lantern Bay', 'Ravensgate Rovers'],
-};
+}, {
+  easy: ['Mossbrook Vale', 'Dunfell Athletic', 'Wrenlow Town', 'Hollinbank', 'Tarnside Rangers', 'Quillbury'],
+  medium: ['Kestrelham', 'Ashenmoor Albion', 'Port Marrow'],
+  hard: ['Ironmere City', 'Silverbeck United', 'Vantry Park'],
+}];
+
+const FRIENDLY_OPPONENTS = ['Lighthouse Keepers XI', 'Canal Street Casuals', 'Village Green XI', 'Night Shift FC'];
 
 const SCORELINES = ['0-3', '0-3', '0-3', '1-3', '1-2', '1-1', '2-2', '2-1', '3-1', '4-1', '5-0'];
 
@@ -46,6 +64,9 @@ export function rematchNews(state, correct, wasRematch) {
 
 export const scorelineFor = (score) => SCORELINES[Math.min(score, SCORELINES.length - 1)];
 
-// Works through the list, so the same match always shows the same opponent.
-export const opponentFor = (difficulty, matchesPlayed) =>
-  OPPONENTS[difficulty][matchesPlayed % OPPONENTS[difficulty].length];
+export const opponentsIn = (division) => OPPONENTS[(division - 1) % OPPONENTS.length];
+
+export const friendlyOpponent = (season) =>
+  FRIENDLY_OPPONENTS[(season - 1) % FRIENDLY_OPPONENTS.length];
+
+export const pointsText = (points) => `${points} ${points === 1 ? 'point' : 'points'}`;

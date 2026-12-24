@@ -1,0 +1,172 @@
+[
+  {
+    "id": "football-history-l1-001",
+    "subject": "football-history",
+    "topic": "organisations",
+    "level": 1,
+    "question": "What does FA stand for?",
+    "options": [
+      "Football Association",
+      "First Association",
+      "Football Academy",
+      "Fair Attack"
+    ],
+    "answer": "Football Association",
+    "explanation": "The Football Association runs football in England. It was the first of its kind in the world.",
+    "hint": "The A is for a group of people or clubs.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-002",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 1,
+    "question": "Pelé is one of the greatest players of all time. Which country did he play for?",
+    "options": [
+      "Uruguay",
+      "Brazil",
+      "Argentina",
+      "Portugal"
+    ],
+    "answer": "Brazil",
+    "explanation": "Pelé won the World Cup three times with Brazil: in 1958, 1962 and 1970.",
+    "hint": "They play in yellow.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-003",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 1,
+    "question": "Which is the oldest football cup competition in the world?",
+    "options": [
+      "The FA Cup",
+      "The European Cup",
+      "The World Cup",
+      "The League Cup"
+    ],
+    "answer": "The FA Cup",
+    "explanation": "It started in 1871. The World Cup didn't begin until 1930.",
+    "hint": "Its final is played at Wembley.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-004",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 1,
+    "question": "What did referees start using at the 1970 World Cup?",
+    "options": [
+      "Goal-line technology",
+      "Whistles",
+      "Yellow and red cards",
+      "Vanishing spray"
+    ],
+    "answer": "Yellow and red cards",
+    "explanation": "An English referee, Ken Aston, got the idea from traffic lights.",
+    "hint": "The idea came from traffic lights.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-005",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 1,
+    "question": "What does VAR stand for?",
+    "options": [
+      "Verified attacking rule",
+      "Video area recorder",
+      "Video assistant referee",
+      "Visual action replay"
+    ],
+    "answer": "Video assistant referee",
+    "explanation": "VAR checks big decisions such as goals, penalties and red cards.",
+    "hint": "The R is a person.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-006",
+    "subject": "football-history",
+    "topic": "equipment",
+    "level": 1,
+    "question": "What was often blown up inside footballs before rubber was used?",
+    "options": [
+      "A sheep's stomach",
+      "A pig's bladder",
+      "A glass bubble",
+      "A paper bag"
+    ],
+    "answer": "A pig's bladder",
+    "explanation": "The bladder was covered in leather to make it stronger and rounder.",
+    "hint": "It came from a farm animal.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-007",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 1,
+    "question": "Which player scored the famous 'Hand of God' goal?",
+    "options": [
+      "Diego Maradona",
+      "Zinedine Zidane",
+      "Johan Cruyff",
+      "Pelé"
+    ],
+    "answer": "Diego Maradona",
+    "explanation": "He punched the ball in for Argentina in 1986 and the referee didn't spot it.",
+    "hint": "He played for Argentina.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-008",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 1,
+    "question": "What did the old Wembley Stadium have that made it famous?",
+    "options": [
+      "Twin towers",
+      "A giant arch",
+      "A golden roof",
+      "A clock face"
+    ],
+    "answer": "Twin towers",
+    "explanation": "The towers stood from 1923 until the stadium was knocked down. The arch is on the new one.",
+    "hint": "There were two of them.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-009",
+    "subject": "football-history",
+    "topic": "womens-football",
+    "level": 1,
+    "question": "What did the FA ban from its clubs' grounds from 1921 until around 1970?",
+    "options": [
+      "Night matches",
+      "Foreign players",
+      "Women's football",
+      "Football on Sundays"
+    ],
+    "answer": "Women's football",
+    "explanation": "Some women's matches had drawn huge crowds, including about 53,000 at Goodison Park in 1920.",
+    "hint": "Up to 53,000 people had gone to watch it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-010",
+    "subject": "football-history",
+    "topic": "origins",
+    "level": 1,
+    "question": "Which country were football's modern rules first written in, in 1863?",
+    "options": [
+      "Spain",
+      "Italy",
+      "England",
+      "Brazil"
+    ],
+    "answer": "England",
+    "explanation": "The newly formed Football Association agreed them in London. Ball games are far older than that.",
+    "hint": "The FA wrote them.",
+    "checkBy": null
+  }
+]

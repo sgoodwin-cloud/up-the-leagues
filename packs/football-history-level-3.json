@@ -1,0 +1,172 @@
+[
+  {
+    "id": "football-history-l3-001",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 3,
+    "question": "Which club, formed in 1857, is recognised as the oldest football club in the world?",
+    "options": [
+      "Stoke City",
+      "Notts County",
+      "Sheffield FC",
+      "Aston Villa"
+    ],
+    "answer": "Sheffield FC",
+    "explanation": "Sheffield FC still play today, in non-league football. They aren't the same as Sheffield United or Sheffield Wednesday.",
+    "hint": "They're from Yorkshire.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-002",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 3,
+    "question": "Which team won the first FA Cup final, in 1872?",
+    "options": [
+      "Old Etonians",
+      "Royal Engineers",
+      "Wanderers",
+      "Blackburn Rovers"
+    ],
+    "answer": "Wanderers",
+    "explanation": "They beat Royal Engineers 1-0 at the Kennington Oval, which is better known as a cricket ground.",
+    "hint": "Several clubs still have this word in their name.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-003",
+    "subject": "football-history",
+    "topic": "league",
+    "level": 3,
+    "question": "How many clubs were in the Football League when it started in 1888?",
+    "options": [
+      "8",
+      "16",
+      "12",
+      "20"
+    ],
+    "answer": "12",
+    "explanation": "All 12 were from the Midlands and the North. Everton, Aston Villa and Burnley were among them.",
+    "hint": "Each team played 22 matches.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-004",
+    "subject": "football-history",
+    "topic": "league",
+    "level": 3,
+    "question": "Which club won the first Football League title in 1889 without losing a match?",
+    "options": [
+      "Sunderland",
+      "Aston Villa",
+      "Everton",
+      "Preston North End"
+    ],
+    "answer": "Preston North End",
+    "explanation": "They won the FA Cup too, so they were the first Invincibles and the first to do the double.",
+    "hint": "They're from Lancashire.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-005",
+    "subject": "football-history",
+    "topic": "awards",
+    "level": 3,
+    "question": "Who won the first Ballon d'Or, in 1956?",
+    "options": [
+      "Stanley Matthews",
+      "Ferenc Puskás",
+      "Alfredo Di Stéfano",
+      "Bobby Charlton"
+    ],
+    "answer": "Stanley Matthews",
+    "explanation": "He was 41 at the time, and kept playing until he was 50.",
+    "hint": "He was an English winger, nicknamed the Wizard of Dribble.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-006",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 3,
+    "question": "Which club won the 1953 FA Cup final, known as the Matthews Final?",
+    "options": [
+      "Bolton Wanderers",
+      "Preston North End",
+      "Stoke City",
+      "Blackpool"
+    ],
+    "answer": "Blackpool",
+    "explanation": "They came from 3-1 down to beat Bolton 4-3. Stan Mortensen scored a hat-trick, but Stanley Matthews got the headlines.",
+    "hint": "They're from the seaside.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-007",
+    "subject": "football-history",
+    "topic": "womens-football",
+    "level": 3,
+    "question": "Which city were the famous women's team Dick, Kerr Ladies from?",
+    "options": [
+      "Preston",
+      "Newcastle",
+      "Liverpool",
+      "Glasgow"
+    ],
+    "answer": "Preston",
+    "explanation": "They started as a factory team during the First World War and drew crowds of tens of thousands.",
+    "hint": "It's in Lancashire.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-008",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 3,
+    "question": "In which decade were substitutes first allowed in the Football League?",
+    "options": [
+      "1880s",
+      "1990s",
+      "1920s",
+      "1960s"
+    ],
+    "answer": "1960s",
+    "explanation": "Keith Peacock of Charlton was the first, in August 1965. At first they could only replace injured players.",
+    "hint": "England won the World Cup in the same decade.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-009",
+    "subject": "football-history",
+    "topic": "euros",
+    "level": 3,
+    "question": "A softly chipped penalty down the middle is named after the player who scored one to win Euro 1976. What is it called?",
+    "options": [
+      "A Cruyff",
+      "A Trivela",
+      "A Panenka",
+      "A Rabona"
+    ],
+    "answer": "A Panenka",
+    "explanation": "Antonín Panenka's chip won the shoot-out for Czechoslovakia against West Germany.",
+    "hint": "He played for Czechoslovakia.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-010",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Which team shocked Brazil by beating them in Rio in the deciding match of the 1950 World Cup?",
+    "options": [
+      "Uruguay",
+      "Italy",
+      "Spain",
+      "Argentina"
+    ],
+    "answer": "Uruguay",
+    "explanation": "Brazil only needed a draw, but Uruguay came from behind to win 2-1 in the Maracanã.",
+    "hint": "It's one of the smallest countries in South America.",
+    "checkBy": null
+  }
+]

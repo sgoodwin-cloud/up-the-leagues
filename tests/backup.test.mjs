@@ -9,10 +9,14 @@ const match = (id, extra = {}) => ({
   startedAt: 1, updatedAt: 1, finishedAt: null, score: null, questionIds: ['maths-l1-001'], ...extra,
 });
 const name = (value, updatedAt) => ({ key: 'club-name', value, updatedAt });
-const empty = { answers: [], matches: [], settings: [] };
+const season = (number, extra = {}) => ({
+  id: `season-${number}`, number, division: 1, startedAt: 5,
+  fixtures: [{ subject: 'maths', difficulty: 'easy', opponent: 'Old Quarry' }], ...extra,
+});
+const empty = { answers: [], matches: [], seasons: [], settings: [] };
 
 test('a backup reads back the same, without this device\'s own notes', () => {
-  const records = { answers: [answer('a')], matches: [match('m')], settings: [name('Harbour Rovers', 1)] };
+  const records = { answers: [answer('a')], matches: [match('m', { season: 1 })], seasons: [season(1)], settings: [name('Harbour Rovers', 1)] };
   const withNote = { ...records, settings: [...records.settings, { key: 'last-backup', value: 9, updatedAt: 9 }] };
   assert.deepEqual(readBackup(createBackup(withNote)), records);
 });
@@ -31,7 +35,22 @@ test('refuses files that are not a complete backup', () => {
   assert.equal(code(change({ answers: [answer('a'), { id: 'b' }] })), 'unreadable');
   assert.equal(code(change({ matches: [match('m', { questionIds: null })] })), 'unreadable');
   assert.equal(code(change({ settings: [name(7, 1)] })), 'unreadable');
-  assert.equal(code(change({ format: 2 })), 'newer');
+  assert.equal(code(change({ seasons: [season(1, { fixtures: [] })] })), 'unreadable');
+  assert.equal(code(change({ format: 3 })), 'newer');
+});
+
+test('a backup from before there were seasons still loads', () => {
+  const { seasons, ...old } = JSON.parse(createBackup({ ...empty, answers: [answer('a')], matches: [match('m')] }));
+  const records = readBackup(JSON.stringify({ ...old, format: 1 }));
+  assert.deepEqual(records, { ...empty, answers: [answer('a')], matches: [match('m')] });
+});
+
+test('the first start of a season wins', () => {
+  const merge = (mine, theirs) =>
+    mergeBackup({ ...empty, seasons: [mine] }, { ...empty, seasons: [theirs] }).seasons.length;
+  assert.equal(merge(season(1), season(1, { startedAt: 4 })), 1);
+  assert.equal(merge(season(1), season(1)), 0);
+  assert.equal(merge(season(1), season(2)), 1);
 });
 
 test('merging adds what is missing and keeps what is here', () => {

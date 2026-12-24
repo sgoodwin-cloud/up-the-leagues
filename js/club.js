@@ -10,6 +10,7 @@ export async function startClub(store) {
   function show(naming) {
     $('naming').hidden = !naming;
     $('home').hidden = naming;
+    $('tabs').hidden = naming;
     $('cancel-name').hidden = !name;
     $('name-error').textContent = '';
     $('club-name').textContent = name ?? '';

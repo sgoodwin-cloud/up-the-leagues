@@ -34,21 +34,6 @@ export function pickQuestions(available, answers, count = MATCH_LENGTH, random =
     .slice(0, count);
 }
 
-// The next fixture in a repeating run. Skips any without enough questions.
-// Returns null if none can be played.
-export function nextFixture(run, matches, questions, now) {
-  const played = matches.filter((match) => match.finishedAt);
-  const last = played.reduce((a, b) => (a && a.finishedAt > b.finishedAt ? a : b), null);
-  const start = last ? last.fixture + 1 : 0;
-  for (let step = 0; step < run.length; step += 1) {
-    const fixture = (start + step) % run.length;
-    if (questionsFor(questions, run[fixture], now).length >= MATCH_LENGTH) {
-      return { ...run[fixture], fixture };
-    }
-  }
-  return null;
-}
-
 // School rematches can appear in any school match, and football in any football match.
 export function createMatch({ fixture, opponent, questions, answers, now = Date.now(), random }) {
   const states = rematchStates(answers);
