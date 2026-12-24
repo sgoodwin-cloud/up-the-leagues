@@ -106,6 +106,8 @@ test('starting a season in two tabs makes only one', async ({ page, context, sit
   await nameClub(page, 'Harbour Rovers');
   const other = await context.newPage();
   await openApp(other, site);
+  // Both tabs must have loaded, or the second one just finds the season already started.
+  await expect(other.getByRole('button', { name: 'Start Season 1' })).toBeVisible();
   await page.getByRole('button', { name: 'Start Season 1' }).click();
   await expect(page.locator('#next-title')).toHaveText('Match 1 of 12');
   await other.getByRole('button', { name: 'Start Season 1' }).click();
