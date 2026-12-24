@@ -1,11 +1,13 @@
 // The rules of a season: fixtures, points and promotion. Which subjects play
 // comes from a plan, so another version of the app could use its own.
+import {
+  PLACES_DOWN, PLACES_UP, POINTS, PROMOTION_POINTS, SURVIVAL_POINTS, leagueTable,
+} from './league.js';
 import { MATCH_LENGTH, questionsFor, resultFor } from './match.js';
 import { seededRandom, shuffle } from './pick.js';
 
-export const PROMOTION_POINTS = 22;
+// Division 1 is the lowest. The theme gives them their names.
 export const TOP_DIVISION = 8;
-export const POINTS = { win: 3, draw: 1, defeat: 0 };
 
 const DIFFICULTIES = ['easy', 'medium', 'hard'];
 // Three blocks of four matches: three from the main subjects and one extra.
@@ -74,14 +76,14 @@ export function createSeason({ plan, number, division, opponents, now = Date.now
       met[fixture.difficulty] += 1;
       return { ...fixture, opponent };
     }),
+    // Seasons started before there was relegation don't have this, and end without it.
+    relegation: division > 1,
     startedAt: now,
   };
 }
 
-// Where the latest season has got to. Returns null before the first one.
-export function seasonStatus(seasons, matches) {
-  if (!seasons.length) return null;
-  const season = seasons.reduce((a, b) => (a.number > b.number ? a : b));
+// Where one season has got to. goalsFor turns a match score into goals.
+function seasonRecord(season, matches, goalsFor) {
   const own = matches.filter((match) => match.season === season.number);
   const played = own.filter((match) => match.finishedAt && !match.friendly)
     .sort((a, b) => a.finishedAt - b.finishedAt);
@@ -91,28 +93,54 @@ export function seasonStatus(seasons, matches) {
   for (const match of results) if (match) counts[resultFor(match.score)] += 1;
   const points = counts.win * POINTS.win + counts.draw * POINTS.draw;
   const next = results.indexOf(null);
-  const promoted = points >= PROMOTION_POINTS;
+  const over = next === -1;
+
+  const table = leagueTable(season, results, goalsFor);
+  const { position } = table.rows.find(({ isPlayer }) => isPlayer);
+  const canGoUp = season.division < TOP_DIVISION;
+  const canGoDown = Boolean(season.relegation);
+  const zone = (place) => {
+    if (canGoUp && place <= PLACES_UP) return 'up';
+    return canGoDown && place > table.rows.length - PLACES_DOWN ? 'down' : 'stay';
+  };
   return {
     season,
     results,
     counts,
     points,
     played: results.filter(Boolean).length,
-    next: next === -1 ? null : next,
-    over: next === -1,
-    promoted,
-    champions: promoted && season.division === TOP_DIVISION,
+    next: over ? null : next,
+    over,
+    table: { ...table, rows: table.rows.map((row) => ({ ...row, zone: zone(row.position) })) },
+    position,
+    canGoUp,
+    canGoDown,
+    sureToGoUp: canGoUp && points >= PROMOTION_POINTS,
+    sureToStay: points >= SURVIVAL_POINTS,
+    champions: over && position === 1,
+    // 'up', 'down' or 'stay' once the season is over.
+    outcome: over ? zone(position) : null,
     friendlyPlayed: own.some((match) => match.friendly),
   };
 }
 
+// Every season so far, oldest first.
+export function seasonRecords(seasons, matches, goalsFor) {
+  return seasons.toSorted((a, b) => a.number - b.number).map((season, index, all) => {
+    const record = seasonRecord(season, matches, goalsFor);
+    const after = all[index + 1];
+    if (!after) return record;
+    // The next season shows what really happened. Before there was a table, going up
+    // took PROMOTION_POINTS, so a top-three finish wasn't always enough.
+    const change = after.division - season.division;
+    return { ...record, outcome: change > 0 ? 'up' : change < 0 ? 'down' : 'stay' };
+  });
+}
+
 export function nextSeasonFrom(status) {
   if (!status) return { number: 1, division: 1 };
-  const { number, division } = status.season;
-  return {
-    number: number + 1,
-    division: status.promoted ? Math.min(division + 1, TOP_DIVISION) : division,
-  };
+  const { season: { number, division }, outcome } = status;
+  return { number: number + 1, division: division + ({ up: 1, down: -1 }[outcome] ?? 0) };
 }
 
 // The match to carry on with, if there is one. Ignores any that no longer matter,

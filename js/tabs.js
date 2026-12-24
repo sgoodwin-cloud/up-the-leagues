@@ -1,6 +1,6 @@
-// The Club, Fixtures and Squad tabs.
+// The Club, Table, Fixtures and Squad tabs.
 const $ = (id) => document.getElementById(id);
-const TABS = ['club', 'fixtures', 'squad'];
+const TABS = ['club', 'table', 'fixtures', 'squad'];
 
 let current = 'club';
 

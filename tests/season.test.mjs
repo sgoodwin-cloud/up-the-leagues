@@ -4,10 +4,10 @@ import test from 'node:test';
 import { subjectForm } from '../js/engine/form.js';
 import { createMatch, finishMatch } from '../js/engine/match.js';
 import {
-  createSeason, levelFor, nextSeasonFrom, seasonFixtures, seasonStatus, sittingOut, unfinishedMatch,
+  createSeason, levelFor, nextSeasonFrom, seasonFixtures, seasonRecords, sittingOut, unfinishedMatch,
 } from '../js/engine/season.js';
 import { ALL_SUBJECTS, PLAN } from '../js/season-plan.js';
-import { LINE_UP, SUBJECTS, opponentsIn } from '../js/theme/football.js';
+import { LINE_UP, SUBJECTS, divisionName, goalsFor, opponentsIn, theDivision } from '../js/theme/football.js';
 
 const NOW = new Date(2027, 0, 4, 18).getTime();
 const DAY = 86_400_000;
@@ -15,6 +15,7 @@ const read = (file) => JSON.parse(readFileSync(new URL(`../packs/${file}`, impor
 const questions = read('index.json').flatMap(({ file, group }) =>
   read(file).map((question) => ({ ...question, group })));
 
+const seasonStatus = (seasons, matches) => seasonRecords(seasons, matches, goalsFor).at(-1) ?? null;
 const count = (list, key) => list.reduce((all, item) =>
   ({ ...all, [item[key]]: (all[item[key]] ?? 0) + 1 }), {});
 const newSeason = (number = 1, division = 1, now = NOW) =>
@@ -80,23 +81,22 @@ test('points, record and promotion', () => {
   const scores = [7, 8, 9, 10, 7, 7, 5, 6, 5, 6, 4, 0];
   const matches = scores.map((score, index) => played(1, index, score));
   const partWay = seasonStatus([season], matches.slice(0, 3));
-  assert.deepEqual([partWay.points, partWay.next, partWay.over, partWay.promoted], [9, 3, false, false]);
+  assert.deepEqual([partWay.points, partWay.next, partWay.over, partWay.outcome], [9, 3, false, null]);
 
   const up = seasonStatus([season], matches);
   assert.deepEqual(up.counts, { win: 6, draw: 4, defeat: 2 });
-  assert.deepEqual([up.points, up.over, up.promoted, up.champions], [22, true, true, false]);
+  assert.deepEqual([up.points, up.over, up.outcome, up.sureToGoUp], [22, true, 'up', true]);
   assert.deepEqual(nextSeasonFrom(up), { number: 2, division: 2 });
 
-  matches[9] = played(1, 9, 4);
-  const stay = seasonStatus([season], matches);
-  assert.deepEqual([stay.points, stay.promoted], [21, false]);
+  const stay = seasonStatus([season], scores.map((_, index) => played(1, index, 5)));
+  assert.deepEqual([stay.points, stay.outcome], [12, 'stay']);
   assert.deepEqual(nextSeasonFrom(stay), { number: 2, division: 1 });
 });
 
 test('winning Division 8 is the title, and there is nowhere higher to go', () => {
   const wins = Array.from({ length: 12 }, (_, index) => played(9, index, 10));
   const top = seasonStatus([newSeason(9, 8)], wins);
-  assert.equal(top.champions, true);
+  assert.deepEqual([top.champions, top.outcome, top.canGoUp], [true, 'stay', false]);
   assert.deepEqual(nextSeasonFrom(top), { number: 10, division: 8 });
 });
 
@@ -130,6 +130,37 @@ test('levels follow the division, drop when struggling and never run out', () =>
   assert.equal(level('hard', 2), 3, 'Level 4 is missing, so the nearest below is used');
   assert.equal(levelFor({ subject: 'maths', difficulty: 'easy', division: 1 }, pool.slice(10), NOW), 2);
   assert.equal(levelFor({ subject: 'art', difficulty: 'easy', division: 1 }, pool, NOW), null);
+});
+
+const allLost = (number) => Array.from({ length: 12 }, (_, index) => played(number, index, 0));
+const allWon = (number) => Array.from({ length: 12 }, (_, index) => played(number, index, 10));
+
+test('the bottom three go down, except from the lowest division', () => {
+  const down = seasonStatus([newSeason(2, 2)], allLost(2));
+  assert.deepEqual([down.position, down.outcome], [13, 'down']);
+  assert.deepEqual(nextSeasonFrom(down), { number: 3, division: 1 });
+  const lowest = seasonStatus([newSeason(2, 1)], allLost(2));
+  assert.deepEqual([lowest.position, lowest.outcome], [13, 'stay']);
+});
+
+test('a season started before there was relegation ends without it', () => {
+  const { relegation, ...old } = newSeason(2, 2);
+  assert.equal(relegation, true);
+  const status = seasonStatus([old], allLost(2));
+  assert.deepEqual([status.outcome, status.canGoDown], ['stay', false]);
+});
+
+test('a finished season keeps what really happened, whatever the table says', () => {
+  const records = (division) => seasonRecords([newSeason(2, division), newSeason(1)], allWon(1), goalsFor);
+  assert.deepEqual(records(2).map(({ outcome }) => outcome), ['up', null]);
+  assert.deepEqual(records(1).map(({ outcome }) => outcome), ['stay', null]);
+});
+
+test('every division has a name that reads well in a sentence', () => {
+  const names = Array.from({ length: 8 }, (_, index) => divisionName(index + 1));
+  assert.equal(new Set(names).size, 8);
+  assert.deepEqual([names[0], names[7]], ['County League', 'Premier Division']);
+  assert.deepEqual([theDivision(1), theDivision(6)], ['the County League', 'League One']);
 });
 
 function form(marks, { difficulty = 'easy', since = 0, mode = 'match' } = {}) {
@@ -204,13 +235,13 @@ function career(skill, seasonsToPlay) {
 
 test('a strong player goes up, and never sees a right answer twice in two seasons', () => {
   const { results, answers } = career(1, 2);
-  assert.deepEqual(results.map(({ season, promoted }) => [season.division, promoted]), [[1, true], [2, true]]);
+  assert.deepEqual(results.map(({ season, outcome }) => [season.division, outcome]), [[1, 'up'], [2, 'up']]);
   const season1 = answers.filter(({ answeredAt }) => answeredAt < NOW + 12 * DAY);
   assert.equal(new Set(season1.map(({ questionId }) => questionId)).size, 120);
 });
 
 test('a weak player stays down and can always play on', () => {
   const { results } = career(0.3, 4);
-  assert.deepEqual(results.map(({ season, promoted }) => [season.division, promoted]),
-    [[1, false], [1, false], [1, false], [1, false]]);
+  assert.deepEqual(results.map(({ season, outcome }) => [season.division, outcome]),
+    [[1, 'stay'], [1, 'stay'], [1, 'stay'], [1, 'stay']]);
 });

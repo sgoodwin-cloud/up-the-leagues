@@ -14,6 +14,7 @@ export async function startClub(store) {
     $('cancel-name').hidden = !name;
     $('name-error').textContent = '';
     $('club-name').textContent = name ?? '';
+    for (const node of document.querySelectorAll('.own-club')) node.textContent = name ?? '';
     $('name-title').textContent = name ? 'Rename your club' : 'Name your club';
     $('save-name').textContent = name ? 'Save name' : 'Start the club';
     $('name-input').value = name ?? '';
