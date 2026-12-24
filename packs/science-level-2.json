@@ -46,7 +46,7 @@
       "It's an alkali"
     ],
     "answer": "It's an acid",
-    "explanation": "Anything below pH 7 is an acid, and the lower the number, the stronger it is. Pure water is neutral, at pH 7.",
+    "explanation": "Anything below pH 7 is an acid, and the lower the number, the more acidic it is. Pure water is neutral, at pH 7.",
     "hint": "Neutral is pH 7. Is 2 above or below it?",
     "checkBy": null
   },

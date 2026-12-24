@@ -128,10 +128,10 @@
       "The Norman invasion",
       "The price of castles",
       "The loss of the monasteries",
-      "A new poll tax"
+      "A poll tax"
     ],
-    "answer": "A new poll tax",
-    "explanation": "It hit poor people the hardest. Wat Tyler led the rebels to London.",
+    "answer": "A poll tax",
+    "explanation": "It was the third poll tax in four years, and people had had enough of paying. Wat Tyler led rebels to London.",
     "hint": "It was about money.",
     "checkBy": null
   },
@@ -140,7 +140,7 @@
     "subject": "history",
     "topic": "industrial-revolution",
     "level": 2,
-    "question": "What powered most of the machines in Britain's factories by the middle of the 1800s?",
+    "question": "What new kind of power spread through Britain's factories in the early 1800s, alongside water wheels?",
     "options": [
       "Wind",
       "Petrol",
@@ -148,7 +148,7 @@
       "Steam"
     ],
     "answer": "Steam",
-    "explanation": "Coal was burned to boil water, and the steam drove the engines. Electricity came later.",
+    "explanation": "Coal was burned to boil water, and the steam drove the engines. Many factories kept their water wheels for decades too.",
     "hint": "It comes from boiling water.",
     "checkBy": null
   },
