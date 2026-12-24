@@ -85,7 +85,9 @@ There is one optional friendly per season. It is an easy match in the football c
 
 ### Difficulty
 
-Questions have a level from 1 to 10. There are eight divisions, and each covers three levels.
+Questions have a level from 1 to 10. There are eight divisions, and each covers three levels. Their names follow real football, where the lowest numbers are near the top. From lowest to highest: County League, Regional League, Regional Premier, National League, League Two, League One, Championship, Premier Division. The top one isn't called the Premier League because that is already a quiz category.
+
+This document and the saved data number them from 1, the lowest, to 8. The app only ever shows the names.
 
 | Division (1 is the lowest) | Easy | Medium | Hard |
 |---|---|---|---|
@@ -104,12 +106,23 @@ Once a subject has at least 10 answers, if the player gets fewer than half right
 
 ### Promotion
 
-- 22 points or more earns promotion at the end of the season. Winning all six easy matches gives 18, so something is still needed from the harder ones.
-- Below 22, the player stays in the division for a new season with fresh questions.
-- There is no relegation.
-- In Division 8, reaching 22 wins the title.
+- The top three go up at the end of the season. 22 points or more always gets there. Fewer can be enough, but winning only the six easy matches (18 points) never is.
+- The bottom three go down, except from the County League. 13 points or more always stays up.
+- Anyone else stays in the division for a new season with fresh questions.
+- In the Premier Division, finishing top wins the title.
+- A season started before relegation was added ends without it. Promotions won before there was a table stand, and so do seasons that fell short of 22 points once the next one has started.
 
-22 is a starting guess. In a simulation of whole seasons, players of four different strengths were promoted 2%, 47%, 83% and 98% of the time. Review it after the first full season.
+In a simulation of 400 seasons, with players getting about 45%, 55%, 70% and 80% of easy questions right (and fewer of the harder ones), they went up 0%, 0%, 69% and 99% of the time, and finished in the bottom three 94%, 46%, 0% and 0% of the time. Review 22 and 13 after a few real seasons.
+
+### League table
+
+- The table has 13 clubs: the player's and the season's 12 opponents. Every club plays every other once, so everyone finishes on 12 matches.
+- Each time the player finishes a league match, a round of other results comes in and the table moves. Friendlies and training don't move it.
+- The player's results count for the opponents too, so beating a title rival costs them points. The match scoreline gives the goals.
+- Level on points, goal difference decides, then goals scored, then the player's club goes first.
+- Hard opponents tend to finish near the top and easy ones near the bottom, with the odd upset.
+- The other results are invented to keep the promises about 22 and 13 points. At most two other clubs can reach 22, and at least three always finish below 13, even if they beat the player.
+- They are worked out from the season's number, division and fixtures, and never saved. Every device shows the same table, and finished seasons can be looked back on. Changing how they are made would rewrite old tables, and a test guards against that.
 
 If a level has fewer than 10 usable questions, the match uses the nearest lower level that has enough. Divisions 3 and up need more packs before they are properly harder.
 
@@ -148,14 +161,15 @@ The longest-overdue rematches come first. In a match they score like any other q
 | Rematch won | 10 |
 | Promotion | 500 |
 
-**Trophies (Milestone 5):** a trophy cabinet for promotions, cups and mastered questions; an end-of-season cup run mixing every subject; and derbies, which are bigger matches at the end of a school topic.
+**Trophies (Milestone 5):** a trophy cabinet for promotions, cups and mastered questions; a cup; and derbies, which are bigger matches at the end of a school topic.
+
+**Cup (Milestone 5):** cup rounds are spread through the season, between league matches. Each cup match mixes subjects and difficulty levels in the same quiz, and every round has more hard questions than the one before, up to the final.
 
 ### Deliberately left out
 
 - Daily streaks that reset
-- Leaderboards and playing against family members
+- Leaderboards of real people and playing against family members
 - Choosing the difficulty
-- Relegation
 - Speed bonuses
 
 ## 6. Technical approach
@@ -207,7 +221,7 @@ There are 530 questions so far. At each of Levels 1 to 3, maths, science and Pre
 
 ### Saved data
 
-Progress is saved on the device first, in IndexedDB. Every answer is a separate record with an ID made on the device, the question ID, the time, the option chosen, whether it was right, whether the variant was used, whether it was in a match or training, and which match. Ratings, points and the rematch queue are worked out from these records and the finished matches. Each season is saved with its number, division and fixture list.
+Progress is saved on the device first, in IndexedDB. Every answer is a separate record with an ID made on the device, the question ID, the time, the option chosen, whether it was right, whether the variant was used, whether it was in a match or training, and which match. Ratings, points and the rematch queue are worked out from these records and the finished matches. Each season is saved with its number, division, fixture list and whether relegation applies. The league table is worked out too, never saved.
 
 Chrome and a phone **don't share progress until Milestone 3**. Before then, use one main device. Clearing Chrome's site data or using a guest window loses progress, so Milestone 1 includes an export and import button.
 
@@ -270,6 +284,8 @@ There was no fixture list until Milestone 2, so matches were a repeating run of 
 - [x] Points, promotion and the move to the next division
 - [x] Squad ratings and the weaker-subject rule
 - [x] Level 4 packs, ready for Division 2
+- [x] League table, with the top three going up and the bottom three going down
+- [x] Division names like the real pyramid
 
 **Done when:** a full season can be played from first match to promotion or another go.
 
@@ -281,7 +297,7 @@ There was no fixture list until Milestone 2, so matches were a repeating run of 
 
 **Done when:** a match finished in Chrome shows up on the phone, and the login can't read any other data in the project.
 
-**Pause here for two weeks.** Is the player choosing to play? Which parts get talked about? Is 22 points about right? Change the plan before starting Milestone 4.
+**Pause here for two weeks.** Is the player choosing to play? Which parts get talked about? Are 22 and 13 points about right? Change the plan before starting Milestone 4.
 
 ### Milestone 4: Build the club
 
@@ -290,12 +306,12 @@ There was no fixture list until Milestone 2, so matches were a repeating run of 
 
 ### Milestone 5: Silverware
 
-- [ ] Trophy cabinet, cup run and topic derbies
+- [ ] Trophy cabinet and topic derbies
+- [ ] Cup, with rounds spread through the season, mixed subjects and difficulties in each match, and more hard questions in later rounds
 
 ### Later, maybe
 
 - A separate version with its own theme and packs for an adult player
-- A simulated league table with the other clubs' results
 - Typed answers for languages and maths
 
 ## 9. Open questions
@@ -343,6 +359,12 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 24 Dec 2026 | One friendly a season, in the football category that sits out | Extra matches shouldn't use up the season's questions |
 | 24 Dec 2026 | The weaker-subject rule waits for 10 answers | A couple of early mistakes shouldn't make a subject easier |
 | 24 Dec 2026 | Build Milestone 2 before the Milestone 1 device checks finish | Any problem they find can be fixed alongside it |
+| 24 Dec 2026 | Add a league table, with the top three going up | The player asked to see how the club compares. A fixed 22 points would look wrong next to a table |
+| 24 Dec 2026 | 22 points always goes up and 13 always stays up | Other clubs' invented results should never cost the player a season |
+| 24 Dec 2026 | Add relegation, except from the lowest division | The jeopardy should make the harder divisions more exciting |
+| 24 Dec 2026 | Name the divisions after the real pyramid | In real football, Division 1 is above Division 2 |
+| 24 Dec 2026 | Spread the cup through the season | It breaks up the league matches |
 
 - Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.
+- Lesson: When a rule changes, mark new records with it and let anything already under way finish under the old one.
 - Lesson: Work out scores and progress from saved records instead of storing running totals, so that merging a backup can't leave them wrong.

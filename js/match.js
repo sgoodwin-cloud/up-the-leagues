@@ -1,9 +1,9 @@
 // The match and training screens: questions, feedback and the final result.
 import { createAnswer } from './engine/answers.js';
+import { POINTS } from './engine/league.js';
 import { finishMatch, matchProgress, resultFor } from './engine/match.js';
 import { shuffle } from './engine/pick.js';
 import { rematchStates } from './engine/rematches.js';
-import { POINTS } from './engine/season.js';
 import { DIFFICULTIES, RESULTS, SUBJECTS, pointsText, rematchNews, scorelineFor } from './theme/football.js';
 
 const $ = (id) => document.getElementById(id);

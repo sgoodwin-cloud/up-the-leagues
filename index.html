@@ -28,6 +28,7 @@
 
     <nav class="tabs" id="tabs" aria-label="Main" hidden>
       <button type="button" data-tab="club" aria-current="page">Club</button>
+      <button type="button" data-tab="table">Table</button>
       <button type="button" data-tab="fixtures">Fixtures</button>
       <button type="button" data-tab="squad">Squad</button>
     </nav>
@@ -60,6 +61,7 @@
             <div class="season" id="season" hidden>
               <p><strong id="season-name"></strong></p>
               <p id="season-points"></p>
+              <p id="season-position"></p>
               <div class="progress" aria-hidden="true"><span id="season-progress"></span></div>
               <p id="season-target"></p>
             </div>
@@ -118,6 +120,43 @@
             <button type="button" id="check-update">Check for update</button>
           </div>
           <p class="status" id="update-status" role="status"></p>
+        </div>
+      </section>
+
+      <section class="panel" id="table" hidden>
+        <h1>Table</h1>
+        <div id="table-picker" hidden>
+          <label for="table-season">Season</label>
+          <select id="table-season"></select>
+        </div>
+        <p id="table-news"></p>
+        <div id="league" hidden>
+          <table class="league">
+            <caption id="table-name"></caption>
+            <thead>
+              <tr>
+                <th scope="col"><span class="unseen">Position</span></th>
+                <th scope="col"><span class="unseen">Places moved</span></th>
+                <th scope="col" class="club">Club</th>
+                <th scope="col"><abbr title="Played">P</abbr></th>
+                <th scope="col"><abbr title="Won">W</abbr></th>
+                <th scope="col"><abbr title="Drawn">D</abbr></th>
+                <th scope="col"><abbr title="Lost">L</abbr></th>
+                <th scope="col"><abbr title="Goal difference">GD</abbr></th>
+                <th scope="col"><abbr title="Points">Pts</abbr></th>
+              </tr>
+            </thead>
+            <tbody id="table-rows"></tbody>
+          </table>
+          <ul class="table-key">
+            <li class="key-up" id="key-up"></li>
+            <li id="key-title">Finish top to win the title.</li>
+            <li class="key-down" id="key-down"></li>
+          </ul>
+          <div id="latest">
+            <h2>Latest scores</h2>
+            <ul class="scores" id="latest-scores"></ul>
+          </div>
         </div>
       </section>
 

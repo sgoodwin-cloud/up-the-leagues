@@ -12,7 +12,7 @@ async function skipMatches(page, scores) {
     const season = (await store.allSeasons()).at(-1);
     for (const [index, score] of all.entries()) {
       await store.saveMatch({
-        ...season.fixtures[index], id: `skipped-${index}`, season: season.number, fixture: index, level: 1,
+        ...season.fixtures[index], id: `skipped-${season.number}-${index}`, season: season.number, fixture: index, level: 1,
         questionIds: [], startedAt: Date.now(), finishedAt: Date.now() + index, score,
       });
     }
@@ -25,7 +25,7 @@ test('a season runs from the first match to promotion and on to the next', async
   // Six wins, three draws and two defeats: 21 points with one to play.
   await skipMatches(page, [7, 8, 9, 10, 7, 7, 5, 6, 5, 4, 0]);
   await expect(page.locator('#season-points')).toHaveText('21 points from 11 of 12 matches');
-  await expect(page.locator('#season-target')).toHaveText('1 more point to go up.');
+  await expect(page.locator('#season-target')).toHaveText("1 more point and you're sure to go up.");
   await page.getByRole('button', { name: 'Kick off' }).click();
   await playMatch(page, { right: (number) => number <= 5 });
   await expect(page.locator('#result-points')).toHaveText('1 point');
@@ -36,7 +36,9 @@ test('a season runs from the first match to promotion and on to the next', async
   await expect(page.getByRole('button', { name: 'Kick off' })).toBeHidden();
   await page.reload();
   await page.getByRole('button', { name: 'Start Season 2' }).click();
-  await expect(page.locator('#season-name')).toHaveText('Season 2, Division 2');
+  await expect(page.locator('#season-name')).toHaveText('Season 2, Regional League');
+  await expect(page.locator('#season-target')).toHaveText(
+    "22 more points and you're sure to go up. 13 more points and you're sure to stay up.");
   await expect(page.locator('#next-title')).toHaveText('Match 1 of 12');
   await page.getByRole('button', { name: 'Kick off' }).click();
   await expect(page.locator('#match-count')).toHaveText('Question 1 of 10');
@@ -47,9 +49,86 @@ test('falling short means another go in the same division', async ({ page, site 
   await skipMatches(page, Array(12).fill(5));
   await expect(page.getByRole('heading', { name: 'Season over' })).toBeVisible();
   await expect(page.locator('#new-season-text')).toHaveText(
-    'You were 10 points short this time. You stay in Division 1 for another go.');
+    /^You finished \d+th\. You stay in the County League for another go\.$/);
   await page.getByRole('button', { name: 'Start Season 2' }).click();
-  await expect(page.locator('#season-name')).toHaveText('Season 2, Division 1');
+  await expect(page.locator('#season-name')).toHaveText('Season 2, County League');
+});
+
+test('the table follows the results, and earlier seasons can still be seen', async ({ page, site }) => {
+  await startSeason(page, site);
+  await skipMatches(page, [10, 10]);
+  await expect(page.locator('#season-position')).toContainText('in the table');
+  await tab(page, 'Table').click();
+  const rows = page.locator('#table-rows tr');
+  await expect(rows).toHaveCount(13);
+  await expect(page.locator('#table-rows .own')).toContainText('Harbour Rovers');
+  await expect(page.locator('#table-rows .own .points')).toHaveText('6');
+  await expect(page.locator('#table-rows .zone-up')).toHaveCount(3);
+  await expect(page.locator('#table-rows .zone-down')).toHaveCount(0);
+  await expect(page.locator('#latest-scores')).toContainText('Harbour Rovers5-0');
+  await expect(page.locator('#table-picker')).toBeHidden();
+
+  await skipMatches(page, Array(12).fill(10));
+  await expect(page.getByRole('heading', { name: 'Champions!' })).toBeVisible();
+  await page.getByRole('button', { name: 'Start Season 2' }).click();
+  await tab(page, 'Table').click();
+  await expect(page.locator('#table-name')).toHaveText('Season 2, Regional League');
+  await expect(page.locator('#table-rows .zone-down')).toHaveCount(3);
+  // A long name must wrap or fit, never push the table off the side.
+  expect(await page.evaluate(() => {
+    const table = document.querySelector('.league');
+    return table.getBoundingClientRect().right <= table.closest('.panel').getBoundingClientRect().right;
+  })).toBe(true);
+  await page.getByLabel('Season').selectOption({ label: 'Season 1, County League' });
+  await expect(page.locator('#table-news')).toHaveText('You won the County League and went up!');
+  await expect(rows.first()).toContainText('Harbour Rovers');
+
+  await tab(page, 'Club').click();
+  await page.getByRole('button', { name: 'Rename club' }).click();
+  await page.getByLabel('Club name').fill('Quayside Town');
+  await page.getByRole('button', { name: 'Save name' }).click();
+  await tab(page, 'Table').click();
+  await expect(rows.first()).toContainText('Quayside Town');
+});
+
+test('finishing in the bottom three means going down', async ({ page, site }) => {
+  await startSeason(page, site);
+  await skipMatches(page, Array(12).fill(10));
+  await page.getByRole('button', { name: 'Start Season 2' }).click();
+  await expect(page.locator('#season-name')).toHaveText('Season 2, Regional League');
+  await skipMatches(page, Array(12).fill(0));
+  await expect(page.getByRole('heading', { name: 'Relegated' })).toBeVisible();
+  await page.getByRole('button', { name: 'Start Season 3' }).click();
+  await expect(page.locator('#season-name')).toHaveText('Season 3, County League');
+});
+
+test('progress from version 0.8 carries over to the table and the new rules', async ({ page, site }) => {
+  await startSeason(page, site);
+  // Season 1 won promotion and Season 2 was under way, saved without the relegation rule.
+  await skipMatches(page, [7, 8, 9, 10, 7, 7, 5, 6, 5, 6, 4, 0]);
+  await page.getByRole('button', { name: 'Start Season 2' }).click();
+  await expect(page.locator('#season-name')).toHaveText('Season 2, Regional League');
+  await page.evaluate(() => new Promise((resolve, reject) => {
+    const request = indexedDB.open('up-the-leagues');
+    request.onerror = reject;
+    request.onsuccess = () => {
+      const transaction = request.result.transaction('seasons', 'readwrite');
+      const seasons = transaction.objectStore('seasons');
+      const all = seasons.getAll();
+      all.onsuccess = () => all.result.forEach(({ relegation, ...season }) => seasons.put(season));
+      transaction.oncomplete = () => { request.result.close(); resolve(); };
+    };
+  }));
+  await skipMatches(page, Array(12).fill(0));
+  await expect(page.getByRole('heading', { name: 'Season over' })).toBeVisible();
+  await tab(page, 'Table').click();
+  await expect(page.locator('#key-down')).toBeHidden();
+  await page.getByLabel('Season').selectOption({ label: 'Season 1, County League' });
+  await expect(page.locator('#table-rows .own .points')).toHaveText('22');
+  await expect(page.locator('#table-news')).toContainText('went up');
+  await tab(page, 'Club').click();
+  await page.getByRole('button', { name: 'Start Season 3' }).click();
+  await expect(page.locator('#season-name')).toHaveText('Season 3, Regional League');
 });
 
 test('one friendly a season, with no points', async ({ page, site }) => {
@@ -92,7 +171,7 @@ test('fixtures and squad keep up with the results', async ({ page, site }) => {
   await expect(page.locator('#pitch li').filter({ hasText: 'German' })).toContainText('54');
   await expect(page.locator('#pitch li').filter({ hasText: 'Maths' })).toContainText('50');
 
-  for (const name of ['Squad', 'Fixtures', 'Club']) {
+  for (const name of ['Squad', 'Fixtures', 'Table', 'Club']) {
     await tab(page, name).click();
     expect(await page.evaluate(() => {
       const content = document.querySelector('.content');
@@ -112,7 +191,7 @@ test('starting a season in two tabs makes only one', async ({ page, context, sit
   await expect(page.locator('#next-title')).toHaveText('Match 1 of 12');
   await other.getByRole('button', { name: 'Start Season 1' }).click();
   await expect(other.locator('#next-title')).toHaveText('Match 1 of 12');
-  await expect(other.locator('#season-name')).toHaveText('Season 1, Division 1');
+  await expect(other.locator('#season-name')).toHaveText('Season 1, County League');
 });
 
 test('progress from version 0.7.0 carries over, including a match left halfway', async ({ page, site }) => {

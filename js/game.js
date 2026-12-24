@@ -3,14 +3,15 @@ import { subjectForm } from './engine/form.js';
 import { createMatch, resultFor } from './engine/match.js';
 import { createTraining, trainingStatus } from './engine/rematches.js';
 import {
-  createSeason, levelFor, nextSeasonFrom, seasonStatus, sittingOut, unfinishedMatch,
+  createSeason, levelFor, nextSeasonFrom, seasonRecords, sittingOut, unfinishedMatch,
 } from './engine/season.js';
 import { showDifficulty, startMatchScreen } from './match.js';
 import { ALL_SUBJECTS, PLAN } from './season-plan.js';
 import { showSeasonScreens } from './season.js';
+import { showTable } from './table.js';
 import { hideTabs, showTab, startTabs } from './tabs.js';
 import {
-  DIFFICULTIES, RESULTS, SUBJECTS, dayName, friendlyOpponent, opponentsIn, scorelineFor,
+  DIFFICULTIES, RESULTS, SUBJECTS, dayName, friendlyOpponent, goalsFor, opponentsIn, scorelineFor,
 } from './theme/football.js';
 
 const $ = (id) => document.getElementById(id);
@@ -78,7 +79,8 @@ export async function startGame({ store, questions, onHome }) {
     const answers = await store.allAnswers();
     const seasons = await store.allSeasons();
     const now = Date.now();
-    status = seasonStatus(seasons, matches);
+    const records = seasonRecords(seasons, matches, goalsFor);
+    status = records.at(-1) ?? null;
     form = subjectForm({
       subjects: ALL_SUBJECTS,
       questions,
@@ -91,6 +93,7 @@ export async function startGame({ store, questions, onHome }) {
       matches.filter((match) => match.questionIds.every((id) => known.has(id))), status);
 
     showSeasonScreens(status, form);
+    showTable(records);
     showLastMatch(matches
       .filter((match) => match.finishedAt)
       .sort((a, b) => a.finishedAt - b.finishedAt));

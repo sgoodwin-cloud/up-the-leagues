@@ -39,6 +39,12 @@ const OPPONENTS = [{
   hard: ['Ironmere City', 'Silverbeck United', 'Vantry Park'],
 }];
 
+// From the lowest division to the highest.
+const DIVISIONS = [
+  'County League', 'Regional League', 'Regional Premier', 'National League',
+  'League Two', 'League One', 'Championship', 'Premier Division',
+];
+
 const FRIENDLY_OPPONENTS = ['Lighthouse Keepers XI', 'Canal Street Casuals', 'Village Green XI', 'Night Shift FC'];
 
 const SCORELINES = ['0-3', '0-3', '0-3', '1-3', '1-2', '1-1', '2-2', '2-1', '3-1', '4-1', '5-0'];
@@ -63,6 +69,19 @@ export function rematchNews(state, correct, wasRematch) {
 }
 
 export const scorelineFor = (score) => SCORELINES[Math.min(score, SCORELINES.length - 1)];
+
+// The same scoreline as goals for and against.
+export const goalsFor = (score) => scorelineFor(score).split('-').map(Number);
+
+export const divisionName = (division) => DIVISIONS[division - 1];
+
+// For the middle of a sentence: "the Championship", but "League One".
+export const theDivision = (division) =>
+  `${divisionName(division).startsWith('League') ? '' : 'the '}${divisionName(division)}`;
+
+const ENDINGS = { one: 'st', two: 'nd', few: 'rd', other: 'th' };
+const PLURALS = new Intl.PluralRules('en-GB', { type: 'ordinal' });
+export const placeText = (place) => `${place}${ENDINGS[PLURALS.select(place)]}`;
 
 export const opponentsIn = (division) => OPPONENTS[(division - 1) % OPPONENTS.length];
 
