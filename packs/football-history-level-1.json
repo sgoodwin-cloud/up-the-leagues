@@ -168,5 +168,175 @@
     "explanation": "The newly formed Football Association agreed them in London. Ball games are far older than that.",
     "hint": "The FA wrote them.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l1-011",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 1,
+    "question": "In which year was the first men's World Cup played?",
+    "options": [
+      "1900",
+      "1930",
+      "1950",
+      "1966"
+    ],
+    "answer": "1930",
+    "explanation": "Thirteen teams took part in Uruguay, and the hosts won.",
+    "hint": "It was between the two world wars.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-012",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 1,
+    "question": "Bobby Charlton and his brother won the World Cup together in 1966. What was his brother's name?",
+    "options": [
+      "Tom",
+      "George",
+      "Jack",
+      "Harry"
+    ],
+    "answer": "Jack",
+    "explanation": "Jack Charlton was a defender for Leeds and later managed the Republic of Ireland.",
+    "hint": "He shares his name with a boy who climbed a beanstalk.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-013",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 1,
+    "question": "What can you see above the new Wembley Stadium, which opened in 2007?",
+    "options": [
+      "A golden dome",
+      "A giant arch",
+      "Twin towers",
+      "A big wheel"
+    ],
+    "answer": "A giant arch",
+    "explanation": "The arch is over 130 metres high and helps to hold up the roof. The old stadium had twin towers.",
+    "hint": "It curves over the pitch.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-014",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 1,
+    "question": "Where do players take a penalty from?",
+    "options": [
+      "6 yards from goal",
+      "18 yards from goal",
+      "25 yards from goal",
+      "12 yards from goal"
+    ],
+    "answer": "12 yards from goal",
+    "explanation": "The penalty spot is 12 yards, or 11 metres, from the goal line.",
+    "hint": "It's the same as the number of months in a year.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-015",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 1,
+    "question": "How long is a normal football match, not counting added time?",
+    "options": [
+      "60 minutes",
+      "100 minutes",
+      "80 minutes",
+      "90 minutes"
+    ],
+    "answer": "90 minutes",
+    "explanation": "It's two halves of 45 minutes. This was settled on in the 1800s.",
+    "hint": "Each half is 45 minutes.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-016",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 1,
+    "question": "What is it called when a small club knocks a much bigger club out of the FA Cup?",
+    "options": [
+      "A clean sheet",
+      "A giant-killing",
+      "A hat-trick",
+      "A walkover"
+    ],
+    "answer": "A giant-killing",
+    "explanation": "Non-League Hereford beating Newcastle in 1972 is one of the most famous.",
+    "hint": "Think of David and Goliath.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-017",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 1,
+    "question": "What is it called when one player scores three goals in a match?",
+    "options": [
+      "A triple",
+      "A hat-trick",
+      "A brace",
+      "A treble"
+    ],
+    "answer": "A hat-trick",
+    "explanation": "The name comes from cricket, where a bowler was given a hat for taking three wickets in a row. Two goals is a brace.",
+    "hint": "It's something you might wear.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-018",
+    "subject": "football-history",
+    "topic": "organisations",
+    "level": 1,
+    "question": "What does FIFA run?",
+    "options": [
+      "Only English football",
+      "The Olympic Games",
+      "Only European football",
+      "World football"
+    ],
+    "answer": "World football",
+    "explanation": "FIFA was founded in Paris in 1904 and runs the World Cup. UEFA runs football in Europe.",
+    "hint": "It organises the World Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-019",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 1,
+    "question": "Which country did Diego Maradona play for?",
+    "options": [
+      "Uruguay",
+      "Italy",
+      "Argentina",
+      "Brazil"
+    ],
+    "answer": "Argentina",
+    "explanation": "He was captain when they won the World Cup in 1986. He also became a hero at the Italian club Napoli.",
+    "hint": "Lionel Messi plays for the same country.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l1-020",
+    "subject": "football-history",
+    "topic": "trophies",
+    "level": 1,
+    "question": "Which trophy has 'big ears'?",
+    "options": [
+      "The World Cup",
+      "The FA Cup",
+      "The Premier League trophy",
+      "The Champions League trophy"
+    ],
+    "answer": "The Champions League trophy",
+    "explanation": "Fans call it 'Big Ears' because of its large, curved handles.",
+    "hint": "It's for the best club team in Europe.",
+    "checkBy": null
   }
 ]

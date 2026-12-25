@@ -167,5 +167,175 @@
     "explanation": "'Schule' is school. A shoe is 'der Schuh', which looks a bit similar.",
     "hint": "You go there five days a week.",
     "checkBy": null
+  },
+  {
+    "id": "german-l1-011",
+    "subject": "german",
+    "topic": "greetings",
+    "level": 1,
+    "question": "What does 'Auf Wiedersehen' mean?",
+    "options": [
+      "Good morning",
+      "Welcome",
+      "Thank you",
+      "Goodbye"
+    ],
+    "answer": "Goodbye",
+    "explanation": "It's quite formal. With friends you'd say 'Tschüss'.",
+    "hint": "It's a more formal way to say 'Tschüss'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-012",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 1,
+    "question": "Which number is 'zehn'?",
+    "options": [
+      "2",
+      "10",
+      "7",
+      "12"
+    ],
+    "answer": "10",
+    "explanation": "'Zwei' is 2, 'sieben' is 7 and 'zwölf' is 12.",
+    "hint": "It sounds a bit like 'ten'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-013",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 1,
+    "question": "Which number is 'fünf'?",
+    "options": [
+      "5",
+      "15",
+      "50",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "The numbers from one to five are 'eins, zwei, drei, vier, fünf'.",
+    "hint": "It starts with the same letter as the English word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-014",
+    "subject": "german",
+    "topic": "colours",
+    "level": 1,
+    "question": "What colour is 'rot'?",
+    "options": [
+      "Brown",
+      "Red",
+      "Pink",
+      "Orange"
+    ],
+    "answer": "Red",
+    "explanation": "It sounds a bit like 'red'. 'Braun' is brown.",
+    "hint": "It's a colour in the German flag.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-015",
+    "subject": "german",
+    "topic": "days",
+    "level": 1,
+    "question": "Which day is 'Montag'?",
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Wednesday",
+      "Monday"
+    ],
+    "answer": "Monday",
+    "explanation": "'Sonntag' is Sunday, 'Dienstag' is Tuesday and 'Mittwoch' is Wednesday.",
+    "hint": "It's the start of the school week.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-016",
+    "subject": "german",
+    "topic": "animals",
+    "level": 1,
+    "question": "What is 'eine Katze'?",
+    "options": [
+      "A cat",
+      "A dog",
+      "A mouse",
+      "A bird"
+    ],
+    "answer": "A cat",
+    "explanation": "'Hund' is dog, 'Maus' is mouse and 'Vogel' is bird.",
+    "hint": "Say it aloud and it sounds similar in English.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-017",
+    "subject": "german",
+    "topic": "family",
+    "level": 1,
+    "question": "What does 'mein Bruder' mean?",
+    "options": [
+      "My uncle",
+      "My father",
+      "My brother",
+      "My son"
+    ],
+    "answer": "My brother",
+    "explanation": "'Vater' is father, 'Onkel' is uncle and 'Sohn' is son.",
+    "hint": "It looks a lot like the English word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-018",
+    "subject": "german",
+    "topic": "food",
+    "level": 1,
+    "question": "What is 'der Apfel'?",
+    "options": [
+      "The apple",
+      "The orange",
+      "The pear",
+      "The banana"
+    ],
+    "answer": "The apple",
+    "explanation": "Many words that have 'pf' in German have 'pp' or 'p' in English, such as 'Pfeffer' and 'pepper'.",
+    "hint": "Swap the 'pf' for 'pp'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-019",
+    "subject": "german",
+    "topic": "drinks",
+    "level": 1,
+    "question": "What is 'das Wasser'?",
+    "options": [
+      "Milk",
+      "Wine",
+      "Water",
+      "Washing"
+    ],
+    "answer": "Water",
+    "explanation": "'Wein' is wine and 'Milch' is milk. German often has 'ss' where English has 't'.",
+    "hint": "You drink it and wash in it.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l1-020",
+    "subject": "german",
+    "topic": "school",
+    "level": 1,
+    "question": "What is 'der Lehrer'?",
+    "options": [
+      "The teacher",
+      "The classroom",
+      "The pupil",
+      "The lesson"
+    ],
+    "answer": "The teacher",
+    "explanation": "A woman who teaches is 'die Lehrerin'. A pupil is 'der Schüler'.",
+    "hint": "They stand at the front of the class.",
+    "checkBy": null
   }
 ]

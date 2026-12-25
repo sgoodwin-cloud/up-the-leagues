@@ -168,5 +168,175 @@
     "explanation": "Eboracum was York, Camulodunum was Colchester and Aquae Sulis was Bath.",
     "hint": "It's very close to the modern name.",
     "checkBy": null
+  },
+  {
+    "id": "history-l2-011",
+    "subject": "history",
+    "topic": "romans",
+    "level": 2,
+    "question": "Which emperor ordered the Roman invasion of Britain in AD 43?",
+    "options": [
+      "Julius Caesar",
+      "Hadrian",
+      "Nero",
+      "Claudius"
+    ],
+    "answer": "Claudius",
+    "explanation": "Julius Caesar had landed in 55 and 54 BC but didn't stay. Hadrian built his wall about 80 years after Claudius.",
+    "hint": "It wasn't Julius Caesar, who came earlier.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-012",
+    "subject": "history",
+    "topic": "romans",
+    "level": 2,
+    "question": "Which queen led a revolt against the Romans in Britain in about AD 60?",
+    "options": [
+      "Victoria",
+      "Matilda",
+      "Cleopatra",
+      "Boudica"
+    ],
+    "answer": "Boudica",
+    "explanation": "She led the Iceni tribe, and her army burned down Colchester, London and St Albans.",
+    "hint": "She was queen of the Iceni.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-013",
+    "subject": "history",
+    "topic": "anglo-saxons",
+    "level": 2,
+    "question": "Which Anglo-Saxon king is known as 'the Great' for defending Wessex against the Vikings?",
+    "options": [
+      "Edward",
+      "John",
+      "Harold",
+      "Alfred"
+    ],
+    "answer": "Alfred",
+    "explanation": "Alfred beat the Viking leader Guthrum in 878 and built fortified towns called burhs.",
+    "hint": "There's a story about him burning some cakes.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-014",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 2,
+    "question": "Which king was the first Tudor ruler of England?",
+    "options": [
+      "Henry VIII",
+      "Henry VII",
+      "James I",
+      "Edward VI"
+    ],
+    "answer": "Henry VII",
+    "explanation": "He took the crown in 1485. Henry VIII was his son.",
+    "hint": "His son had six wives.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-015",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 2,
+    "question": "Who was the mother of Elizabeth I?",
+    "options": [
+      "Mary, Queen of Scots",
+      "Jane Seymour",
+      "Catherine of Aragon",
+      "Anne Boleyn"
+    ],
+    "answer": "Anne Boleyn",
+    "explanation": "Anne was Henry VIII's second wife. She was beheaded when Elizabeth was two.",
+    "hint": "She was Henry VIII's second wife.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-016",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 2,
+    "question": "Where did the Great Fire of London start?",
+    "options": [
+      "In a bakery on Pudding Lane",
+      "In St Paul's Cathedral",
+      "In a theatre by the river",
+      "In the Tower of London"
+    ],
+    "answer": "In a bakery on Pudding Lane",
+    "explanation": "It began in Thomas Farriner's bakery and burned for about four days.",
+    "hint": "The street sounds like a dessert.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-017",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 2,
+    "question": "Which disease killed about 100,000 people in London in 1665?",
+    "options": [
+      "Cholera",
+      "Smallpox",
+      "Measles",
+      "The plague"
+    ],
+    "answer": "The plague",
+    "explanation": "This outbreak is known as the Great Plague. It was the last big outbreak of bubonic plague in England.",
+    "hint": "It was the year before the Great Fire.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-018",
+    "subject": "history",
+    "topic": "world-wars",
+    "level": 2,
+    "question": "What was the Blitz?",
+    "options": [
+      "A new kind of tank",
+      "The landings in Normandy",
+      "The end of food rationing",
+      "Germany's bombing of British cities"
+    ],
+    "answer": "Germany's bombing of British cities",
+    "explanation": "It lasted from September 1940 to May 1941. London was hit on almost every one of the first 57 nights.",
+    "hint": "People sheltered from it in Tube stations.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-019",
+    "subject": "history",
+    "topic": "women",
+    "level": 2,
+    "question": "What did the suffragettes campaign for?",
+    "options": [
+      "Shorter working hours",
+      "Votes for women",
+      "An end to slavery",
+      "Free schools"
+    ],
+    "answer": "Votes for women",
+    "explanation": "Emmeline Pankhurst led them. Some women over 30 got the vote in 1918, and all women over 21 in 1928.",
+    "hint": "'Suffrage' means the right to vote.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l2-020",
+    "subject": "history",
+    "topic": "industrial-revolution",
+    "level": 2,
+    "question": "What were canals like the Bridgewater Canal mainly built to carry?",
+    "options": [
+      "Soldiers and weapons",
+      "Letters and parcels",
+      "Heavy goods such as coal",
+      "Clean drinking water"
+    ],
+    "answer": "Heavy goods such as coal",
+    "explanation": "The Bridgewater Canal opened in 1761 to take coal to Manchester. One horse could pull far more in a boat than in a cart.",
+    "hint": "Factories burned a lot of it.",
+    "checkBy": null
   }
 ]

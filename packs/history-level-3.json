@@ -168,5 +168,175 @@
     "explanation": "This is called bias. A biased source is still useful, because it shows what someone wanted people to think.",
     "hint": "What would he want people to think?",
     "checkBy": null
+  },
+  {
+    "id": "history-l3-011",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 3,
+    "question": "What important idea did Magna Carta set out?",
+    "options": [
+      "The Pope ruled England",
+      "Everyone should have a vote",
+      "The king was chosen by God",
+      "Even the king had to obey the law"
+    ],
+    "answer": "Even the king had to obey the law",
+    "explanation": "It said free men couldn't be punished without a lawful judgement, and that the king couldn't simply do as he liked.",
+    "hint": "It put limits on someone.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-012",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 3,
+    "question": "Which English king won the Battle of Agincourt in 1415?",
+    "options": [
+      "Henry V",
+      "Henry II",
+      "Edward I",
+      "Richard III"
+    ],
+    "answer": "Henry V",
+    "explanation": "His army, with thousands of longbowmen, beat a much larger French one during the Hundred Years' War.",
+    "hint": "Shakespeare wrote a play about him.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-013",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 3,
+    "question": "What were the Crusades mainly fought over?",
+    "options": [
+      "Who owned the land in Scotland",
+      "Control of trade with China",
+      "Who should be King of England",
+      "Control of Jerusalem and the Holy Land"
+    ],
+    "answer": "Control of Jerusalem and the Holy Land",
+    "explanation": "The Pope called for the First Crusade in 1095, and Christian armies captured Jerusalem in 1099.",
+    "hint": "The city is holy to three religions.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-014",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 3,
+    "question": "How did most people in 1348 explain the Black Death?",
+    "options": [
+      "As a virus carried in the air",
+      "As a punishment from God",
+      "As bacteria spread by fleas",
+      "As germs in dirty water"
+    ],
+    "answer": "As a punishment from God",
+    "explanation": "Nobody knew about germs until the 1800s. Others blamed the planets or bad air.",
+    "hint": "Germs hadn't been discovered yet.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-015",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 3,
+    "question": "Which Tudor king was only nine when he came to the throne?",
+    "options": [
+      "James I",
+      "Henry VIII",
+      "Edward VI",
+      "Henry VII"
+    ],
+    "answer": "Edward VI",
+    "explanation": "He became king in 1547 and died at 15. Advisers ruled for him, and England became more Protestant.",
+    "hint": "His mother was Jane Seymour.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-016",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 3,
+    "question": "Why did Elizabeth I have Mary, Queen of Scots executed in 1587?",
+    "options": [
+      "She was linked to a plot to kill Elizabeth",
+      "She refused to marry Elizabeth's cousin",
+      "She commanded the Spanish Armada",
+      "She had lost a war against France"
+    ],
+    "answer": "She was linked to a plot to kill Elizabeth",
+    "explanation": "Letters from the Babington Plot seemed to show that Mary had agreed to the murder.",
+    "hint": "The Babington Plot was discovered.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-017",
+    "subject": "history",
+    "topic": "civil-war",
+    "level": 3,
+    "question": "What was Oliver Cromwell's title when he ruled from 1653?",
+    "options": [
+      "Prime Minister",
+      "Lord Protector",
+      "Archbishop",
+      "King"
+    ],
+    "answer": "Lord Protector",
+    "explanation": "He turned down the crown when Parliament offered it to him in 1657.",
+    "hint": "He refused to be called king.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-018",
+    "subject": "history",
+    "topic": "slave-trade",
+    "level": 3,
+    "question": "What was the 'Middle Passage'?",
+    "options": [
+      "The voyage that took enslaved Africans to the Americas",
+      "The route that explorers took to the North Pole",
+      "The road that joined London and York",
+      "The canal that let ships cross Egypt"
+    ],
+    "answer": "The voyage that took enslaved Africans to the Americas",
+    "explanation": "People were chained in crowded, filthy ships for weeks, and well over a million died on the way.",
+    "hint": "It was the middle part of a three-part journey.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-019",
+    "subject": "history",
+    "topic": "industrial-revolution",
+    "level": 3,
+    "question": "Which engineer improved the steam engine so much that a unit of power is named after him?",
+    "options": [
+      "Michael Faraday",
+      "James Watt",
+      "Isambard Kingdom Brunel",
+      "Alexander Graham Bell"
+    ],
+    "answer": "James Watt",
+    "explanation": "His separate condenser, from the 1760s, made engines waste much less fuel. Power is measured in watts.",
+    "hint": "Look at the number printed on a light bulb.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l3-020",
+    "subject": "history",
+    "topic": "world-wars",
+    "level": 3,
+    "question": "What event is seen as the spark that started the First World War?",
+    "options": [
+      "The bombing of Pearl Harbor",
+      "The invasion of Poland",
+      "The shooting of Archduke Franz Ferdinand",
+      "The sinking of the Titanic"
+    ],
+    "answer": "The shooting of Archduke Franz Ferdinand",
+    "explanation": "He was heir to the throne of Austria-Hungary and was shot in Sarajevo in June 1914. Alliances then pulled other countries in.",
+    "hint": "It happened in Sarajevo.",
+    "checkBy": null
   }
 ]

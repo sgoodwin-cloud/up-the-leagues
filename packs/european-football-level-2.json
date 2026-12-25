@@ -168,5 +168,175 @@
     "explanation": "Celtic and Rangers are the two biggest clubs in Glasgow. The Auld Enemy is a name for England against Scotland.",
     "hint": "It has the word 'old' in it, spelled the English way.",
     "checkBy": null
+  },
+  {
+    "id": "european-football-l2-011",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 2,
+    "question": "Which city are Inter and AC Milan from?",
+    "options": [
+      "Rome",
+      "Milan",
+      "Turin",
+      "Naples"
+    ],
+    "answer": "Milan",
+    "explanation": "Their match is called the Derby della Madonnina, after a statue on top of Milan's cathedral.",
+    "hint": "One of the clubs has it in its name.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-012",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 2,
+    "question": "Which city are Juventus from?",
+    "options": [
+      "Florence",
+      "Milan",
+      "Rome",
+      "Turin"
+    ],
+    "answer": "Turin",
+    "explanation": "Turin is in north-west Italy. The city's other big club is Torino.",
+    "hint": "Their rivals Torino are named after it.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-013",
+    "subject": "european-football",
+    "topic": "leagues",
+    "level": 2,
+    "question": "What is the top division in the Netherlands called?",
+    "options": [
+      "The Eredivisie",
+      "The Süper Lig",
+      "The Primeira Liga",
+      "The Bundesliga"
+    ],
+    "answer": "The Eredivisie",
+    "explanation": "Primeira Liga is Portugal's top division and the Süper Lig is Turkey's.",
+    "hint": "Ajax and PSV play in it.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-014",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 2,
+    "question": "What is Real Madrid's home ground called?",
+    "options": [
+      "The Allianz Arena",
+      "The Camp Nou",
+      "The San Siro",
+      "The Bernabéu"
+    ],
+    "answer": "The Bernabéu",
+    "explanation": "It's named after Santiago Bernabéu, a former player and club president.",
+    "hint": "It's named after a former president.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-015",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 2,
+    "question": "Which club plays home games at the Allianz Arena?",
+    "options": [
+      "Bayern Munich",
+      "RB Leipzig",
+      "Borussia Dortmund",
+      "Bayer Leverkusen"
+    ],
+    "answer": "Bayern Munich",
+    "explanation": "The outside of the stadium lights up in red when Bayern play.",
+    "hint": "The city is famous for Oktoberfest.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-016",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 2,
+    "question": "Which club did Cristiano Ronaldo leave to join Juventus in 2018?",
+    "options": [
+      "Manchester United",
+      "Barcelona",
+      "Sporting CP",
+      "Real Madrid"
+    ],
+    "answer": "Real Madrid",
+    "explanation": "He scored 450 goals for Real Madrid, which is still the club record.",
+    "hint": "They play in white.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-017",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 2,
+    "question": "Which country does Robert Lewandowski play for?",
+    "options": [
+      "Germany",
+      "Czech Republic",
+      "Croatia",
+      "Poland"
+    ],
+    "answer": "Poland",
+    "explanation": "He's Poland's record scorer and won the Champions League with Bayern Munich in 2020.",
+    "hint": "The capital is Warsaw.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-018",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 2,
+    "question": "Which two clubs play in the Rome derby?",
+    "options": [
+      "Napoli and Lazio",
+      "Roma and Torino",
+      "Roma and Lazio",
+      "Inter and Juventus"
+    ],
+    "answer": "Roma and Lazio",
+    "explanation": "They share the Stadio Olimpico, so both sets of fans see it as home.",
+    "hint": "One club is named after the city.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-019",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 2,
+    "question": "Which English club won the 2021 Champions League final?",
+    "options": [
+      "Manchester City",
+      "Chelsea",
+      "Liverpool",
+      "Arsenal"
+    ],
+    "answer": "Chelsea",
+    "explanation": "Kai Havertz scored the only goal against Manchester City in Porto.",
+    "hint": "They play in blue in London.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l2-020",
+    "subject": "european-football",
+    "topic": "comebacks",
+    "level": 2,
+    "question": "Which team did Liverpool beat 4-0 in 2019 after losing the first leg 3-0?",
+    "options": [
+      "Roma",
+      "Bayern Munich",
+      "Barcelona",
+      "Real Madrid"
+    ],
+    "answer": "Barcelona",
+    "explanation": "Trent Alexander-Arnold's quickly taken corner set up Divock Origi for the fourth goal at Anfield.",
+    "hint": "Lionel Messi was in the team.",
+    "checkBy": null
   }
 ]

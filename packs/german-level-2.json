@@ -168,5 +168,175 @@
     "explanation": "'Kühl' means cool and 'Schrank' means cupboard, so it's a fridge. German loves joining words together.",
     "hint": "'Kühl' means cool.",
     "checkBy": null
+  },
+  {
+    "id": "german-l2-011",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 2,
+    "question": "Which number is 'fünfunddreißig'?",
+    "options": [
+      "25",
+      "35",
+      "305",
+      "53"
+    ],
+    "answer": "35",
+    "explanation": "German says the ones first: 'five and thirty'.",
+    "hint": "The smaller part comes first.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-012",
+    "subject": "german",
+    "topic": "time",
+    "level": 2,
+    "question": "What time is 'Viertel nach vier'?",
+    "options": [
+      "4:45",
+      "3:45",
+      "4:30",
+      "4:15"
+    ],
+    "answer": "4:15",
+    "explanation": "'Viertel nach' is quarter past and 'Viertel vor' is quarter to.",
+    "hint": "'Nach' means after.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-013",
+    "subject": "german",
+    "topic": "hobbies",
+    "level": 2,
+    "question": "What does 'Ich lese gern' mean?",
+    "options": [
+      "I like reading",
+      "I like listening to music",
+      "I'm learning a lot",
+      "I never read"
+    ],
+    "answer": "I like reading",
+    "explanation": "'Gern' after a verb means you like doing it.",
+    "hint": "You need a book for it.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-014",
+    "subject": "german",
+    "topic": "weather",
+    "level": 2,
+    "question": "What does 'Es ist kalt' mean?",
+    "options": [
+      "It's dark",
+      "It's cloudy",
+      "It's cold",
+      "It's hot"
+    ],
+    "answer": "It's cold",
+    "explanation": "'Heiß' or 'warm' would be the opposite.",
+    "hint": "You'd need a coat.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-015",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 2,
+    "question": "Which word completes the sentence? 'Ich ___ in London.' (I live in London.)",
+    "options": [
+      "wohnt",
+      "wohne",
+      "wohnen",
+      "wohnst"
+    ],
+    "answer": "wohne",
+    "explanation": "After 'ich', regular verbs end in 'e'.",
+    "hint": "Which ending goes with 'ich'?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-016",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 2,
+    "question": "Which word completes the sentence? 'Wir ___ müde.' (We are tired.)",
+    "options": [
+      "ist",
+      "sein",
+      "bin",
+      "sind"
+    ],
+    "answer": "sind",
+    "explanation": "The verb 'sein' goes 'ich bin, du bist, er ist, wir sind'.",
+    "hint": "'Ich bin' is 'I am'. What goes with 'wir'?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-017",
+    "subject": "german",
+    "topic": "town",
+    "level": 2,
+    "question": "What would you buy at 'die Bäckerei'?",
+    "options": [
+      "Medicine",
+      "Books",
+      "Shoes",
+      "Bread"
+    ],
+    "answer": "Bread",
+    "explanation": "You buy medicine at 'die Apotheke'.",
+    "hint": "It sounds like the English word for the shop.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-018",
+    "subject": "german",
+    "topic": "clothes",
+    "level": 2,
+    "question": "What are 'die Schuhe'?",
+    "options": [
+      "Shirts",
+      "Gloves",
+      "Shoes",
+      "Schools"
+    ],
+    "answer": "Shoes",
+    "explanation": "Gloves are 'Handschuhe', which means 'hand shoes'.",
+    "hint": "You wear them on your feet.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-019",
+    "subject": "german",
+    "topic": "questions",
+    "level": 2,
+    "question": "What does 'Wo wohnst du?' mean?",
+    "options": [
+      "When do you leave?",
+      "Who lives here?",
+      "How old are you?",
+      "Where do you live?"
+    ],
+    "answer": "Where do you live?",
+    "explanation": "'Wo' means where and 'wer' means who, so they're easy to mix up.",
+    "hint": "'Wo' doesn't mean 'who'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l2-020",
+    "subject": "german",
+    "topic": "months",
+    "level": 2,
+    "question": "Which month is 'Mai'?",
+    "options": [
+      "June",
+      "March",
+      "May",
+      "July"
+    ],
+    "answer": "May",
+    "explanation": "'März' is March, 'Juni' is June and 'Juli' is July.",
+    "hint": "It sounds like the English word 'my'.",
+    "checkBy": null
   }
 ]

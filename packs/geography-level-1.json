@@ -168,5 +168,175 @@
     "explanation": "Rainfall is measured in millimetres. An anemometer measures wind speed and a thermometer measures temperature.",
     "hint": "The clue is in the name.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l1-011",
+    "subject": "geography",
+    "topic": "continents",
+    "level": 1,
+    "question": "How many continents are there, as usually taught in the UK?",
+    "options": [
+      "Six",
+      "Seven",
+      "Five",
+      "Eight"
+    ],
+    "answer": "Seven",
+    "explanation": "They are Africa, Antarctica, Asia, Europe, North America, Oceania and South America.",
+    "hint": "It's the same as the number of days in a week.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-012",
+    "subject": "geography",
+    "topic": "continents",
+    "level": 1,
+    "question": "Which is the largest continent?",
+    "options": [
+      "Europe",
+      "Africa",
+      "North America",
+      "Asia"
+    ],
+    "answer": "Asia",
+    "explanation": "Asia covers about 30% of the Earth's land, and more than half of the world's people live there.",
+    "hint": "China and India are both in it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-013",
+    "subject": "geography",
+    "topic": "uk",
+    "level": 1,
+    "question": "What is the highest mountain in the UK?",
+    "options": [
+      "Ben Nevis",
+      "Scafell Pike",
+      "Slieve Donard",
+      "Snowdon"
+    ],
+    "answer": "Ben Nevis",
+    "explanation": "Ben Nevis is in Scotland and is 1,345 metres high. Snowdon is the highest in Wales and Scafell Pike the highest in England.",
+    "hint": "It's in Scotland.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-014",
+    "subject": "geography",
+    "topic": "uk",
+    "level": 1,
+    "question": "Which sea or channel separates England from France?",
+    "options": [
+      "The English Channel",
+      "The Irish Sea",
+      "The Mediterranean Sea",
+      "The Bristol Channel"
+    ],
+    "answer": "The English Channel",
+    "explanation": "At its narrowest, between Dover and France, it's only about 34 km wide.",
+    "hint": "Swimmers cross it from Dover.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-015",
+    "subject": "geography",
+    "topic": "capitals",
+    "level": 1,
+    "question": "What is the capital city of France?",
+    "options": [
+      "Paris",
+      "Marseille",
+      "Nice",
+      "Lyon"
+    ],
+    "answer": "Paris",
+    "explanation": "Paris is on the River Seine and is France's largest city.",
+    "hint": "The Eiffel Tower is there.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-016",
+    "subject": "geography",
+    "topic": "capitals",
+    "level": 1,
+    "question": "What is the capital city of Scotland?",
+    "options": [
+      "Glasgow",
+      "Dundee",
+      "Edinburgh",
+      "Aberdeen"
+    ],
+    "answer": "Edinburgh",
+    "explanation": "Glasgow is bigger, but Edinburgh is the capital and has the Scottish Parliament.",
+    "hint": "It has a famous castle on a hill.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-017",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 1,
+    "question": "What do you call the place where a river meets the sea?",
+    "options": [
+      "The source",
+      "The mouth",
+      "The bank",
+      "The meander"
+    ],
+    "answer": "The mouth",
+    "explanation": "The river starts at its source and ends at its mouth.",
+    "hint": "You have one on your face.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-018",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 1,
+    "question": "What does a thermometer in a weather station measure?",
+    "options": [
+      "Rainfall",
+      "Air temperature",
+      "Air pressure",
+      "Wind speed"
+    ],
+    "answer": "Air temperature",
+    "explanation": "Wind speed is measured with an anemometer and air pressure with a barometer.",
+    "hint": "The answer is in °C.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-019",
+    "subject": "geography",
+    "topic": "biomes",
+    "level": 1,
+    "question": "Which biome is hot and wet all year round?",
+    "options": [
+      "Hot desert",
+      "Savanna grassland",
+      "Arctic tundra",
+      "Tropical rainforest"
+    ],
+    "answer": "Tropical rainforest",
+    "explanation": "Rainforests are near the Equator, and the Amazon is the largest one.",
+    "hint": "The Amazon is an example.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l1-020",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 1,
+    "question": "A map's scale says 1 cm is 1 km. Two towns are 5 cm apart on it. How far apart are they?",
+    "options": [
+      "5 km",
+      "1 km",
+      "0.5 km",
+      "50 km"
+    ],
+    "answer": "5 km",
+    "explanation": "Each centimetre on the map is 1 km in real life, so 5 cm is 5 km.",
+    "hint": "Each centimetre is one kilometre.",
+    "checkBy": null
   }
 ]

@@ -558,5 +558,285 @@
       "explanation": "There are 1,000 grams in a kilogram, and 2.4 x 1,000 = 2,400."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l1-021",
+    "subject": "maths",
+    "topic": "decimals",
+    "level": 1,
+    "question": "Which fraction is the same as 0.7?",
+    "options": [
+      "7/1",
+      "7/10",
+      "7/100",
+      "1/7"
+    ],
+    "answer": "7/10",
+    "explanation": "The 7 is in the tenths column, so 0.7 is seven tenths, or 7/10.",
+    "hint": "Which column is the 7 in?",
+    "variant": {
+      "question": "Which fraction is the same as 0.3?",
+      "options": [
+        "3/100",
+        "3/10",
+        "3/1",
+        "1/3"
+      ],
+      "answer": "3/10",
+      "explanation": "The 3 is in the tenths column, so 0.3 is three tenths, or 3/10."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-022",
+    "subject": "maths",
+    "topic": "multiplication",
+    "level": 1,
+    "question": "What is 23 x 6?",
+    "options": [
+      "1,218",
+      "128",
+      "138",
+      "29"
+    ],
+    "answer": "138",
+    "explanation": "20 x 6 = 120 and 3 x 6 = 18. Add them to get 138.",
+    "hint": "Split 23 into 20 and 3.",
+    "variant": {
+      "question": "What is 34 x 7?",
+      "options": [
+        "41",
+        "218",
+        "2,128",
+        "238"
+      ],
+      "answer": "238",
+      "explanation": "30 x 7 = 210 and 4 x 7 = 28. Add them to get 238."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-023",
+    "subject": "maths",
+    "topic": "division",
+    "level": 1,
+    "question": "What is 96 ÷ 4?",
+    "options": [
+      "24",
+      "19",
+      "29",
+      "92"
+    ],
+    "answer": "24",
+    "explanation": "80 ÷ 4 = 20 and 16 ÷ 4 = 4, so 96 ÷ 4 = 24.",
+    "hint": "Halve it, then halve it again.",
+    "variant": {
+      "question": "What is 84 ÷ 3?",
+      "options": [
+        "24",
+        "81",
+        "28",
+        "31"
+      ],
+      "answer": "28",
+      "explanation": "60 ÷ 3 = 20 and 24 ÷ 3 = 8, so 84 ÷ 3 = 28."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-024",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 1,
+    "question": "An angle measures 130°. What type of angle is it?",
+    "options": [
+      "Reflex",
+      "Obtuse",
+      "Right angle",
+      "Acute"
+    ],
+    "answer": "Obtuse",
+    "explanation": "Obtuse angles are between 90° and 180°.",
+    "hint": "It's bigger than a right angle.",
+    "variant": {
+      "question": "An angle measures 48°. What type of angle is it?",
+      "options": [
+        "Acute",
+        "Right angle",
+        "Reflex",
+        "Obtuse"
+      ],
+      "answer": "Acute",
+      "explanation": "Acute angles are less than 90°."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-025",
+    "subject": "maths",
+    "topic": "shapes",
+    "level": 1,
+    "question": "How many lines of symmetry does a square have?",
+    "options": [
+      "2",
+      "8",
+      "1",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "There is one down the middle, one across the middle and two along the diagonals.",
+    "hint": "Don't forget the diagonals.",
+    "variant": {
+      "question": "How many lines of symmetry does a rectangle that isn't a square have?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "1"
+      ],
+      "answer": "2",
+      "explanation": "There is one down the middle and one across the middle. The diagonals don't work, because the halves don't match when you fold."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-026",
+    "subject": "maths",
+    "topic": "square-numbers",
+    "level": 1,
+    "question": "What is the square root of 49?",
+    "options": [
+      "7",
+      "98",
+      "24.5",
+      "9"
+    ],
+    "answer": "7",
+    "explanation": "7 x 7 = 49, so the square root of 49 is 7.",
+    "hint": "Which number times itself makes 49?",
+    "variant": {
+      "question": "What is the square root of 81?",
+      "options": [
+        "40.5",
+        "8",
+        "162",
+        "9"
+      ],
+      "answer": "9",
+      "explanation": "9 x 9 = 81, so the square root of 81 is 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-027",
+    "subject": "maths",
+    "topic": "time",
+    "level": 1,
+    "question": "How many minutes are there in 2 and a half hours?",
+    "options": [
+      "120",
+      "130",
+      "150",
+      "250"
+    ],
+    "answer": "150",
+    "explanation": "Two hours is 120 minutes and half an hour is 30, which makes 150.",
+    "hint": "There are 60 minutes in an hour.",
+    "variant": {
+      "question": "How many minutes are there in 3 and a half hours?",
+      "options": [
+        "350",
+        "210",
+        "180",
+        "230"
+      ],
+      "answer": "210",
+      "explanation": "Three hours is 180 minutes and half an hour is 30, which makes 210."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-028",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 1,
+    "question": "What is 17/5 as a mixed number?",
+    "options": [
+      "1 7/5",
+      "2 3/5",
+      "5 2/3",
+      "3 2/5"
+    ],
+    "answer": "3 2/5",
+    "explanation": "5 goes into 17 three times with 2 left over, so it's 3 2/5.",
+    "hint": "How many whole fives fit into 17?",
+    "variant": {
+      "question": "What is 11/4 as a mixed number?",
+      "options": [
+        "1 1/4",
+        "4 2/3",
+        "3 2/4",
+        "2 3/4"
+      ],
+      "answer": "2 3/4",
+      "explanation": "4 goes into 11 twice with 3 left over, so it's 2 3/4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-029",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 1,
+    "question": "What is the range of 4, 11, 6, 9 and 3?",
+    "options": [
+      "11",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "The range is the biggest take away the smallest: 11 - 3 = 8.",
+    "hint": "Use the biggest and smallest numbers.",
+    "variant": {
+      "question": "What is the range of 7, 15, 2, 10 and 6?",
+      "options": [
+        "13",
+        "1",
+        "8",
+        "15"
+      ],
+      "answer": "13",
+      "explanation": "The range is the biggest take away the smallest: 15 - 2 = 13."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l1-030",
+    "subject": "maths",
+    "topic": "money",
+    "level": 1,
+    "question": "A drink costs £1.35. How much change do you get from £5?",
+    "options": [
+      "£6.35",
+      "£3.65",
+      "£4.65",
+      "£3.75"
+    ],
+    "answer": "£3.65",
+    "explanation": "£5.00 - £1.35 = £3.65. Check it by adding: £1.35 + £3.65 = £5.",
+    "hint": "Count up from £1.35 to £5.",
+    "variant": {
+      "question": "A sandwich costs £2.85. How much change do you get from £5?",
+      "options": [
+        "£2.15",
+        "£7.85",
+        "£2.25",
+        "£3.15"
+      ],
+      "answer": "£2.15",
+      "explanation": "£5.00 - £2.85 = £2.15. Check it by adding: £2.85 + £2.15 = £5."
+    },
+    "checkBy": null
   }
 ]

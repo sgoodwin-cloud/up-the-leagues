@@ -167,5 +167,175 @@
     "explanation": "You could answer 'Ça va bien, merci', which means 'I'm fine, thanks'.",
     "hint": "A good answer is 'Ça va bien'.",
     "checkBy": null
+  },
+  {
+    "id": "french-l1-011",
+    "subject": "french",
+    "topic": "greetings",
+    "level": 1,
+    "question": "What does 'Au revoir' mean?",
+    "options": [
+      "Sorry",
+      "Please",
+      "Goodbye",
+      "Hello"
+    ],
+    "answer": "Goodbye",
+    "explanation": "It literally means 'until we see each other again'.",
+    "hint": "You say it when you leave.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-012",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 1,
+    "question": "Which number is 'cinq'?",
+    "options": [
+      "5",
+      "50",
+      "4",
+      "15"
+    ],
+    "answer": "5",
+    "explanation": "The numbers from one to five are 'un, deux, trois, quatre, cinq'.",
+    "hint": "Count on from 'quatre'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-013",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 1,
+    "question": "Which number is 'dix'?",
+    "options": [
+      "10",
+      "2",
+      "12",
+      "6"
+    ],
+    "answer": "10",
+    "explanation": "'Six' is 6 and 'dix' is 10. They rhyme.",
+    "hint": "You have this many fingers and thumbs.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-014",
+    "subject": "french",
+    "topic": "colours",
+    "level": 1,
+    "question": "What colour is 'vert'?",
+    "options": [
+      "Red",
+      "Green",
+      "White",
+      "Purple"
+    ],
+    "answer": "Green",
+    "explanation": "'Blanc' is white, 'rouge' is red and 'violet' is purple.",
+    "hint": "It's the colour of grass.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-015",
+    "subject": "french",
+    "topic": "days",
+    "level": 1,
+    "question": "Which day is 'samedi'?",
+    "options": [
+      "Sunday",
+      "Saturday",
+      "Friday",
+      "Monday"
+    ],
+    "answer": "Saturday",
+    "explanation": "'Samedi' and 'dimanche' make up the weekend.",
+    "hint": "There's no school.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-016",
+    "subject": "french",
+    "topic": "family",
+    "level": 1,
+    "question": "What does 'mon père' mean?",
+    "options": [
+      "My brother",
+      "My father",
+      "My grandfather",
+      "My mother"
+    ],
+    "answer": "My father",
+    "explanation": "'Mère' is mother and 'frère' is brother.",
+    "hint": "He's one of your parents.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-017",
+    "subject": "french",
+    "topic": "animals",
+    "level": 1,
+    "question": "What is 'un chat'?",
+    "options": [
+      "A dog",
+      "A bird",
+      "A rabbit",
+      "A cat"
+    ],
+    "answer": "A cat",
+    "explanation": "'Chien' is dog, 'lapin' is rabbit and 'oiseau' is bird.",
+    "hint": "It looks a lot like the English word.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-018",
+    "subject": "french",
+    "topic": "food",
+    "level": 1,
+    "question": "What is 'une pomme'?",
+    "options": [
+      "A pear",
+      "An orange",
+      "An apple",
+      "A potato"
+    ],
+    "answer": "An apple",
+    "explanation": "A potato is 'une pomme de terre', which means 'an apple of the earth'.",
+    "hint": "It's a fruit that can be red or green.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-019",
+    "subject": "french",
+    "topic": "school",
+    "level": 1,
+    "question": "What is 'un livre'?",
+    "options": [
+      "A book",
+      "A bag",
+      "A ruler",
+      "A pen"
+    ],
+    "answer": "A book",
+    "explanation": "'Un stylo' is a pen, 'une règle' is a ruler and 'un sac' is a bag.",
+    "hint": "You'd find lots in a library.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l1-020",
+    "subject": "french",
+    "topic": "politeness",
+    "level": 1,
+    "question": "Which word do you say in French for 'yes'?",
+    "options": [
+      "Non",
+      "Merci",
+      "Salut",
+      "Oui"
+    ],
+    "answer": "Oui",
+    "explanation": "'Oui' is yes and 'non' is no.",
+    "hint": "It sounds like 'we'.",
+    "checkBy": null
   }
 ]

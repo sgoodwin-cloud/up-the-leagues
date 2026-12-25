@@ -168,5 +168,175 @@
     "explanation": "Brazil only needed a draw, but Uruguay came from behind to win 2-1 in the Maracanã.",
     "hint": "It's one of the smallest countries in South America.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l3-011",
+    "subject": "football-history",
+    "topic": "disasters",
+    "level": 3,
+    "question": "Which team lost eight players in the Munich air disaster of 1958?",
+    "options": [
+      "Manchester United",
+      "Bayern Munich",
+      "Torino",
+      "Leeds United"
+    ],
+    "answer": "Manchester United",
+    "explanation": "The plane crashed on take-off after stopping for fuel on the way home from Belgrade. In all, 23 people died.",
+    "hint": "They were known as the Busby Babes.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-012",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 3,
+    "question": "Which England winger played in the top division until he was 50?",
+    "options": [
+      "Nat Lofthouse",
+      "Tom Finney",
+      "Stanley Matthews",
+      "Billy Wright"
+    ],
+    "answer": "Stanley Matthews",
+    "explanation": "He played his last league game for Stoke in 1965, and was the first footballer to be knighted while still playing.",
+    "hint": "The 1953 FA Cup final is named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-013",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 3,
+    "question": "Who scored a record 60 league goals for Everton in 1927/28?",
+    "options": [
+      "Jimmy Greaves",
+      "Dixie Dean",
+      "Ted Drake",
+      "Tommy Lawton"
+    ],
+    "answer": "Dixie Dean",
+    "explanation": "He scored a hat-trick in the last match to reach 60, and nobody in England's top division has matched it since.",
+    "hint": "His first name was really William.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-014",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 3,
+    "question": "Which keeper, nicknamed the 'Black Spider', is the only one to win the men's Ballon d'Or?",
+    "options": [
+      "Dino Zoff",
+      "Peter Shilton",
+      "Lev Yashin",
+      "Gordon Banks"
+    ],
+    "answer": "Lev Yashin",
+    "explanation": "He won it in 1963. He played for Dynamo Moscow and the Soviet Union, and wore a very dark kit that looked black.",
+    "hint": "He played for the Soviet Union.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "football-history-l3-015",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 3,
+    "question": "In which decade did England's top division first give three points for a win?",
+    "options": [
+      "1980s",
+      "1960s",
+      "1970s",
+      "1990s"
+    ],
+    "answer": "1980s",
+    "explanation": "It started in 1981 to encourage attacking football. Before that a win was worth two.",
+    "hint": "It was the decade of Maradona's 'Hand of God'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-016",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 3,
+    "question": "Which non-League team knocked Newcastle United out of the FA Cup in 1972?",
+    "options": [
+      "Kidderminster Harriers",
+      "Sutton United",
+      "Hereford United",
+      "Yeovil Town"
+    ],
+    "answer": "Hereford United",
+    "explanation": "Ronnie Radford's long-range goal on a muddy pitch is still shown on TV, and Hereford won 2-1.",
+    "hint": "Ronnie Radford scored a famous goal.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-017",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 3,
+    "question": "Which team beat Liverpool in the 1988 FA Cup final?",
+    "options": [
+      "Wimbledon",
+      "Nottingham Forest",
+      "Everton",
+      "Coventry City"
+    ],
+    "answer": "Wimbledon",
+    "explanation": "Lawrie Sanchez headed the only goal, and Dave Beasant became the first keeper to save a penalty in an FA Cup final.",
+    "hint": "They were nicknamed the Crazy Gang.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-018",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Which country won the 1954 World Cup final, a shock known as the 'Miracle of Bern'?",
+    "options": [
+      "West Germany",
+      "Uruguay",
+      "Austria",
+      "Hungary"
+    ],
+    "answer": "West Germany",
+    "explanation": "They came from 2-0 down to beat Hungary 3-2. Hungary hadn't lost for four years and had won 8-3 when the two met in the group.",
+    "hint": "They beat Hungary's 'Golden Team'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-019",
+    "subject": "football-history",
+    "topic": "euros",
+    "level": 3,
+    "question": "Which country won the first men's Euros, in 1960?",
+    "options": [
+      "West Germany",
+      "Spain",
+      "Soviet Union",
+      "France"
+    ],
+    "answer": "Soviet Union",
+    "explanation": "They beat Yugoslavia 2-1 in Paris. Only four teams played in the finals.",
+    "hint": "The country no longer exists.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l3-020",
+    "subject": "football-history",
+    "topic": "derbies",
+    "level": 3,
+    "question": "Which two clubs won the double in 1961 and 1971?",
+    "options": [
+      "Arsenal in 1961 and Tottenham in 1971",
+      "Liverpool in 1961 and Everton in 1971",
+      "Leeds in 1961 and Chelsea in 1971",
+      "Tottenham in 1961 and Arsenal in 1971"
+    ],
+    "answer": "Tottenham in 1961 and Arsenal in 1971",
+    "explanation": "The double means the league title and the FA Cup in the same season. Spurs were the first to do it in the 20th century.",
+    "hint": "They're both from north London.",
+    "checkBy": null
   }
 ]

@@ -168,5 +168,175 @@
     "explanation": "'Auto' means self, so an autobiography is written by the person it's about. A biography is written by someone else.",
     "hint": "'Auto' means self.",
     "checkBy": null
+  },
+  {
+    "id": "english-l1-011",
+    "subject": "english",
+    "topic": "word-classes",
+    "level": 1,
+    "question": "Which word is an adjective in 'The tired boy sat on the wall'?",
+    "options": [
+      "tired",
+      "boy",
+      "sat",
+      "wall"
+    ],
+    "answer": "tired",
+    "explanation": "An adjective describes a noun. 'Tired' describes the boy.",
+    "hint": "It describes the boy.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-012",
+    "subject": "english",
+    "topic": "word-classes",
+    "level": 1,
+    "question": "Which word is a pronoun in 'She gave Sam the ball'?",
+    "options": [
+      "She",
+      "gave",
+      "Sam",
+      "ball"
+    ],
+    "answer": "She",
+    "explanation": "A pronoun takes the place of a noun. 'She' is used instead of the person's name.",
+    "hint": "It's used instead of a name.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-013",
+    "subject": "english",
+    "topic": "homophones",
+    "level": 1,
+    "question": "Which word completes the sentence? 'I'd like to come ___.'",
+    "options": [
+      "too",
+      "two",
+      "tow",
+      "to"
+    ],
+    "answer": "too",
+    "explanation": "'Too' means as well or more than enough. 'Two' is the number and 'to' goes with places and verbs.",
+    "hint": "It means 'as well'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-014",
+    "subject": "english",
+    "topic": "homophones",
+    "level": 1,
+    "question": "Which word completes the sentence? 'Is this ___ coat?'",
+    "options": [
+      "your",
+      "yours",
+      "yore",
+      "you're"
+    ],
+    "answer": "your",
+    "explanation": "'Your' shows something belongs to you. 'You're' is short for 'you are'.",
+    "hint": "Try saying 'you are' in the gap.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-015",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 1,
+    "question": "Which sentence uses capital letters correctly?",
+    "options": [
+      "we went to Leeds on Friday.",
+      "We went to leeds on friday.",
+      "We Went to Leeds on Friday.",
+      "We went to Leeds on Friday."
+    ],
+    "answer": "We went to Leeds on Friday.",
+    "explanation": "Sentences, place names and days of the week all start with a capital letter.",
+    "hint": "Look for the start, the place and the day.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-016",
+    "subject": "english",
+    "topic": "plurals",
+    "level": 1,
+    "question": "What is the plural of 'child'?",
+    "options": [
+      "childrens",
+      "childes",
+      "childs",
+      "children"
+    ],
+    "answer": "children",
+    "explanation": "Most plurals add an 's', but 'child' is irregular and becomes 'children'.",
+    "hint": "It doesn't end in s.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-017",
+    "subject": "english",
+    "topic": "spelling",
+    "level": 1,
+    "question": "Which spelling completes the sentence? 'I stayed in ___ it was raining.'",
+    "options": [
+      "beacause",
+      "because",
+      "becouse",
+      "becuase"
+    ],
+    "answer": "because",
+    "explanation": "One way to remember it is 'Big Elephants Can Always Understand Small Elephants'.",
+    "hint": "Big Elephants Can Always...",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-018",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 1,
+    "question": "Which word means the same as 'furious'?",
+    "options": [
+      "Very fast",
+      "Very angry",
+      "Very tired",
+      "Very funny"
+    ],
+    "answer": "Very angry",
+    "explanation": "'Furious' comes from 'fury', which means wild anger.",
+    "hint": "Think of the word 'fury'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-019",
+    "subject": "english",
+    "topic": "text-types",
+    "level": 1,
+    "question": "Which of these is a non-fiction text?",
+    "options": [
+      "A newspaper report",
+      "A ghost story",
+      "A fairy tale",
+      "A myth"
+    ],
+    "answer": "A newspaper report",
+    "explanation": "Non-fiction is about real people, places and events. The others are made up.",
+    "hint": "It's about things that really happened.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l1-020",
+    "subject": "english",
+    "topic": "prefixes",
+    "level": 1,
+    "question": "Which prefix turns 'happy' into its opposite?",
+    "options": [
+      "re",
+      "un",
+      "dis",
+      "im"
+    ],
+    "answer": "un",
+    "explanation": "'Unhappy' means not happy. 'Dis' and 'im' also make opposites, but not for this word.",
+    "hint": "Say each one in front of 'happy'.",
+    "checkBy": null
   }
 ]

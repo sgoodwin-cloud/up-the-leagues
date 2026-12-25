@@ -382,5 +382,175 @@
       "explanation": "The angle of reflection always equals the angle of incidence, so both are 20°."
     },
     "checkBy": null
+  },
+  {
+    "id": "science-l3-021",
+    "subject": "science",
+    "topic": "forces",
+    "level": 3,
+    "question": "A 12 N force pushes on an area of 3 m². What is the pressure?",
+    "options": [
+      "15 N/m²",
+      "36 N/m²",
+      "0.25 N/m²",
+      "4 N/m²"
+    ],
+    "answer": "4 N/m²",
+    "explanation": "Pressure is force divided by area: 12 ÷ 3 = 4 N/m².",
+    "hint": "Divide the force by the area.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-022",
+    "subject": "science",
+    "topic": "forces",
+    "level": 3,
+    "question": "Why do snowshoes stop you sinking into snow?",
+    "options": [
+      "They warm the snow so that it hardens",
+      "They spread your weight over a bigger area",
+      "They remove the friction from the snow",
+      "They make you weigh less than before"
+    ],
+    "answer": "They spread your weight over a bigger area",
+    "explanation": "Your weight is the same, but over a bigger area the pressure on the snow is lower.",
+    "hint": "Think about pressure.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-023",
+    "subject": "science",
+    "topic": "energy",
+    "level": 3,
+    "question": "Which of these is a renewable energy resource?",
+    "options": [
+      "Coal",
+      "Natural gas",
+      "Oil",
+      "Wind"
+    ],
+    "answer": "Wind",
+    "explanation": "Wind won't run out. Coal, oil and gas are fossil fuels, which take millions of years to form.",
+    "hint": "The others are all fossil fuels.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-024",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 3,
+    "question": "What happens to your diaphragm when you breathe in?",
+    "options": [
+      "It moves down and flattens",
+      "It fills with air",
+      "It moves up and curves",
+      "It stays still"
+    ],
+    "answer": "It moves down and flattens",
+    "explanation": "Moving down makes more room in your chest, so air is drawn into the lungs.",
+    "hint": "Your lungs need more space to fill.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-025",
+    "subject": "science",
+    "topic": "chemical-changes",
+    "level": 3,
+    "question": "Which gas is made when a metal like magnesium reacts with an acid?",
+    "options": [
+      "Hydrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Nitrogen"
+    ],
+    "answer": "Hydrogen",
+    "explanation": "A metal and an acid make a salt and hydrogen. You can test for hydrogen with a lit splint, which makes a squeaky pop.",
+    "hint": "It makes a squeaky pop with a lit splint.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-026",
+    "subject": "science",
+    "topic": "elements",
+    "level": 3,
+    "question": "Where are the metals in the periodic table?",
+    "options": [
+      "Mostly on the left and in the middle",
+      "Only along the bottom row",
+      "Only along the top row",
+      "Mostly on the right"
+    ],
+    "answer": "Mostly on the left and in the middle",
+    "explanation": "Most elements are metals. The non-metals are towards the top right, apart from hydrogen.",
+    "hint": "Most elements are metals.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-027",
+    "subject": "science",
+    "topic": "sound",
+    "level": 3,
+    "question": "A sound's frequency goes up. What do you hear?",
+    "options": [
+      "A quieter sound",
+      "A lower pitch",
+      "A louder sound",
+      "A higher pitch"
+    ],
+    "answer": "A higher pitch",
+    "explanation": "Frequency is the number of vibrations each second, and more vibrations make a higher note. Bigger vibrations make it louder.",
+    "hint": "A mosquito's whine has a high frequency.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-028",
+    "subject": "science",
+    "topic": "heat",
+    "level": 3,
+    "question": "How does heat travel along a metal spoon in a hot drink?",
+    "options": [
+      "Convection",
+      "Radiation",
+      "Conduction",
+      "Evaporation"
+    ],
+    "answer": "Conduction",
+    "explanation": "Vibrating particles pass the energy along to the ones next to them. Metals are especially good at this.",
+    "hint": "Metals are good at it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-029",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 3,
+    "question": "How many chromosomes are there in most human body cells?",
+    "options": [
+      "48",
+      "23",
+      "92",
+      "46"
+    ],
+    "answer": "46",
+    "explanation": "They come in 23 pairs, with one of each pair from each parent.",
+    "hint": "They come in 23 pairs.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l3-030",
+    "subject": "science",
+    "topic": "experiments",
+    "level": 3,
+    "question": "You test how the height of a ramp changes a toy car's speed. What is the independent variable?",
+    "options": [
+      "The height of the ramp",
+      "The length of the track",
+      "The speed of the car",
+      "The type of car"
+    ],
+    "answer": "The height of the ramp",
+    "explanation": "The independent variable is the one you choose to change. The speed is what you measure, so it's the dependent variable.",
+    "hint": "It's the thing you change on purpose.",
+    "checkBy": null
   }
 ]

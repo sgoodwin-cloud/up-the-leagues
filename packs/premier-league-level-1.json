@@ -330,5 +330,175 @@
     "explanation": "The top four go into the Champions League. Fifth place sometimes earns a spot too.",
     "hint": "It's the biggest club competition in Europe.",
     "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l1-021",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club plays home games at the Etihad Stadium?",
+    "options": [
+      "Arsenal",
+      "Manchester City",
+      "Everton",
+      "Manchester United"
+    ],
+    "answer": "Manchester City",
+    "explanation": "City moved there in 2003. Before that they played at Maine Road.",
+    "hint": "They play in sky blue.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-022",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club plays home games at the Emirates Stadium?",
+    "options": [
+      "Manchester City",
+      "Tottenham Hotspur",
+      "Chelsea",
+      "Arsenal"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Arsenal moved there from Highbury in 2006.",
+    "hint": "The club is in north London.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-023",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club plays home games at Villa Park?",
+    "options": [
+      "Aston Villa",
+      "Wolverhampton Wanderers",
+      "Birmingham City",
+      "West Bromwich Albion"
+    ],
+    "answer": "Aston Villa",
+    "explanation": "Villa have played there since 1897. It's in Birmingham.",
+    "hint": "The clue is in the name of the ground.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-024",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 1,
+    "question": "Which club plays home games at Selhurst Park?",
+    "options": [
+      "West Ham United",
+      "Brentford",
+      "Fulham",
+      "Crystal Palace"
+    ],
+    "answer": "Crystal Palace",
+    "explanation": "Palace have played there, in south London, since 1924.",
+    "hint": "The club's nickname is the Eagles.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-025",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which club is nicknamed the Magpies?",
+    "options": [
+      "Fulham",
+      "Everton",
+      "Sunderland",
+      "Newcastle United"
+    ],
+    "answer": "Newcastle United",
+    "explanation": "They're named after their black and white striped shirts.",
+    "hint": "Think of black and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-026",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which club is nicknamed the Toffees?",
+    "options": [
+      "Burnley",
+      "Liverpool",
+      "Everton",
+      "Leeds United"
+    ],
+    "answer": "Everton",
+    "explanation": "The name probably comes from toffee shops in Everton village that sold sweets to fans.",
+    "hint": "They play in blue, in Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-027",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which club is nicknamed the Cherries?",
+    "options": [
+      "Brentford",
+      "Southampton",
+      "Bournemouth",
+      "Nottingham Forest"
+    ],
+    "answer": "Bournemouth",
+    "explanation": "They play in red and black, by the sea on the south coast.",
+    "hint": "The club is on the south coast.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-028",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 1,
+    "question": "What colour are Chelsea's home shirts?",
+    "options": [
+      "White",
+      "Blue",
+      "Yellow",
+      "Red"
+    ],
+    "answer": "Blue",
+    "explanation": "Chelsea's nickname is the Blues.",
+    "hint": "It's also their nickname.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-029",
+    "subject": "premier-league",
+    "topic": "derbies",
+    "level": 1,
+    "question": "Which two clubs play in the Manchester derby?",
+    "options": [
+      "Manchester United and Leeds United",
+      "Manchester City and Manchester United",
+      "Manchester United and Liverpool",
+      "Manchester City and Liverpool"
+    ],
+    "answer": "Manchester City and Manchester United",
+    "explanation": "City play in blue and United play in red.",
+    "hint": "Both clubs have the city's name in theirs.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l1-030",
+    "subject": "premier-league",
+    "topic": "rules",
+    "level": 1,
+    "question": "How many players from each team are on the pitch at the start of a match?",
+    "options": [
+      "9",
+      "11",
+      "12",
+      "10"
+    ],
+    "answer": "11",
+    "explanation": "That's one goalkeeper and ten outfield players.",
+    "hint": "Don't forget the goalkeeper.",
+    "checkBy": null
   }
 ]
