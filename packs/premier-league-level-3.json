@@ -337,5 +337,175 @@
     "explanation": "United paid Leeds about £1.2 million, a few months after he had helped Leeds win the league.",
     "hint": "The club is from Yorkshire.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-021",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 3,
+    "question": "Which manager won the Premier League with Chelsea in 2016/17?",
+    "options": [
+      "José Mourinho",
+      "Antonio Conte",
+      "Thomas Tuchel",
+      "Carlo Ancelotti"
+    ],
+    "answer": "Antonio Conte",
+    "explanation": "Conte won it in his first season in England, after switching to three at the back.",
+    "hint": "He used to manage Juventus and Italy.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-022",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 3,
+    "question": "Which manager won the league and FA Cup double with Chelsea in 2009/10?",
+    "options": [
+      "Guus Hiddink",
+      "Roberto Di Matteo",
+      "José Mourinho",
+      "Carlo Ancelotti"
+    ],
+    "answer": "Carlo Ancelotti",
+    "explanation": "Chelsea scored 103 league goals that season, the first Premier League team to pass 100.",
+    "hint": "He's Italian and has won the Champions League with two other clubs.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-023",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Who scored 34 goals in the 1993/94 season, a record he later shared with Alan Shearer?",
+    "options": [
+      "Eric Cantona",
+      "Robbie Fowler",
+      "Andy Cole",
+      "Ian Wright"
+    ],
+    "answer": "Andy Cole",
+    "explanation": "He scored them for Newcastle in a 42-game season. Shearer matched it with Blackburn the next year.",
+    "hint": "He was playing for Newcastle.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-024",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 3,
+    "question": "Which midfielder is Chelsea's all-time top scorer?",
+    "options": [
+      "John Terry",
+      "Frank Lampard",
+      "Didier Drogba",
+      "Eden Hazard"
+    ],
+    "answer": "Frank Lampard",
+    "explanation": "Lampard scored 211 goals for Chelsea in all competitions.",
+    "hint": "He later managed the club too.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l3-025",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 3,
+    "question": "Which Dutch striker won the Golden Boot with both Chelsea and Leeds United?",
+    "options": [
+      "Jimmy Floyd Hasselbaink",
+      "Ruud van Nistelrooy",
+      "Robin van Persie",
+      "Dennis Bergkamp"
+    ],
+    "answer": "Jimmy Floyd Hasselbaink",
+    "explanation": "He shared it in 1998/99 with Leeds and won it outright in 2000/01 with Chelsea.",
+    "hint": "He has three names.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-026",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 3,
+    "question": "Which Manchester City captain scored a long-range winner against Leicester in the 2018/19 title race?",
+    "options": [
+      "Vincent Kompany",
+      "Yaya Touré",
+      "Fernandinho",
+      "David Silva"
+    ],
+    "answer": "Vincent Kompany",
+    "explanation": "His shot into the top corner won the game 1-0, and City took the title by a point the next weekend.",
+    "hint": "He's from Belgium.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-027",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 3,
+    "question": "Which goalkeeper won the 1998/99 treble as Manchester United's captain on the night of the Champions League final?",
+    "options": [
+      "David Seaman",
+      "Edwin van der Sar",
+      "Fabien Barthez",
+      "Peter Schmeichel"
+    ],
+    "answer": "Peter Schmeichel",
+    "explanation": "Roy Keane was suspended, so Schmeichel wore the armband in his last match for the club.",
+    "hint": "His son Kasper won the league with Leicester.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-028",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 3,
+    "question": "Which club did Cristiano Ronaldo join Manchester United from in 2003?",
+    "options": [
+      "Real Madrid",
+      "Porto",
+      "Sporting CP",
+      "Benfica"
+    ],
+    "answer": "Sporting CP",
+    "explanation": "He was 18, and had impressed United's players in a friendly against them in Lisbon.",
+    "hint": "The club is from Lisbon.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-029",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 3,
+    "question": "Which team beat Bournemouth 9-0 in August 2022?",
+    "options": [
+      "Tottenham Hotspur",
+      "Arsenal",
+      "Manchester City",
+      "Liverpool"
+    ],
+    "answer": "Liverpool",
+    "explanation": "It matched the biggest win in Premier League history. Bournemouth sacked manager Scott Parker three days later.",
+    "hint": "They play in red.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l3-030",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 3,
+    "question": "Which country did Arsenal's Dennis Bergkamp play for?",
+    "options": [
+      "Belgium",
+      "Denmark",
+      "Germany",
+      "Netherlands"
+    ],
+    "answer": "Netherlands",
+    "explanation": "Bergkamp won three Premier League titles with Arsenal and was famously afraid of flying.",
+    "hint": "His country plays in orange.",
+    "checkBy": null
   }
 ]

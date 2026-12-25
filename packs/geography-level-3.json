@@ -179,5 +179,175 @@
     "explanation": "Because the Earth is curved, sunlight hits the poles at a low angle. The same energy is spread out more thinly.",
     "hint": "Think about the angle of the sunlight.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l3-011",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 3,
+    "question": "What happens at a conservative plate boundary?",
+    "options": [
+      "Two plates slide past each other",
+      "Two plates move apart",
+      "New land is made",
+      "One plate sinks under another"
+    ],
+    "answer": "Two plates slide past each other",
+    "explanation": "The plates can stick and then jerk free, which causes earthquakes. The San Andreas Fault in California is one.",
+    "hint": "The San Andreas Fault is an example.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-012",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 3,
+    "question": "What is a tsunami usually caused by?",
+    "options": [
+      "Very strong winds",
+      "An earthquake under the sea",
+      "Heavy rain",
+      "The pull of the Moon"
+    ],
+    "answer": "An earthquake under the sea",
+    "explanation": "The sea bed moves suddenly and pushes the water above it. Tides are caused mainly by the Moon.",
+    "hint": "It starts on the sea bed.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-013",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 3,
+    "question": "Why are places high up a mountain usually colder than places at sea level?",
+    "options": [
+      "The air gets thinner and cooler as you go up",
+      "They're further from the Sun",
+      "They have less daylight",
+      "They're always windy"
+    ],
+    "answer": "The air gets thinner and cooler as you go up",
+    "explanation": "It drops by about 6.5°C for every 1,000 metres you climb.",
+    "hint": "Think about the air.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-014",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 3,
+    "question": "Why are winters in the UK milder than in parts of Canada at the same latitude?",
+    "options": [
+      "The UK is nearer the Equator",
+      "The UK gets more hours of sunshine",
+      "The UK has more mountains",
+      "Warm ocean currents and winds come across the Atlantic"
+    ],
+    "answer": "Warm ocean currents and winds come across the Atlantic",
+    "explanation": "The North Atlantic Drift brings warm water from the south-west, and winds pick up its heat.",
+    "hint": "Think about the ocean to the west.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-015",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 3,
+    "question": "What is a spit?",
+    "options": [
+      "A pillar of rock in the sea",
+      "A steep wall built to stop waves",
+      "A hole through a headland",
+      "A long ridge of sand sticking out into the sea"
+    ],
+    "answer": "A long ridge of sand sticking out into the sea",
+    "explanation": "Longshore drift carries sand along the coast and drops it where the coast changes direction. Spurn Head in Yorkshire is one.",
+    "hint": "Spurn Head is an example.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-016",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 3,
+    "question": "What are wooden or rock barriers built out into the sea to trap sand called?",
+    "options": [
+      "Jetties",
+      "Dams",
+      "Levees",
+      "Groynes"
+    ],
+    "answer": "Groynes",
+    "explanation": "They slow down longshore drift, so the beach stays wide and protects the land behind it.",
+    "hint": "You often see them in rows on beaches.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-017",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 3,
+    "question": "What is the flat land beside a river that gets covered when it overflows?",
+    "options": [
+      "The watershed",
+      "The flood plain",
+      "The plateau",
+      "The gorge"
+    ],
+    "answer": "The flood plain",
+    "explanation": "Floods leave behind mud called silt, which makes the soil good for farming.",
+    "hint": "The first word of the answer tells you what happens there.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-018",
+    "subject": "geography",
+    "topic": "development",
+    "level": 3,
+    "question": "What does GDP measure?",
+    "options": [
+      "How many people in a country can read",
+      "How long people in a country live",
+      "The value of everything a country produces",
+      "How much land a country covers"
+    ],
+    "answer": "The value of everything a country produces",
+    "explanation": "It stands for gross domestic product. Dividing it by the number of people gives GDP per person.",
+    "hint": "It's about money.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-019",
+    "subject": "geography",
+    "topic": "biomes",
+    "level": 3,
+    "question": "How are cacti adapted to life in the desert?",
+    "options": [
+      "They store water in their stems",
+      "They have no roots",
+      "They only grow at night",
+      "They have large, thin leaves"
+    ],
+    "answer": "They store water in their stems",
+    "explanation": "Their leaves have become spines, which lose very little water and stop animals eating them.",
+    "hint": "Deserts have very little of something.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l3-020",
+    "subject": "geography",
+    "topic": "climate-change",
+    "level": 3,
+    "question": "How does carbon dioxide in the air warm the planet?",
+    "options": [
+      "It traps some of the heat leaving the Earth",
+      "It makes the Sun hotter",
+      "It makes a hole that lets in heat",
+      "It burns in the air"
+    ],
+    "answer": "It traps some of the heat leaving the Earth",
+    "explanation": "This is called the greenhouse effect. More carbon dioxide means more heat is held in.",
+    "hint": "It works a bit like a blanket.",
+    "checkBy": null
   }
 ]

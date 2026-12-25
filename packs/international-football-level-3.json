@@ -168,5 +168,175 @@
     "explanation": "England beat Germany 2-1 at Wembley. Ella Toone scored their first goal.",
     "hint": "She also scored the winning penalty in the 2025 final.",
     "checkBy": null
+  },
+  {
+    "id": "international-football-l3-011",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Who scored England's hat-trick against Panama at the 2018 World Cup?",
+    "options": [
+      "Raheem Sterling",
+      "Jesse Lingard",
+      "Marcus Rashford",
+      "Harry Kane"
+    ],
+    "answer": "Harry Kane",
+    "explanation": "England won 6-1. Two of Kane's goals were penalties.",
+    "hint": "He was the captain.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-012",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Which country did England beat in their first World Cup penalty shoot-out win, in 2018?",
+    "options": [
+      "Argentina",
+      "Colombia",
+      "Croatia",
+      "Sweden"
+    ],
+    "answer": "Colombia",
+    "explanation": "Eric Dier scored the winning penalty. England had lost their first three World Cup shoot-outs.",
+    "hint": "The team is from South America.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-013",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Which country won the 2010 World Cup, their first?",
+    "options": [
+      "Uruguay",
+      "Spain",
+      "Germany",
+      "Netherlands"
+    ],
+    "answer": "Spain",
+    "explanation": "Andrés Iniesta scored in extra time to beat the Netherlands 1-0 in Johannesburg.",
+    "hint": "They had won the Euros in 2008.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-014",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Who is the only player to win three men's World Cups?",
+    "options": [
+      "Pelé",
+      "Ronaldo",
+      "Cafu",
+      "Diego Maradona"
+    ],
+    "answer": "Pelé",
+    "explanation": "He won them with Brazil in 1958, 1962 and 1970.",
+    "hint": "He first won it when he was 17.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l3-015",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 3,
+    "question": "Which Italian missed the last penalty in the 1994 World Cup final shoot-out?",
+    "options": [
+      "Paolo Maldini",
+      "Paolo Rossi",
+      "Franco Baresi",
+      "Roberto Baggio"
+    ],
+    "answer": "Roberto Baggio",
+    "explanation": "He hit it over the bar in California, and Brazil won the World Cup.",
+    "hint": "His nickname was 'the Divine Ponytail'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-016",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 3,
+    "question": "Which small nation knocked England out of Euro 2016?",
+    "options": [
+      "Slovakia",
+      "Wales",
+      "Iceland",
+      "Albania"
+    ],
+    "answer": "Iceland",
+    "explanation": "Iceland won 2-1 in Nice, and England manager Roy Hodgson resigned straight after the game.",
+    "hint": "Their fans did a slow 'thunder clap'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-017",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 3,
+    "question": "How far did Wales get at Euro 2016?",
+    "options": [
+      "The final",
+      "The semi-finals",
+      "The last 16",
+      "The group stage"
+    ],
+    "answer": "The semi-finals",
+    "explanation": "They beat Belgium 3-1 in the quarter-finals, then lost 2-0 to Portugal.",
+    "hint": "It was one game short of the final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-018",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 3,
+    "question": "Which country won Euro 2016, their first major trophy?",
+    "options": [
+      "Portugal",
+      "Germany",
+      "Belgium",
+      "France"
+    ],
+    "answer": "Portugal",
+    "explanation": "Eder scored in extra time to beat the hosts, France. Cristiano Ronaldo went off injured in the first half.",
+    "hint": "Their captain went off injured in the final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-019",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 3,
+    "question": "Which Spanish player won the women's Ballon d'Or in 2023, 2024 and 2025?",
+    "options": [
+      "Salma Paralluelo",
+      "Alexia Putellas",
+      "Mariona Caldentey",
+      "Aitana Bonmatí"
+    ],
+    "answer": "Aitana Bonmatí",
+    "explanation": "Her team-mate Alexia Putellas had won it in 2021 and 2022. Both play in midfield for Barcelona.",
+    "hint": "She plays in midfield for Barcelona.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l3-020",
+    "subject": "international-football",
+    "topic": "managers",
+    "level": 3,
+    "question": "Which England manager won the World Cup in 1966?",
+    "options": [
+      "Walter Winterbottom",
+      "Don Revie",
+      "Alf Ramsey",
+      "Bobby Robson"
+    ],
+    "answer": "Alf Ramsey",
+    "explanation": "Ramsey had said that England would win it. His team played without wingers and were called the 'Wingless Wonders'.",
+    "hint": "He was given a knighthood afterwards.",
+    "checkBy": null
   }
 ]

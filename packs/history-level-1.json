@@ -168,5 +168,175 @@
     "explanation": "BC dates count backwards, so 500 BC is earlier than 100 BC. BCE means the same thing.",
     "hint": "It's about when Jesus was born.",
     "checkBy": null
+  },
+  {
+    "id": "history-l1-011",
+    "subject": "history",
+    "topic": "romans",
+    "level": 1,
+    "question": "What language did the Romans speak?",
+    "options": [
+      "Italian",
+      "Old English",
+      "Latin",
+      "French"
+    ],
+    "answer": "Latin",
+    "explanation": "Lots of English words come from Latin, and so do French, Spanish and Italian.",
+    "hint": "It's still used in many scientific names.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-012",
+    "subject": "history",
+    "topic": "egypt",
+    "level": 1,
+    "question": "What did the ancient Egyptians build as tombs for their pharaohs?",
+    "options": [
+      "Stone circles",
+      "Castles",
+      "Pyramids",
+      "Cathedrals"
+    ],
+    "answer": "Pyramids",
+    "explanation": "The Great Pyramid at Giza was built for the pharaoh Khufu about 4,500 years ago.",
+    "hint": "They have triangular sides.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-013",
+    "subject": "history",
+    "topic": "vikings",
+    "level": 1,
+    "question": "Which part of the world did the Vikings come from?",
+    "options": [
+      "Egypt",
+      "Italy",
+      "Scandinavia",
+      "Spain"
+    ],
+    "answer": "Scandinavia",
+    "explanation": "They came from what is now Denmark, Norway and Sweden, and began raiding Britain in the late 700s.",
+    "hint": "Think of Norway and Denmark.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-014",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 1,
+    "question": "Who was Henry VIII's first wife?",
+    "options": [
+      "Jane Seymour",
+      "Catherine Parr",
+      "Catherine of Aragon",
+      "Anne Boleyn"
+    ],
+    "answer": "Catherine of Aragon",
+    "explanation": "They married in 1509. Henry later had the marriage ended so that he could marry Anne Boleyn.",
+    "hint": "She was a Spanish princess.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-015",
+    "subject": "history",
+    "topic": "victorians",
+    "level": 1,
+    "question": "Which queen ruled Britain from 1837 to 1901?",
+    "options": [
+      "Victoria",
+      "Mary I",
+      "Anne",
+      "Elizabeth I"
+    ],
+    "answer": "Victoria",
+    "explanation": "The Victorian age is named after her. She reigned for more than 63 years.",
+    "hint": "An age is named after her.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-016",
+    "subject": "history",
+    "topic": "world-wars",
+    "level": 1,
+    "question": "In which year did the First World War begin?",
+    "options": [
+      "1914",
+      "1939",
+      "1918",
+      "1945"
+    ],
+    "answer": "1914",
+    "explanation": "It lasted from 1914 to 1918. The Second World War began in 1939.",
+    "hint": "It ended four years later, in 1918.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-017",
+    "subject": "history",
+    "topic": "world-wars",
+    "level": 1,
+    "question": "Who was Britain's prime minister for most of the Second World War?",
+    "options": [
+      "Margaret Thatcher",
+      "Clement Attlee",
+      "Winston Churchill",
+      "Neville Chamberlain"
+    ],
+    "answer": "Winston Churchill",
+    "explanation": "Churchill took over from Neville Chamberlain in May 1940.",
+    "hint": "He made the 'fight on the beaches' speech.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-018",
+    "subject": "history",
+    "topic": "castles",
+    "level": 1,
+    "question": "What was a castle's moat for?",
+    "options": [
+      "To heat the castle",
+      "To make it harder to attack",
+      "To grow food",
+      "To keep horses in"
+    ],
+    "answer": "To make it harder to attack",
+    "explanation": "A moat was a deep ditch around the walls, often filled with water.",
+    "hint": "It went all the way round the outside.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-019",
+    "subject": "history",
+    "topic": "chronology",
+    "level": 1,
+    "question": "How many years are there in a century?",
+    "options": [
+      "1,000",
+      "10",
+      "100",
+      "50"
+    ],
+    "answer": "100",
+    "explanation": "Ten years is a decade, 100 is a century and 1,000 is a millennium.",
+    "hint": "Think of a cricketer scoring a century.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l1-020",
+    "subject": "history",
+    "topic": "stone-age",
+    "level": 1,
+    "question": "Which came first in Britain?",
+    "options": [
+      "The Iron Age",
+      "The Stone Age",
+      "The Bronze Age",
+      "The Roman age"
+    ],
+    "answer": "The Stone Age",
+    "explanation": "The ages are named after what tools were made of: first stone, then bronze, then iron.",
+    "hint": "It's named after the simplest material.",
+    "checkBy": null
   }
 ]

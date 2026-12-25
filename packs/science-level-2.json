@@ -338,5 +338,175 @@
     "explanation": "Plants use carbon dioxide and water to make glucose, and oxygen is released.",
     "hint": "It's the gas we need to breathe in.",
     "checkBy": null
+  },
+  {
+    "id": "science-l2-021",
+    "subject": "science",
+    "topic": "cells",
+    "level": 2,
+    "question": "What is the smallest building block of living things?",
+    "options": [
+      "A system",
+      "A tissue",
+      "An organ",
+      "A cell"
+    ],
+    "answer": "A cell",
+    "explanation": "Cells group together to make tissues, and tissues make organs.",
+    "hint": "You need a microscope to see most of them.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-022",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 2,
+    "question": "What is the job of the kidneys?",
+    "options": [
+      "To pump blood round the body",
+      "To break down food with acid",
+      "To filter waste out of the blood",
+      "To take in oxygen"
+    ],
+    "answer": "To filter waste out of the blood",
+    "explanation": "The kidneys take waste and extra water out of the blood to make urine.",
+    "hint": "They make urine.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-023",
+    "subject": "science",
+    "topic": "elements",
+    "level": 2,
+    "question": "What is the chemical symbol for gold?",
+    "options": [
+      "Au",
+      "Go",
+      "Ag",
+      "Gd"
+    ],
+    "answer": "Au",
+    "explanation": "Au comes from the Latin word for gold, 'aurum'. Ag is silver.",
+    "hint": "It comes from the Latin name, 'aurum'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-024",
+    "subject": "science",
+    "topic": "elements",
+    "level": 2,
+    "question": "Which element has the symbol K?",
+    "options": [
+      "Krypton",
+      "Potassium",
+      "Calcium",
+      "Phosphorus"
+    ],
+    "answer": "Potassium",
+    "explanation": "K comes from 'kalium', its Latin name. Phosphorus has the symbol P.",
+    "hint": "Bananas contain a lot of it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-025",
+    "subject": "science",
+    "topic": "states-of-matter",
+    "level": 2,
+    "question": "What happens to the particles in a liquid when you heat it?",
+    "options": [
+      "They move faster",
+      "They disappear",
+      "They get bigger",
+      "They stop moving"
+    ],
+    "answer": "They move faster",
+    "explanation": "Heating gives the particles more energy, so they move around faster. The particles stay the same size.",
+    "hint": "Heating gives them more energy.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-026",
+    "subject": "science",
+    "topic": "light",
+    "level": 2,
+    "question": "What is it called when light bends as it goes from air into water?",
+    "options": [
+      "Absorption",
+      "Diffraction",
+      "Refraction",
+      "Reflection"
+    ],
+    "answer": "Refraction",
+    "explanation": "Light changes speed when it enters water, which makes it bend. That's why a straw in a glass looks bent.",
+    "hint": "It makes a straw in a glass look bent.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-027",
+    "subject": "science",
+    "topic": "acids-and-alkalis",
+    "level": 2,
+    "question": "What colour does blue litmus paper turn in an acid?",
+    "options": [
+      "It stays blue",
+      "Green",
+      "Red",
+      "Yellow"
+    ],
+    "answer": "Red",
+    "explanation": "Acids turn blue litmus red, and alkalis turn red litmus blue.",
+    "hint": "It's the same colour as a stop sign.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-028",
+    "subject": "science",
+    "topic": "space",
+    "level": 2,
+    "question": "What causes the Moon to seem to change shape during a month?",
+    "options": [
+      "We see different amounts of its sunlit side",
+      "Clouds cover part of it",
+      "It really does shrink and grow",
+      "The Earth's shadow covers part of it"
+    ],
+    "answer": "We see different amounts of its sunlit side",
+    "explanation": "Half of the Moon is always lit by the Sun. As it goes round the Earth, we see more or less of that half.",
+    "hint": "The Sun always lights up half of it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-029",
+    "subject": "science",
+    "topic": "reproduction",
+    "level": 2,
+    "question": "What is it called when pollen lands on the stigma of a flower?",
+    "options": [
+      "Photosynthesis",
+      "Fertilisation",
+      "Germination",
+      "Pollination"
+    ],
+    "answer": "Pollination",
+    "explanation": "Wind or insects carry the pollen there. Fertilisation comes later, when the pollen's nucleus joins with an egg cell.",
+    "hint": "Bees help it happen.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l2-030",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 2,
+    "question": "What unit is electric current measured in?",
+    "options": [
+      "Volts",
+      "Ohms",
+      "Amps",
+      "Watts"
+    ],
+    "answer": "Amps",
+    "explanation": "You measure current in amps with an ammeter. Volts measure potential difference.",
+    "hint": "The device that measures it is called an ammeter.",
+    "checkBy": null
   }
 ]

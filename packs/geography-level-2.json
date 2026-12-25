@@ -168,5 +168,175 @@
     "explanation": "Everest is on the border between Nepal and China, and it's about 8,849 metres high.",
     "hint": "It's in Asia.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l2-011",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 2,
+    "question": "What is the longest river in South America?",
+    "options": [
+      "The Orinoco",
+      "The Amazon",
+      "The Nile",
+      "The Paraná"
+    ],
+    "answer": "The Amazon",
+    "explanation": "It flows about 6,400 km to the Atlantic, and carries more water than any other river.",
+    "hint": "The world's largest rainforest shares its name.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-012",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 2,
+    "question": "What is a small river that flows into a bigger one called?",
+    "options": [
+      "A tributary",
+      "An estuary",
+      "A delta",
+      "A source"
+    ],
+    "answer": "A tributary",
+    "explanation": "The place where they join is called a confluence.",
+    "hint": "It 'contributes' water to the bigger river.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-013",
+    "subject": "geography",
+    "topic": "continents",
+    "level": 2,
+    "question": "Which country has the largest area in the world?",
+    "options": [
+      "USA",
+      "China",
+      "Russia",
+      "Canada"
+    ],
+    "answer": "Russia",
+    "explanation": "Russia covers about 17 million km² and stretches across both Europe and Asia.",
+    "hint": "It covers eleven time zones.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-014",
+    "subject": "geography",
+    "topic": "population",
+    "level": 2,
+    "question": "Which country has had the largest population in the world since 2023?",
+    "options": [
+      "USA",
+      "India",
+      "Indonesia",
+      "China"
+    ],
+    "answer": "India",
+    "explanation": "The United Nations worked out that India passed China in 2023. Both have more than 1.4 billion people.",
+    "hint": "It overtook China.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "geography-l2-015",
+    "subject": "geography",
+    "topic": "population",
+    "level": 2,
+    "question": "What does population density tell you?",
+    "options": [
+      "How many babies are born each year",
+      "How fast a city is growing",
+      "How many people live in each square kilometre",
+      "How old people are"
+    ],
+    "answer": "How many people live in each square kilometre",
+    "explanation": "You divide the number of people by the area. Cities have a high density and deserts have a low one.",
+    "hint": "'Density' is about how packed something is.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-016",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 2,
+    "question": "What are the huge pieces of the Earth's crust that slowly move called?",
+    "options": [
+      "Craters",
+      "Contours",
+      "Continents",
+      "Tectonic plates"
+    ],
+    "answer": "Tectonic plates",
+    "explanation": "They move a few centimetres a year. Most earthquakes and volcanoes happen where they meet.",
+    "hint": "Most earthquakes happen where they meet.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-017",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 2,
+    "question": "What does a seismometer measure?",
+    "options": [
+      "Wind speed",
+      "Shaking of the ground",
+      "The height of mountains",
+      "Sea level"
+    ],
+    "answer": "Shaking of the ground",
+    "explanation": "It records the waves from an earthquake, which are used to work out how big it was.",
+    "hint": "Scientists use it after an earthquake.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-018",
+    "subject": "geography",
+    "topic": "settlements",
+    "level": 2,
+    "question": "What does 'urban' mean?",
+    "options": [
+      "To do with mountains",
+      "To do with the countryside",
+      "To do with towns and cities",
+      "To do with the coast"
+    ],
+    "answer": "To do with towns and cities",
+    "explanation": "The opposite is 'rural', which means to do with the countryside.",
+    "hint": "It's the opposite of 'rural'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-019",
+    "subject": "geography",
+    "topic": "economy",
+    "level": 2,
+    "question": "Which of these jobs is in the tertiary sector?",
+    "options": [
+      "Builder",
+      "Farmer",
+      "Nurse",
+      "Miner"
+    ],
+    "answer": "Nurse",
+    "explanation": "The tertiary sector provides services, such as health care, shops and teaching.",
+    "hint": "This sector provides a service.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l2-020",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 2,
+    "question": "What do lines of longitude measure?",
+    "options": [
+      "How far east or west a place is",
+      "How high a place is",
+      "How far north or south a place is",
+      "How hot a place is"
+    ],
+    "answer": "How far east or west a place is",
+    "explanation": "Longitude starts at 0° on the Prime Meridian, which runs through Greenwich in London. Latitude is north and south.",
+    "hint": "The lines run from pole to pole.",
+    "checkBy": null
   }
 ]

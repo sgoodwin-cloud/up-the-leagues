@@ -558,5 +558,285 @@
       "explanation": "You either win or you don't, so the two probabilities add up to 1. 1 - 0.08 = 0.92."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l3-021",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 3,
+    "question": "Solve 5x - 7 = 18.",
+    "options": [
+      "x = 11",
+      "x = 25",
+      "x = 5",
+      "x = 2.2"
+    ],
+    "answer": "x = 5",
+    "explanation": "Add 7 to both sides to get 5x = 25, then divide by 5.",
+    "hint": "Deal with the -7 first.",
+    "variant": {
+      "question": "Solve 4x - 9 = 23.",
+      "options": [
+        "x = 14",
+        "x = 8",
+        "x = 3.5",
+        "x = 32"
+      ],
+      "answer": "x = 8",
+      "explanation": "Add 9 to both sides to get 4x = 32, then divide by 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-022",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 3,
+    "question": "What is 3/4 - 1/3?",
+    "options": [
+      "2/12",
+      "2/1",
+      "1/2",
+      "5/12"
+    ],
+    "answer": "5/12",
+    "explanation": "Change both to twelfths: 9/12 - 4/12 = 5/12.",
+    "hint": "Use 12 as the bottom number.",
+    "variant": {
+      "question": "What is 4/5 - 1/2?",
+      "options": [
+        "3/10",
+        "3/3",
+        "1/10",
+        "3/5"
+      ],
+      "answer": "3/10",
+      "explanation": "Change both to tenths: 8/10 - 5/10 = 3/10."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-023",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 3,
+    "question": "What is 3/4 ÷ 1/2?",
+    "options": [
+      "1 1/2",
+      "2/3",
+      "3/8",
+      "1/4"
+    ],
+    "answer": "1 1/2",
+    "explanation": "Dividing by 1/2 is the same as multiplying by 2, so 3/4 x 2 = 6/4 = 1 1/2.",
+    "hint": "How many halves fit into three quarters?",
+    "variant": {
+      "question": "What is 2/3 ÷ 1/6?",
+      "options": [
+        "1/9",
+        "3/4",
+        "4",
+        "1/4"
+      ],
+      "answer": "4",
+      "explanation": "Dividing by 1/6 is the same as multiplying by 6, so 2/3 x 6 = 12/3 = 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-024",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 3,
+    "question": "A town of 400 people grows by 12%. How many people live there now?",
+    "options": [
+      "412",
+      "448",
+      "48",
+      "520"
+    ],
+    "answer": "448",
+    "explanation": "12% of 400 is 48, and 400 + 48 = 448.",
+    "hint": "Find 12% of 400, then add it on.",
+    "variant": {
+      "question": "A club with 600 members grows by 15%. How many members does it have now?",
+      "options": [
+        "615",
+        "750",
+        "90",
+        "690"
+      ],
+      "answer": "690",
+      "explanation": "15% of 600 is 90, and 600 + 90 = 690."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-025",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 3,
+    "question": "What do the angles in a quadrilateral add up to?",
+    "options": [
+      "180°",
+      "360°",
+      "270°",
+      "540°"
+    ],
+    "answer": "360°",
+    "explanation": "You can split any quadrilateral into two triangles, and 2 x 180° = 360°.",
+    "hint": "Split the shape into two triangles.",
+    "variant": {
+      "question": "What do the angles in a pentagon add up to?",
+      "options": [
+        "540°",
+        "450°",
+        "720°",
+        "360°"
+      ],
+      "answer": "540°",
+      "explanation": "You can split a pentagon into three triangles, and 3 x 180° = 540°."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-026",
+    "subject": "maths",
+    "topic": "ratio",
+    "level": 3,
+    "question": "Paint is mixed with 2 parts blue to 5 parts white. If you use 8 litres of blue, how much white do you need?",
+    "options": [
+      "20 litres",
+      "3.2 litres",
+      "40 litres",
+      "11 litres"
+    ],
+    "answer": "20 litres",
+    "explanation": "8 litres is 2 parts, so 1 part is 4 litres. White needs 5 x 4 = 20 litres.",
+    "hint": "How many litres is one part?",
+    "variant": {
+      "question": "Squash is mixed with 1 part cordial to 6 parts water. If you use 50 ml of cordial, how much water do you need?",
+      "options": [
+        "350 ml",
+        "300 ml",
+        "56 ml",
+        "250 ml"
+      ],
+      "answer": "300 ml",
+      "explanation": "1 part is 50 ml, so the water needs 6 x 50 = 300 ml."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-027",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 3,
+    "question": "What is 2⁵?",
+    "options": [
+      "16",
+      "10",
+      "25",
+      "32"
+    ],
+    "answer": "32",
+    "explanation": "2⁵ means 2 x 2 x 2 x 2 x 2, which is 32.",
+    "hint": "Multiply five 2s together.",
+    "variant": {
+      "question": "What is 3⁴?",
+      "options": [
+        "34",
+        "81",
+        "27",
+        "12"
+      ],
+      "answer": "81",
+      "explanation": "3⁴ means 3 x 3 x 3 x 3, which is 81."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-028",
+    "subject": "maths",
+    "topic": "order-of-operations",
+    "level": 3,
+    "question": "What is 20 - 2 x 3²?",
+    "options": [
+      "-16",
+      "8",
+      "2",
+      "162"
+    ],
+    "answer": "2",
+    "explanation": "Do the power first: 3² = 9. Then 2 x 9 = 18, and 20 - 18 = 2.",
+    "hint": "Powers come before multiplying.",
+    "variant": {
+      "question": "What is 60 - 3 x 4²?",
+      "options": [
+        "912",
+        "-84",
+        "12",
+        "36"
+      ],
+      "answer": "12",
+      "explanation": "Do the power first: 4² = 16. Then 3 x 16 = 48, and 60 - 48 = 12."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-029",
+    "subject": "maths",
+    "topic": "negative-numbers",
+    "level": 3,
+    "question": "What is -6 x -7?",
+    "options": [
+      "13",
+      "-13",
+      "-42",
+      "42"
+    ],
+    "answer": "42",
+    "explanation": "6 x 7 = 42, and a negative times a negative makes a positive.",
+    "hint": "Think about what two negatives do.",
+    "variant": {
+      "question": "What is -8 x -5?",
+      "options": [
+        "40",
+        "13",
+        "-40",
+        "-13"
+      ],
+      "answer": "40",
+      "explanation": "8 x 5 = 40, and a negative times a negative makes a positive."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l3-030",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 3,
+    "question": "The mean of four numbers is 9. What do the four numbers add up to?",
+    "options": [
+      "2.25",
+      "94",
+      "36",
+      "13"
+    ],
+    "answer": "36",
+    "explanation": "The mean is the total divided by how many there are, so the total is 9 x 4 = 36.",
+    "hint": "Work backwards from how you find a mean.",
+    "variant": {
+      "question": "The mean of five numbers is 12. What do the five numbers add up to?",
+      "options": [
+        "125",
+        "17",
+        "60",
+        "2.4"
+      ],
+      "answer": "60",
+      "explanation": "The mean is the total divided by how many there are, so the total is 12 x 5 = 60."
+    },
+    "checkBy": null
   }
 ]

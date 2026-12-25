@@ -336,5 +336,175 @@
     "explanation": "You see it when steam from a shower turns into drops of water on a cold mirror.",
     "hint": "It happens on a cold bathroom mirror.",
     "checkBy": null
+  },
+  {
+    "id": "science-l1-021",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 1,
+    "question": "Which organ breaks up food with acid after you swallow it?",
+    "options": [
+      "The heart",
+      "The lungs",
+      "The bladder",
+      "The stomach"
+    ],
+    "answer": "The stomach",
+    "explanation": "The stomach churns food and mixes it with acid and enzymes to start breaking it down.",
+    "hint": "It rumbles when you're hungry.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-022",
+    "subject": "science",
+    "topic": "senses",
+    "level": 1,
+    "question": "Which organ do you use to detect light?",
+    "options": [
+      "The ear",
+      "The eye",
+      "The tongue",
+      "The skin"
+    ],
+    "answer": "The eye",
+    "explanation": "Light enters your eye, and cells at the back send signals to your brain.",
+    "hint": "You close them when you sleep.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-023",
+    "subject": "science",
+    "topic": "forces",
+    "level": 1,
+    "question": "What do you call a push or a pull?",
+    "options": [
+      "A speed",
+      "A force",
+      "An energy",
+      "A mass"
+    ],
+    "answer": "A force",
+    "explanation": "Forces can make things speed up, slow down, turn or change shape.",
+    "hint": "Gravity is an example.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-024",
+    "subject": "science",
+    "topic": "states-of-matter",
+    "level": 1,
+    "question": "What is it called when a solid turns into a liquid?",
+    "options": [
+      "Boiling",
+      "Freezing",
+      "Condensing",
+      "Melting"
+    ],
+    "answer": "Melting",
+    "explanation": "Ice melting into water is an example. Freezing is the opposite.",
+    "hint": "It happens to ice cream on a hot day.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-025",
+    "subject": "science",
+    "topic": "animals",
+    "level": 1,
+    "question": "Which of these animals is a mammal?",
+    "options": [
+      "A penguin",
+      "A shark",
+      "A frog",
+      "A dolphin"
+    ],
+    "answer": "A dolphin",
+    "explanation": "Dolphins breathe air and feed their young on milk, so they're mammals even though they live in the sea.",
+    "hint": "Mammals feed their young on milk.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-026",
+    "subject": "science",
+    "topic": "animals",
+    "level": 1,
+    "question": "What do you call an animal with a backbone?",
+    "options": [
+      "A mammal",
+      "An insect",
+      "An invertebrate",
+      "A vertebrate"
+    ],
+    "answer": "A vertebrate",
+    "explanation": "Fish, amphibians, reptiles, birds and mammals all have backbones. Insects and worms don't.",
+    "hint": "The bones in your back are called vertebrae.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-027",
+    "subject": "science",
+    "topic": "space",
+    "level": 1,
+    "question": "What is the name of the galaxy we live in?",
+    "options": [
+      "Andromeda",
+      "The Big Dipper",
+      "The Solar System",
+      "The Milky Way"
+    ],
+    "answer": "The Milky Way",
+    "explanation": "The Milky Way contains more than 100 billion stars, and the Sun is one of them.",
+    "hint": "It shares its name with a chocolate bar.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-028",
+    "subject": "science",
+    "topic": "magnets",
+    "level": 1,
+    "question": "What happens when you put the north poles of two magnets close together?",
+    "options": [
+      "They pull together",
+      "They stop being magnetic",
+      "Nothing",
+      "They push apart"
+    ],
+    "answer": "They push apart",
+    "explanation": "Poles that are the same repel. A north and a south pole attract.",
+    "hint": "Opposites attract, so what do matching poles do?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-029",
+    "subject": "science",
+    "topic": "plants",
+    "level": 1,
+    "question": "Which part of a plant attracts insects for pollination?",
+    "options": [
+      "The bark",
+      "The flower",
+      "The root",
+      "The stem"
+    ],
+    "answer": "The flower",
+    "explanation": "Many flowers use bright petals, scent and nectar to bring in insects, which carry pollen between them.",
+    "hint": "It's often the most colourful part.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l1-030",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 1,
+    "question": "What does a switch do when you open it in a simple circuit?",
+    "options": [
+      "It charges the battery",
+      "It stops the current",
+      "It makes the bulb brighter",
+      "It reverses the current"
+    ],
+    "answer": "It stops the current",
+    "explanation": "An open switch leaves a gap, so the current can't flow around the circuit.",
+    "hint": "Is the loop still complete?",
+    "checkBy": null
   }
 ]

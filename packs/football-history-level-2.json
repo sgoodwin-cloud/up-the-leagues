@@ -168,5 +168,175 @@
     "explanation": "Brazil were given it for good in 1970 after winning their third World Cup.",
     "hint": "It was named after a person who ran FIFA.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l2-011",
+    "subject": "football-history",
+    "topic": "wartime",
+    "level": 2,
+    "question": "What is said to have happened between some British and German soldiers at Christmas 1914?",
+    "options": [
+      "They swapped uniforms for a day",
+      "They watched the FA Cup final",
+      "They played football in no man's land",
+      "They built a stadium"
+    ],
+    "answer": "They played football in no man's land",
+    "explanation": "There was an unofficial truce along parts of the front line. Some letters and diaries mention kickabouts.",
+    "hint": "It happened during a short truce.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-012",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 2,
+    "question": "Which Manchester United and Northern Ireland winger was nicknamed 'the fifth Beatle'?",
+    "options": [
+      "George Best",
+      "Denis Law",
+      "Bobby Charlton",
+      "Ryan Giggs"
+    ],
+    "answer": "George Best",
+    "explanation": "Best won the European Cup and the Ballon d'Or in 1968. Belfast City Airport is named after him.",
+    "hint": "His surname means 'better than all the rest'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-013",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 2,
+    "question": "Which manager led Nottingham Forest to two European Cups?",
+    "options": [
+      "Brian Clough",
+      "Bob Paisley",
+      "Bill Shankly",
+      "Don Revie"
+    ],
+    "answer": "Brian Clough",
+    "explanation": "He won them in 1979 and 1980 with his assistant, Peter Taylor, not long after Forest had been in the Second Division.",
+    "hint": "He's also known for only 44 days at Leeds.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-014",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 2,
+    "question": "Which manager won three European Cups with Liverpool?",
+    "options": [
+      "Bob Paisley",
+      "Kenny Dalglish",
+      "Joe Fagan",
+      "Bill Shankly"
+    ],
+    "answer": "Bob Paisley",
+    "explanation": "They came in 1977, 1978 and 1981. He had taken over from Bill Shankly in 1974.",
+    "hint": "He took over from Bill Shankly.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-015",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 2,
+    "question": "Which club played at Highbury for 93 years?",
+    "options": [
+      "Chelsea",
+      "Tottenham Hotspur",
+      "Arsenal",
+      "West Ham United"
+    ],
+    "answer": "Arsenal",
+    "explanation": "They moved there in 1913 and left in 2006. The old stands have been turned into flats.",
+    "hint": "They moved to the Emirates Stadium.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-016",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 2,
+    "question": "Which club started out as Newton Heath?",
+    "options": [
+      "Liverpool",
+      "Manchester United",
+      "Manchester City",
+      "Everton"
+    ],
+    "answer": "Manchester United",
+    "explanation": "It was set up by railway workers in 1878 and changed its name in 1902.",
+    "hint": "They now play at Old Trafford.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-017",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 2,
+    "question": "Which club was started in 1886 by workers at a weapons factory in Woolwich?",
+    "options": [
+      "Arsenal",
+      "Millwall",
+      "Charlton Athletic",
+      "West Ham United"
+    ],
+    "answer": "Arsenal",
+    "explanation": "The factory was the Royal Arsenal, which is why there's a cannon on the badge.",
+    "hint": "There's a cannon on the badge.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-018",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "Which country won the first World Cup, in 1930?",
+    "options": [
+      "Brazil",
+      "Italy",
+      "Uruguay",
+      "Argentina"
+    ],
+    "answer": "Uruguay",
+    "explanation": "They beat Argentina 4-2 in the final in Montevideo, their own capital city.",
+    "hint": "They were the hosts too.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-019",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 2,
+    "question": "Who was the first player to be sold for £1 million between British clubs, in 1979?",
+    "options": [
+      "Kevin Keegan",
+      "Trevor Francis",
+      "Kenny Dalglish",
+      "Bryan Robson"
+    ],
+    "answer": "Trevor Francis",
+    "explanation": "He moved from Birmingham City to Nottingham Forest, and headed the winner in that year's European Cup final.",
+    "hint": "He joined Nottingham Forest.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l2-020",
+    "subject": "football-history",
+    "topic": "league",
+    "level": 2,
+    "question": "What was the top division of English football called before the Premier League began?",
+    "options": [
+      "The Conference",
+      "The Super League",
+      "The First Division",
+      "The Championship"
+    ],
+    "answer": "The First Division",
+    "explanation": "The top clubs broke away to form the Premier League in 1992. The Championship is the second tier today.",
+    "hint": "It has a number in its name.",
+    "checkBy": null
   }
 ]

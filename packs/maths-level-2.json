@@ -558,5 +558,285 @@
       "explanation": "Angles around a point add up to 360°. 100 + 140 = 240, and 360 - 240 = 120."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l2-021",
+    "subject": "maths",
+    "topic": "negative-numbers",
+    "level": 2,
+    "question": "What is -7 + 12?",
+    "options": [
+      "-5",
+      "5",
+      "-19",
+      "19"
+    ],
+    "answer": "5",
+    "explanation": "Start at -7 and count up 12. It takes 7 to reach 0, then 5 more.",
+    "hint": "Picture a number line.",
+    "variant": {
+      "question": "What is -9 + 13?",
+      "options": [
+        "-4",
+        "22",
+        "-22",
+        "4"
+      ],
+      "answer": "4",
+      "explanation": "Start at -9 and count up 13. It takes 9 to reach 0, then 4 more."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-022",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 2,
+    "question": "What is 1/2 + 1/4?",
+    "options": [
+      "2/4",
+      "3/4",
+      "1/6",
+      "2/6"
+    ],
+    "answer": "3/4",
+    "explanation": "1/2 is the same as 2/4, and 2/4 + 1/4 = 3/4.",
+    "hint": "Change the half into quarters first.",
+    "variant": {
+      "question": "What is 1/2 + 3/8?",
+      "options": [
+        "4/8",
+        "7/8",
+        "4/10",
+        "3/16"
+      ],
+      "answer": "7/8",
+      "explanation": "1/2 is the same as 4/8, and 4/8 + 3/8 = 7/8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-023",
+    "subject": "maths",
+    "topic": "decimals",
+    "level": 2,
+    "question": "What is 0.6 x 0.4?",
+    "options": [
+      "2.4",
+      "0.24",
+      "1.0",
+      "0.024"
+    ],
+    "answer": "0.24",
+    "explanation": "6 x 4 = 24. There are two digits after the decimal points altogether, so the answer is 0.24.",
+    "hint": "Work out 6 x 4 first.",
+    "variant": {
+      "question": "What is 0.7 x 0.3?",
+      "options": [
+        "0.21",
+        "0.021",
+        "2.1",
+        "1.0"
+      ],
+      "answer": "0.21",
+      "explanation": "7 x 3 = 21. There are two digits after the decimal points altogether, so the answer is 0.21."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-024",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 2,
+    "question": "What is 30% of 70?",
+    "options": [
+      "2.1",
+      "40",
+      "23",
+      "21"
+    ],
+    "answer": "21",
+    "explanation": "10% of 70 is 7, so 30% is 3 x 7 = 21.",
+    "hint": "Find 10% first.",
+    "variant": {
+      "question": "What is 40% of 60?",
+      "options": [
+        "2.4",
+        "15",
+        "24",
+        "20"
+      ],
+      "answer": "24",
+      "explanation": "10% of 60 is 6, so 40% is 4 x 6 = 24."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-025",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 2,
+    "question": "Solve 4x = 28.",
+    "options": [
+      "x = 32",
+      "x = 7",
+      "x = 112",
+      "x = 24"
+    ],
+    "answer": "x = 7",
+    "explanation": "4x means 4 times x, so divide both sides by 4: 28 ÷ 4 = 7.",
+    "hint": "What does 4x mean?",
+    "variant": {
+      "question": "Solve 6x = 54.",
+      "options": [
+        "x = 60",
+        "x = 48",
+        "x = 324",
+        "x = 9"
+      ],
+      "answer": "x = 9",
+      "explanation": "6x means 6 times x, so divide both sides by 6: 54 ÷ 6 = 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-026",
+    "subject": "maths",
+    "topic": "substitution",
+    "level": 2,
+    "question": "If n = 5, what is 3n + 2?",
+    "options": [
+      "10",
+      "37",
+      "17",
+      "21"
+    ],
+    "answer": "17",
+    "explanation": "3n means 3 x 5 = 15, then 15 + 2 = 17.",
+    "hint": "Multiply before you add.",
+    "variant": {
+      "question": "If n = 4, what is 5n + 3?",
+      "options": [
+        "12",
+        "57",
+        "35",
+        "23"
+      ],
+      "answer": "23",
+      "explanation": "5n means 5 x 4 = 20, then 20 + 3 = 23."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-027",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 2,
+    "question": "What comes next in this sequence? 3, 6, 12, 24, ...",
+    "options": [
+      "48",
+      "27",
+      "30",
+      "36"
+    ],
+    "answer": "48",
+    "explanation": "Each number is double the one before, and 24 x 2 = 48.",
+    "hint": "It doesn't go up by the same amount each time.",
+    "variant": {
+      "question": "What comes next in this sequence? 2, 6, 18, 54, ...",
+      "options": [
+        "90",
+        "58",
+        "108",
+        "162"
+      ],
+      "answer": "162",
+      "explanation": "Each number is three times the one before, and 54 x 3 = 162."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-028",
+    "subject": "maths",
+    "topic": "scale",
+    "level": 2,
+    "question": "A recipe for 4 people uses 200 g of rice. How much rice do 6 people need?",
+    "options": [
+      "300 g",
+      "400 g",
+      "250 g",
+      "202 g"
+    ],
+    "answer": "300 g",
+    "explanation": "One person needs 200 ÷ 4 = 50 g, so six need 6 x 50 = 300 g.",
+    "hint": "How much does one person need?",
+    "variant": {
+      "question": "A recipe for 3 people uses 150 g of pasta. How much pasta do 5 people need?",
+      "options": [
+        "300 g",
+        "750 g",
+        "250 g",
+        "152 g"
+      ],
+      "answer": "250 g",
+      "explanation": "One person needs 150 ÷ 3 = 50 g, so five need 5 x 50 = 250 g."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-029",
+    "subject": "maths",
+    "topic": "rounding",
+    "level": 2,
+    "question": "What is 7.846 rounded to 1 decimal place?",
+    "options": [
+      "7.8",
+      "7.85",
+      "8",
+      "7.9"
+    ],
+    "answer": "7.8",
+    "explanation": "The first decimal place is 8. The next digit is 4, so it rounds down to 7.8.",
+    "hint": "Look at the second digit after the decimal point.",
+    "variant": {
+      "question": "What is 5.273 rounded to 1 decimal place?",
+      "options": [
+        "5.2",
+        "5.27",
+        "5.3",
+        "5"
+      ],
+      "answer": "5.3",
+      "explanation": "The first decimal place is 2. The next digit is 7, so it rounds up to 5.3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l2-030",
+    "subject": "maths",
+    "topic": "units",
+    "level": 2,
+    "question": "How many grams are there in 2.4 kg?",
+    "options": [
+      "24",
+      "24,000",
+      "2,400",
+      "240"
+    ],
+    "answer": "2,400",
+    "explanation": "There are 1,000 grams in a kilogram, and 2.4 x 1,000 = 2,400.",
+    "hint": "There are 1,000 g in 1 kg.",
+    "variant": {
+      "question": "How many millilitres are there in 1.8 litres?",
+      "options": [
+        "1,800",
+        "18,000",
+        "180",
+        "18"
+      ],
+      "answer": "1,800",
+      "explanation": "There are 1,000 millilitres in a litre, and 1.8 x 1,000 = 1,800."
+    },
+    "checkBy": null
   }
 ]

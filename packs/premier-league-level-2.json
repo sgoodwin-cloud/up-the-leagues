@@ -336,5 +336,175 @@
     "explanation": "Newcastle, his home-town club, paid Blackburn £15 million for him. He stayed for ten years.",
     "hint": "He grew up in the same city.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-021",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 2,
+    "question": "Which country does Mohamed Salah play for?",
+    "options": [
+      "Senegal",
+      "Algeria",
+      "Egypt",
+      "Morocco"
+    ],
+    "answer": "Egypt",
+    "explanation": "He was born in Nagrig in Egypt and has captained the national team.",
+    "hint": "The country is famous for its pyramids.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-022",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 2,
+    "question": "Which country does Erling Haaland play for?",
+    "options": [
+      "Germany",
+      "Sweden",
+      "Norway",
+      "Denmark"
+    ],
+    "answer": "Norway",
+    "explanation": "He was born in Leeds, where his father was playing, but he chose Norway.",
+    "hint": "The capital is Oslo.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-023",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 2,
+    "question": "Which French striker is Arsenal's all-time top scorer?",
+    "options": [
+      "Olivier Giroud",
+      "Robert Pires",
+      "Thierry Henry",
+      "Nicolas Anelka"
+    ],
+    "answer": "Thierry Henry",
+    "explanation": "Henry scored 228 goals for Arsenal in all competitions.",
+    "hint": "He won the Golden Boot four times.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l2-024",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 2,
+    "question": "Which manager led Liverpool to the 2019/20 Premier League title?",
+    "options": [
+      "Jürgen Klopp",
+      "Rafael Benítez",
+      "Brendan Rodgers",
+      "Arne Slot"
+    ],
+    "answer": "Jürgen Klopp",
+    "explanation": "Klopp came from Borussia Dortmund in 2015 and left in 2024.",
+    "hint": "He's from Germany.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-025",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 2,
+    "question": "Which manager won six Premier League titles with Manchester City?",
+    "options": [
+      "Pep Guardiola",
+      "Mikel Arteta",
+      "Manuel Pellegrini",
+      "Roberto Mancini"
+    ],
+    "answer": "Pep Guardiola",
+    "explanation": "He won them between 2018 and 2024. Mancini and Pellegrini won one each.",
+    "hint": "He used to manage Barcelona.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-026",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 2,
+    "question": "Which manager won the 2015/16 title with Leicester City?",
+    "options": [
+      "Brendan Rodgers",
+      "Martin O'Neill",
+      "Claudio Ranieri",
+      "Nigel Pearson"
+    ],
+    "answer": "Claudio Ranieri",
+    "explanation": "The Italian took his players out for pizza after their first clean sheet that season.",
+    "hint": "He's Italian.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-027",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "Which club won the first Premier League title, in 1992/93?",
+    "options": [
+      "Manchester United",
+      "Blackburn Rovers",
+      "Arsenal",
+      "Aston Villa"
+    ],
+    "answer": "Manchester United",
+    "explanation": "It was United's first league title for 26 years. Aston Villa finished second.",
+    "hint": "Alex Ferguson was the manager.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-028",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 2,
+    "question": "How many Premier League titles did Arsenal win under Arsène Wenger?",
+    "options": [
+      "One",
+      "Five",
+      "Two",
+      "Three"
+    ],
+    "answer": "Three",
+    "explanation": "They came in 1997/98, 2001/02 and 2003/04.",
+    "hint": "The last one was the unbeaten season.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-029",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 2,
+    "question": "Where did Tottenham Hotspur play before their new stadium opened in 2019?",
+    "options": [
+      "Craven Cottage",
+      "Upton Park",
+      "White Hart Lane",
+      "Highbury"
+    ],
+    "answer": "White Hart Lane",
+    "explanation": "The new stadium stands on almost the same spot. Spurs played at Wembley while it was built.",
+    "hint": "The name has a colour and an animal in it.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l2-030",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 2,
+    "question": "Which club left Upton Park in 2016 to move to the London Stadium?",
+    "options": [
+      "West Ham United",
+      "Charlton Athletic",
+      "Chelsea",
+      "Tottenham Hotspur"
+    ],
+    "answer": "West Ham United",
+    "explanation": "The London Stadium was built for the 2012 Olympics.",
+    "hint": "They're also called the Irons.",
+    "checkBy": null
   }
 ]

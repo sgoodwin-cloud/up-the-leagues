@@ -168,5 +168,175 @@
     "explanation": "In Shakespeare's tragedies, the main characters usually die. His comedies usually end with a wedding.",
     "hint": "A very sad event has the same name.",
     "checkBy": null
+  },
+  {
+    "id": "english-l2-011",
+    "subject": "english",
+    "topic": "word-classes",
+    "level": 2,
+    "question": "Which word is a conjunction in 'I ran fast but I missed the bus'?",
+    "options": [
+      "fast",
+      "missed",
+      "the",
+      "but"
+    ],
+    "answer": "but",
+    "explanation": "A conjunction joins words or parts of a sentence. 'But' joins the two halves.",
+    "hint": "It joins the two halves together.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-012",
+    "subject": "english",
+    "topic": "word-classes",
+    "level": 2,
+    "question": "Which word is a preposition in 'The cat hid under the bed'?",
+    "options": [
+      "under",
+      "cat",
+      "bed",
+      "hid"
+    ],
+    "answer": "under",
+    "explanation": "A preposition often shows where something is. 'Under' tells you where the cat hid.",
+    "hint": "It tells you where.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-013",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 2,
+    "question": "Which punctuation mark can introduce a list?",
+    "options": [
+      "An exclamation mark",
+      "A full stop",
+      "An apostrophe",
+      "A colon"
+    ],
+    "answer": "A colon",
+    "explanation": "For example: 'You need three things: a pen, a ruler and a book.'",
+    "hint": "It's two dots, one above the other.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-014",
+    "subject": "english",
+    "topic": "suffixes",
+    "level": 2,
+    "question": "What does the suffix 'less' mean in 'fearless'?",
+    "options": [
+      "Before",
+      "Full of",
+      "Again",
+      "Without"
+    ],
+    "answer": "Without",
+    "explanation": "'Fearless' means without fear. 'Ful' means full of, as in 'careful'.",
+    "hint": "Think about 'homeless' too.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-015",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 2,
+    "question": "Which sentence is in the past tense?",
+    "options": [
+      "She is walking to school.",
+      "She walked to school.",
+      "She will walk to school.",
+      "She walks to school."
+    ],
+    "answer": "She walked to school.",
+    "explanation": "The 'ed' ending on 'walked' shows it has already happened.",
+    "hint": "It has already happened.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-016",
+    "subject": "english",
+    "topic": "spelling",
+    "level": 2,
+    "question": "Which spelling completes the sentence? 'I will ___ be there on time.'",
+    "options": [
+      "defiantely",
+      "definitely",
+      "definately",
+      "definatly"
+    ],
+    "answer": "definitely",
+    "explanation": "It has the word 'finite' inside it, and no letter a.",
+    "hint": "There's no letter a in it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-017",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 2,
+    "question": "What is a pair of rhyming lines in a poem called?",
+    "options": [
+      "A haiku",
+      "A couplet",
+      "A verse",
+      "A chorus"
+    ],
+    "answer": "A couplet",
+    "explanation": "Shakespeare's sonnets end with a rhyming couplet.",
+    "hint": "It sounds like 'couple'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-018",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 2,
+    "question": "How many lines does a haiku usually have in English?",
+    "options": [
+      "Four",
+      "Three",
+      "Five",
+      "Fourteen"
+    ],
+    "answer": "Three",
+    "explanation": "The lines traditionally have five, seven and five syllables. A sonnet has fourteen lines.",
+    "hint": "It's one of the shortest types of poem.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-019",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 2,
+    "question": "In which town was William Shakespeare born?",
+    "options": [
+      "Stratford-upon-Avon",
+      "Canterbury",
+      "Newcastle-upon-Tyne",
+      "Central London"
+    ],
+    "answer": "Stratford-upon-Avon",
+    "explanation": "He was born there in 1564 and later worked in London as an actor and writer.",
+    "hint": "The river in its name is the Avon.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l2-020",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 2,
+    "question": "What is the narrator of a story?",
+    "options": [
+      "The person telling it",
+      "The person reading it",
+      "The main villain",
+      "The person who published it"
+    ],
+    "answer": "The person telling it",
+    "explanation": "The narrator can be a character in the story or a voice outside it.",
+    "hint": "Whose voice are you hearing?",
+    "checkBy": null
   }
 ]

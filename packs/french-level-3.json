@@ -168,5 +168,175 @@
     "explanation": "'Plus ... que' means 'more ... than'. 'Moins ... que' would mean 'less ... than'.",
     "hint": "'Plus' means more.",
     "checkBy": null
+  },
+  {
+    "id": "french-l3-011",
+    "subject": "french",
+    "topic": "past",
+    "level": 3,
+    "question": "What does 'Nous avons mangé au restaurant' mean?",
+    "options": [
+      "We ate at the restaurant",
+      "They ate at the restaurant",
+      "We like eating at the restaurant",
+      "We're going to eat at the restaurant"
+    ],
+    "answer": "We ate at the restaurant",
+    "explanation": "'Avons mangé' is the past tense, made from 'avoir' and 'mangé'.",
+    "hint": "'Mangé' with an accent shows it's in the past.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-012",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 3,
+    "question": "How do you say 'I don't have a dog' in French?",
+    "options": [
+      "Je n'ai pas un chien",
+      "J'ai pas de chien",
+      "Je ne suis pas chien",
+      "Je n'ai pas de chien"
+    ],
+    "answer": "Je n'ai pas de chien",
+    "explanation": "After 'pas', 'un' usually changes to 'de'. You also need the 'n''.",
+    "hint": "What does 'un' change to after 'pas'?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-013",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 3,
+    "question": "Which is correct for 'a green car'?",
+    "options": [
+      "une voiture verte",
+      "une voiture vert",
+      "une verte voiture",
+      "un voiture vert"
+    ],
+    "answer": "une voiture verte",
+    "explanation": "'Voiture' is feminine, so 'vert' gets an extra 'e'. Colours go after the noun.",
+    "hint": "'Voiture' is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-014",
+    "subject": "french",
+    "topic": "prepositions",
+    "level": 3,
+    "question": "What does 'La banque est à côté de la gare' mean?",
+    "options": [
+      "The bank is next to the station",
+      "The bank is far from the station",
+      "The bank is behind the station",
+      "The bank is opposite the station"
+    ],
+    "answer": "The bank is next to the station",
+    "explanation": "'À côté de' is next to, 'derrière' is behind and 'en face de' is opposite.",
+    "hint": "They're side by side.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-015",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 3,
+    "question": "Which number is 'soixante-dix'?",
+    "options": [
+      "70",
+      "80",
+      "60",
+      "16"
+    ],
+    "answer": "70",
+    "explanation": "'Soixante' is 60 and 'dix' is 10. Add them together to get 70.",
+    "hint": "Add the two parts together.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-016",
+    "subject": "french",
+    "topic": "possessives",
+    "level": 3,
+    "question": "Which is correct for 'your bag', talking to a friend?",
+    "options": [
+      "tes sac",
+      "ton sac",
+      "ta sac",
+      "son sac"
+    ],
+    "answer": "ton sac",
+    "explanation": "'Sac' is masculine, so it takes 'ton'. 'Son sac' means his or her bag.",
+    "hint": "'Sac' is masculine.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-017",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 3,
+    "question": "Which word completes the sentence? 'Elle ___ à la plage.' (She goes to the beach.)",
+    "options": [
+      "vas",
+      "va",
+      "vont",
+      "vais"
+    ],
+    "answer": "va",
+    "explanation": "The verb 'aller' is irregular: 'je vais, tu vas, elle va, ils vont'.",
+    "hint": "It comes from 'aller'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-018",
+    "subject": "french",
+    "topic": "time",
+    "level": 3,
+    "question": "How do you say 'at 7:15' in French?",
+    "options": [
+      "à sept heures moins le quart",
+      "à six heures et quart",
+      "à sept heures et quart",
+      "à sept heures et demie"
+    ],
+    "answer": "à sept heures et quart",
+    "explanation": "'Et quart' is quarter past, 'et demie' is half past and 'moins le quart' is quarter to.",
+    "hint": "'Quart' sounds like 'quarter'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-019",
+    "subject": "french",
+    "topic": "opinions",
+    "level": 3,
+    "question": "What does 'C'est nul' mean when someone gives an opinion?",
+    "options": [
+      "It's rubbish",
+      "It's easy",
+      "It's brilliant",
+      "It's expensive"
+    ],
+    "answer": "It's rubbish",
+    "explanation": "'Génial' means brilliant, so it's the opposite of 'nul'.",
+    "hint": "They don't like it.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l3-020",
+    "subject": "french",
+    "topic": "routines",
+    "level": 3,
+    "question": "What does 'Je me lève à sept heures' mean?",
+    "options": [
+      "I go to bed at seven o'clock",
+      "I leave at seven o'clock",
+      "I get up at seven o'clock",
+      "I have breakfast at seven o'clock"
+    ],
+    "answer": "I get up at seven o'clock",
+    "explanation": "'Se lever' is to get up, and 'se coucher' is to go to bed.",
+    "hint": "It's usually the first thing you do.",
+    "checkBy": null
   }
 ]

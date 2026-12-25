@@ -168,5 +168,175 @@
     "explanation": "It was the first World Cup shared by three countries. The final was near New York.",
     "hint": "They're all in North America.",
     "checkBy": null
+  },
+  {
+    "id": "international-football-l1-011",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 1,
+    "question": "What colour is Argentina's home shirt?",
+    "options": [
+      "Light blue and white stripes",
+      "Green and white hoops",
+      "Yellow",
+      "Red"
+    ],
+    "answer": "Light blue and white stripes",
+    "explanation": "Its nickname is 'La Albiceleste', which means the white and sky blue.",
+    "hint": "Think of Messi lifting the World Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-012",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 1,
+    "question": "What colour are Italy's traditional home shirts?",
+    "options": [
+      "Blue",
+      "Red",
+      "Green",
+      "White"
+    ],
+    "answer": "Blue",
+    "explanation": "Italy are called the 'Azzurri', which means the Blues, even though blue isn't in their flag.",
+    "hint": "It isn't in the Italian flag.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-013",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 1,
+    "question": "What animal is on the badge of the Wales football team?",
+    "options": [
+      "An eagle",
+      "A lion",
+      "A dragon",
+      "A horse"
+    ],
+    "answer": "A dragon",
+    "explanation": "The red dragon is on the Welsh flag too.",
+    "hint": "It breathes fire.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-014",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 1,
+    "question": "What are Scotland's men's football fans known as?",
+    "options": [
+      "The Barmy Army",
+      "The Green Army",
+      "The Red Wall",
+      "The Tartan Army"
+    ],
+    "answer": "The Tartan Army",
+    "explanation": "Many of them wear kilts to matches. The Red Wall is the name for Wales fans.",
+    "hint": "It's named after a Scottish pattern.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-015",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 1,
+    "question": "Which country does Kylian Mbappé play for?",
+    "options": [
+      "Belgium",
+      "Portugal",
+      "France",
+      "Spain"
+    ],
+    "answer": "France",
+    "explanation": "He won the World Cup with France in 2018, when he was 19.",
+    "hint": "He was born in Paris.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-016",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 1,
+    "question": "Which country does Cristiano Ronaldo play for?",
+    "options": [
+      "Brazil",
+      "Spain",
+      "Italy",
+      "Portugal"
+    ],
+    "answer": "Portugal",
+    "explanation": "He was born on the Portuguese island of Madeira.",
+    "hint": "The capital is Lisbon.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-017",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 1,
+    "question": "Which country does Jude Bellingham play for?",
+    "options": [
+      "England",
+      "Spain",
+      "Germany",
+      "Scotland"
+    ],
+    "answer": "England",
+    "explanation": "He was born in Stourbridge and started out at Birmingham City.",
+    "hint": "Their badge has three lions on it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-018",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 1,
+    "question": "Which country won the men's World Cup in 2022?",
+    "options": [
+      "Croatia",
+      "France",
+      "Argentina",
+      "Brazil"
+    ],
+    "answer": "Argentina",
+    "explanation": "They beat France on penalties after a 3-3 draw in Qatar.",
+    "hint": "Lionel Messi was the captain.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-019",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 1,
+    "question": "Which country hosted the 2022 men's World Cup?",
+    "options": [
+      "Russia",
+      "Qatar",
+      "Japan",
+      "Saudi Arabia"
+    ],
+    "answer": "Qatar",
+    "explanation": "It was played in November and December, because the summer there is too hot.",
+    "hint": "It's a small, hot country in the Middle East.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l1-020",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 1,
+    "question": "Which England captain lifted the Women's Euros trophy in 2022 and 2025?",
+    "options": [
+      "Leah Williamson",
+      "Mary Earps",
+      "Ellen White",
+      "Lucy Bronze"
+    ],
+    "answer": "Leah Williamson",
+    "explanation": "Williamson, a defender, was the first England captain to win two major tournaments.",
+    "hint": "She plays in defence for Arsenal.",
+    "checkBy": null
   }
 ]

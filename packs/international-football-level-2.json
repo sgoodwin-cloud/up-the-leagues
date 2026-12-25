@@ -168,5 +168,175 @@
     "explanation": "It's often shortened to AFCON. The Gold Cup is for North and Central America and the Caribbean.",
     "hint": "It's often called AFCON.",
     "checkBy": null
+  },
+  {
+    "id": "international-football-l2-011",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "Which country won the men's World Cup in 2018?",
+    "options": [
+      "Germany",
+      "Croatia",
+      "Belgium",
+      "France"
+    ],
+    "answer": "France",
+    "explanation": "France beat Croatia 4-2 in the final in Moscow.",
+    "hint": "Kylian Mbappé scored in the final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-012",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "Which country won the men's World Cup in 2014?",
+    "options": [
+      "Brazil",
+      "Argentina",
+      "Netherlands",
+      "Germany"
+    ],
+    "answer": "Germany",
+    "explanation": "Mario Götze scored the only goal in extra time against Argentina.",
+    "hint": "They beat Argentina in the final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-013",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 2,
+    "question": "Who did England beat 4-2 in the 1966 World Cup final?",
+    "options": [
+      "Argentina",
+      "Portugal",
+      "West Germany",
+      "Brazil"
+    ],
+    "answer": "West Germany",
+    "explanation": "It was 2-2 after 90 minutes, and England scored twice in extra time.",
+    "hint": "The country is now part of a bigger one.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-014",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 2,
+    "question": "Which country beat England on penalties in the final of Euro 2020?",
+    "options": [
+      "Spain",
+      "Germany",
+      "Italy",
+      "France"
+    ],
+    "answer": "Italy",
+    "explanation": "It was played at Wembley in July 2021, a year late because of Covid. It finished 1-1 before penalties.",
+    "hint": "They play in blue.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-015",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 2,
+    "question": "Who managed England's women to win the Euros in 2022 and 2025?",
+    "options": [
+      "Emma Hayes",
+      "Hope Powell",
+      "Phil Neville",
+      "Sarina Wiegman"
+    ],
+    "answer": "Sarina Wiegman",
+    "explanation": "She won it with the Netherlands in 2017 too, so that's three in a row.",
+    "hint": "She's Dutch.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-016",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 2,
+    "question": "Which country has won the Women's World Cup the most times?",
+    "options": [
+      "Germany",
+      "Norway",
+      "USA",
+      "Japan"
+    ],
+    "answer": "USA",
+    "explanation": "They have won it four times: in 1991, 1999, 2015 and 2019. Germany have won it twice.",
+    "hint": "Megan Rapinoe played for them.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l2-017",
+    "subject": "international-football",
+    "topic": "teams",
+    "level": 2,
+    "question": "What is Australia's women's team called?",
+    "options": [
+      "The Matildas",
+      "The Socceroos",
+      "The Lionesses",
+      "The Football Ferns"
+    ],
+    "answer": "The Matildas",
+    "explanation": "The name comes from the song 'Waltzing Matilda'. The men's team are the Socceroos.",
+    "hint": "It comes from a famous Australian song.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-018",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 2,
+    "question": "Which former Real Madrid winger is the Wales men's team's top scorer?",
+    "options": [
+      "Aaron Ramsey",
+      "Ian Rush",
+      "Ryan Giggs",
+      "Gareth Bale"
+    ],
+    "answer": "Gareth Bale",
+    "explanation": "Bale scored 41 goals and helped Wales to reach the 2022 World Cup, their first since 1958.",
+    "hint": "He used to play for Tottenham too.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l2-019",
+    "subject": "international-football",
+    "topic": "competitions",
+    "level": 2,
+    "question": "What is the main tournament for South America's national teams called?",
+    "options": [
+      "The Copa Libertadores",
+      "The Copa América",
+      "The Nations League",
+      "The Gold Cup"
+    ],
+    "answer": "The Copa América",
+    "explanation": "It began in 1916. The Copa Libertadores is for South American clubs.",
+    "hint": "The second word is the name of the continent.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l2-020",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 2,
+    "question": "Which country hosted the men's Euros in 2024?",
+    "options": [
+      "Germany",
+      "France",
+      "Spain",
+      "Poland"
+    ],
+    "answer": "Germany",
+    "explanation": "The final was in Berlin. England were beaten 2-1 there by Spain.",
+    "hint": "The final was in Berlin.",
+    "checkBy": null
   }
 ]

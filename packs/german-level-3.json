@@ -168,5 +168,175 @@
     "explanation": "'Links' is left and 'rechts' is right. 'Geradeaus' is straight on.",
     "hint": "The opposite is 'rechts'.",
     "checkBy": null
+  },
+  {
+    "id": "german-l3-011",
+    "subject": "german",
+    "topic": "past",
+    "level": 3,
+    "question": "What does 'Wir haben Fußball gespielt' mean?",
+    "options": [
+      "We have a football",
+      "We're going to play football",
+      "We played football",
+      "We like playing football"
+    ],
+    "answer": "We played football",
+    "explanation": "'Haben ... gespielt' is the past tense, with the second verb at the end.",
+    "hint": "Look at the 'ge' at the start of the last word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-012",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 3,
+    "question": "What does 'Ich kann gut schwimmen' mean?",
+    "options": [
+      "I like swimming",
+      "I have to swim",
+      "I want to swim",
+      "I can swim well"
+    ],
+    "answer": "I can swim well",
+    "explanation": "'Kann' means can, and the other verb goes at the end.",
+    "hint": "'Kann' is very close to English.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-013",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 3,
+    "question": "Which sentence is correct for 'I can play the guitar'?",
+    "options": [
+      "Ich Gitarre kann spielen",
+      "Ich spielen kann Gitarre",
+      "Ich kann Gitarre spielen",
+      "Ich kann spielen Gitarre"
+    ],
+    "answer": "Ich kann Gitarre spielen",
+    "explanation": "After 'kann', the other verb goes to the end of the sentence.",
+    "hint": "Where does the second verb go?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-014",
+    "subject": "german",
+    "topic": "cases",
+    "level": 3,
+    "question": "Which word completes the sentence? 'Ich habe ___ Bruder.' (I have a brother.)",
+    "options": [
+      "einem",
+      "ein",
+      "eine",
+      "einen"
+    ],
+    "answer": "einen",
+    "explanation": "'Bruder' is masculine and is the object here, so 'ein' changes to 'einen'.",
+    "hint": "'Bruder' is masculine.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-015",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 3,
+    "question": "Which number is 'siebenundsechzig'?",
+    "options": [
+      "77",
+      "66",
+      "76",
+      "67"
+    ],
+    "answer": "67",
+    "explanation": "German says the ones first: 'seven and sixty'.",
+    "hint": "The smaller part comes first.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-016",
+    "subject": "german",
+    "topic": "plurals",
+    "level": 3,
+    "question": "What is the plural of 'das Kind' (the child)?",
+    "options": [
+      "die Kinder",
+      "das Kinder",
+      "die Kinden",
+      "die Kinds"
+    ],
+    "answer": "die Kinder",
+    "explanation": "'Kind' adds 'er', and 'die' is used for all plurals. A 'kindergarten' is a garden of children.",
+    "hint": "Think of the word 'kindergarten'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-017",
+    "subject": "german",
+    "topic": "prepositions",
+    "level": 3,
+    "question": "Your friend says, 'Der Hund ist hinter dem Haus.' Where is the dog?",
+    "options": [
+      "Next to the house",
+      "In front of the house",
+      "In the house",
+      "Behind the house"
+    ],
+    "answer": "Behind the house",
+    "explanation": "'Hinter' is behind, 'vor' is in front of and 'neben' is next to.",
+    "hint": "You can't see it from the front.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-018",
+    "subject": "german",
+    "topic": "possessives",
+    "level": 3,
+    "question": "Which is correct for 'my sister'?",
+    "options": [
+      "meinen Schwester",
+      "mein Schwester",
+      "meine Schwester",
+      "deine Schwester"
+    ],
+    "answer": "meine Schwester",
+    "explanation": "'Schwester' is feminine, so 'mein' gets an 'e'. 'Deine Schwester' means your sister.",
+    "hint": "'Schwester' is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-019",
+    "subject": "german",
+    "topic": "opinions",
+    "level": 3,
+    "question": "What does 'Ich finde Geschichte spannend' mean?",
+    "options": [
+      "I find geography exciting",
+      "I find history hard",
+      "I find history exciting",
+      "I find history boring"
+    ],
+    "answer": "I find history exciting",
+    "explanation": "'Spannend' means exciting, and 'langweilig' is boring.",
+    "hint": "It's a good opinion about a school subject.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l3-020",
+    "subject": "german",
+    "topic": "directions",
+    "level": 3,
+    "question": "What does 'Gehen Sie geradeaus' tell you to do?",
+    "options": [
+      "Turn left",
+      "Go straight on",
+      "Turn right",
+      "Go back"
+    ],
+    "answer": "Go straight on",
+    "explanation": "'Links' is left and 'rechts' is right.",
+    "hint": "You don't turn.",
+    "checkBy": null
   }
 ]

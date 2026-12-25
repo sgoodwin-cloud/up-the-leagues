@@ -168,5 +168,175 @@
     "explanation": "Both Milan clubs play home games there, so either of them can be the home team in the derby.",
     "hint": "They're both from the same Italian city.",
     "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l1-011",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which country do Benfica play in?",
+    "options": [
+      "Portugal",
+      "Italy",
+      "Greece",
+      "Spain"
+    ],
+    "answer": "Portugal",
+    "explanation": "Benfica are from Lisbon. Porto and Sporting CP are Portugal's other two big clubs.",
+    "hint": "Cristiano Ronaldo is from this country.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-012",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which country do Ajax play in?",
+    "options": [
+      "Netherlands",
+      "Denmark",
+      "Germany",
+      "Belgium"
+    ],
+    "answer": "Netherlands",
+    "explanation": "PSV and Feyenoord are the country's other two big clubs.",
+    "hint": "The national team plays in orange.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-013",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which country do Celtic play in?",
+    "options": [
+      "England",
+      "Wales",
+      "Ireland",
+      "Scotland"
+    ],
+    "answer": "Scotland",
+    "explanation": "Celtic are from Glasgow and play at Celtic Park.",
+    "hint": "They're from Glasgow.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-014",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which country do Galatasaray play in?",
+    "options": [
+      "Croatia",
+      "Greece",
+      "Italy",
+      "Turkey"
+    ],
+    "answer": "Turkey",
+    "explanation": "They're from Istanbul, where Fenerbahçe and Beşiktaş play too.",
+    "hint": "They're from Istanbul.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-015",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "Which country do Borussia Dortmund play in?",
+    "options": [
+      "Poland",
+      "Switzerland",
+      "Austria",
+      "Germany"
+    ],
+    "answer": "Germany",
+    "explanation": "Dortmund play in yellow and black in the Bundesliga.",
+    "hint": "They play in the Bundesliga.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-016",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "What colours are on Barcelona's traditional home shirt?",
+    "options": [
+      "Yellow and green",
+      "Blue and dark red",
+      "Red and white",
+      "Black and white"
+    ],
+    "answer": "Blue and dark red",
+    "explanation": "Fans call the team the 'Blaugrana', which is Catalan for blue and deep red.",
+    "hint": "One colour is like the sky and the other like wine.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-017",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 1,
+    "question": "What colours are Juventus's traditional home stripes?",
+    "options": [
+      "Red and black",
+      "Black and white",
+      "Green and white",
+      "Blue and black"
+    ],
+    "answer": "Black and white",
+    "explanation": "AC Milan wear red and black, and Inter wear blue and black.",
+    "hint": "Think of a zebra.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-018",
+    "subject": "european-football",
+    "topic": "leagues",
+    "level": 1,
+    "question": "What is the top division in Italy called?",
+    "options": [
+      "Serie A",
+      "Ligue 1",
+      "Bundesliga",
+      "La Liga"
+    ],
+    "answer": "Serie A",
+    "explanation": "Juventus, Inter and AC Milan have won it the most times.",
+    "hint": "Its name ends with the first letter of the alphabet.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-019",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 1,
+    "question": "Which club did Lionel Messi play for from 2004 to 2021?",
+    "options": [
+      "Barcelona",
+      "Juventus",
+      "Real Madrid",
+      "Bayern Munich"
+    ],
+    "answer": "Barcelona",
+    "explanation": "He joined Barcelona's youth team at 13 and became their record scorer. He left for PSG in 2021.",
+    "hint": "They play at the Camp Nou.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l1-020",
+    "subject": "european-football",
+    "topic": "rules",
+    "level": 1,
+    "question": "How many players take the first set of penalties for each team in a shoot-out?",
+    "options": [
+      "Three",
+      "Seven",
+      "Eleven",
+      "Five"
+    ],
+    "answer": "Five",
+    "explanation": "If it's level after five each, it goes to sudden death.",
+    "hint": "It's the same as the fingers on one hand.",
+    "checkBy": null
   }
 ]

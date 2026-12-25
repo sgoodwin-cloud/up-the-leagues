@@ -168,5 +168,175 @@
     "explanation": "'Do we want to live in a dirty town?' is rhetorical. The writer wants you to think, not reply.",
     "hint": "Speeches and adverts use them a lot.",
     "checkBy": null
+  },
+  {
+    "id": "english-l3-011",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 3,
+    "question": "Two girls share one bedroom. Which is punctuated correctly?",
+    "options": [
+      "the girls' bedroom",
+      "the girls's bedroom",
+      "the girls bedroom",
+      "the girl's bedroom"
+    ],
+    "answer": "the girls' bedroom",
+    "explanation": "'Girls' already ends in s, so the apostrophe goes after it. 'The girl's bedroom' would belong to one girl.",
+    "hint": "More than one girl owns it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-012",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 3,
+    "question": "Which sentence uses 'I' or 'me' correctly?",
+    "options": [
+      "Sam and me went to the shop.",
+      "Myself and Sam went to the shop.",
+      "Sam and I went to the shop.",
+      "Me and Sam went to the shop."
+    ],
+    "answer": "Sam and I went to the shop.",
+    "explanation": "Take Sam away to check: you'd say 'I went to the shop', not 'me went'.",
+    "hint": "Take Sam out and see what sounds right.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-013",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 3,
+    "question": "Which sentence is correct in standard English?",
+    "options": [
+      "We be late for training.",
+      "We was late for training.",
+      "We were late for training.",
+      "We is late for training."
+    ],
+    "answer": "We were late for training.",
+    "explanation": "'We' goes with 'were' in the past tense. 'Was' goes with 'I', 'he', 'she' and 'it'.",
+    "hint": "Which verb goes with 'we'?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-014",
+    "subject": "english",
+    "topic": "language-techniques",
+    "level": 3,
+    "question": "Which technique is used in 'the lonely house sighed in the wind'?",
+    "options": [
+      "Personification",
+      "Hyperbole",
+      "Onomatopoeia",
+      "Simile"
+    ],
+    "answer": "Personification",
+    "explanation": "Houses can't feel lonely or sigh. Giving them human feelings and actions is personification.",
+    "hint": "Can a house really feel lonely?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-015",
+    "subject": "english",
+    "topic": "sentences",
+    "level": 3,
+    "question": "Which of these is a complex sentence?",
+    "options": [
+      "It was cold and we swam in the sea.",
+      "It was cold.",
+      "Although it was cold, we swam in the sea.",
+      "The cold, grey sea."
+    ],
+    "answer": "Although it was cold, we swam in the sea.",
+    "explanation": "It has a main clause, 'we swam in the sea', and a subordinate clause that can't stand alone, 'although it was cold'.",
+    "hint": "One part can't stand on its own.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-016",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 3,
+    "question": "What does it mean to 'infer' something from a text?",
+    "options": [
+      "To copy it out",
+      "To say it aloud",
+      "To disagree with it",
+      "To work it out from clues"
+    ],
+    "answer": "To work it out from clues",
+    "explanation": "The writer hints at something and you infer it. The writer implies, and the reader infers.",
+    "hint": "The writer doesn't say it directly.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-017",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 3,
+    "question": "How many lines does a sonnet have?",
+    "options": [
+      "12",
+      "20",
+      "14",
+      "10"
+    ],
+    "answer": "14",
+    "explanation": "Shakespeare wrote 154 sonnets, and they nearly all have 14 lines.",
+    "hint": "It's two more than a dozen.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-018",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 3,
+    "question": "In Shakespeare's Macbeth, who tells Macbeth he will be king?",
+    "options": [
+      "Three witches",
+      "King Duncan",
+      "His wife",
+      "A ghost"
+    ],
+    "answer": "Three witches",
+    "explanation": "The witches' prediction leads Macbeth to murder King Duncan and take the throne.",
+    "hint": "Double, double, toil and trouble.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-019",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 3,
+    "question": "Which two families are enemies in Romeo and Juliet?",
+    "options": [
+      "The Macbeths and the Macduffs",
+      "The Tudors and the Stuarts",
+      "The Yorks and the Lancasters",
+      "The Montagues and the Capulets"
+    ],
+    "answer": "The Montagues and the Capulets",
+    "explanation": "Romeo is a Montague and Juliet is a Capulet, so their love has to be kept secret.",
+    "hint": "One begins with M and the other with C.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l3-020",
+    "subject": "english",
+    "topic": "authors",
+    "level": 3,
+    "question": "Who wrote A Christmas Carol?",
+    "options": [
+      "Roald Dahl",
+      "Jane Austen",
+      "William Shakespeare",
+      "Charles Dickens"
+    ],
+    "answer": "Charles Dickens",
+    "explanation": "Dickens published the story of Ebenezer Scrooge in 1843.",
+    "hint": "He also wrote Oliver Twist.",
+    "checkBy": null
   }
 ]

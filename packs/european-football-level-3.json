@@ -168,5 +168,175 @@
     "explanation": "Barcelona scored three times after the 87th minute to go through 6-5 on aggregate.",
     "hint": "Neymar joined them later that year.",
     "checkBy": null
+  },
+  {
+    "id": "european-football-l3-011",
+    "subject": "european-football",
+    "topic": "firsts",
+    "level": 3,
+    "question": "Which was the first English club to win the Cup Winners' Cup, in 1963?",
+    "options": [
+      "West Ham United",
+      "Everton",
+      "Manchester City",
+      "Tottenham Hotspur"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "Spurs beat Atlético Madrid 5-1. It was the first major European trophy won by a British club.",
+    "hint": "They play in north London.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-012",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 3,
+    "question": "Which club won the Europa League in 2025, their first European trophy for 41 years?",
+    "options": [
+      "Aston Villa",
+      "West Ham United",
+      "Manchester United",
+      "Tottenham Hotspur"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "Brennan Johnson's goal beat Manchester United 1-0 in Bilbao.",
+    "hint": "Ange Postecoglou was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-013",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 3,
+    "question": "Which club won the 2023 Europa Conference League, beating Fiorentina?",
+    "options": [
+      "Aston Villa",
+      "Leicester City",
+      "West Ham United",
+      "Brighton & Hove Albion"
+    ],
+    "answer": "West Ham United",
+    "explanation": "Jarrod Bowen scored the winner in the 90th minute. Declan Rice was the captain.",
+    "hint": "Their fans sing about blowing bubbles.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-014",
+    "subject": "european-football",
+    "topic": "records",
+    "level": 3,
+    "question": "Which club has won the Europa League and UEFA Cup the most times?",
+    "options": [
+      "Atlético Madrid",
+      "Juventus",
+      "Sevilla",
+      "Inter"
+    ],
+    "answer": "Sevilla",
+    "explanation": "Sevilla have won it seven times, the first in 2006 and the seventh in 2023.",
+    "hint": "The club is from southern Spain.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l3-015",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 3,
+    "question": "Which striker scored the winning goals when Inter beat Bayern Munich 2-0 in the 2010 Champions League final?",
+    "options": [
+      "Wesley Sneijder",
+      "Samuel Eto'o",
+      "Thomas Müller",
+      "Diego Milito"
+    ],
+    "answer": "Diego Milito",
+    "explanation": "Milito scored both goals as Inter became the first Italian club to win the treble.",
+    "hint": "He's from Argentina.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-016",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 3,
+    "question": "Which manager has won the Champions League the most times?",
+    "options": [
+      "Zinedine Zidane",
+      "Pep Guardiola",
+      "Carlo Ancelotti",
+      "José Mourinho"
+    ],
+    "answer": "Carlo Ancelotti",
+    "explanation": "He won it twice with AC Milan and three times with Real Madrid.",
+    "hint": "He's Italian.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l3-017",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 3,
+    "question": "Neymar became the world's most expensive player in 2017. Which club bought him?",
+    "options": [
+      "Barcelona",
+      "Real Madrid",
+      "Manchester City",
+      "Paris Saint-Germain"
+    ],
+    "answer": "Paris Saint-Germain",
+    "explanation": "The fee was €222 million, more than double the old record.",
+    "hint": "The club is from France.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-018",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 3,
+    "question": "Which club from the Basque Country traditionally only picks players from that area?",
+    "options": [
+      "Sevilla",
+      "Athletic Bilbao",
+      "Valencia",
+      "Villarreal"
+    ],
+    "answer": "Athletic Bilbao",
+    "explanation": "They've never been relegated from La Liga, along with Real Madrid and Barcelona.",
+    "hint": "They play in red and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-019",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 3,
+    "question": "Which team did Barcelona beat in both the 2009 and 2011 Champions League finals?",
+    "options": [
+      "Juventus",
+      "Arsenal",
+      "Chelsea",
+      "Manchester United"
+    ],
+    "answer": "Manchester United",
+    "explanation": "Lionel Messi scored in both games, which Barcelona won 2-0 and 3-1.",
+    "hint": "They're from England.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l3-020",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 3,
+    "question": "Who scored an overhead kick for Real Madrid against Liverpool in the 2018 Champions League final?",
+    "options": [
+      "Marcelo",
+      "Karim Benzema",
+      "Gareth Bale",
+      "Cristiano Ronaldo"
+    ],
+    "answer": "Gareth Bale",
+    "explanation": "Bale had been on as a substitute for about two minutes, and he scored again in the 3-1 win.",
+    "hint": "He's from Wales.",
+    "checkBy": null
   }
 ]

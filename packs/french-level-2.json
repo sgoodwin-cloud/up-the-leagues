@@ -168,5 +168,175 @@
     "explanation": "'La gare' is the railway station. Don't mix it up with 'la guerre', which means war.",
     "hint": "You'd go there to travel.",
     "checkBy": null
+  },
+  {
+    "id": "french-l2-011",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 2,
+    "question": "Which number is 'trente-deux'?",
+    "options": [
+      "42",
+      "23",
+      "32",
+      "22"
+    ],
+    "answer": "32",
+    "explanation": "'Trente' is thirty and 'deux' is two.",
+    "hint": "'Trente' is a bit like 'three'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-012",
+    "subject": "french",
+    "topic": "hobbies",
+    "level": 2,
+    "question": "What does 'Je n'aime pas danser' mean?",
+    "options": [
+      "I can't dance",
+      "I never dance",
+      "I don't like dancing",
+      "I like dancing"
+    ],
+    "answer": "I don't like dancing",
+    "explanation": "'Ne ... pas' around the verb makes it negative.",
+    "hint": "Look at the two little words either side of 'aime'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-013",
+    "subject": "french",
+    "topic": "weather",
+    "level": 2,
+    "question": "What does 'Il fait chaud' mean?",
+    "options": [
+      "It's cold",
+      "It's windy",
+      "It's hot",
+      "It's raining"
+    ],
+    "answer": "It's hot",
+    "explanation": "'Il fait froid' means it's cold. French often uses 'il fait' for the weather.",
+    "hint": "You might want an ice cream.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-014",
+    "subject": "french",
+    "topic": "food",
+    "level": 2,
+    "question": "What does 'Je voudrais un café, s'il vous plaît' mean?",
+    "options": [
+      "I like coffee a lot",
+      "Where is the café, please?",
+      "I don't want a coffee, thank you",
+      "I'd like a coffee, please"
+    ],
+    "answer": "I'd like a coffee, please",
+    "explanation": "'Je voudrais' is the polite way to ask for something.",
+    "hint": "It's how you order politely.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-015",
+    "subject": "french",
+    "topic": "months",
+    "level": 2,
+    "question": "Which month is 'juillet'?",
+    "options": [
+      "January",
+      "July",
+      "August",
+      "June"
+    ],
+    "answer": "July",
+    "explanation": "'Juin' is June and 'juillet' is July. Bastille Day is on 14 July.",
+    "hint": "France's national day is in this month.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-016",
+    "subject": "french",
+    "topic": "town",
+    "level": 2,
+    "question": "What would you buy at 'la boulangerie'?",
+    "options": [
+      "Stamps",
+      "Bread",
+      "Meat",
+      "Medicine"
+    ],
+    "answer": "Bread",
+    "explanation": "You buy meat at 'la boucherie' and medicine at 'la pharmacie'.",
+    "hint": "You might come out with a baguette.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-017",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 2,
+    "question": "Which word completes the sentence? 'Je ___ français.' (I speak French.)",
+    "options": [
+      "parle",
+      "parlons",
+      "parlent",
+      "parles"
+    ],
+    "answer": "parle",
+    "explanation": "After 'je', regular 'er' verbs end in 'e'. 'Tu' takes 'es'.",
+    "hint": "Regular verbs after 'je' end in 'e'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-018",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 2,
+    "question": "Which word completes the sentence? 'Tu ___ un frère?' (Do you have a brother?)",
+    "options": [
+      "as",
+      "ai",
+      "avez",
+      "a"
+    ],
+    "answer": "as",
+    "explanation": "The verb 'avoir' goes 'j'ai, tu as, il a, nous avons, vous avez, ils ont'.",
+    "hint": "'J'ai' is 'I have'. What goes with 'tu'?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-019",
+    "subject": "french",
+    "topic": "clothes",
+    "level": 2,
+    "question": "What are 'des chaussures'?",
+    "options": [
+      "Trousers",
+      "Socks",
+      "Shoes",
+      "Hats"
+    ],
+    "answer": "Shoes",
+    "explanation": "'Chaussettes' are socks, which sounds quite similar.",
+    "hint": "They come in pairs.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l2-020",
+    "subject": "french",
+    "topic": "directions",
+    "level": 2,
+    "question": "What does 'Tournez à droite' mean?",
+    "options": [
+      "Turn left",
+      "Turn right",
+      "Go straight on",
+      "Turn around"
+    ],
+    "answer": "Turn right",
+    "explanation": "'À gauche' is left and 'tout droit' is straight on.",
+    "hint": "It isn't 'gauche', which is left.",
+    "checkBy": null
   }
 ]

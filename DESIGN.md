@@ -2,7 +2,7 @@
 
 **Status:** Milestones 1 and 2 built. The real-world checks on the player's computer and phone are left
 **Name:** working title, may change before launch
-**Last updated:** 24 December 2026
+**Last updated:** 25 December 2026
 
 This is the single source of truth for the design. Update it when a decision changes. Never paste app code into it.
 
@@ -191,7 +191,7 @@ This allows a second version with a different theme later, without rewriting the
 
 Packs are JSON files, one per subject and level, such as `packs/maths-level-1.json`. Each file is a list of questions. `packs/index.json` lists every pack, with its subject, group (school or football), level and question count.
 
-There are 530 questions so far. At each of Levels 1 to 3, maths, science and Premier League have 20 and the other eight subjects and categories have 10. Level 4 has 10 for each of the eleven.
+There are 860 questions so far. At each of Levels 1 to 3, maths, science and Premier League have 30 and the other eight subjects and categories have 20. Level 4 has 10 for each of the eleven.
 
 ```json
 {
@@ -364,6 +364,7 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 24 Dec 2026 | Add relegation, except from the lowest division | The jeopardy should make the harder divisions more exciting |
 | 24 Dec 2026 | Name the divisions after the real pyramid | In real football, Division 1 is above Division 2 |
 | 24 Dec 2026 | Spread the cup through the season | It breaks up the league matches |
+| 25 Dec 2026 | Add 330 questions at Levels 1 to 3 before starting sync | The player is enjoying the game, and starting over would otherwise repeat questions he has just seen |
 
 - Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.
 - Lesson: When a rule changes, mark new records with it and let anything already under way finish under the old one.
