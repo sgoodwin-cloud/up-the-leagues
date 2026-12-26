@@ -1,0 +1,342 @@
+[
+  {
+    "id": "french-l5-001",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "How do you say 'She went' in French?",
+    "options": [
+      "Elle va aller",
+      "Elle est allée",
+      "Elle a allé",
+      "Elle est allé"
+    ],
+    "answer": "Elle est allée",
+    "explanation": "'Aller' uses 'être' in the past, and you add an extra e to match 'elle'.",
+    "hint": "This verb uses 'être', and it has to match.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-002",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "Which of these verbs uses 'être', not 'avoir', in the perfect tense?",
+    "options": [
+      "regarder",
+      "manger",
+      "finir",
+      "arriver"
+    ],
+    "answer": "arriver",
+    "explanation": "A small group of verbs, many about coming and going, use 'être': 'je suis arrivé'.",
+    "hint": "Which one is about coming or going?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-003",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "What does 'J'ai fait mes devoirs' mean?",
+    "options": [
+      "I'm doing my homework",
+      "I did my homework",
+      "I have to do my homework",
+      "I lost my homework"
+    ],
+    "answer": "I did my homework",
+    "explanation": "'Fait' is the past form of 'faire', which means to do or to make.",
+    "hint": "'Fait' comes from 'faire'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-004",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "Which word completes the sentence? 'J'ai ___ un film.' (I saw a film.)",
+    "options": [
+      "vois",
+      "voyé",
+      "voir",
+      "vu"
+    ],
+    "answer": "vu",
+    "explanation": "'Voir' is irregular in the past: 'j'ai vu'.",
+    "hint": "This one doesn't follow the usual pattern.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-005",
+    "subject": "french",
+    "topic": "imperfect",
+    "level": 5,
+    "question": "What does 'Quand j'étais petit, j'avais un chat' mean?",
+    "options": [
+      "When I'm older, I'll have a cat",
+      "When I was little, I wanted a cat",
+      "When I was little, I had a cat",
+      "My little cat was here"
+    ],
+    "answer": "When I was little, I had a cat",
+    "explanation": "'J'étais' is I was and 'j'avais' is I had. This tense describes how things used to be.",
+    "hint": "It's talking about the past.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-006",
+    "subject": "french",
+    "topic": "imperfect",
+    "level": 5,
+    "question": "What does 'Je jouais au tennis tous les samedis' mean?",
+    "options": [
+      "I play tennis every Sunday",
+      "I played tennis once on Saturday",
+      "I used to play tennis every Saturday",
+      "I will play tennis on Saturday"
+    ],
+    "answer": "I used to play tennis every Saturday",
+    "explanation": "The '-ais' ending is the imperfect, used for things you did again and again.",
+    "hint": "Was it once, or lots of times?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-007",
+    "subject": "french",
+    "topic": "future",
+    "level": 5,
+    "question": "What does 'Je jouerai au foot' mean?",
+    "options": [
+      "I'm playing football",
+      "I played football",
+      "I would play football",
+      "I will play football"
+    ],
+    "answer": "I will play football",
+    "explanation": "In the simple future you add an ending to the whole verb: 'jouer' + 'ai'.",
+    "hint": "It hasn't happened yet.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-008",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 5,
+    "question": "What does 'J'aimerais visiter le Canada' mean?",
+    "options": [
+      "I like visiting Canada",
+      "I will visit Canada",
+      "I would like to visit Canada",
+      "I visited Canada"
+    ],
+    "answer": "I would like to visit Canada",
+    "explanation": "'J'aime' is I like. The '-rais' ending changes it to I would like.",
+    "hint": "It's a wish.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-009",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 5,
+    "question": "'Tu aimes le fromage?' Which answer means 'Yes, I love it'?",
+    "options": [
+      "Oui, je la adore",
+      "Oui, j'adore le",
+      "Oui, je l'adore",
+      "Oui, l'adore je"
+    ],
+    "answer": "Oui, je l'adore",
+    "explanation": "'It' goes before the verb in French, and 'le' shortens to 'l'' before a vowel.",
+    "hint": "Where does 'it' go in a French sentence?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-010",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 5,
+    "question": "What does 'Je lui parle' mean?",
+    "options": [
+      "I'm talking to them",
+      "I'm talking to you",
+      "I'm talking to him or her",
+      "He talks to me"
+    ],
+    "answer": "I'm talking to him or her",
+    "explanation": "'Lui' means to him or to her. 'Leur' means to them.",
+    "hint": "'Lui' is for one person.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-011",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 5,
+    "question": "Which sentence means 'She is the fastest girl'?",
+    "options": [
+      "C'est la fille plus rapide",
+      "C'est la plus fille rapide",
+      "C'est la fille le plus rapide",
+      "C'est la fille la plus rapide"
+    ],
+    "answer": "C'est la fille la plus rapide",
+    "explanation": "For 'the most', use 'le plus' or 'la plus'. 'Fille' is feminine, so it's 'la'.",
+    "hint": "You need 'la' twice.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-012",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 5,
+    "question": "What is the feminine form of 'beau' (beautiful)?",
+    "options": [
+      "beaux",
+      "beaue",
+      "belle",
+      "belles"
+    ],
+    "answer": "belle",
+    "explanation": "It's irregular: 'un beau chien' but 'une belle maison'.",
+    "hint": "You may know it from a Disney film.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-013",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 5,
+    "question": "Which is correct for 'an old house'?",
+    "options": [
+      "une vieux maison",
+      "une maison vieux",
+      "une vieille maison",
+      "un vieille maison"
+    ],
+    "answer": "une vieille maison",
+    "explanation": "'Vieux' becomes 'vieille' for feminine nouns, and it goes before the noun.",
+    "hint": "'Maison' is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-014",
+    "subject": "french",
+    "topic": "health",
+    "level": 5,
+    "question": "What does 'J'ai mal à la tête' mean?",
+    "options": [
+      "I have a headache",
+      "I've hurt my hand",
+      "I have a bad temper",
+      "I have a sore foot"
+    ],
+    "answer": "I have a headache",
+    "explanation": "'J'ai mal à' means something hurts. 'La tête' is the head.",
+    "hint": "'Tête' is a part of the body.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-015",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 5,
+    "question": "What does 'J'ai faim' mean?",
+    "options": [
+      "I'm tired",
+      "I'm hungry",
+      "I'm thirsty",
+      "I'm famous"
+    ],
+    "answer": "I'm hungry",
+    "explanation": "In French you 'have' hunger. 'J'ai soif' means I'm thirsty.",
+    "hint": "It's what you say before dinner.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-016",
+    "subject": "french",
+    "topic": "time",
+    "level": 5,
+    "question": "What does 'il y a deux ans' mean?",
+    "options": [
+      "Two years old",
+      "For two years",
+      "Two years ago",
+      "In two years"
+    ],
+    "answer": "Two years ago",
+    "explanation": "'Il y a' usually means 'there is', but with a time it means 'ago'.",
+    "hint": "With a time, 'il y a' has a second meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-017",
+    "subject": "french",
+    "topic": "opinions",
+    "level": 5,
+    "question": "What does 'À mon avis, c'est trop cher' mean?",
+    "options": [
+      "I advise you to buy it",
+      "In my opinion, it's too expensive",
+      "In my opinion, it's very cheap",
+      "My friend thinks it's nice"
+    ],
+    "answer": "In my opinion, it's too expensive",
+    "explanation": "'Avis' is opinion, 'trop' is too and 'cher' is expensive.",
+    "hint": "'Trop' means 'too'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-018",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 5,
+    "question": "You're told to meet at 'la librairie'. Where should you go?",
+    "options": [
+      "The bank",
+      "The library",
+      "The bookshop",
+      "The bakery"
+    ],
+    "answer": "The bookshop",
+    "explanation": "It looks like 'library', but that's 'la bibliothèque'. Words like this are called false friends.",
+    "hint": "It isn't the word it looks like.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-019",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 5,
+    "question": "What does 'Je suis resté à la maison' mean?",
+    "options": [
+      "I stayed at home",
+      "I went back home",
+      "I rested at home",
+      "I left home"
+    ],
+    "answer": "I stayed at home",
+    "explanation": "'Rester' means to stay, not to rest. To rest is 'se reposer'.",
+    "hint": "'Rester' isn't what it looks like.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-020",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Je ___ sortir ce soir.' (I can go out tonight.)",
+    "options": [
+      "veux",
+      "peux",
+      "dois",
+      "sais"
+    ],
+    "answer": "peux",
+    "explanation": "'Je peux' is I can, 'je veux' is I want to and 'je dois' is I have to.",
+    "hint": "It comes from 'pouvoir'.",
+    "checkBy": null
+  }
+]

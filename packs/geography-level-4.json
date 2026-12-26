@@ -179,5 +179,175 @@
     "explanation": "Burning coal, oil and gas releases carbon that was locked underground for millions of years.",
     "hint": "Think about coal, oil and gas.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l4-011",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 4,
+    "question": "On a map, you face north and turn 90° clockwise. Which way are you facing now?",
+    "options": [
+      "West",
+      "East",
+      "North-east",
+      "South"
+    ],
+    "answer": "East",
+    "explanation": "Going clockwise the order is north, east, south, west, with 90° between each.",
+    "hint": "Never Eat Shredded Wheat.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-012",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 4,
+    "question": "What is a meander?",
+    "options": [
+      "A type of waterfall",
+      "A dam",
+      "The start of a river",
+      "A bend in a river"
+    ],
+    "answer": "A bend in a river",
+    "explanation": "Water flows faster on the outside of the bend, so meanders get bigger over time.",
+    "hint": "Rivers rarely flow in a straight line.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-013",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 4,
+    "question": "What is the UK's most common wind direction?",
+    "options": [
+      "From the north-east",
+      "From the east",
+      "From the south-west",
+      "From the north"
+    ],
+    "answer": "From the south-west",
+    "explanation": "These winds cross the Atlantic, so they bring mild, damp air.",
+    "hint": "It comes from over the Atlantic.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-014",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 4,
+    "question": "Which two countries share the longest border between two countries?",
+    "options": [
+      "Canada and the USA",
+      "France and Spain",
+      "Russia and China",
+      "Argentina and Chile"
+    ],
+    "answer": "Canada and the USA",
+    "explanation": "It's almost 9,000 km long, including the border with Alaska.",
+    "hint": "They're both in North America.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-015",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 4,
+    "question": "Which is the longest river in Africa?",
+    "options": [
+      "The Nile",
+      "The Congo",
+      "The Zambezi",
+      "The Niger"
+    ],
+    "answer": "The Nile",
+    "explanation": "It flows north through Sudan and Egypt to the Mediterranean Sea.",
+    "hint": "The ancient Egyptians depended on it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-016",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 4,
+    "question": "What is the 'enhanced' greenhouse effect?",
+    "options": [
+      "A hole in the ozone layer",
+      "Extra warming caused by human activity",
+      "Heat from volcanoes",
+      "Growing plants under glass"
+    ],
+    "answer": "Extra warming caused by human activity",
+    "explanation": "The natural effect keeps Earth warm enough to live on. Extra gases trap even more heat.",
+    "hint": "The word 'enhanced' means made stronger.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-017",
+    "subject": "geography",
+    "topic": "population",
+    "level": 4,
+    "question": "What is a country's birth rate usually measured as?",
+    "options": [
+      "Births per hospital each year",
+      "Births per 1,000 people each year",
+      "Births per 1,000 homes",
+      "Births per 100 square kilometres"
+    ],
+    "answer": "Births per 1,000 people each year",
+    "explanation": "Using a rate lets you compare a big country fairly with a small one.",
+    "hint": "It has to be fair for big and small countries.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-018",
+    "subject": "geography",
+    "topic": "settlement",
+    "level": 4,
+    "question": "What is a megacity?",
+    "options": [
+      "A city with an airport",
+      "The oldest city in a country",
+      "A city with more than 10 million people",
+      "Any capital city"
+    ],
+    "answer": "A city with more than 10 million people",
+    "explanation": "Tokyo, Delhi and Lagos are examples.",
+    "hint": "'Mega' tells you it's huge.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-019",
+    "subject": "geography",
+    "topic": "rocks",
+    "level": 4,
+    "question": "Which type of rock is chalk?",
+    "options": [
+      "Igneous",
+      "Sedimentary",
+      "Metamorphic",
+      "Volcanic"
+    ],
+    "answer": "Sedimentary",
+    "explanation": "It formed on the sea bed from the shells of tiny creatures. The Seven Sisters are made of it.",
+    "hint": "It built up in layers under the sea.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-020",
+    "subject": "geography",
+    "topic": "deserts",
+    "level": 4,
+    "question": "What is the largest hot desert in the world?",
+    "options": [
+      "The Atacama",
+      "The Kalahari",
+      "The Sahara",
+      "The Gobi"
+    ],
+    "answer": "The Sahara",
+    "explanation": "It covers most of North Africa. Antarctica is a bigger desert, but a cold one.",
+    "hint": "It's in Africa.",
+    "checkBy": null
   }
 ]

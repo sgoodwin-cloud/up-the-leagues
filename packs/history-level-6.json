@@ -1,0 +1,342 @@
+[
+  {
+    "id": "history-l6-001",
+    "subject": "history",
+    "topic": "interpretation",
+    "level": 6,
+    "question": "Two historians disagree about why the Normans won. What is the most likely reason?",
+    "options": [
+      "One of them must be lying",
+      "They give different weight to the evidence",
+      "One is using facts and the other isn't",
+      "Only one of them has read the sources"
+    ],
+    "answer": "They give different weight to the evidence",
+    "explanation": "Historians can use the same sources but judge differently which causes mattered most.",
+    "hint": "Both might have good reasons.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-002",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 6,
+    "question": "What did Simon de Montfort's parliament of 1265 do that was new?",
+    "options": [
+      "It chose a new king instead of Henry III",
+      "It gave every man in England a vote",
+      "It passed laws without telling the nobles",
+      "It included ordinary men from towns as well as nobles"
+    ],
+    "answer": "It included ordinary men from towns as well as nobles",
+    "explanation": "Towns had been asked to send representatives. It's seen as a step towards the House of Commons.",
+    "hint": "Think about who sits in the House of Commons.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-003",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 6,
+    "question": "Who ruled the Mali Empire and gave away so much gold in Cairo that its price fell?",
+    "options": [
+      "Mansa Musa",
+      "Genghis Khan",
+      "Saladin",
+      "Tutankhamun"
+    ],
+    "answer": "Mansa Musa",
+    "explanation": "He was on his way to Mecca in 1324. He's often called one of the richest people ever.",
+    "hint": "'Mansa' was the title for a ruler of Mali.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-004",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 6,
+    "question": "Who united the Mongol tribes in 1206 and began a huge empire?",
+    "options": [
+      "Genghis Khan",
+      "Attila the Hun",
+      "Mansa Musa",
+      "Kublai Khan"
+    ],
+    "answer": "Genghis Khan",
+    "explanation": "His family's empire grew into the largest connected land empire in history. Kublai Khan was his grandson.",
+    "hint": "One of the wrong answers is his grandson.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-005",
+    "subject": "history",
+    "topic": "renaissance",
+    "level": 6,
+    "question": "What did Johannes Gutenberg bring to Europe in about 1450 that spread ideas quickly?",
+    "options": [
+      "A cheap way of making paper",
+      "A shorter alphabet for scholars",
+      "A printing press with movable type",
+      "A postal service between cities"
+    ],
+    "answer": "A printing press with movable type",
+    "explanation": "Books no longer had to be copied by hand. China and Korea already had movable type.",
+    "hint": "Before this, books were copied by hand.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-006",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 6,
+    "question": "What was the 'Elizabethan Religious Settlement'?",
+    "options": [
+      "A return to the Pope's control",
+      "A law banning all religion",
+      "A peace treaty with Catholic Spain",
+      "A compromise between Protestants and Catholics"
+    ],
+    "answer": "A compromise between Protestants and Catholics",
+    "explanation": "England became Protestant, but kept some Catholic traditions such as bishops.",
+    "hint": "She wanted something most people could live with.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-007",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 6,
+    "question": "What was the Pilgrimage of Grace in 1536?",
+    "options": [
+      "A northern revolt against Henry VIII's changes to the Church",
+      "A Catholic plot to put Mary I on the throne",
+      "A march by Protestants who wanted faster changes",
+      "A trip to Rome to make peace with the Pope"
+    ],
+    "answer": "A northern revolt against Henry VIII's changes to the Church",
+    "explanation": "At least 30,000 people joined in. Henry made promises, then had the leaders executed.",
+    "hint": "People were angry about the monasteries closing.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-008",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 6,
+    "question": "What did the Bill of Rights of 1689 say?",
+    "options": [
+      "Every adult man could vote for Parliament",
+      "Scotland would have its own king",
+      "Monarchs couldn't raise taxes without Parliament",
+      "Monarchs were chosen by God to rule"
+    ],
+    "answer": "Monarchs couldn't raise taxes without Parliament",
+    "explanation": "It moved power from the Crown to Parliament. Parts of it are still law today.",
+    "hint": "It limited what kings and queens could do.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-009",
+    "subject": "history",
+    "topic": "empire",
+    "level": 6,
+    "question": "Which event in 1773 saw American colonists throw tea into the sea?",
+    "options": [
+      "The Boston Tea Party",
+      "The Battle of Bunker Hill",
+      "The Gold Rush",
+      "The Salem witch trials"
+    ],
+    "answer": "The Boston Tea Party",
+    "explanation": "They were angry about being taxed when they had no MPs. War with Britain began in 1775.",
+    "hint": "It's named after the city where it happened.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-010",
+    "subject": "history",
+    "topic": "empire",
+    "level": 6,
+    "question": "What happened after the Indian Rebellion of 1857?",
+    "options": [
+      "India was split into two countries",
+      "India became independent from Britain",
+      "The East India Company was given even more power",
+      "The British government took over from the East India Company"
+    ],
+    "answer": "The British government took over from the East India Company",
+    "explanation": "British India was then ruled by the Crown until 1947. This period is called the Raj.",
+    "hint": "A company lost its power.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-011",
+    "subject": "history",
+    "topic": "ireland",
+    "level": 6,
+    "question": "What killed about a million people in Ireland between 1845 and 1852?",
+    "options": [
+      "The Black Death",
+      "A volcanic eruption",
+      "A civil war",
+      "The Great Famine"
+    ],
+    "answer": "The Great Famine",
+    "explanation": "A disease ruined the potato crop, but food was still being shipped out. At least a million more left.",
+    "hint": "It started with a disease in potatoes.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-012",
+    "subject": "history",
+    "topic": "politics",
+    "level": 6,
+    "question": "What did the Chartists want in the 1830s and 1840s?",
+    "options": [
+      "Votes for women only",
+      "An end to factories",
+      "A French king",
+      "Votes for all men over 21"
+    ],
+    "answer": "Votes for all men over 21",
+    "explanation": "Their People's Charter had six demands. Five of them are law today, but not yearly elections.",
+    "hint": "Most working people had no say in Parliament.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-013",
+    "subject": "history",
+    "topic": "politics",
+    "level": 6,
+    "question": "What were 'rotten boroughs', which the 1832 Reform Act got rid of?",
+    "options": [
+      "Areas where nobody was allowed to vote",
+      "Towns where the drains spread disease",
+      "Places with very few voters that still had MPs",
+      "New cities that had too many MPs"
+    ],
+    "answer": "Places with very few voters that still had MPs",
+    "explanation": "Old Sarum had two MPs but hardly any voters, while Manchester had no MP of its own.",
+    "hint": "It wasn't about food or smells.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-014",
+    "subject": "history",
+    "topic": "women",
+    "level": 6,
+    "question": "Emily Davison died after which protest in 1913?",
+    "options": [
+      "She threw a stone at the prime minister's car",
+      "She went on hunger strike in Holloway Prison",
+      "She chained herself to the railings at Downing Street",
+      "She stepped in front of the king's horse at the Derby"
+    ],
+    "answer": "She stepped in front of the king's horse at the Derby",
+    "explanation": "Historians aren't sure if she meant to die. She may have been trying to pin a scarf on the horse.",
+    "hint": "It happened at a racecourse.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-015",
+    "subject": "history",
+    "topic": "russia",
+    "level": 6,
+    "question": "Who led the Bolsheviks when they took power in Russia in 1917?",
+    "options": [
+      "Vladimir Lenin",
+      "Joseph Stalin",
+      "Karl Marx",
+      "Tsar Nicholas II"
+    ],
+    "answer": "Vladimir Lenin",
+    "explanation": "His slogan was 'peace, land and bread'. Stalin took over after he died in 1924.",
+    "hint": "He promised 'peace, land and bread'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-016",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 6,
+    "question": "Which treaty made Germany accept blame for the war and pay for the damage?",
+    "options": [
+      "The Munich Agreement",
+      "The Magna Carta",
+      "The Treaty of Versailles",
+      "The Treaty of Rome"
+    ],
+    "answer": "The Treaty of Versailles",
+    "explanation": "It was signed in 1919. Many Germans hated it, and Hitler used that anger.",
+    "hint": "It's named after a palace near Paris.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-017",
+    "subject": "history",
+    "topic": "between-the-wars",
+    "level": 6,
+    "question": "What happened on Wall Street in October 1929?",
+    "options": [
+      "Share prices crashed",
+      "The USA joined the war",
+      "The first skyscraper opened",
+      "A bomb went off"
+    ],
+    "answer": "Share prices crashed",
+    "explanation": "It helped to start the Great Depression, when millions of people around the world lost their jobs.",
+    "hint": "Wall Street is home to the stock market.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-018",
+    "subject": "history",
+    "topic": "between-the-wars",
+    "level": 6,
+    "question": "In which year did Hitler become Chancellor of Germany?",
+    "options": [
+      "1939",
+      "1933",
+      "1918",
+      "1925"
+    ],
+    "answer": "1933",
+    "explanation": "High unemployment after the crash of 1929 helped the Nazis win votes.",
+    "hint": "It was a few years after the Wall Street Crash.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-019",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 6,
+    "question": "What was D-Day, on 6 June 1944?",
+    "options": [
+      "Japanese planes attacking Pearl Harbor",
+      "British troops being rescued from Dunkirk",
+      "German troops surrendering in Berlin",
+      "Allied troops landing on beaches in Normandy"
+    ],
+    "answer": "Allied troops landing on beaches in Normandy",
+    "explanation": "More than 150,000 troops landed on the first day, to begin freeing western Europe.",
+    "hint": "It happened on the coast of France.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-020",
+    "subject": "history",
+    "topic": "cold-war",
+    "level": 6,
+    "question": "What divided a German city from 1961 to 1989?",
+    "options": [
+      "The Maginot Line",
+      "Hadrian's Wall",
+      "The River Rhine",
+      "The Berlin Wall"
+    ],
+    "answer": "The Berlin Wall",
+    "explanation": "Communist East Germany built it to stop people escaping to the West.",
+    "hint": "It's named after the city.",
+    "checkBy": null
+  }
+]

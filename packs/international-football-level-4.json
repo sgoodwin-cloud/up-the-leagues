@@ -168,5 +168,175 @@
     "explanation": "He was sent off, but Ghana missed the penalty in the last minute of extra time. Uruguay won the shoot-out.",
     "hint": "He later played for Liverpool.",
     "checkBy": null
+  },
+  {
+    "id": "international-football-l4-011",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Which country has lost three men's World Cup finals and never won one?",
+    "options": [
+      "Belgium",
+      "Netherlands",
+      "Portugal",
+      "Sweden"
+    ],
+    "answer": "Netherlands",
+    "explanation": "They lost in 1974, 1978 and 2010.",
+    "hint": "They play in orange.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-012",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Which country won the men's World Cup in 2006, beating France on penalties?",
+    "options": [
+      "Italy",
+      "Germany",
+      "Portugal",
+      "Brazil"
+    ],
+    "answer": "Italy",
+    "explanation": "It was their fourth World Cup. Fabio Cannavaro was the captain.",
+    "hint": "They play in blue.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-013",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Who scored Spain's winning goal in the 2010 World Cup final?",
+    "options": [
+      "Andrés Iniesta",
+      "Xavi",
+      "David Villa",
+      "Fernando Torres"
+    ],
+    "answer": "Andrés Iniesta",
+    "explanation": "He scored in the 116th minute, in extra time, against the Netherlands.",
+    "hint": "He played in midfield for Barcelona.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-014",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Who scored Germany's winner in the 2014 World Cup final?",
+    "options": [
+      "Toni Kroos",
+      "Miroslav Klose",
+      "Mario Götze",
+      "Thomas Müller"
+    ],
+    "answer": "Mario Götze",
+    "explanation": "He came on as a substitute and scored in extra time against Argentina.",
+    "hint": "He was a substitute.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-015",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 4,
+    "question": "Which country won the Euros in 2008 and 2012, with a World Cup in between?",
+    "options": [
+      "Italy",
+      "Spain",
+      "Germany",
+      "France"
+    ],
+    "answer": "Spain",
+    "explanation": "No other country had won three major men's tournaments in a row like that.",
+    "hint": "Their nickname means 'the Red One'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-016",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 4,
+    "question": "Which country hosted the men's Euros in 1996, when the song said 'football's coming home'?",
+    "options": [
+      "France",
+      "England",
+      "Scotland",
+      "Germany"
+    ],
+    "answer": "England",
+    "explanation": "Germany won it, after beating the hosts on penalties in the semi-final.",
+    "hint": "Their semi-final was at Wembley.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-017",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 4,
+    "question": "Who was the first England men's player to be sent off at a World Cup, in 1986?",
+    "options": [
+      "David Beckham",
+      "Wayne Rooney",
+      "Ray Wilkins",
+      "Bryan Robson"
+    ],
+    "answer": "Ray Wilkins",
+    "explanation": "He threw the ball towards the referee in a match against Morocco.",
+    "hint": "He was a midfielder nicknamed 'Butch'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-018",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 4,
+    "question": "Which player was sent off against Argentina at the 1998 World Cup?",
+    "options": [
+      "David Beckham",
+      "Alan Shearer",
+      "Michael Owen",
+      "Paul Ince"
+    ],
+    "answer": "David Beckham",
+    "explanation": "He flicked a leg at Diego Simeone. Four years later he scored the winner against Argentina.",
+    "hint": "He later scored a famous free kick against Greece.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-019",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 4,
+    "question": "Which country won the Women's World Cup in 2011, beating the USA on penalties?",
+    "options": [
+      "China",
+      "Sweden",
+      "Japan",
+      "Germany"
+    ],
+    "answer": "Japan",
+    "explanation": "They were the first Asian team to win a senior World Cup.",
+    "hint": "They're from Asia.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-020",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 4,
+    "question": "Which country's men's team is nicknamed the 'Super Eagles'?",
+    "options": [
+      "Cameroon",
+      "Egypt",
+      "Nigeria",
+      "Ghana"
+    ],
+    "answer": "Nigeria",
+    "explanation": "Cameroon are the Indomitable Lions and Ghana are the Black Stars.",
+    "hint": "They wear green.",
+    "checkBy": null
   }
 ]

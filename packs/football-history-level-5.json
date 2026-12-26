@@ -1,0 +1,342 @@
+[
+  {
+    "id": "football-history-l5-001",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which club was the first to win the English league three times in a row, in the 1920s?",
+    "options": [
+      "Arsenal",
+      "Aston Villa",
+      "Newcastle United",
+      "Huddersfield Town"
+    ],
+    "answer": "Huddersfield Town",
+    "explanation": "They won it in 1924, 1925 and 1926. Herbert Chapman was manager for the first two.",
+    "hint": "They're from Yorkshire.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-002",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which club won the 1987 FA Cup final, beating Tottenham 3-2?",
+    "options": [
+      "Everton",
+      "Wimbledon",
+      "Coventry City",
+      "Norwich City"
+    ],
+    "answer": "Coventry City",
+    "explanation": "Keith Houchen scored with a diving header. It's their only major trophy.",
+    "hint": "They're nicknamed the Sky Blues.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-003",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which Second Division team beat Leeds United in the 1973 FA Cup final?",
+    "options": [
+      "Fulham",
+      "Sunderland",
+      "Southampton",
+      "West Ham United"
+    ],
+    "answer": "Sunderland",
+    "explanation": "Goalkeeper Jim Montgomery made an amazing double save, and manager Bob Stokoe ran on in his trilby.",
+    "hint": "They play in red and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-004",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which Second Division team beat Manchester United in the 1976 FA Cup final?",
+    "options": [
+      "Ipswich Town",
+      "Portsmouth",
+      "Sunderland",
+      "Southampton"
+    ],
+    "answer": "Southampton",
+    "explanation": "Bobby Stokes scored the only goal, late on. It's still the club's only major trophy.",
+    "hint": "They're nicknamed the Saints.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-005",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which club broke away from Everton when it was formed in 1892?",
+    "options": [
+      "Manchester City",
+      "Tranmere Rovers",
+      "Preston North End",
+      "Liverpool"
+    ],
+    "answer": "Liverpool",
+    "explanation": "Everton left Anfield after a row about rent, so the owner needed a new team to play there.",
+    "hint": "They still play at Anfield.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-006",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which club reached the 1983 FA Cup final and took Manchester United to a replay?",
+    "options": [
+      "Brighton & Hove Albion",
+      "Queens Park Rangers",
+      "Norwich City",
+      "Watford"
+    ],
+    "answer": "Brighton & Hove Albion",
+    "explanation": "The commentator's line 'and Smith must score' came near the end, but the keeper saved it. United won the replay 4-0.",
+    "hint": "They went to Wembley from the seaside, by helicopter.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-007",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 5,
+    "question": "Which manager lasted only 44 days at Leeds United in 1974?",
+    "options": [
+      "Don Revie",
+      "Brian Clough",
+      "Jock Stein",
+      "Bill Shankly"
+    ],
+    "answer": "Brian Clough",
+    "explanation": "He'd criticised Leeds for years, and the players never took to him. He then moved to Nottingham Forest.",
+    "hint": "He later won two European Cups.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-008",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 5,
+    "question": "Who managed Celtic when they became the first British team to win the European Cup?",
+    "options": [
+      "Bill Shankly",
+      "Matt Busby",
+      "Alex Ferguson",
+      "Jock Stein"
+    ],
+    "answer": "Jock Stein",
+    "explanation": "He won nine league titles in a row, and later managed Scotland.",
+    "hint": "He'd been a coal miner.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-009",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 5,
+    "question": "Which Scottish club did Alex Ferguson lead to a European trophy in 1983, beating Real Madrid?",
+    "options": [
+      "Dundee United",
+      "Rangers",
+      "Aberdeen",
+      "St Mirren"
+    ],
+    "answer": "Aberdeen",
+    "explanation": "They won the Cup Winners' Cup 2-1 after extra time. He joined Manchester United in 1986.",
+    "hint": "They're from the north-east of Scotland.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-010",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Liverpool striker joined Hamburg in 1977 and won the Ballon d'Or twice?",
+    "options": [
+      "Kenny Dalglish",
+      "John Toshack",
+      "Ian Rush",
+      "Kevin Keegan"
+    ],
+    "answer": "Kevin Keegan",
+    "explanation": "He won it in 1978 and 1979. He later managed Newcastle United and England.",
+    "hint": "He later managed Newcastle United.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-011",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Which player scored 44 goals in 57 matches for England between 1959 and 1967?",
+    "options": [
+      "Jimmy Greaves",
+      "Nat Lofthouse",
+      "Geoff Hurst",
+      "Bobby Charlton"
+    ],
+    "answer": "Jimmy Greaves",
+    "explanation": "He got injured at the 1966 World Cup and lost his place to Geoff Hurst, who scored a hat-trick in the final.",
+    "hint": "He missed the 1966 final.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-012",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Preston and England winger also worked as a plumber?",
+    "options": [
+      "Nat Lofthouse",
+      "Stanley Matthews",
+      "Billy Wright",
+      "Tom Finney"
+    ],
+    "answer": "Tom Finney",
+    "explanation": "He played his whole career for Preston. Wages were capped, so many players had other jobs.",
+    "hint": "He played for Preston.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-013",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Which defender was the first person to play 100 times for England?",
+    "options": [
+      "Bobby Moore",
+      "Billy Wright",
+      "Bobby Charlton",
+      "Jimmy Armfield"
+    ],
+    "answer": "Billy Wright",
+    "explanation": "He got there in 1959. He was captain of Wolverhampton Wanderers, who won the league three times in the 1950s.",
+    "hint": "He was captain of Wolves.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-014",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Who was the first Englishman to win the Ballon d'Or after Stanley Matthews?",
+    "options": [
+      "Bobby Charlton",
+      "Bobby Moore",
+      "Kevin Keegan",
+      "Michael Owen"
+    ],
+    "answer": "Bobby Charlton",
+    "explanation": "He won it in 1966, the year of the World Cup. Keegan and Owen won it later.",
+    "hint": "His brother Jack was a footballer too.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-015",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Tottenham player and officer was one of the first Black officers to lead British troops, in the First World War?",
+    "options": [
+      "Walter Tull",
+      "Viv Anderson",
+      "Arthur Wharton",
+      "Jack Leslie"
+    ],
+    "answer": "Walter Tull",
+    "explanation": "He'd played for Tottenham and Northampton before joining up. He was killed in France in 1918.",
+    "hint": "He's sometimes mixed up with Arthur Wharton.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-016",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 5,
+    "question": "What did a change to the offside law in 1925 do?",
+    "options": [
+      "Made offside only count for goalkeepers",
+      "Cut the number of defenders needed from three to two",
+      "Got rid of offside completely",
+      "Added a line of cones"
+    ],
+    "answer": "Cut the number of defenders needed from three to two",
+    "explanation": "Goals shot up straight away, as attackers had more room.",
+    "hint": "Before 1925, attackers found it even harder.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-017",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Which country refused to defend its title at the 1934 World Cup?",
+    "options": [
+      "Argentina",
+      "Italy",
+      "Uruguay",
+      "Brazil"
+    ],
+    "answer": "Uruguay",
+    "explanation": "They were annoyed that so few European teams had made the trip to their World Cup in 1930.",
+    "hint": "They'd won the first one.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-018",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "What was used for the first time at the 1970 World Cup, as well as yellow and red cards?",
+    "options": [
+      "Substitutes",
+      "Goalkeepers' gloves",
+      "Goal nets",
+      "Shirt numbers"
+    ],
+    "answer": "Substitutes",
+    "explanation": "Each team could bring on two. The Soviet Union's Anatoliy Puzach was the first to come on.",
+    "hint": "They sit and wait for their chance.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-019",
+    "subject": "football-history",
+    "topic": "disasters",
+    "level": 5,
+    "question": "What does the '97' on Liverpool's shirts remember?",
+    "options": [
+      "Goals scored by Ian Rush",
+      "Points won in 2018/19",
+      "The year the club won the treble",
+      "Fans killed in the Hillsborough disaster"
+    ],
+    "answer": "Fans killed in the Hillsborough disaster",
+    "explanation": "Fans were crushed at an FA Cup semi-final in 1989. An inquest later said they were unlawfully killed.",
+    "hint": "It happened at a match in Sheffield.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-020",
+    "subject": "football-history",
+    "topic": "trophies",
+    "level": 5,
+    "question": "What happened to the first FA Cup trophy in 1895?",
+    "options": [
+      "It was lost when a ship sank",
+      "It was melted down to make medals",
+      "It was dropped from an open-top bus",
+      "It was stolen from a shop window"
+    ],
+    "answer": "It was stolen from a shop window",
+    "explanation": "Aston Villa had won it and let the shop put it on show. It was never found.",
+    "hint": "Aston Villa had lent it to a shop.",
+    "checkBy": null
+  }
+]

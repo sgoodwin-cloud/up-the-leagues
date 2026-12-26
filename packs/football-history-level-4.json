@@ -168,5 +168,175 @@
     "explanation": "It followed the 1989 Hillsborough disaster, in which 97 Liverpool fans lost their lives. Standing terraces were replaced with seats.",
     "hint": "It changed how fans watched matches.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l4-011",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club won the English league and European Cup in two seasons after being promoted in 1977?",
+    "options": [
+      "Leeds United",
+      "Aston Villa",
+      "Derby County",
+      "Nottingham Forest"
+    ],
+    "answer": "Nottingham Forest",
+    "explanation": "They won the league in 1978 and the European Cup in 1979 and 1980.",
+    "hint": "Brian Clough was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-012",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club has won the FA Cup the most times?",
+    "options": [
+      "Chelsea",
+      "Manchester United",
+      "Arsenal",
+      "Liverpool"
+    ],
+    "answer": "Arsenal",
+    "explanation": "They won their 14th in 2020.",
+    "hint": "They're from north London.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "football-history-l4-013",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 4,
+    "question": "Which Scottish manager built the great Liverpool team of the 1960s?",
+    "options": [
+      "Bob Paisley",
+      "Alex Ferguson",
+      "Bill Shankly",
+      "Matt Busby"
+    ],
+    "answer": "Bill Shankly",
+    "explanation": "He took over when they were in the Second Division. His statue stands outside Anfield.",
+    "hint": "Bob Paisley took over from him.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-014",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 4,
+    "question": "Who managed Manchester United when they first won the European Cup, in 1968?",
+    "options": [
+      "Ron Atkinson",
+      "Matt Busby",
+      "Alex Ferguson",
+      "Tommy Docherty"
+    ],
+    "answer": "Matt Busby",
+    "explanation": "He'd survived the Munich air disaster ten years before and built a new team.",
+    "hint": "His young team were called the 'Babes'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-015",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 4,
+    "question": "What did football's first rules in 1863 not mention that every team has now?",
+    "options": [
+      "Goals",
+      "A goalkeeper",
+      "A captain's coin toss",
+      "A ball"
+    ],
+    "answer": "A goalkeeper",
+    "explanation": "Goalkeepers weren't in the rules until 1871.",
+    "hint": "One player on each team is different from the rest.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-016",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 4,
+    "question": "What did players first wear in an FA Cup final in 1933, to help fans tell who was who?",
+    "options": [
+      "Hats",
+      "Different coloured socks",
+      "Names",
+      "Numbers"
+    ],
+    "answer": "Numbers",
+    "explanation": "Everton wore 1 to 11 and Manchester City wore 12 to 22.",
+    "hint": "They're still on the back of every shirt.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-017",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Which football did Pelé's Brazil keep for good after winning the 1970 World Cup?",
+    "options": [
+      "The Golden Boot",
+      "The Jules Rimet Trophy",
+      "The FA Cup",
+      "The Copa América"
+    ],
+    "answer": "The Jules Rimet Trophy",
+    "explanation": "The rule was that three wins meant you could keep it. It was stolen in 1983 and never found.",
+    "hint": "It was named after a FIFA president.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-018",
+    "subject": "football-history",
+    "topic": "women",
+    "level": 4,
+    "question": "About how many people watched England's women win the Euro 2022 final at Wembley?",
+    "options": [
+      "87,000",
+      "27,000",
+      "47,000",
+      "127,000"
+    ],
+    "answer": "87,000",
+    "explanation": "The crowd of 87,192 was a record for any Euros final, men's or women's.",
+    "hint": "Wembley holds 90,000.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-019",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 4,
+    "question": "Which Glasgow stadium held a record European crowd of about 149,000 in 1937?",
+    "options": [
+      "Celtic Park",
+      "Hampden Park",
+      "Ibrox",
+      "Tynecastle"
+    ],
+    "answer": "Hampden Park",
+    "explanation": "They were watching Scotland beat England 3-1.",
+    "hint": "It's Scotland's national stadium.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-020",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 4,
+    "question": "Which Leeds and Wales giant was known as the 'Gentle Giant' and also starred for Juventus?",
+    "options": [
+      "John Charles",
+      "John Toshack",
+      "Ryan Giggs",
+      "Ian Rush"
+    ],
+    "answer": "John Charles",
+    "explanation": "He was brilliant as both a defender and a striker, and was never booked or sent off.",
+    "hint": "He shares his first name with Toshack.",
+    "checkBy": null
   }
 ]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "premier-league-l6-001",
+    "subject": "premier-league",
+    "topic": "seasons",
+    "level": 6,
+    "question": "Which club finished second in the first Premier League season, 1992/93?",
+    "options": [
+      "Norwich City",
+      "Aston Villa",
+      "Blackburn Rovers",
+      "Leeds United"
+    ],
+    "answer": "Aston Villa",
+    "explanation": "Manchester United won it by ten points. Norwich came third, even though they let in more goals than they scored.",
+    "hint": "Their manager was Ron Atkinson.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-002",
+    "subject": "premier-league",
+    "topic": "seasons",
+    "level": 6,
+    "question": "Which newly promoted club finished fifth in 2000/01 and got into the UEFA Cup?",
+    "options": [
+      "Ipswich Town",
+      "Fulham",
+      "Sunderland",
+      "Charlton Athletic"
+    ],
+    "answer": "Ipswich Town",
+    "explanation": "Manager George Burley won Manager of the Year. They were relegated a season later.",
+    "hint": "They're nicknamed the Tractor Boys.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-003",
+    "subject": "premier-league",
+    "topic": "seasons",
+    "level": 6,
+    "question": "Which club lost three points in 1996/97 for not turning up to a match, and went down?",
+    "options": [
+      "Middlesbrough",
+      "Coventry City",
+      "Nottingham Forest",
+      "Sunderland"
+    ],
+    "answer": "Middlesbrough",
+    "explanation": "They said too many players were ill to play Blackburn. Without the punishment they'd have stayed up.",
+    "hint": "Their stars were Juninho and Ravanelli.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-004",
+    "subject": "premier-league",
+    "topic": "seasons",
+    "level": 6,
+    "question": "Which was the first club to go into administration while in the Premier League, in 2010?",
+    "options": [
+      "Hull City",
+      "Leeds United",
+      "Portsmouth",
+      "Bolton Wanderers"
+    ],
+    "answer": "Portsmouth",
+    "explanation": "They lost nine points and went down, but still reached the FA Cup final that season.",
+    "hint": "They won the FA Cup in 2008.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-005",
+    "subject": "premier-league",
+    "topic": "goalkeepers",
+    "level": 6,
+    "question": "Which goalkeeper went 14 league matches in a row without letting in a goal, in 2008/09?",
+    "options": [
+      "Edwin van der Sar",
+      "Pepe Reina",
+      "Joe Hart",
+      "Petr Čech"
+    ],
+    "answer": "Edwin van der Sar",
+    "explanation": "The Manchester United keeper wasn't beaten for 1,311 minutes.",
+    "hint": "He's Dutch.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-006",
+    "subject": "premier-league",
+    "topic": "goalkeepers",
+    "level": 6,
+    "question": "Who was the first goalkeeper to score in the Premier League?",
+    "options": [
+      "Peter Schmeichel",
+      "Brad Friedel",
+      "Tim Howard",
+      "Paul Robinson"
+    ],
+    "answer": "Peter Schmeichel",
+    "explanation": "He volleyed one in for Aston Villa at Everton in 2001, but Villa still lost.",
+    "hint": "He's Danish.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-007",
+    "subject": "premier-league",
+    "topic": "goalkeepers",
+    "level": 6,
+    "question": "Which goalkeeper played a record 310 Premier League matches in a row?",
+    "options": [
+      "David James",
+      "Shay Given",
+      "Brad Friedel",
+      "Mark Schwarzer"
+    ],
+    "answer": "Brad Friedel",
+    "explanation": "The run lasted from 2004 to 2012, with Blackburn, Aston Villa and Tottenham.",
+    "hint": "He's American.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-008",
+    "subject": "premier-league",
+    "topic": "penalties",
+    "level": 6,
+    "question": "Who scored 47 of his 48 penalties for Southampton?",
+    "options": [
+      "James Beattie",
+      "Rickie Lambert",
+      "Matt Le Tissier",
+      "Alan Shearer"
+    ],
+    "answer": "Matt Le Tissier",
+    "explanation": "He played his whole Football League and Premier League career for Southampton. Only Mark Crossley saved one.",
+    "hint": "Fans called him 'Le God'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-009",
+    "subject": "premier-league",
+    "topic": "hat-tricks",
+    "level": 6,
+    "question": "Who scored a hat-trick for Liverpool against Arsenal in under five minutes in 1994?",
+    "options": [
+      "Ian Rush",
+      "Robbie Fowler",
+      "Michael Owen",
+      "Steve McManaman"
+    ],
+    "answer": "Robbie Fowler",
+    "explanation": "It took him 4 minutes and 33 seconds. It was the league's fastest until Sadio Mané in 2015.",
+    "hint": "Liverpool fans called him 'God'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-010",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 6,
+    "question": "Which defender scored ten own goals, the most in Premier League history?",
+    "options": [
+      "Martin Škrtel",
+      "Richard Dunne",
+      "Phil Jagielka",
+      "Jamie Carragher"
+    ],
+    "answer": "Richard Dunne",
+    "explanation": "He was also four times in a row Manchester City's player of the year, so he wasn't a bad player.",
+    "hint": "He's from Ireland.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l6-011",
+    "subject": "premier-league",
+    "topic": "moments",
+    "level": 6,
+    "question": "Which player shocked everyone in 2000 by catching the ball instead of scoring, because the keeper was hurt?",
+    "options": [
+      "Paolo Di Canio",
+      "Gianfranco Zola",
+      "Dennis Bergkamp",
+      "Thierry Henry"
+    ],
+    "answer": "Paolo Di Canio",
+    "explanation": "He was playing for West Ham at Everton. FIFA gave him a fair play award.",
+    "hint": "He's Italian and was at West Ham.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-012",
+    "subject": "premier-league",
+    "topic": "moments",
+    "level": 6,
+    "question": "Which manager gave his half-time team talk on the pitch in front of the fans in 2008?",
+    "options": [
+      "Sam Allardyce",
+      "Harry Redknapp",
+      "Ian Holloway",
+      "Phil Brown"
+    ],
+    "answer": "Phil Brown",
+    "explanation": "His Hull City team were 4-0 down at Manchester City. They lost 5-1.",
+    "hint": "He was managing Hull City.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-013",
+    "subject": "premier-league",
+    "topic": "moments",
+    "level": 6,
+    "question": "At which ground did Eric Cantona kick a fan in 1995?",
+    "options": [
+      "Selhurst Park",
+      "Elland Road",
+      "Stamford Bridge",
+      "Goodison Park"
+    ],
+    "answer": "Selhurst Park",
+    "explanation": "He'd just been sent off against Crystal Palace. He was banned for eight months.",
+    "hint": "It's in south London.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-014",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 6,
+    "question": "Which club surprised everyone by signing Carlos Tevez and Javier Mascherano in 2006?",
+    "options": [
+      "Portsmouth",
+      "West Ham United",
+      "Newcastle United",
+      "Fulham"
+    ],
+    "answer": "West Ham United",
+    "explanation": "Tevez scored the goal at Old Trafford that kept them up on the last day of the season.",
+    "hint": "They played at Upton Park.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-015",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 6,
+    "question": "From which club did Arsenal sign Thierry Henry in 1999?",
+    "options": [
+      "Barcelona",
+      "Juventus",
+      "Paris Saint-Germain",
+      "Monaco"
+    ],
+    "answer": "Juventus",
+    "explanation": "He'd been playing on the wing in Italy. Arsène Wenger turned him into a striker.",
+    "hint": "It was an Italian club.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-016",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 6,
+    "question": "Who managed Newcastle United when they led the 1995/96 title race?",
+    "options": [
+      "Kenny Dalglish",
+      "Kevin Keegan",
+      "Bobby Robson",
+      "Ruud Gullit"
+    ],
+    "answer": "Kevin Keegan",
+    "explanation": "He's remembered for a TV interview in which he said he'd 'love it' if they beat Manchester United.",
+    "hint": "He'd 'love it' if you got this right.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-017",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 6,
+    "question": "Who was the first Italian manager to win the Premier League?",
+    "options": [
+      "Roberto Mancini",
+      "Carlo Ancelotti",
+      "Antonio Conte",
+      "Claudio Ranieri"
+    ],
+    "answer": "Carlo Ancelotti",
+    "explanation": "He did it with Chelsea in 2009/10. All three of the others won it later.",
+    "hint": "He won it in 2010.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-018",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 6,
+    "question": "Which club played at Roker Park until 1997?",
+    "options": [
+      "Bolton Wanderers",
+      "Middlesbrough",
+      "Sunderland",
+      "Derby County"
+    ],
+    "answer": "Sunderland",
+    "explanation": "They moved to the Stadium of Light. The noise there was called the Roker Roar.",
+    "hint": "They're nicknamed the Black Cats.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-019",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 6,
+    "question": "Which club left Filbert Street in 2002?",
+    "options": [
+      "Leicester City",
+      "Southampton",
+      "Coventry City",
+      "Derby County"
+    ],
+    "answer": "Leicester City",
+    "explanation": "Their new ground is only a few hundred metres away.",
+    "hint": "Their badge has a fox on it.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-020",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Brazilian playmaker had three separate spells at Middlesbrough?",
+    "options": [
+      "Robinho",
+      "Emerson",
+      "Juninho",
+      "Gilberto Silva"
+    ],
+    "answer": "Juninho",
+    "explanation": "He first came in 1995, and went down with them in 1997. In his last spell he helped them win the 2004 League Cup.",
+    "hint": "He was nicknamed 'the Little Fella'.",
+    "checkBy": null
+  }
+]

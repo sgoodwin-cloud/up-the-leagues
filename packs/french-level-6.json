@@ -1,0 +1,342 @@
+[
+  {
+    "id": "french-l6-001",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "Which sentence means 'They (girls) left'?",
+    "options": [
+      "Elles sont partis",
+      "Elles sont parties",
+      "Elles ont parti",
+      "Elles sont partie"
+    ],
+    "answer": "Elles sont parties",
+    "explanation": "'Partir' uses 'être', so you match it to more than one girl by adding '-es'.",
+    "hint": "Match it to feminine and plural.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-002",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "How do you say 'I didn't see the match' in French?",
+    "options": [
+      "Je n'ai pas vu le match",
+      "Je ne vu pas le match",
+      "J'ai ne pas vu le match",
+      "Je n'ai vu pas le match"
+    ],
+    "answer": "Je n'ai pas vu le match",
+    "explanation": "'Ne' and 'pas' go around 'ai', and 'vu' comes afterwards.",
+    "hint": "'Ne' and 'pas' wrap around 'ai'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-003",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Je me suis couché tard' mean?",
+    "options": [
+      "I'm going to bed late",
+      "I went to bed late",
+      "I arrived late",
+      "I got up late"
+    ],
+    "answer": "I went to bed late",
+    "explanation": "'Se coucher' is to go to bed. These reflexive verbs use 'être' in the past.",
+    "hint": "'Se lever' is to get up, but this is the other one.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-004",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Je regardais la télé quand il est arrivé' mean?",
+    "options": [
+      "I watched TV after he arrived",
+      "I was watching TV when he arrived",
+      "He was watching TV when I arrived",
+      "I watch TV when he arrives"
+    ],
+    "answer": "I was watching TV when he arrived",
+    "explanation": "The imperfect says what was going on, and the perfect says what interrupted it.",
+    "hint": "One action interrupts the other.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-005",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Je viens de manger' mean?",
+    "options": [
+      "I have just eaten",
+      "I want to eat",
+      "I'm coming to eat",
+      "I'm going to eat"
+    ],
+    "answer": "I have just eaten",
+    "explanation": "'Venir de' plus a verb means you've just done it.",
+    "hint": "It has already happened.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-006",
+    "subject": "french",
+    "topic": "future",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Demain, nous ___ en France.' (Tomorrow we will be in France.)",
+    "options": [
+      "sommes",
+      "serons",
+      "serions",
+      "étions"
+    ],
+    "answer": "serons",
+    "explanation": "'Être' changes to 'ser-' in the future. 'Serions' would mean we would be.",
+    "hint": "You need 'will be', not 'would be'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-007",
+    "subject": "french",
+    "topic": "future",
+    "level": 6,
+    "question": "What does 'Quand je serai grand, je serai pilote' mean?",
+    "options": [
+      "When I grow up, I'll be a pilot",
+      "I'm a very tall pilot",
+      "If I were taller, I'd be a pilot",
+      "When I was big, I was a pilot"
+    ],
+    "answer": "When I grow up, I'll be a pilot",
+    "explanation": "French uses the future after 'quand' here, where English says 'when I grow up'.",
+    "hint": "'Serai' is in the future.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-008",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 6,
+    "question": "What does 'Si j'étais riche, j'achèterais un bateau' mean?",
+    "options": [
+      "I was rich, so I bought a boat",
+      "If I buy a boat, I'll be rich",
+      "If I were rich, I would buy a boat",
+      "When I'm rich, I'll buy a boat"
+    ],
+    "answer": "If I were rich, I would buy a boat",
+    "explanation": "'Si' plus the imperfect sets up an imaginary situation, and the conditional says what would happen.",
+    "hint": "It's imaginary.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-009",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "What does 'J'y vais' mean?",
+    "options": [
+      "I saw him",
+      "I have some",
+      "I'm going there",
+      "I'm going home"
+    ],
+    "answer": "I'm going there",
+    "explanation": "'Y' stands for a place you've already mentioned.",
+    "hint": "'Y' replaces a place.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-010",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "'Tu as des frères?' What does 'Oui, j'en ai deux' mean?",
+    "options": [
+      "Yes, I have two of them",
+      "Yes, both of us do",
+      "Yes, I'm in Year 2",
+      "Yes, they are two"
+    ],
+    "answer": "Yes, I have two of them",
+    "explanation": "'En' stands for 'of them', so you don't have to repeat 'frères'.",
+    "hint": "'En' saves you repeating a word.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-011",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Le garçon ___ joue au foot est mon frère.' (who is playing)",
+    "options": [
+      "que",
+      "où",
+      "dont",
+      "qui"
+    ],
+    "answer": "qui",
+    "explanation": "Use 'qui' when it's the person or thing doing the action.",
+    "hint": "The boy is doing the playing.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-012",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Le livre ___ je lis est super.' (that I'm reading)",
+    "options": [
+      "que",
+      "dont",
+      "qui",
+      "où"
+    ],
+    "answer": "que",
+    "explanation": "Use 'que' when someone else is doing the action to it. Here, 'je' does the reading.",
+    "hint": "Who is doing the reading?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-013",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 6,
+    "question": "Which word means 'better' in 'Ce film est ___ que l'autre'?",
+    "options": [
+      "plus bon",
+      "mieux",
+      "meilleur",
+      "plus bien"
+    ],
+    "answer": "meilleur",
+    "explanation": "'Meilleur' describes a noun, like 'film'. 'Mieux' describes a verb.",
+    "hint": "You don't say 'more good' in English either.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-014",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 6,
+    "question": "What does 'Je n'ai rien mangé' mean?",
+    "options": [
+      "I didn't eat much",
+      "I ate everything",
+      "I didn't eat anything",
+      "I never eat"
+    ],
+    "answer": "I didn't eat anything",
+    "explanation": "'Ne ... rien' means nothing or not anything.",
+    "hint": "'De rien' means 'it's nothing'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-015",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 6,
+    "question": "What does 'Personne n'est venu' mean?",
+    "options": [
+      "Nobody came",
+      "Someone came",
+      "A person came",
+      "Everyone came"
+    ],
+    "answer": "Nobody came",
+    "explanation": "'Une personne' is a person, but 'personne ne' means nobody.",
+    "hint": "Look at the 'n'' before 'est'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-016",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 6,
+    "question": "What does 'Il ne reste que deux billets' mean?",
+    "options": [
+      "There aren't two tickets left",
+      "There are only two tickets left",
+      "Two people have tickets",
+      "There are too many tickets"
+    ],
+    "answer": "There are only two tickets left",
+    "explanation": "'Ne ... que' means only. It isn't really a negative.",
+    "hint": "This isn't a 'not' sentence.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-017",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 6,
+    "question": "What does 'Il a passé un examen' mean?",
+    "options": [
+      "He failed an exam",
+      "He marked an exam",
+      "He passed an exam",
+      "He took an exam"
+    ],
+    "answer": "He took an exam",
+    "explanation": "'Passer' only means he sat it. To pass is 'réussir'.",
+    "hint": "It doesn't tell you how he did.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-018",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 6,
+    "question": "A French person says, 'Il pleut des cordes.' What do they mean?",
+    "options": [
+      "It's raining very hard",
+      "They're feeling sad",
+      "It's hardly raining",
+      "The washing is wet"
+    ],
+    "answer": "It's raining very hard",
+    "explanation": "It means 'it's raining ropes'. In English we say 'cats and dogs'.",
+    "hint": "'Cordes' are ropes.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-019",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 6,
+    "question": "What does 'Il faut partir' mean?",
+    "options": [
+      "We want to leave",
+      "We have to leave",
+      "He left",
+      "He can't leave"
+    ],
+    "answer": "We have to leave",
+    "explanation": "'Il faut' means it's necessary. It can be about you, us or anyone.",
+    "hint": "It's something necessary.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-020",
+    "subject": "french",
+    "topic": "reading",
+    "level": 6,
+    "question": "'Malgré la pluie, le match a eu lieu.' What happened?",
+    "options": [
+      "The rain stopped the match",
+      "The match moved indoors",
+      "The match went ahead in the rain",
+      "The match was called off"
+    ],
+    "answer": "The match went ahead in the rain",
+    "explanation": "'Malgré' means despite and 'avoir lieu' means to take place.",
+    "hint": "'Malgré' means 'despite'.",
+    "checkBy": null
+  }
+]

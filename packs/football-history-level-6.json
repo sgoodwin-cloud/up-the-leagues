@@ -1,0 +1,342 @@
+[
+  {
+    "id": "football-history-l6-001",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 6,
+    "question": "Which game did Ebenezer Cobb Morley help to separate from football by writing the first laws in 1863?",
+    "options": [
+      "Cricket",
+      "Hockey",
+      "Rugby",
+      "Tennis"
+    ],
+    "answer": "Rugby",
+    "explanation": "One club, Blackheath, walked out because the new laws banned hacking, which meant kicking shins.",
+    "hint": "You're allowed to run with the ball in it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-002",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 6,
+    "question": "Which Scottish club was a founder of the passing style and took part in early FA Cups?",
+    "options": [
+      "Queen's Park",
+      "Hearts",
+      "Rangers",
+      "Celtic"
+    ],
+    "answer": "Queen's Park",
+    "explanation": "They reached the FA Cup final in 1884 and 1885. They stayed amateur until 2019.",
+    "hint": "They play in Glasgow and share a name with a London park.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-003",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 6,
+    "question": "Who had the idea for the Football League in 1888?",
+    "options": [
+      "Herbert Chapman",
+      "William McGregor",
+      "Ebenezer Cobb Morley",
+      "Charles Alcock"
+    ],
+    "answer": "William McGregor",
+    "explanation": "He was a director of Aston Villa, and wanted regular matches instead of friendlies that got cancelled.",
+    "hint": "He was Scottish and worked for Aston Villa.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-004",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 6,
+    "question": "Which two regions did all 12 of the first Football League clubs come from?",
+    "options": [
+      "Scotland and Wales",
+      "The North West and the Midlands",
+      "Yorkshire and Kent",
+      "London and the South"
+    ],
+    "answer": "The North West and the Midlands",
+    "explanation": "Six were from Lancashire. The first southern club to join was Woolwich Arsenal, in 1893.",
+    "hint": "There were none from London.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-005",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 6,
+    "question": "Which London club won the FA Cup in 1901 while not even in the Football League?",
+    "options": [
+      "Fulham",
+      "Arsenal",
+      "Chelsea",
+      "Tottenham Hotspur"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "They played in the Southern League. They beat Sheffield United in a replay.",
+    "hint": "They've often won things when the year ends in 1.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-006",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which Italian team was wiped out by the Superga air disaster in 1949?",
+    "options": [
+      "Torino",
+      "AC Milan",
+      "Juventus",
+      "Fiorentina"
+    ],
+    "answer": "Torino",
+    "explanation": "They were about to win their fifth title in a row and made up most of the Italy team.",
+    "hint": "They share a city with Juventus.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-007",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which English club won the league the season after coming up, in 1962, under Alf Ramsey?",
+    "options": [
+      "Ipswich Town",
+      "Everton",
+      "Burnley",
+      "Leeds United"
+    ],
+    "answer": "Ipswich Town",
+    "explanation": "It was their first ever season in the top division. Ramsey got the England job soon afterwards.",
+    "hint": "They're from Suffolk.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-008",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which small Lancashire town's club won the league in 1960?",
+    "options": [
+      "Burnley",
+      "Bury",
+      "Accrington",
+      "Blackpool"
+    ],
+    "answer": "Burnley",
+    "explanation": "They won the title by winning their very last match, at Manchester City.",
+    "hint": "They play at Turf Moor.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-009",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which club beat Honvéd and Spartak Moscow in 1954 in famous matches under floodlights?",
+    "options": [
+      "Manchester United",
+      "Tottenham Hotspur",
+      "Wolverhampton Wanderers",
+      "Arsenal"
+    ],
+    "answer": "Wolverhampton Wanderers",
+    "explanation": "Newspapers called them champions of the world, which helped to give a French editor the idea for a European Cup.",
+    "hint": "They play in gold and black.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-010",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 6,
+    "question": "What did Third Division Queens Park Rangers win in 1967?",
+    "options": [
+      "The League Cup",
+      "The UEFA Cup",
+      "The First Division",
+      "The FA Cup"
+    ],
+    "answer": "The League Cup",
+    "explanation": "They came from 2-0 down to beat West Brom 3-2, in the first League Cup final played at Wembley.",
+    "hint": "It's the less famous of the two main cups.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-011",
+    "subject": "football-history",
+    "topic": "tactics",
+    "level": 6,
+    "question": "What was 'catenaccio', an Italian style from the 1960s?",
+    "options": [
+      "A passing style with players swapping places",
+      "A system with five attackers up front",
+      "A style of long balls to a tall striker",
+      "A very defensive system with a spare defender"
+    ],
+    "answer": "A very defensive system with a spare defender",
+    "explanation": "The word means 'door-bolt'. Inter used it to win two European Cups.",
+    "hint": "The word means 'door-bolt'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-012",
+    "subject": "football-history",
+    "topic": "tactics",
+    "level": 6,
+    "question": "What was special about Hungary's Nándor Hidegkuti when they beat England in 1953?",
+    "options": [
+      "He played in goal and in attack",
+      "He was left out of the team",
+      "He was a centre-forward who played deep",
+      "He was only 15"
+    ],
+    "answer": "He was a centre-forward who played deep",
+    "explanation": "England's centre-half didn't know whether to follow him. He scored a hat-trick.",
+    "hint": "He confused England by where he stood.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-013",
+    "subject": "football-history",
+    "topic": "tactics",
+    "level": 6,
+    "question": "What nickname was given to England's 1966 team, who played without natural wingers?",
+    "options": [
+      "The Wingless Wonders",
+      "The Busby Babes",
+      "The Crazy Gang",
+      "The Invincibles"
+    ],
+    "answer": "The Wingless Wonders",
+    "explanation": "Alf Ramsey used a narrow midfield instead. His tactics later became the usual way to play in England.",
+    "hint": "Something was missing that birds have.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-014",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Which team took a boat to the first World Cup in 1930, along with France, Romania and the referee?",
+    "options": [
+      "Belgium",
+      "England",
+      "Spain",
+      "Italy"
+    ],
+    "answer": "Belgium",
+    "explanation": "The SS Conte Verde took over two weeks to reach Uruguay, and players trained on deck.",
+    "hint": "It's next to France.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-015",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "What was unusual about the ball used in the 1930 World Cup final?",
+    "options": [
+      "It had to be replaced six times",
+      "It was twice the normal weight",
+      "It was white for the first time",
+      "Each half used a different team's ball"
+    ],
+    "answer": "Each half used a different team's ball",
+    "explanation": "Argentina led 2-1 with theirs. Uruguay then scored three with their own and won 4-2.",
+    "hint": "The teams couldn't agree.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-016",
+    "subject": "football-history",
+    "topic": "women",
+    "level": 6,
+    "question": "About how many people watched Dick, Kerr Ladies at Goodison Park on Boxing Day 1920?",
+    "options": [
+      "5,300",
+      "53,000",
+      "530",
+      "150,000"
+    ],
+    "answer": "53,000",
+    "explanation": "Thousands more were locked outside. The FA banned women from its grounds a year later.",
+    "hint": "The ground was completely full.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-017",
+    "subject": "football-history",
+    "topic": "women",
+    "level": 6,
+    "question": "Which Dick, Kerr Ladies winger is said to have scored nearly 1,000 goals?",
+    "options": [
+      "Alice Kell",
+      "Nettie Honeyball",
+      "Lily Parr",
+      "Hope Powell"
+    ],
+    "answer": "Lily Parr",
+    "explanation": "She was the first woman in the National Football Museum's Hall of Fame.",
+    "hint": "Her first name is a flower.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-018",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 6,
+    "question": "Which future manager scored 251 league goals in 274 matches for Middlesbrough and Sunderland?",
+    "options": [
+      "Alf Ramsey",
+      "Brian Clough",
+      "Don Revie",
+      "Bobby Robson"
+    ],
+    "answer": "Brian Clough",
+    "explanation": "A knee injury on Boxing Day 1962 more or less ended his playing career, and he became a manager at 30.",
+    "hint": "He later managed Nottingham Forest.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-019",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 6,
+    "question": "Who scored 434 Football League goals, more than anyone else?",
+    "options": [
+      "Alan Shearer",
+      "Jimmy Greaves",
+      "Dixie Dean",
+      "Arthur Rowley"
+    ],
+    "answer": "Arthur Rowley",
+    "explanation": "He scored most of them for Leicester City and Shrewsbury Town between 1946 and 1965.",
+    "hint": "He was a star at Shrewsbury Town.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "football-history-l6-020",
+    "subject": "football-history",
+    "topic": "transfers",
+    "level": 6,
+    "question": "Who was the first player in the world to be sold for £1,000, in 1905?",
+    "options": [
+      "Alf Common",
+      "Dixie Dean",
+      "Billy Meredith",
+      "Steve Bloomer"
+    ],
+    "answer": "Alf Common",
+    "explanation": "He went from Sunderland to Middlesbrough. People thought it was a shocking amount.",
+    "hint": "His surname means 'ordinary'.",
+    "checkBy": null
+  }
+]

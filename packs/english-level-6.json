@@ -1,0 +1,342 @@
+[
+  {
+    "id": "english-l6-001",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 6,
+    "question": "Which sentence uses commas correctly?",
+    "options": [
+      "The coach, however was not happy.",
+      "The coach; however was not happy.",
+      "The coach however, was not happy.",
+      "The coach, however, was not happy."
+    ],
+    "answer": "The coach, however, was not happy.",
+    "explanation": "'However' interrupts the sentence, so it needs a comma on each side.",
+    "hint": "You could lift the extra word out.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-002",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 6,
+    "question": "How do the commas change 'The players, who were tired, sat down'?",
+    "options": [
+      "They turn it into a question",
+      "They show that nobody sat down",
+      "They show that only some players were tired",
+      "They show that all the players were tired"
+    ],
+    "answer": "They show that all the players were tired",
+    "explanation": "Without the commas, only the tired players sat down. With them, 'who were tired' is extra information.",
+    "hint": "What would it mean without the commas?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-003",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 6,
+    "question": "Which sentence uses 'whom' correctly?",
+    "options": [
+      "The man whom called was lost.",
+      "Whom is at the door?",
+      "Whom scored the goal?",
+      "To whom did you give the ball?"
+    ],
+    "answer": "To whom did you give the ball?",
+    "explanation": "Use 'whom' where you would say 'him' or 'them'. 'You gave the ball to him.'",
+    "hint": "Swap in 'he' or 'him' and see which one works.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-004",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 6,
+    "question": "What tense is 'By May, I will have finished my exams'?",
+    "options": [
+      "Present perfect",
+      "Past perfect",
+      "Future simple",
+      "Future perfect"
+    ],
+    "answer": "Future perfect",
+    "explanation": "It describes something that will be complete by a point in the future.",
+    "hint": "'Will' tells you when, and 'have finished' tells you it's complete.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-005",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 6,
+    "question": "Which part of 'The old man with a stick waved' is a noun phrase?",
+    "options": [
+      "with a stick waved",
+      "The old man with a stick",
+      "a stick waved",
+      "man with a"
+    ],
+    "answer": "The old man with a stick",
+    "explanation": "A noun phrase is a noun and all the words that describe it. You could swap it for 'he'.",
+    "hint": "Which part could you swap for 'he'?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-006",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "Which word means 'to make a problem worse'?",
+    "options": [
+      "Alleviate",
+      "Exaggerate",
+      "Exacerbate",
+      "Evacuate"
+    ],
+    "answer": "Exacerbate",
+    "explanation": "To alleviate is the opposite, making something easier to bear.",
+    "hint": "It isn't the one about stretching the truth.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-007",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "Which word is closest in meaning to 'pragmatic'?",
+    "options": [
+      "Practical",
+      "Cruel",
+      "Dramatic",
+      "Dreamy"
+    ],
+    "answer": "Practical",
+    "explanation": "A pragmatic person does what works, not what sounds perfect.",
+    "hint": "They'd choose what works.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-008",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "A politician 'evades' a question. What do they do?",
+    "options": [
+      "Laugh at it",
+      "Ask it again",
+      "Avoid answering it",
+      "Answer it honestly"
+    ],
+    "answer": "Avoid answering it",
+    "explanation": "'Evade' means to escape or avoid. 'Tax evasion' comes from the same word.",
+    "hint": "Think of 'tax evasion'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-009",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "What does 'ubiquitous' mean?",
+    "options": [
+      "Easily broken",
+      "Very rare",
+      "Out of date",
+      "Found everywhere"
+    ],
+    "answer": "Found everywhere",
+    "explanation": "It comes from the Latin word for 'everywhere'. Phones are ubiquitous now.",
+    "hint": "You could say it about mobile phones.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-010",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 6,
+    "question": "What is dramatic irony?",
+    "options": [
+      "A character shouts sarcastically",
+      "The audience knows something a character doesn't",
+      "Two characters swap places",
+      "A play has no ending"
+    ],
+    "answer": "The audience knows something a character doesn't",
+    "explanation": "In Romeo and Juliet, we know Juliet is only asleep, but Romeo thinks she's dead.",
+    "hint": "Think of shouting 'He's behind you!'",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-011",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 6,
+    "question": "'I must be cruel only to be kind.' What technique is this?",
+    "options": [
+      "Onomatopoeia",
+      "Pun",
+      "Simile",
+      "Paradox"
+    ],
+    "answer": "Paradox",
+    "explanation": "It seems to contradict itself but makes sense when you think about it. It's from Hamlet.",
+    "hint": "It seems impossible, then it makes sense.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-012",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 6,
+    "question": "In 'The White House said no', what does 'The White House' stand for?",
+    "options": [
+      "Every person in America",
+      "A hotel",
+      "The US president and their staff",
+      "The building's walls"
+    ],
+    "answer": "The US president and their staff",
+    "explanation": "Using something closely linked in place of the real thing is called metonymy.",
+    "hint": "Can a building speak?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-013",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 6,
+    "question": "Which three did Aristotle name as ways to persuade: ethos, pathos and what?",
+    "options": [
+      "Bathos",
+      "Chronos",
+      "Logos",
+      "Cosmos"
+    ],
+    "answer": "Logos",
+    "explanation": "Logos is logic, ethos is trust in the speaker and pathos is emotion.",
+    "hint": "It's to do with logic.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-014",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 6,
+    "question": "A charity advert says, 'Tonight, Amy will cry herself to sleep.' Which kind of persuasion is this?",
+    "options": [
+      "Pathos, an appeal to emotion",
+      "Logos, an appeal to logic",
+      "Ethos, an appeal to trust",
+      "A counter-argument"
+    ],
+    "answer": "Pathos, an appeal to emotion",
+    "explanation": "It gives no facts or figures. It makes you feel sorry for one child.",
+    "hint": "How is it trying to make you feel?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-015",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 6,
+    "question": "A story starts in the middle of the action. What is this called?",
+    "options": [
+      "Epilogue",
+      "Deus ex machina",
+      "Denouement",
+      "In medias res"
+    ],
+    "answer": "In medias res",
+    "explanation": "It's Latin for 'into the middle of things'. It grabs the reader straight away.",
+    "hint": "It's Latin for 'into the middle of things'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-016",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 6,
+    "question": "How many syllables are in a line of iambic pentameter?",
+    "options": [
+      "8",
+      "10",
+      "5",
+      "14"
+    ],
+    "answer": "10",
+    "explanation": "It has five pairs, each going da-DUM. Shakespeare used it a lot.",
+    "hint": "'Penta' means five, and each iamb is a pair.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-017",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 6,
+    "question": "'Shall I compare thee to a summer's day?' What does 'thee' mean?",
+    "options": [
+      "You",
+      "Them",
+      "Me",
+      "The"
+    ],
+    "answer": "You",
+    "explanation": "It was used for one person, often someone you knew well. The line opens Shakespeare's Sonnet 18.",
+    "hint": "Who is the poet talking to?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-018",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 6,
+    "question": "In Macbeth, why does Lady Macbeth try to wash her hands while sleepwalking?",
+    "options": [
+      "She is ill with plague",
+      "She imagines blood on them",
+      "The witches told her to",
+      "She has been cooking"
+    ],
+    "answer": "She imagines blood on them",
+    "explanation": "'Out, damned spot!' Her guilt over King Duncan's murder is coming out in her sleep.",
+    "hint": "What is she feeling guilty about?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-019",
+    "subject": "english",
+    "topic": "literature",
+    "level": 6,
+    "question": "Who wrote Frankenstein?",
+    "options": [
+      "Jane Austen",
+      "Bram Stoker",
+      "Emily Brontë",
+      "Mary Shelley"
+    ],
+    "answer": "Mary Shelley",
+    "explanation": "She started it when she was 18, after a ghost story contest. Frankenstein is the scientist, not the creature.",
+    "hint": "She was still a teenager when she started it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-020",
+    "subject": "english",
+    "topic": "literature",
+    "level": 6,
+    "question": "Which word describes stories with gloomy castles, mystery and the supernatural?",
+    "options": [
+      "Fable",
+      "Satire",
+      "Gothic",
+      "Romantic comedy"
+    ],
+    "answer": "Gothic",
+    "explanation": "Dracula and Frankenstein are both famous examples.",
+    "hint": "Dracula is one.",
+    "checkBy": null
+  }
+]

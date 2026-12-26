@@ -1,0 +1,512 @@
+[
+  {
+    "id": "science-l6-001",
+    "subject": "science",
+    "topic": "cells",
+    "level": 6,
+    "question": "What is osmosis?",
+    "options": [
+      "Salt moving through a membrane to where there is less of it",
+      "Water turning into a gas at the surface of a leaf",
+      "Cells using energy to pull in minerals",
+      "Water moving through a membrane to where the solution is stronger"
+    ],
+    "answer": "Water moving through a membrane to where the solution is stronger",
+    "explanation": "It's how root cells take in water from the soil. The membrane lets water through but not sugar.",
+    "hint": "It's a special kind of diffusion, just for water.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-002",
+    "subject": "science",
+    "topic": "cells",
+    "level": 6,
+    "question": "A slice of potato is left in very salty water. What happens to it?",
+    "options": [
+      "It stays the same size",
+      "It loses water and goes floppy",
+      "It takes in salt and gets heavier",
+      "It takes in water and goes firm"
+    ],
+    "answer": "It loses water and goes floppy",
+    "explanation": "Water leaves the potato cells by osmosis, because the solution outside is stronger.",
+    "hint": "Which way will the water move?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-003",
+    "subject": "science",
+    "topic": "cells",
+    "level": 6,
+    "question": "A cell divides by mitosis. What do you get?",
+    "options": [
+      "One bigger cell",
+      "Two identical cells",
+      "Four different cells",
+      "Two cells with half the chromosomes"
+    ],
+    "answer": "Two identical cells",
+    "explanation": "Your body uses mitosis to grow and to repair itself.",
+    "hint": "It's how your skin heals a cut.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-004",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 6,
+    "question": "Brown fur (B) is dominant over white (b) in mice. What colour is a Bb mouse?",
+    "options": [
+      "Brown",
+      "Brown with white patches",
+      "Light brown",
+      "White"
+    ],
+    "answer": "Brown",
+    "explanation": "You only need one dominant allele for it to show. A white mouse has to be bb.",
+    "hint": "A dominant allele shows even if there's only one.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-005",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 6,
+    "question": "Two Bb mice have babies. Brown (B) is dominant over white (b). What is the chance that a baby is white?",
+    "options": [
+      "1 in 2",
+      "No chance",
+      "1 in 4",
+      "3 in 4"
+    ],
+    "answer": "1 in 4",
+    "explanation": "The possible babies are BB, Bb, bB and bb. Only bb is white.",
+    "hint": "Draw a grid with B and b along both sides.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-006",
+    "subject": "science",
+    "topic": "blood",
+    "level": 6,
+    "question": "Why do arteries have thicker walls than veins?",
+    "options": [
+      "They store spare blood",
+      "They carry blood at higher pressure",
+      "They carry more germs",
+      "They are nearer the skin"
+    ],
+    "answer": "They carry blood at higher pressure",
+    "explanation": "The heart pumps blood straight into the arteries, so they have to be strong and stretchy.",
+    "hint": "Which ones does the heart pump into?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-007",
+    "subject": "science",
+    "topic": "hormones",
+    "level": 6,
+    "question": "Which hormone lowers the amount of sugar in the blood?",
+    "options": [
+      "Testosterone",
+      "Insulin",
+      "Oestrogen",
+      "Adrenaline"
+    ],
+    "answer": "Insulin",
+    "explanation": "It's made in the pancreas. People with type 1 diabetes can't make enough of it.",
+    "hint": "Some people with diabetes inject it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-008",
+    "subject": "science",
+    "topic": "nerves",
+    "level": 6,
+    "question": "You touch something hot and pull away before you think about it. What is this called?",
+    "options": [
+      "A hormone response",
+      "A reflex action",
+      "A decision",
+      "A heartbeat"
+    ],
+    "answer": "A reflex action",
+    "explanation": "The signal goes through your spinal cord, not the thinking part of your brain, so it's faster.",
+    "hint": "It protects you by being quick.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-009",
+    "subject": "science",
+    "topic": "immunity",
+    "level": 6,
+    "question": "How does a vaccine protect you?",
+    "options": [
+      "It trains white blood cells to recognise a disease",
+      "It kills every germ in your body",
+      "It replaces your white blood cells",
+      "It makes your blood thicker"
+    ],
+    "answer": "It trains white blood cells to recognise a disease",
+    "explanation": "If the real germ arrives later, your body can make the right antibodies quickly.",
+    "hint": "Your body gets some practice.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-010",
+    "subject": "science",
+    "topic": "classification",
+    "level": 6,
+    "question": "Which two names make up the scientific name Homo sapiens?",
+    "options": [
+      "Family and order",
+      "Kingdom and class",
+      "Genus and species",
+      "Species and kingdom"
+    ],
+    "answer": "Genus and species",
+    "explanation": "The first name is the genus and the second is the species. Lions are Panthera leo.",
+    "hint": "A species is the smallest group.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-011",
+    "subject": "science",
+    "topic": "ecosystems",
+    "level": 6,
+    "question": "About how much of the energy in one level of a food chain gets passed on to the next?",
+    "options": [
+      "About 50%",
+      "All of it",
+      "About 10%",
+      "About 90%"
+    ],
+    "answer": "About 10%",
+    "explanation": "Most is used for moving and keeping warm, or is lost in waste. That's why there are so few top predators.",
+    "hint": "Animals use up most of what they eat.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-012",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 6,
+    "question": "An atom has 11 protons and 12 neutrons. What is its mass number?",
+    "options": [
+      "23",
+      "1",
+      "12",
+      "11"
+    ],
+    "answer": "23",
+    "explanation": "The mass number counts the protons and neutrons together. This one is sodium.",
+    "hint": "Electrons are too light to count.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-013",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 6,
+    "question": "What are isotopes?",
+    "options": [
+      "Atoms of an element with different numbers of neutrons",
+      "Atoms of an element with different numbers of protons",
+      "Two different elements joined by a bond",
+      "Atoms that have lost all of their electrons"
+    ],
+    "answer": "Atoms of an element with different numbers of neutrons",
+    "explanation": "Carbon-12 and carbon-14 both have 6 protons, but 6 and 8 neutrons.",
+    "hint": "Carbon-12 and carbon-14 are examples.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-014",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 6,
+    "question": "What happens when sodium reacts with chlorine?",
+    "options": [
+      "They share all their neutrons",
+      "Nothing, because salt is an element",
+      "Sodium gives an electron to chlorine",
+      "Chlorine gives a proton to sodium"
+    ],
+    "answer": "Sodium gives an electron to chlorine",
+    "explanation": "That makes charged particles called ions, which attract each other. The result is table salt.",
+    "hint": "One of them loses something negative.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-015",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 6,
+    "question": "Diamond and graphite are both pure carbon. Why is graphite so much softer?",
+    "options": [
+      "It has other elements mixed in",
+      "Its atoms are smaller than diamond's",
+      "Its layers can slide over each other",
+      "Its atoms aren't joined together at all"
+    ],
+    "answer": "Its layers can slide over each other",
+    "explanation": "In diamond every atom is strongly joined to four others. Graphite's layers are only weakly held together.",
+    "hint": "It's how a pencil leaves a mark.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-016",
+    "subject": "science",
+    "topic": "acids",
+    "level": 6,
+    "question": "Hydrochloric acid reacts with sodium hydroxide. Which salt is made?",
+    "options": [
+      "Sodium nitrate",
+      "Hydrogen chloride",
+      "Sodium chloride",
+      "Sodium sulfate"
+    ],
+    "answer": "Sodium chloride",
+    "explanation": "The metal comes from the alkali, and hydrochloric acid always makes chlorides.",
+    "hint": "Hydrochloric acid makes chlorides.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-017",
+    "subject": "science",
+    "topic": "acids",
+    "level": 6,
+    "question": "How much more acidic is pH 3 than pH 5?",
+    "options": [
+      "100 times",
+      "2 times",
+      "10 times",
+      "20 times"
+    ],
+    "answer": "100 times",
+    "explanation": "Each step on the pH scale is 10 times, and there are two steps: 10 x 10 = 100.",
+    "hint": "Each step of 1 is ten times.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-018",
+    "subject": "science",
+    "topic": "metals",
+    "level": 6,
+    "question": "Aluminium is extracted using electricity, but iron isn't. Why?",
+    "options": [
+      "Iron conducts electricity too well",
+      "Iron is a liquid",
+      "Aluminium is more reactive than carbon",
+      "Aluminium is heavier than iron"
+    ],
+    "answer": "Aluminium is more reactive than carbon",
+    "explanation": "Carbon can take the oxygen away from iron ore, but not from aluminium ore.",
+    "hint": "Could carbon push aluminium out of its ore?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-019",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 6,
+    "question": "24 g of magnesium burns completely to make 40 g of magnesium oxide. How much oxygen joined on?",
+    "options": [
+      "16 g",
+      "64 g",
+      "24 g",
+      "40 g"
+    ],
+    "answer": "16 g",
+    "explanation": "No atoms are made or destroyed, so 40 - 24 = 16 g came from the air.",
+    "hint": "The total mass has to stay the same.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-020",
+    "subject": "science",
+    "topic": "atmosphere",
+    "level": 6,
+    "question": "Which gas makes up about 78% of the air?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Argon"
+    ],
+    "answer": "Nitrogen",
+    "explanation": "Oxygen is about 21%. Carbon dioxide is only about 0.04%.",
+    "hint": "It isn't the one you need to breathe.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-021",
+    "subject": "science",
+    "topic": "forces",
+    "level": 6,
+    "question": "A car's speed doubles. What happens to its kinetic energy?",
+    "options": [
+      "It becomes 4 times bigger",
+      "It halves",
+      "It doubles",
+      "It stays the same"
+    ],
+    "answer": "It becomes 4 times bigger",
+    "explanation": "Kinetic energy depends on speed squared, and 2 x 2 = 4. That's why speeding is so dangerous.",
+    "hint": "Speed is squared in the formula.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-022",
+    "subject": "science",
+    "topic": "forces",
+    "level": 6,
+    "question": "A swimmer pushes backwards on the water. What does the water do?",
+    "options": [
+      "Pushes back with a smaller force",
+      "Pulls the swimmer down",
+      "Nothing, because it's a liquid",
+      "Pushes the swimmer forwards with an equal force"
+    ],
+    "answer": "Pushes the swimmer forwards with an equal force",
+    "explanation": "This is Newton's third law. Forces always come in equal and opposite pairs.",
+    "hint": "Forces come in pairs.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-023",
+    "subject": "science",
+    "topic": "motion",
+    "level": 6,
+    "question": "A car speeds up from 10 m/s to 30 m/s in 5 seconds. What is its acceleration?",
+    "options": [
+      "8 m/s²",
+      "20 m/s²",
+      "4 m/s²",
+      "6 m/s²"
+    ],
+    "answer": "4 m/s²",
+    "explanation": "It gains 20 m/s in 5 seconds, and 20 ÷ 5 = 4.",
+    "hint": "How much speed does it gain each second?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-024",
+    "subject": "science",
+    "topic": "motion",
+    "level": 6,
+    "question": "What does a flat, horizontal line on a distance-time graph mean?",
+    "options": [
+      "It has a steady speed",
+      "The object isn't moving",
+      "It is going downhill",
+      "It is speeding up"
+    ],
+    "answer": "The object isn't moving",
+    "explanation": "Time passes, but the distance doesn't change. A steady speed is a straight, sloping line.",
+    "hint": "Is the distance changing?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-025",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 6,
+    "question": "A 12 V battery is connected to a 4 Ω resistor. What current flows?",
+    "options": [
+      "48 A",
+      "8 A",
+      "3 A",
+      "0.33 A"
+    ],
+    "answer": "3 A",
+    "explanation": "Current = voltage ÷ resistance, so 12 ÷ 4 = 3 amps.",
+    "hint": "Voltage = current x resistance.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-026",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 6,
+    "question": "A 2 kW heater runs for 3 hours. Electricity costs 25p per kWh. What does it cost?",
+    "options": [
+      "50p",
+      "75p",
+      "£6",
+      "£1.50"
+    ],
+    "answer": "£1.50",
+    "explanation": "2 x 3 = 6 kWh, and 6 x 25p = £1.50.",
+    "hint": "Multiply the kilowatts by the hours first.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-027",
+    "subject": "science",
+    "topic": "magnets",
+    "level": 6,
+    "question": "You push a magnet into a coil of wire. What happens?",
+    "options": [
+      "The magnet loses its poles",
+      "A voltage is made in the wire",
+      "The magnet melts",
+      "The wire turns to iron"
+    ],
+    "answer": "A voltage is made in the wire",
+    "explanation": "This is how generators in power stations and wind turbines make electricity.",
+    "hint": "Generators work this way.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-028",
+    "subject": "science",
+    "topic": "waves",
+    "level": 6,
+    "question": "A wave has a frequency of 5 Hz and a wavelength of 2 m. How fast is it travelling?",
+    "options": [
+      "7 m/s",
+      "10 m/s",
+      "2.5 m/s",
+      "0.4 m/s"
+    ],
+    "answer": "10 m/s",
+    "explanation": "Wave speed = frequency x wavelength, so 5 x 2 = 10.",
+    "hint": "Five waves, each 2 m long, go past every second.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-029",
+    "subject": "science",
+    "topic": "waves",
+    "level": 6,
+    "question": "Which of these has the longest wavelength?",
+    "options": [
+      "Visible light",
+      "X-rays",
+      "Ultraviolet",
+      "Radio waves"
+    ],
+    "answer": "Radio waves",
+    "explanation": "Radio waves can be metres or even kilometres long. X-rays have waves about as small as an atom.",
+    "hint": "They are used to send signals a long way.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-030",
+    "subject": "science",
+    "topic": "space",
+    "level": 6,
+    "question": "Why can't light escape from a black hole?",
+    "options": [
+      "It is too cold",
+      "It has no gravity",
+      "It is painted black",
+      "Its gravity is too strong"
+    ],
+    "answer": "Its gravity is too strong",
+    "explanation": "Black holes have a huge amount of mass squashed into a tiny space.",
+    "hint": "What pulls things towards a star?",
+    "checkBy": null
+  }
+]

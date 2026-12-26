@@ -1,0 +1,342 @@
+[
+  {
+    "id": "european-football-l6-001",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Which English club lost the 1975 European Cup final to Bayern Munich?",
+    "options": [
+      "Leeds United",
+      "Arsenal",
+      "Derby County",
+      "Manchester City"
+    ],
+    "answer": "Leeds United",
+    "explanation": "Peter Lorimer had a goal ruled out before Bayern won 2-0. Leeds fans still sing about it.",
+    "hint": "They're from Yorkshire.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-002",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Which English club reached the 2006 Champions League final, and lost to Barcelona?",
+    "options": [
+      "Chelsea",
+      "Arsenal",
+      "Newcastle United",
+      "Leeds United"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Their keeper, Jens Lehmann, was sent off after 18 minutes. Sol Campbell put them ahead, but they lost 2-1.",
+    "hint": "Thierry Henry was their captain.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-003",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Which club beat Barcelona 4-0 in the 1994 Champions League final?",
+    "options": [
+      "Juventus",
+      "Ajax",
+      "Marseille",
+      "AC Milan"
+    ],
+    "answer": "AC Milan",
+    "explanation": "Barcelona were the favourites, with Johan Cruyff as manager and Romário up front.",
+    "hint": "They're Italian.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-004",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Who scored the winner for Ajax in the 1995 Champions League final, aged 18?",
+    "options": [
+      "Marc Overmars",
+      "Clarence Seedorf",
+      "Edgar Davids",
+      "Patrick Kluivert"
+    ],
+    "answer": "Patrick Kluivert",
+    "explanation": "He came on as a substitute and scored in the 85th minute against AC Milan.",
+    "hint": "His son Justin is a footballer too.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-005",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Who scored a free kick in extra time to win Barcelona's first European Cup, in 1992?",
+    "options": [
+      "Ronald Koeman",
+      "Pep Guardiola",
+      "Hristo Stoichkov",
+      "Michael Laudrup"
+    ],
+    "answer": "Ronald Koeman",
+    "explanation": "The defender beat Sampdoria with it at the old Wembley. He later managed Barcelona.",
+    "hint": "He was a Dutch defender.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-006",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Which club won the 1997 Champions League, beating Juventus 3-1?",
+    "options": [
+      "Manchester United",
+      "Bayern Munich",
+      "Ajax",
+      "Borussia Dortmund"
+    ],
+    "answer": "Borussia Dortmund",
+    "explanation": "Lars Ricken scored with a chip just 16 seconds after coming on.",
+    "hint": "They play in yellow and black.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-007",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Which French club lost the 2004 Champions League final to Porto?",
+    "options": [
+      "Lyon",
+      "Monaco",
+      "Bordeaux",
+      "Marseille"
+    ],
+    "answer": "Monaco",
+    "explanation": "They'd knocked out Real Madrid and Chelsea. The manager was Didier Deschamps.",
+    "hint": "They aren't actually based in France.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-008",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Which Greek club reached the European Cup final in 1971?",
+    "options": [
+      "PAOK",
+      "Olympiacos",
+      "Panathinaikos",
+      "AEK Athens"
+    ],
+    "answer": "Panathinaikos",
+    "explanation": "They lost 2-0 to Ajax at Wembley. Their manager was the great Ferenc Puskás.",
+    "hint": "They play in green.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-009",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Who scored Celtic's winning goal in the 1967 European Cup final?",
+    "options": [
+      "Jimmy Johnstone",
+      "Billy McNeill",
+      "Stevie Chalmers",
+      "Kenny Dalglish"
+    ],
+    "answer": "Stevie Chalmers",
+    "explanation": "He turned in a shot near the end to beat Inter 2-1. The team is known as the Lisbon Lions.",
+    "hint": "He was the centre-forward.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-010",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 6,
+    "question": "All of Celtic's 1967 European Cup winners had something in common. What was it?",
+    "options": [
+      "They were all aged 21 or under",
+      "They were all born within about 30 miles of the ground",
+      "They had all once played for Rangers",
+      "They were all in the Scottish army"
+    ],
+    "answer": "They were all born within about 30 miles of the ground",
+    "explanation": "A team of local players beat Inter, one of the best sides in the world.",
+    "hint": "Think about where they came from.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-011",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which Yugoslavian club won the 1991 European Cup?",
+    "options": [
+      "Red Star Belgrade",
+      "Dinamo Zagreb",
+      "Partizan Belgrade",
+      "Hajduk Split"
+    ],
+    "answer": "Red Star Belgrade",
+    "explanation": "They beat Marseille on penalties. The country broke apart soon afterwards, and so did the team.",
+    "hint": "There's a colour in the name.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-012",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which was the first Dutch club to win the European Cup, in 1970?",
+    "options": [
+      "Ajax",
+      "Feyenoord",
+      "AZ Alkmaar",
+      "PSV Eindhoven"
+    ],
+    "answer": "Feyenoord",
+    "explanation": "The team from Rotterdam beat Celtic 2-1 after extra time.",
+    "hint": "They're from Rotterdam.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-013",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which club won the 1988 European Cup on penalties, after a season with few wins in Europe?",
+    "options": [
+      "Steaua Bucharest",
+      "Benfica",
+      "Porto",
+      "PSV Eindhoven"
+    ],
+    "answer": "PSV Eindhoven",
+    "explanation": "They drew all of their last five matches, including the final against Benfica.",
+    "hint": "They're Dutch.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-014",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which small Spanish club reached the Champions League semi-finals in 2006 and 2022?",
+    "options": [
+      "Villarreal",
+      "Getafe",
+      "Málaga",
+      "Real Betis"
+    ],
+    "answer": "Villarreal",
+    "explanation": "Their town has only about 50,000 people. They're nicknamed the Yellow Submarine.",
+    "hint": "They wear yellow.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-015",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 6,
+    "question": "Which manager's 'Dream Team' won Barcelona four Spanish titles in a row from 1991 to 1994?",
+    "options": [
+      "Pep Guardiola",
+      "Louis van Gaal",
+      "Johan Cruyff",
+      "Bobby Robson"
+    ],
+    "answer": "Johan Cruyff",
+    "explanation": "He'd been a star player for the club in the 1970s. Pep Guardiola was in his midfield.",
+    "hint": "He's Dutch and has a turn named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-016",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 6,
+    "question": "Which manager won the European Cup twice in a row with AC Milan, in 1989 and 1990?",
+    "options": [
+      "Giovanni Trapattoni",
+      "Carlo Ancelotti",
+      "Fabio Capello",
+      "Arrigo Sacchi"
+    ],
+    "answer": "Arrigo Sacchi",
+    "explanation": "He'd never been a professional player. He said you don't need to have been a horse to be a jockey.",
+    "hint": "He used to be a shoe salesman.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-017",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 6,
+    "question": "Who was the first manager to win the European Cup with two different clubs?",
+    "options": [
+      "Brian Clough",
+      "Bob Paisley",
+      "Ernst Happel",
+      "José Mourinho"
+    ],
+    "answer": "Ernst Happel",
+    "explanation": "The Austrian did it with Feyenoord in 1970 and Hamburg in 1983.",
+    "hint": "He was Austrian.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-018",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which defender played for AC Milan for 25 seasons and won five European Cups?",
+    "options": [
+      "Paolo Maldini",
+      "Alessandro Costacurta",
+      "Franco Baresi",
+      "Alessandro Nesta"
+    ],
+    "answer": "Paolo Maldini",
+    "explanation": "His father Cesare lifted the cup as Milan's captain in 1963, and his son Daniel played for them too.",
+    "hint": "His father and son played for Milan too.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-019",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which German striker scored 365 Bundesliga goals, still the record?",
+    "options": [
+      "Karl-Heinz Rummenigge",
+      "Robert Lewandowski",
+      "Gerd Müller",
+      "Jürgen Klinsmann"
+    ],
+    "answer": "Gerd Müller",
+    "explanation": "He was nicknamed 'Der Bomber'. Lewandowski broke his record for one season with 41 in 2020/21.",
+    "hint": "He was nicknamed 'Der Bomber'.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l6-020",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which goalkeeper played for Parma, Juventus and PSG, and retired in 2023 aged 45?",
+    "options": [
+      "Iker Casillas",
+      "Gianluigi Donnarumma",
+      "Dino Zoff",
+      "Gianluigi Buffon"
+    ],
+    "answer": "Gianluigi Buffon",
+    "explanation": "He won the World Cup in 2006 but never won the Champions League.",
+    "hint": "He's Italian and won the 2006 World Cup.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "id": "science-l5-001",
+    "subject": "science",
+    "topic": "cells",
+    "level": 5,
+    "question": "What do red blood cells carry around the body?",
+    "options": [
+      "Digested food",
+      "Germs",
+      "Hormones",
+      "Oxygen"
+    ],
+    "answer": "Oxygen",
+    "explanation": "A red protein called haemoglobin picks it up in the lungs and lets it go where it's needed.",
+    "hint": "You take it in at the lungs.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-002",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 5,
+    "question": "What is DNA?",
+    "options": [
+      "The protein that carries oxygen",
+      "The part of a cell that releases energy",
+      "The molecule that carries genetic instructions",
+      "The liquid that fills a cell"
+    ],
+    "answer": "The molecule that carries genetic instructions",
+    "explanation": "It is shaped like a twisted ladder and is found in the nucleus.",
+    "hint": "You inherit it from both parents.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-003",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 5,
+    "question": "How many chromosomes are in a human sperm or egg cell?",
+    "options": [
+      "46",
+      "23",
+      "12",
+      "92"
+    ],
+    "answer": "23",
+    "explanation": "They have half the usual 46, so when they join, the new cell has a full set.",
+    "hint": "Two of these cells have to add up to 46.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-004",
+    "subject": "science",
+    "topic": "evolution",
+    "level": 5,
+    "question": "In a cold country, some rabbits have thicker fur. Why might thick fur become more common over time?",
+    "options": [
+      "Thin-furred rabbits turn into thick-furred ones",
+      "Those rabbits survive better and have more babies",
+      "The cold makes every rabbit change",
+      "Rabbits choose to grow more fur"
+    ],
+    "answer": "Those rabbits survive better and have more babies",
+    "explanation": "This is natural selection. The useful feature gets passed on more often.",
+    "hint": "Who is most likely to survive the winter?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-005",
+    "subject": "science",
+    "topic": "respiration",
+    "level": 5,
+    "question": "You sprint so hard that your muscles run short of oxygen. What do they make?",
+    "options": [
+      "Starch",
+      "Lactic acid",
+      "Oxygen",
+      "Glucose"
+    ],
+    "answer": "Lactic acid",
+    "explanation": "Anaerobic respiration releases some energy without oxygen, but it makes lactic acid as well.",
+    "hint": "This is anaerobic respiration.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-006",
+    "subject": "science",
+    "topic": "respiration",
+    "level": 5,
+    "question": "Yeast respires without oxygen to make bread rise. Which gas makes the bubbles?",
+    "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "Yeast turns sugar into carbon dioxide and alcohol. The gas gets trapped in the dough.",
+    "hint": "You breathe this gas out too.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-007",
+    "subject": "science",
+    "topic": "photosynthesis",
+    "level": 5,
+    "question": "What is the green substance in leaves that absorbs light?",
+    "options": [
+      "Chlorophyll",
+      "Carbon dioxide",
+      "Glucose",
+      "Cellulose"
+    ],
+    "answer": "Chlorophyll",
+    "explanation": "It's inside the chloroplasts. It absorbs red and blue light and reflects green.",
+    "hint": "Its name starts like 'chloroplast'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-008",
+    "subject": "science",
+    "topic": "photosynthesis",
+    "level": 5,
+    "question": "A plant has lots of light and carbon dioxide, but it's very cold. What limits its photosynthesis?",
+    "options": [
+      "Carbon dioxide",
+      "Light",
+      "Oxygen",
+      "Temperature"
+    ],
+    "answer": "Temperature",
+    "explanation": "The thing in shortest supply is the limiting factor. The enzymes work slowly in the cold.",
+    "hint": "Which one isn't it getting enough of?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-009",
+    "subject": "science",
+    "topic": "diet",
+    "level": 5,
+    "question": "Which disease did sailors get from having no vitamin C?",
+    "options": [
+      "Asthma",
+      "Rickets",
+      "Scurvy",
+      "Malaria"
+    ],
+    "answer": "Scurvy",
+    "explanation": "Their gums bled and old wounds opened up. Oranges and lemons cured it.",
+    "hint": "Fresh fruit cured it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-010",
+    "subject": "science",
+    "topic": "microbes",
+    "level": 5,
+    "question": "Why don't antibiotics cure a cold?",
+    "options": [
+      "Colds are too mild",
+      "Colds are caused by viruses",
+      "Antibiotics only work on fungi",
+      "Colds are caused by the weather"
+    ],
+    "answer": "Colds are caused by viruses",
+    "explanation": "Antibiotics kill bacteria. They don't work on viruses.",
+    "hint": "Antibiotics only kill bacteria.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-011",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 5,
+    "question": "Which particle in an atom has a negative charge?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Nucleus",
+      "Neutron"
+    ],
+    "answer": "Electron",
+    "explanation": "Electrons move around the nucleus. Protons are positive and neutrons have no charge.",
+    "hint": "It shares its first letters with 'electricity'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-012",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 5,
+    "question": "A carbon atom has 6 protons and no overall charge. How many electrons does it have?",
+    "options": [
+      "12",
+      "0",
+      "3",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "Each electron's negative charge cancels one proton's positive charge.",
+    "hint": "The charges have to balance.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-013",
+    "subject": "science",
+    "topic": "periodic-table",
+    "level": 5,
+    "question": "What do elements in the same group of the periodic table have in common?",
+    "options": [
+      "They have the same mass",
+      "They were found in the same year",
+      "They react in similar ways",
+      "They are all gases"
+    ],
+    "answer": "They react in similar ways",
+    "explanation": "A group is a column. Sodium and potassium are in the same one, and both fizz in water.",
+    "hint": "Groups are the columns.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-014",
+    "subject": "science",
+    "topic": "equations",
+    "level": 5,
+    "question": "Hydrogen and oxygen react to make water. Which equation is balanced?",
+    "options": [
+      "H₂ + O₂ → 2H₂O",
+      "2H₂ + O₂ → 2H₂O",
+      "H₂ + O₂ → H₂O",
+      "2H₂ + O₂ → H₂O"
+    ],
+    "answer": "2H₂ + O₂ → 2H₂O",
+    "explanation": "There are 4 hydrogen atoms and 2 oxygen atoms on both sides.",
+    "hint": "Count the atoms on each side.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-015",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 5,
+    "question": "Which of these makes a reaction faster without being used up?",
+    "options": [
+      "A catalyst",
+      "A solvent",
+      "A product",
+      "An indicator"
+    ],
+    "answer": "A catalyst",
+    "explanation": "Car exhausts have catalysts in them to turn harmful gases into safer ones.",
+    "hint": "Cars have a converter named after it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-016",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 5,
+    "question": "Why does powdered chalk react with acid faster than a lump does?",
+    "options": [
+      "It is a different chemical",
+      "It has a bigger surface area",
+      "It is hotter",
+      "It has more mass"
+    ],
+    "answer": "It has a bigger surface area",
+    "explanation": "More of the chalk is touching the acid, so more particles collide.",
+    "hint": "How much of the chalk can the acid touch?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-017",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 5,
+    "question": "A reaction makes its beaker feel cold. What sort of reaction is it?",
+    "options": [
+      "Exothermic",
+      "Neutral",
+      "Combustion",
+      "Endothermic"
+    ],
+    "answer": "Endothermic",
+    "explanation": "It takes in energy from its surroundings. Exothermic reactions give energy out.",
+    "hint": "Energy is going in, not out.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-018",
+    "subject": "science",
+    "topic": "acids",
+    "level": 5,
+    "question": "Acid reacts with a carbonate such as chalk. Which gas do you get?",
+    "options": [
+      "Carbon dioxide",
+      "Chlorine",
+      "Oxygen",
+      "Hydrogen"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "You also get a salt and water. That's why acid makes limestone fizz.",
+    "hint": "There's a clue in the word 'carbonate'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-019",
+    "subject": "science",
+    "topic": "metals",
+    "level": 5,
+    "question": "Gold is found in the ground as pure metal, but iron isn't. Why?",
+    "options": [
+      "Iron is rarer",
+      "Gold is very unreactive",
+      "Gold melts in the ground",
+      "Gold is lighter"
+    ],
+    "answer": "Gold is very unreactive",
+    "explanation": "Iron reacts with oxygen, so it's found as an ore. Gold hardly reacts with anything.",
+    "hint": "Does gold ever go rusty?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-020",
+    "subject": "science",
+    "topic": "forces",
+    "level": 5,
+    "question": "A 2 kg trolley is pushed with a resultant force of 10 N. What is its acceleration?",
+    "options": [
+      "20 m/s²",
+      "12 m/s²",
+      "0.2 m/s²",
+      "5 m/s²"
+    ],
+    "answer": "5 m/s²",
+    "explanation": "Force = mass x acceleration, so acceleration is 10 ÷ 2 = 5.",
+    "hint": "Force = mass x acceleration.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-021",
+    "subject": "science",
+    "topic": "moments",
+    "level": 5,
+    "question": "A 20 N force pushes a spanner 0.3 m from the nut. What is the moment?",
+    "options": [
+      "60 Nm",
+      "6 Nm",
+      "0.6 Nm",
+      "20.3 Nm"
+    ],
+    "answer": "6 Nm",
+    "explanation": "Moment = force x distance, so 20 x 0.3 = 6.",
+    "hint": "Moment = force x distance.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-022",
+    "subject": "science",
+    "topic": "moments",
+    "level": 5,
+    "question": "A 300 N child sits 2 m from the middle of a seesaw. How far away must a 400 N child sit to balance it?",
+    "options": [
+      "2.7 m",
+      "1 m",
+      "1.5 m",
+      "2 m"
+    ],
+    "answer": "1.5 m",
+    "explanation": "300 x 2 = 600 Nm on one side, and 400 x 1.5 = 600 Nm on the other.",
+    "hint": "The heavier child has to sit closer.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-023",
+    "subject": "science",
+    "topic": "pressure",
+    "level": 5,
+    "question": "Why do your ears pop when you go up in a plane?",
+    "options": [
+      "The air pressure around you drops",
+      "The engines are too loud",
+      "The air gets thicker",
+      "Gravity gets stronger"
+    ],
+    "answer": "The air pressure around you drops",
+    "explanation": "There's less air above you, so it presses less. The pop evens out the pressure in your ears.",
+    "hint": "How much air is above you up there?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-024",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 5,
+    "question": "A bulb has a potential difference of 6 V and a current of 2 A. What is its resistance?",
+    "options": [
+      "12 Ω",
+      "8 Ω",
+      "3 Ω",
+      "0.33 Ω"
+    ],
+    "answer": "3 Ω",
+    "explanation": "Resistance = voltage ÷ current, so 6 ÷ 2 = 3 ohms.",
+    "hint": "Resistance = voltage ÷ current.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-025",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 5,
+    "question": "Two bulbs are in parallel. One has 0.3 A through it and the other has 0.5 A. What is the current at the battery?",
+    "options": [
+      "0.4 A",
+      "0.8 A",
+      "0.5 A",
+      "0.2 A"
+    ],
+    "answer": "0.8 A",
+    "explanation": "The current splits between the branches and joins up again, so you add them.",
+    "hint": "The branches join back together before the battery.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-026",
+    "subject": "science",
+    "topic": "magnets",
+    "level": 5,
+    "question": "Which of these makes an electromagnet stronger?",
+    "options": [
+      "More turns of wire on the coil",
+      "Turning the current down",
+      "A longer battery lead",
+      "A wooden core"
+    ],
+    "answer": "More turns of wire on the coil",
+    "explanation": "More current or an iron core makes it stronger too.",
+    "hint": "Each loop of the coil adds to the effect.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-027",
+    "subject": "science",
+    "topic": "energy",
+    "level": 5,
+    "question": "What does a 2,000 W kettle do every second?",
+    "options": [
+      "Uses 2,000 volts",
+      "Boils 2,000 times faster",
+      "Heats 2,000 ml of water",
+      "Transfers 2,000 J of energy"
+    ],
+    "answer": "Transfers 2,000 J of energy",
+    "explanation": "A watt is one joule per second.",
+    "hint": "A watt is a joule per second.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-028",
+    "subject": "science",
+    "topic": "heat",
+    "level": 5,
+    "question": "How does heat from the Sun reach Earth through empty space?",
+    "options": [
+      "Convection",
+      "Evaporation",
+      "Conduction",
+      "Radiation"
+    ],
+    "answer": "Radiation",
+    "explanation": "Conduction and convection need particles. Infrared radiation doesn't.",
+    "hint": "The other ways need particles.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-029",
+    "subject": "science",
+    "topic": "light",
+    "level": 5,
+    "question": "What does a prism do to white light?",
+    "options": [
+      "Makes it louder",
+      "Turns it into heat",
+      "Makes it travel faster",
+      "Splits it into colours"
+    ],
+    "answer": "Splits it into colours",
+    "explanation": "Each colour bends by a slightly different amount. Violet bends most and red bends least.",
+    "hint": "Think of a rainbow.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-030",
+    "subject": "science",
+    "topic": "space",
+    "level": 5,
+    "question": "What is a light year?",
+    "options": [
+      "How far light travels in a year",
+      "How long light takes to reach us",
+      "A year on a bright planet",
+      "The time the Sun has been shining"
+    ],
+    "answer": "How far light travels in a year",
+    "explanation": "It's a distance of about 9.5 trillion km. The nearest star after the Sun is over 4 light years away.",
+    "hint": "It sounds like a time, but it isn't.",
+    "checkBy": null
+  }
+]

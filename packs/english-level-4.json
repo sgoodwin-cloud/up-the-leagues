@@ -168,5 +168,175 @@
     "explanation": "Three similar words in a row are memorable. You'll spot it in adverts and speeches.",
     "hint": "Count the describing words.",
     "checkBy": null
+  },
+  {
+    "id": "english-l4-011",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 4,
+    "question": "Which sentence uses brackets correctly?",
+    "options": [
+      "(My aunt who) lives in Hove is a vet.",
+      "My aunt who (lives in Hove) is a vet.",
+      "My aunt (who lives in Hove is a vet).",
+      "My aunt (who lives in Hove) is a vet."
+    ],
+    "answer": "My aunt (who lives in Hove) is a vet.",
+    "explanation": "Take out the words in brackets and you still have a full sentence: 'My aunt is a vet.'",
+    "hint": "The sentence should still work without the bit in brackets.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-012",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 4,
+    "question": "Which sentence uses a colon correctly?",
+    "options": [
+      "I need three things: a pen, a ruler and a rubber.",
+      "I need: three things a pen, a ruler and a rubber.",
+      "I: need three things, a pen, a ruler and a rubber.",
+      "I need three: things a pen, a ruler and a rubber."
+    ],
+    "answer": "I need three things: a pen, a ruler and a rubber.",
+    "explanation": "What comes before the colon is a complete sentence. The list comes after it.",
+    "hint": "The part before a colon should be able to stand alone.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-013",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 4,
+    "question": "Which word is closest in meaning to 'hostile'?",
+    "options": [
+      "Tired",
+      "Hungry",
+      "Unfriendly",
+      "Welcoming"
+    ],
+    "answer": "Unfriendly",
+    "explanation": "A hostile crowd boos you. The word comes from the Latin for 'enemy'.",
+    "hint": "Think of a hostile crowd at an away match.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-014",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 4,
+    "question": "If something is 'inevitable', what is it?",
+    "options": [
+      "Easy to avoid",
+      "Impossible to see",
+      "Very unlikely",
+      "Certain to happen"
+    ],
+    "answer": "Certain to happen",
+    "explanation": "The 'in' at the front means 'not', so it's something you can't avoid.",
+    "hint": "You can't stop it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-015",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 4,
+    "question": "Which sentence uses 'fewer' or 'less' correctly?",
+    "options": [
+      "There are fewer noise today.",
+      "There is fewer traffic today.",
+      "There are less cars today.",
+      "There are fewer cars today."
+    ],
+    "answer": "There are fewer cars today.",
+    "explanation": "Use 'fewer' for things you can count, like cars, and 'less' for things you can't, like traffic.",
+    "hint": "Can you count them?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-016",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 4,
+    "question": "What is the modal verb in 'You should bring a coat'?",
+    "options": [
+      "you",
+      "coat",
+      "bring",
+      "should"
+    ],
+    "answer": "should",
+    "explanation": "Modal verbs show how likely or necessary something is. Others are 'might', 'must' and 'could'.",
+    "hint": "Which word shows that it's advice?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-017",
+    "subject": "english",
+    "topic": "spelling",
+    "level": 4,
+    "question": "Which word is spelled correctly?",
+    "options": [
+      "embarrassed",
+      "embarassed",
+      "embarased",
+      "embarrased"
+    ],
+    "answer": "embarrassed",
+    "explanation": "It has two r's and two s's.",
+    "hint": "Two pairs of double letters.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-018",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 4,
+    "question": "What does 'the slimy snake slid silently' use?",
+    "options": [
+      "Hyperbole",
+      "Sibilance",
+      "A simile",
+      "Onomatopoeia"
+    ],
+    "answer": "Sibilance",
+    "explanation": "Sibilance is repeated 's' sounds. It can make something sound sneaky or sinister.",
+    "hint": "Say it aloud and listen for a hiss.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-019",
+    "subject": "english",
+    "topic": "writing",
+    "level": 4,
+    "question": "What is the topic sentence of a paragraph?",
+    "options": [
+      "The one that tells you its main idea",
+      "The last one in the story",
+      "The one with a question in it",
+      "The longest one"
+    ],
+    "answer": "The one that tells you its main idea",
+    "explanation": "It often comes first, and the rest of the paragraph explains it or gives evidence.",
+    "hint": "It tells you what the paragraph is about.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-020",
+    "subject": "english",
+    "topic": "drama",
+    "level": 4,
+    "question": "In a play, what are stage directions?",
+    "options": [
+      "Lines the audience says",
+      "Instructions for the actors",
+      "A map to the theatre",
+      "The names of the scenes"
+    ],
+    "answer": "Instructions for the actors",
+    "explanation": "They tell actors how to move or speak, and are often in italics or brackets.",
+    "hint": "They aren't spoken aloud.",
+    "checkBy": null
   }
 ]
