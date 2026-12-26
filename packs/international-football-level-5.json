@@ -208,7 +208,7 @@
     "subject": "international-football",
     "topic": "england",
     "level": 5,
-    "question": "Which goalkeeper has played the most matches for England's men?",
+    "question": "Which goalkeeper played 125 times for England between 1970 and 1990?",
     "options": [
       "Peter Shilton",
       "Jordan Pickford",
@@ -216,9 +216,9 @@
       "Gordon Banks"
     ],
     "answer": "Peter Shilton",
-    "explanation": "He played 125 times between 1970 and 1990, more than any other England man.",
+    "explanation": "It was the record for England's men for over 30 years, until Harry Kane caught up with him.",
     "hint": "He played in the 1986 'Hand of God' match.",
-    "checkBy": "2027-06-30"
+    "checkBy": null
   },
   {
     "id": "international-football-l5-014",
