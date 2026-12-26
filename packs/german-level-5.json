@@ -1,0 +1,342 @@
+[
+  {
+    "id": "german-l5-001",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "How do you say 'I went to Berlin' in German?",
+    "options": [
+      "Ich bin gefahren nach Berlin",
+      "Ich bin nach Berlin fahren",
+      "Ich habe nach Berlin gefahren",
+      "Ich bin nach Berlin gefahren"
+    ],
+    "answer": "Ich bin nach Berlin gefahren",
+    "explanation": "Verbs of movement usually use 'sein', and the past form goes at the end.",
+    "hint": "It's movement, so you need part of 'sein'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-002",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "Which of these verbs uses 'sein', not 'haben', in the perfect tense?",
+    "options": [
+      "gehen",
+      "essen",
+      "lesen",
+      "spielen"
+    ],
+    "answer": "gehen",
+    "explanation": "Verbs about moving from one place to another usually use 'sein': 'ich bin gegangen'.",
+    "hint": "Which one is about moving?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-003",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "What does 'Ich war gestern krank' mean?",
+    "options": [
+      "I was ill yesterday",
+      "I am ill today",
+      "I was tired yesterday",
+      "I will be ill tomorrow"
+    ],
+    "answer": "I was ill yesterday",
+    "explanation": "'Ich war' is I was. 'Krank' is ill.",
+    "hint": "'Gestern' tells you when.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-004",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "What does 'Wir hatten kein Geld' mean?",
+    "options": [
+      "We have no money",
+      "We had no money",
+      "We hated the money",
+      "We had lots of money"
+    ],
+    "answer": "We had no money",
+    "explanation": "'Wir haben' is we have, and 'wir hatten' is we had.",
+    "hint": "'Hatten' is the past of 'haben'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-005",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Ich habe einen Brief ___.' (I wrote a letter.)",
+    "options": [
+      "schreiben",
+      "geschreiben",
+      "geschreibt",
+      "geschrieben"
+    ],
+    "answer": "geschrieben",
+    "explanation": "'Schreiben' is irregular: the 'ei' changes to 'ie' and it ends in '-en'.",
+    "hint": "The vowels swap round.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-006",
+    "subject": "german",
+    "topic": "future",
+    "level": 5,
+    "question": "Which sentence means 'I will play football tomorrow'?",
+    "options": [
+      "Ich wurde morgen Fußball spielen",
+      "Ich will morgen Fußball spielen",
+      "Ich werde spielen morgen Fußball",
+      "Ich werde morgen Fußball spielen"
+    ],
+    "answer": "Ich werde morgen Fußball spielen",
+    "explanation": "Use 'werden' with the other verb at the end. 'Ich will' means I want to.",
+    "hint": "One of these is a trap that means 'want'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-007",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 5,
+    "question": "Which sentence means 'I'm staying at home because I'm ill'?",
+    "options": [
+      "Ich bleibe zu Hause, weil ich bin krank",
+      "Ich zu Hause bleibe, weil ich krank bin",
+      "Ich bleibe zu Hause, weil bin ich krank",
+      "Ich bleibe zu Hause, weil ich krank bin"
+    ],
+    "answer": "Ich bleibe zu Hause, weil ich krank bin",
+    "explanation": "'Weil' sends the verb to the end of its part of the sentence.",
+    "hint": "What does 'weil' do to the verb?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-008",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 5,
+    "question": "Which sentence means 'I think that he is nice'?",
+    "options": [
+      "Ich denke, dass er nett ist",
+      "Ich denke, das er ist nett",
+      "Ich denke, dass er ist nett",
+      "Ich denke, dass ist er nett"
+    ],
+    "answer": "Ich denke, dass er nett ist",
+    "explanation": "'Dass' sends the verb to the end, just like 'weil'.",
+    "hint": "'Dass' works like 'weil'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-009",
+    "subject": "german",
+    "topic": "separable-verbs",
+    "level": 5,
+    "question": "Which sentence means 'I watch TV'? (The verb is 'fernsehen'.)",
+    "options": [
+      "Ich sehe fern",
+      "Ich fernsehe",
+      "Ich fern sehe",
+      "Ich sehen fern"
+    ],
+    "answer": "Ich sehe fern",
+    "explanation": "'Fernsehen' splits in two, and 'fern' goes to the end.",
+    "hint": "The verb splits in two.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-010",
+    "subject": "german",
+    "topic": "separable-verbs",
+    "level": 5,
+    "question": "What does 'Der Zug kommt um neun Uhr an' mean?",
+    "options": [
+      "The train leaves at nine o'clock",
+      "Nine trains are coming",
+      "The train is nine hours late",
+      "The train arrives at nine o'clock"
+    ],
+    "answer": "The train arrives at nine o'clock",
+    "explanation": "'Ankommen' means to arrive. It splits, so 'an' goes to the end.",
+    "hint": "Join 'an' to the front of 'kommt'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-011",
+    "subject": "german",
+    "topic": "cases",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Ich fahre mit ___ Bus.' (I travel by bus.)",
+    "options": [
+      "das",
+      "der",
+      "den",
+      "dem"
+    ],
+    "answer": "dem",
+    "explanation": "'Mit' is always followed by the dative, and 'der' becomes 'dem'.",
+    "hint": "'Mit' changes 'der'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-012",
+    "subject": "german",
+    "topic": "cases",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Das Geschenk ist für ___ Vater.' (for my father)",
+    "options": [
+      "meine",
+      "mein",
+      "meinem",
+      "meinen"
+    ],
+    "answer": "meinen",
+    "explanation": "'Für' is always followed by the accusative, so 'mein' becomes 'meinen' for a masculine noun.",
+    "hint": "'Für' takes the accusative.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-013",
+    "subject": "german",
+    "topic": "cases",
+    "level": 5,
+    "question": "What is the difference between 'in der Schule' and 'in die Schule'?",
+    "options": [
+      "'In die' means outside it",
+      "'In der' is for more than one school",
+      "'In die' means going into it",
+      "There isn't any"
+    ],
+    "answer": "'In die' means going into it",
+    "explanation": "With 'in', use the accusative for movement and the dative for where something already is.",
+    "hint": "One is about movement.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-014",
+    "subject": "german",
+    "topic": "comparatives",
+    "level": 5,
+    "question": "Which is correct for 'the biggest'?",
+    "options": [
+      "mehr groß",
+      "am großesten",
+      "am größten",
+      "am größer"
+    ],
+    "answer": "am größten",
+    "explanation": "'Groß' becomes 'größer' (bigger), then 'am größten' (the biggest).",
+    "hint": "Keep the umlaut.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-015",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 5,
+    "question": "What does 'Ich möchte nach Österreich fahren' mean?",
+    "options": [
+      "I would like to go to Austria",
+      "I have to go to Austria",
+      "I like Australia",
+      "I went to Austria"
+    ],
+    "answer": "I would like to go to Austria",
+    "explanation": "'Ich möchte' means I would like. 'Österreich' is Austria, not Australia.",
+    "hint": "This country is next to Germany.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-016",
+    "subject": "german",
+    "topic": "health",
+    "level": 5,
+    "question": "What does 'Mein Bein tut weh' mean?",
+    "options": [
+      "I'm on my own",
+      "My back hurts",
+      "My leg hurts",
+      "My bone is broken"
+    ],
+    "answer": "My leg hurts",
+    "explanation": "'Wehtun' is to hurt. 'Bein' is leg, and 'Rücken' is back.",
+    "hint": "You have two of them.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-017",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 5,
+    "question": "What is 'das Gift' in German?",
+    "options": [
+      "A card",
+      "A present",
+      "Poison",
+      "A garden"
+    ],
+    "answer": "Poison",
+    "explanation": "It looks like the English word 'gift', but a present is 'das Geschenk'.",
+    "hint": "You really wouldn't want one for your birthday.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-018",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 5,
+    "question": "What does 'Ich bekomme ein Fahrrad' mean?",
+    "options": [
+      "I'm becoming a bike",
+      "I'm riding a bike",
+      "I'm selling a bike",
+      "I'm getting a bike"
+    ],
+    "answer": "I'm getting a bike",
+    "explanation": "'Bekommen' means to get. To become is 'werden'.",
+    "hint": "'Bekommen' isn't what it looks like.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-019",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "What are 'Handschuhe'? (Literally 'hand shoes'.)",
+    "options": [
+      "Rings",
+      "Gloves",
+      "Football boots",
+      "Slippers"
+    ],
+    "answer": "Gloves",
+    "explanation": "German likes joining words together: 'Hand' plus 'Schuhe'.",
+    "hint": "What would shoes for your hands be?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-020",
+    "subject": "german",
+    "topic": "commands",
+    "level": 5,
+    "question": "A teacher says to one pupil, 'Mach die Tür zu!' What should they do?",
+    "options": [
+      "Do their homework",
+      "Open the window",
+      "Close the door",
+      "Stand by the door"
+    ],
+    "answer": "Close the door",
+    "explanation": "'Zumachen' is to close. It splits when you give an order.",
+    "hint": "'Tür' sounds a bit like the English word.",
+    "checkBy": null
+  }
+]

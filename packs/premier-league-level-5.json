@@ -1,0 +1,342 @@
+[
+  {
+    "id": "premier-league-l5-001",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 5,
+    "question": "Who was the first manager from outside the UK and Ireland to win the Premier League?",
+    "options": [
+      "José Mourinho",
+      "Ruud Gullit",
+      "Arsène Wenger",
+      "Gérard Houllier"
+    ],
+    "answer": "Arsène Wenger",
+    "explanation": "He won it with Arsenal in 1997/98, his first full season, and the FA Cup too.",
+    "hint": "He did it in 1998.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-002",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 5,
+    "question": "Who managed Manchester City to the title in 2013/14?",
+    "options": [
+      "Roberto Mancini",
+      "Pep Guardiola",
+      "Manuel Pellegrini",
+      "Mark Hughes"
+    ],
+    "answer": "Manuel Pellegrini",
+    "explanation": "The Chilean's team scored 102 league goals. He's nicknamed 'the Engineer'.",
+    "hint": "He's from Chile.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-003",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 5,
+    "question": "Which manager kept Fulham up on the last day of 2007/08, then took them to a European final?",
+    "options": [
+      "Martin Jol",
+      "Chris Coleman",
+      "Mark Hughes",
+      "Roy Hodgson"
+    ],
+    "answer": "Roy Hodgson",
+    "explanation": "They won their last three league matches. The Europa League final came in 2010.",
+    "hint": "He later managed England.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-004",
+    "subject": "premier-league",
+    "topic": "matches",
+    "level": 5,
+    "question": "Which team won 4-3 against Newcastle United in April 1996, in one of the league's most famous matches?",
+    "options": [
+      "Liverpool",
+      "Arsenal",
+      "Manchester United",
+      "Blackburn Rovers"
+    ],
+    "answer": "Liverpool",
+    "explanation": "Stan Collymore scored a stoppage-time winner, and Newcastle's title hopes faded.",
+    "hint": "It was played at Anfield.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-005",
+    "subject": "premier-league",
+    "topic": "matches",
+    "level": 5,
+    "question": "Which team were 4-0 up at half-time at Newcastle in 2011, but drew 4-4?",
+    "options": [
+      "Chelsea",
+      "Arsenal",
+      "Tottenham Hotspur",
+      "Manchester United"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Cheick Tioté hit a late equaliser with a volley from about 25 yards.",
+    "hint": "They play in north London.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-006",
+    "subject": "premier-league",
+    "topic": "matches",
+    "level": 5,
+    "question": "Why did Manchester United change out of their grey kit at half-time at Southampton in 1996?",
+    "options": [
+      "It was too cold",
+      "The referee was wearing grey",
+      "It was ripped",
+      "They said they couldn't see each other"
+    ],
+    "answer": "They said they couldn't see each other",
+    "explanation": "They lost 3-1. They hadn't won any of the five matches they'd played in that kit.",
+    "hint": "Think about how it looked against the crowd.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-007",
+    "subject": "premier-league",
+    "topic": "matches",
+    "level": 5,
+    "question": "Who came on as a substitute and scored four times at Nottingham Forest in 1999?",
+    "options": [
+      "Dwight Yorke",
+      "Teddy Sheringham",
+      "Andy Cole",
+      "Ole Gunnar Solskjær"
+    ],
+    "answer": "Ole Gunnar Solskjær",
+    "explanation": "Manchester United won 8-1, and he only came on for the last 20 minutes or so.",
+    "hint": "He later managed Manchester United.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-008",
+    "subject": "premier-league",
+    "topic": "matches",
+    "level": 5,
+    "question": "Who scored five goals when Tottenham beat Wigan 9-1 in 2009?",
+    "options": [
+      "Aaron Lennon",
+      "Robbie Keane",
+      "Peter Crouch",
+      "Jermain Defoe"
+    ],
+    "answer": "Jermain Defoe",
+    "explanation": "All five came in the second half.",
+    "hint": "He's an England striker who was on the short side.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-009",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 5,
+    "question": "How many league matches did Arsenal go unbeaten in a row between 2003 and 2004?",
+    "options": [
+      "38",
+      "58",
+      "30",
+      "49"
+    ],
+    "answer": "49",
+    "explanation": "It started before their unbeaten season and ended after it, at Manchester United in October 2004.",
+    "hint": "It's more than one whole season.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-010",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 5,
+    "question": "How many matches did Arsenal's Invincibles draw in 2003/04?",
+    "options": [
+      "0",
+      "12",
+      "20",
+      "4"
+    ],
+    "answer": "12",
+    "explanation": "They won 26 and drew 12, which gave them 90 points.",
+    "hint": "They played 38 matches and won 26.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-011",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 5,
+    "question": "Who was the first player to score 100 Premier League goals?",
+    "options": [
+      "Les Ferdinand",
+      "Ian Wright",
+      "Alan Shearer",
+      "Andy Cole"
+    ],
+    "answer": "Alan Shearer",
+    "explanation": "He got there in December 1995, playing for Blackburn Rovers.",
+    "hint": "He was at Blackburn at the time.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-012",
+    "subject": "premier-league",
+    "topic": "golden-boot",
+    "level": 5,
+    "question": "Which Sunderland striker won the Golden Boot in 1999/2000 with 30 goals?",
+    "options": [
+      "Kevin Phillips",
+      "Niall Quinn",
+      "Darren Bent",
+      "Jermain Defoe"
+    ],
+    "answer": "Kevin Phillips",
+    "explanation": "He also won the European Golden Shoe, for the top scorer in any European league.",
+    "hint": "He shares a first name with Keegan.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-013",
+    "subject": "premier-league",
+    "topic": "golden-boot",
+    "level": 5,
+    "question": "Which Dutch striker won the 2002/03 Golden Boot with Manchester United?",
+    "options": [
+      "Jimmy Floyd Hasselbaink",
+      "Dennis Bergkamp",
+      "Robin van Persie",
+      "Ruud van Nistelrooy"
+    ],
+    "answer": "Ruud van Nistelrooy",
+    "explanation": "He scored 25 league goals as United won the title.",
+    "hint": "He joined from PSV Eindhoven.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-014",
+    "subject": "premier-league",
+    "topic": "golden-boot",
+    "level": 5,
+    "question": "Three players shared the 2018/19 Golden Boot. Which continent did all three come from?",
+    "options": [
+      "Asia",
+      "South America",
+      "Africa",
+      "Europe"
+    ],
+    "answer": "Africa",
+    "explanation": "They were Mohamed Salah of Egypt, Sadio Mané of Senegal and Pierre-Emerick Aubameyang of Gabon.",
+    "hint": "Two of them played for Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-015",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 5,
+    "question": "Where did Manchester City play until 2003?",
+    "options": [
+      "Elland Road",
+      "Old Trafford",
+      "Burnden Park",
+      "Maine Road"
+    ],
+    "answer": "Maine Road",
+    "explanation": "Their new stadium was first built for the 2002 Commonwealth Games.",
+    "hint": "It has the same name as a US state.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-016",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 5,
+    "question": "What was Southampton's ground called before they moved to St Mary's in 2001?",
+    "options": [
+      "Roker Park",
+      "The Dell",
+      "Fratton Park",
+      "Filbert Street"
+    ],
+    "answer": "The Dell",
+    "explanation": "It was one of the smallest grounds in the league. Matt Le Tissier scored its last league goal.",
+    "hint": "The word means a small wooded valley.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-017",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which club won the FA Cup in 2013 and was relegated from the Premier League three days later?",
+    "options": [
+      "Portsmouth",
+      "Blackburn Rovers",
+      "Birmingham City",
+      "Wigan Athletic"
+    ],
+    "answer": "Wigan Athletic",
+    "explanation": "They beat Manchester City 1-0 in the final, with a stoppage-time header from Ben Watson.",
+    "hint": "They're from Greater Manchester.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-018",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which Stoke City player was famous for his huge throw-ins?",
+    "options": [
+      "Robert Huth",
+      "Rory Delap",
+      "Peter Crouch",
+      "Ryan Shawcross"
+    ],
+    "answer": "Rory Delap",
+    "explanation": "He'd been a javelin champion at school. Teams sometimes kicked the ball out for a corner instead.",
+    "hint": "His son Liam is a striker.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-019",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 5,
+    "question": "Which defender won the league with both Arsenal and Chelsea?",
+    "options": [
+      "William Gallas",
+      "Sol Campbell",
+      "Ashley Cole",
+      "John Terry"
+    ],
+    "answer": "Ashley Cole",
+    "explanation": "He won it twice with Arsenal and once with Chelsea. He played 107 times for England.",
+    "hint": "He was a left-back.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-020",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 5,
+    "question": "Jay-Jay Okocha was said to be 'so good they named him twice'. Which Premier League club did he play for?",
+    "options": [
+      "Sunderland",
+      "Bolton Wanderers",
+      "Portsmouth",
+      "Middlesbrough"
+    ],
+    "answer": "Bolton Wanderers",
+    "explanation": "The Nigerian was there from 2002 to 2006, under Sam Allardyce.",
+    "hint": "They're nicknamed the Trotters.",
+    "checkBy": null
+  }
+]

@@ -168,5 +168,175 @@
     "explanation": "'Soixante-quinze' is 60 + 15. French builds the seventies by adding to sixty.",
     "hint": "Add the two numbers together.",
     "checkBy": null
+  },
+  {
+    "id": "french-l4-011",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 4,
+    "question": "Which sentence means 'My sister is taller than me'?",
+    "options": [
+      "Ma sœur est plus grand que moi",
+      "Mon sœur est plus grande que moi",
+      "Ma sœur est plus grande que moi",
+      "Ma sœur est moins grande que moi"
+    ],
+    "answer": "Ma sœur est plus grande que moi",
+    "explanation": "'Grande' has an e because 'sœur' is feminine. 'Moins' would mean less tall.",
+    "hint": "The adjective has to match 'sœur'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-012",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 4,
+    "question": "How do you say 'I ate' in French?",
+    "options": [
+      "J'ai manger",
+      "Je suis mangé",
+      "Je mange",
+      "J'ai mangé"
+    ],
+    "answer": "J'ai mangé",
+    "explanation": "Most verbs use 'avoir' in the perfect tense, and '-er' changes to '-é'.",
+    "hint": "You need part of 'avoir'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-013",
+    "subject": "french",
+    "topic": "future",
+    "level": 4,
+    "question": "What does 'Demain, il va pleuvoir' mean?",
+    "options": [
+      "Yesterday it rained",
+      "Tomorrow it's going to rain",
+      "Tomorrow it's going to snow",
+      "Today it's raining"
+    ],
+    "answer": "Tomorrow it's going to rain",
+    "explanation": "'Va' plus a verb says what's going to happen. 'Pleuvoir' is to rain and 'neiger' is to snow.",
+    "hint": "'Il pleut' means 'it's raining'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-014",
+    "subject": "french",
+    "topic": "places",
+    "level": 4,
+    "question": "Your friend says, 'Rendez-vous devant le stade.' Where will you meet?",
+    "options": [
+      "Inside the stadium",
+      "In front of the stadium",
+      "Behind the stadium",
+      "Near the station"
+    ],
+    "answer": "In front of the stadium",
+    "explanation": "'Devant' is in front of and 'derrière' is behind.",
+    "hint": "You won't be behind it.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-015",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 4,
+    "question": "What does 'Il n'y a plus de pain' mean?",
+    "options": [
+      "There is more bread",
+      "There is only bread",
+      "There is no more bread",
+      "There was never any bread"
+    ],
+    "answer": "There is no more bread",
+    "explanation": "'Ne ... plus' means no more, or not any longer.",
+    "hint": "'Ne' and 'plus' work together here.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-016",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 4,
+    "question": "Which number is 'quatre-vingt-seize'?",
+    "options": [
+      "96",
+      "86",
+      "416",
+      "76"
+    ],
+    "answer": "96",
+    "explanation": "It's four twenties (80) plus 16.",
+    "hint": "Four twenties, then add 'seize'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-017",
+    "subject": "french",
+    "topic": "food",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Je voudrais ___ eau.' (I'd like some water.)",
+    "options": [
+      "des",
+      "de la",
+      "de l'",
+      "du"
+    ],
+    "answer": "de l'",
+    "explanation": "'Eau' starts with a vowel, so 'some' is 'de l''. It doesn't matter that it's feminine.",
+    "hint": "Look at the first letter of 'eau'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-018",
+    "subject": "french",
+    "topic": "questions",
+    "level": 4,
+    "question": "What does 'Combien de frères as-tu?' mean?",
+    "options": [
+      "Where are your brothers?",
+      "How many brothers do you have?",
+      "How old are your brothers?",
+      "Do you like your brothers?"
+    ],
+    "answer": "How many brothers do you have?",
+    "explanation": "'Combien' means how many or how much.",
+    "hint": "You'd answer with a number.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-019",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Vous ___ français?' (Do you speak French?)",
+    "options": [
+      "parlent",
+      "parlons",
+      "parles",
+      "parlez"
+    ],
+    "answer": "parlez",
+    "explanation": "With 'vous', '-er' verbs end in '-ez'.",
+    "hint": "What ending goes with 'vous'?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-020",
+    "subject": "french",
+    "topic": "weather",
+    "level": 4,
+    "question": "What does 'Quand il fait beau, je joue dehors' mean?",
+    "options": [
+      "I play outside every day",
+      "When it's windy, I stay at home",
+      "When it's cold, I play inside",
+      "When it's nice weather, I play outside"
+    ],
+    "answer": "When it's nice weather, I play outside",
+    "explanation": "'Quand' means when and 'dehors' means outside.",
+    "hint": "'Beau' means beautiful.",
+    "checkBy": null
   }
 ]

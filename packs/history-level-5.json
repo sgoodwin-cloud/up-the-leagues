@@ -1,0 +1,342 @@
+[
+  {
+    "id": "history-l5-001",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 5,
+    "question": "Who led the Peasants' Revolt in 1381?",
+    "options": [
+      "Robin Hood",
+      "Wat Tyler",
+      "Simon de Montfort",
+      "Guy Fawkes"
+    ],
+    "answer": "Wat Tyler",
+    "explanation": "He was killed while meeting the 14-year-old king, Richard II.",
+    "hint": "His surname sounds like someone who works on roofs.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-002",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 5,
+    "question": "Who led the French army to end the siege of Orléans in 1429?",
+    "options": [
+      "Joan of Arc",
+      "Marie Antoinette",
+      "Eleanor of Aquitaine",
+      "Napoleon"
+    ],
+    "answer": "Joan of Arc",
+    "explanation": "She was a teenager who said saints had spoken to her. She was later burned at the stake.",
+    "hint": "She was only a teenager.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-003",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 5,
+    "question": "Which two families fought the Wars of the Roses?",
+    "options": [
+      "Montague and Capulet",
+      "Tudor and Stuart",
+      "Lancaster and York",
+      "Norman and Saxon"
+    ],
+    "answer": "Lancaster and York",
+    "explanation": "Lancaster is linked with a red rose and York with a white one. The Tudor rose joins the two.",
+    "hint": "Both are also cities in the north of England.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-004",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 5,
+    "question": "Who started the Protestant Reformation in Germany in 1517?",
+    "options": [
+      "Thomas Cromwell",
+      "Martin Luther",
+      "Henry VIII",
+      "The Pope"
+    ],
+    "answer": "Martin Luther",
+    "explanation": "He wrote 95 criticisms of the Church, mostly about paying to have sins forgiven.",
+    "hint": "An American civil rights leader was named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-005",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 5,
+    "question": "Who sailed around the world in the Golden Hind?",
+    "options": [
+      "Francis Drake",
+      "Horatio Nelson",
+      "Walter Raleigh",
+      "James Cook"
+    ],
+    "answer": "Francis Drake",
+    "explanation": "He got back in 1580 with a huge amount of stolen Spanish treasure, and Elizabeth I knighted him.",
+    "hint": "He also fought the Spanish Armada.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-006",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 5,
+    "question": "What was the New Model Army?",
+    "options": [
+      "Toy soldiers made for Charles I",
+      "Parliament's well-trained army in the Civil War",
+      "The king's bodyguards",
+      "A French army that landed in Kent"
+    ],
+    "answer": "Parliament's well-trained army in the Civil War",
+    "explanation": "It was set up in 1645. Soldiers were promoted for being good, not for being noble.",
+    "hint": "Oliver Cromwell helped to lead it.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-007",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 5,
+    "question": "What was the 'Glorious Revolution' of 1688?",
+    "options": [
+      "The Great Fire of London was put out",
+      "Charles I was executed",
+      "William and Mary replaced James II",
+      "Parliament was blown up"
+    ],
+    "answer": "William and Mary replaced James II",
+    "explanation": "James fled to France. The new rulers had to accept a Bill of Rights that limited their power.",
+    "hint": "One ruler was swapped for two.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-008",
+    "subject": "history",
+    "topic": "politics",
+    "level": 5,
+    "question": "Which two countries joined to make Great Britain in 1707?",
+    "options": [
+      "England and Ireland",
+      "England and France",
+      "England and Scotland",
+      "Scotland and Ireland"
+    ],
+    "answer": "England and Scotland",
+    "explanation": "Wales was already joined to England in law. Ireland joined in 1801.",
+    "hint": "One is north of the other.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-009",
+    "subject": "history",
+    "topic": "slavery",
+    "level": 5,
+    "question": "Which MP led the campaign in Parliament to end the slave trade?",
+    "options": [
+      "Benjamin Disraeli",
+      "William Wilberforce",
+      "Robert Walpole",
+      "Oliver Cromwell"
+    ],
+    "answer": "William Wilberforce",
+    "explanation": "Campaigners outside Parliament, such as Olaudah Equiano, were just as important.",
+    "hint": "He was MP for Hull.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-010",
+    "subject": "history",
+    "topic": "slavery",
+    "level": 5,
+    "question": "Olaudah Equiano helped to turn people in Britain against slavery. How?",
+    "options": [
+      "He became prime minister",
+      "He wrote a book about being enslaved",
+      "He painted posters",
+      "He sank slave ships"
+    ],
+    "answer": "He wrote a book about being enslaved",
+    "explanation": "His life story came out in 1789 and sold very well. Few readers had heard from an enslaved person before.",
+    "hint": "People could read what he'd been through.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-011",
+    "subject": "history",
+    "topic": "france",
+    "level": 5,
+    "question": "What did a crowd storm in Paris on 14 July 1789?",
+    "options": [
+      "The Louvre",
+      "The Bastille",
+      "The Eiffel Tower",
+      "Notre-Dame"
+    ],
+    "answer": "The Bastille",
+    "explanation": "It was a fortress used as a prison. France still celebrates the date every year.",
+    "hint": "It was used as a prison.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-012",
+    "subject": "history",
+    "topic": "napoleon",
+    "level": 5,
+    "question": "Where was Napoleon finally defeated in 1815?",
+    "options": [
+      "Trafalgar",
+      "Waterloo",
+      "Agincourt",
+      "Hastings"
+    ],
+    "answer": "Waterloo",
+    "explanation": "The Duke of Wellington led the British side, with help from the Prussians. It's in what is now Belgium.",
+    "hint": "A London station is named after it.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-013",
+    "subject": "history",
+    "topic": "industry",
+    "level": 5,
+    "question": "What did the 1833 Factory Act do?",
+    "options": [
+      "Banned most textile mills from employing children under nine",
+      "Gave all workers the vote",
+      "Made factories pay for schools for adults",
+      "Closed every cotton mill"
+    ],
+    "answer": "Banned most textile mills from employing children under nine",
+    "explanation": "It also sent inspectors to check. Children as young as five or six had worked in mills.",
+    "hint": "It was about protecting some very young workers.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-014",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 5,
+    "question": "How did Dr John Snow show in 1854 that cholera spread through water?",
+    "options": [
+      "He drank dirty water himself",
+      "He tested it on mice",
+      "He invented the microscope",
+      "He mapped deaths around a London pump"
+    ],
+    "answer": "He mapped deaths around a London pump",
+    "explanation": "Deaths clustered around the Broad Street pump. Most people thought bad air was to blame.",
+    "hint": "He used a map.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-015",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 5,
+    "question": "Who developed the first vaccine, against smallpox, in 1796?",
+    "options": [
+      "Alexander Fleming",
+      "Louis Pasteur",
+      "Edward Jenner",
+      "Florence Nightingale"
+    ],
+    "answer": "Edward Jenner",
+    "explanation": "He noticed that milkmaids who'd had cowpox didn't catch smallpox.",
+    "hint": "He got the idea from milkmaids.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-016",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 5,
+    "question": "Which three countries made up the Triple Entente before the First World War?",
+    "options": [
+      "Britain, Germany and France",
+      "Germany, Austria-Hungary and Italy",
+      "Britain, France and Russia",
+      "Russia, Turkey and Italy"
+    ],
+    "answer": "Britain, France and Russia",
+    "explanation": "The other group, the Triple Alliance, was Germany, Austria-Hungary and Italy.",
+    "hint": "Britain was one of them.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-017",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 5,
+    "question": "Which battle began on 1 July 1916, the bloodiest day in the British Army's history?",
+    "options": [
+      "El Alamein",
+      "Dunkirk",
+      "The Somme",
+      "Waterloo"
+    ],
+    "answer": "The Somme",
+    "explanation": "There were more than 57,000 British casualties on the first day alone, over 19,000 of them killed.",
+    "hint": "It's named after a French river.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-018",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 5,
+    "question": "What ended on 11 November 1918?",
+    "options": [
+      "Fighting in the First World War",
+      "The Russian Revolution",
+      "The Second World War",
+      "The British Empire"
+    ],
+    "answer": "Fighting in the First World War",
+    "explanation": "An agreement to stop fighting is called an armistice. We mark it on Remembrance Day.",
+    "hint": "We remember it every year with poppies.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-019",
+    "subject": "history",
+    "topic": "votes",
+    "level": 5,
+    "question": "Which women could vote in Britain after the 1918 law?",
+    "options": [
+      "All women over 21",
+      "Only married women over 50",
+      "All women over 18",
+      "Some women over 30"
+    ],
+    "answer": "Some women over 30",
+    "explanation": "They or their husbands had to meet a property rule. Women got equal voting rights in 1928.",
+    "hint": "It wasn't all women, and they couldn't be young.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-020",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 5,
+    "question": "What did Germany do on 1 September 1939 that led Britain to declare war?",
+    "options": [
+      "Bombed London",
+      "Invaded Poland",
+      "Invaded France",
+      "Sank the Titanic"
+    ],
+    "answer": "Invaded Poland",
+    "explanation": "Britain had promised to help this country. It declared war two days later.",
+    "hint": "It's the country just east of Germany.",
+    "checkBy": null
+  }
+]

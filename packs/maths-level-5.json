@@ -1,0 +1,842 @@
+[
+  {
+    "id": "maths-l5-001",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 5,
+    "question": "Solve 5(x - 2) = 3x + 4.",
+    "options": [
+      "x = 7",
+      "x = 1",
+      "x = 3",
+      "x = 14"
+    ],
+    "answer": "x = 7",
+    "explanation": "Expand to get 5x - 10 = 3x + 4. Then 2x = 14, so x = 7.",
+    "hint": "Expand the bracket, then get the x terms on one side.",
+    "variant": {
+      "question": "Solve 4(x - 1) = 2x + 8.",
+      "options": [
+        "x = 4.5",
+        "x = 2",
+        "x = 12",
+        "x = 6"
+      ],
+      "answer": "x = 6",
+      "explanation": "Expand to get 4x - 4 = 2x + 8. Then 2x = 12, so x = 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-002",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 5,
+    "question": "Trainers cost £48 after 20% off. What did they cost before?",
+    "options": [
+      "£58",
+      "£57.60",
+      "£60",
+      "£68"
+    ],
+    "answer": "£60",
+    "explanation": "£48 is 80% of the old price, so 10% is £6 and 100% is £60.",
+    "hint": "What percentage of the old price is £48?",
+    "variant": {
+      "question": "A game costs £36 after 25% off. What did it cost before?",
+      "options": [
+        "£61",
+        "£45",
+        "£48",
+        "£27"
+      ],
+      "answer": "£48",
+      "explanation": "£36 is 75% of the old price, so 25% is £12 and 100% is £48."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-003",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 5,
+    "question": "You save £200 and it grows by 10% every year. How much is there after 2 years?",
+    "options": [
+      "£400",
+      "£220",
+      "£242",
+      "£240"
+    ],
+    "answer": "£242",
+    "explanation": "After one year it's £220. The next 10% is worked out on £220, so it adds £22.",
+    "hint": "The second year's 10% isn't £20.",
+    "variant": {
+      "question": "You save £400 and it grows by 10% every year. How much is there after 2 years?",
+      "options": [
+        "£484",
+        "£800",
+        "£480",
+        "£440"
+      ],
+      "answer": "£484",
+      "explanation": "After one year it's £440. The next 10% is worked out on £440, so it adds £44."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-004",
+    "subject": "maths",
+    "topic": "pythagoras",
+    "level": 5,
+    "question": "A right-angled triangle has short sides of 6 cm and 8 cm. How long is the longest side?",
+    "options": [
+      "100 cm",
+      "48 cm",
+      "14 cm",
+      "10 cm"
+    ],
+    "answer": "10 cm",
+    "explanation": "Pythagoras says 6² + 8² = 36 + 64 = 100. The square root of 100 is 10.",
+    "hint": "Square both sides, add them, then find the square root.",
+    "variant": {
+      "question": "A right-angled triangle has short sides of 5 cm and 12 cm. How long is the longest side?",
+      "options": [
+        "13 cm",
+        "17 cm",
+        "169 cm",
+        "60 cm"
+      ],
+      "answer": "13 cm",
+      "explanation": "Pythagoras says 5² + 12² = 25 + 144 = 169. The square root of 169 is 13."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-005",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 5,
+    "question": "A circle has a radius of 5 cm. What is its area? Use 3.14 for π.",
+    "options": [
+      "314 cm²",
+      "15.7 cm²",
+      "78.5 cm²",
+      "31.4 cm²"
+    ],
+    "answer": "78.5 cm²",
+    "explanation": "Area = π x radius², so 3.14 x 25 = 78.5.",
+    "hint": "Square the radius before you multiply by π.",
+    "variant": {
+      "question": "A circle has a radius of 10 cm. What is its area? Use 3.14 for π.",
+      "options": [
+        "1,256 cm²",
+        "62.8 cm²",
+        "314 cm²",
+        "31.4 cm²"
+      ],
+      "answer": "314 cm²",
+      "explanation": "Area = π x radius², so 3.14 x 100 = 314."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-006",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 5,
+    "question": "What is each angle inside a regular hexagon?",
+    "options": [
+      "108°",
+      "135°",
+      "120°",
+      "60°"
+    ],
+    "answer": "120°",
+    "explanation": "The six angles add up to 4 x 180 = 720°. Then 720 ÷ 6 = 120.",
+    "hint": "Split it into triangles from one corner. You get four.",
+    "variant": {
+      "question": "What is each angle inside a regular pentagon?",
+      "options": [
+        "120°",
+        "108°",
+        "72°",
+        "90°"
+      ],
+      "answer": "108°",
+      "explanation": "The five angles add up to 3 x 180 = 540°. Then 540 ÷ 5 = 108."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-007",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 5,
+    "question": "Simplify a³ x a⁴.",
+    "options": [
+      "a¹²",
+      "a⁷",
+      "a",
+      "2a⁷"
+    ],
+    "answer": "a⁷",
+    "explanation": "a x a x a times a x a x a x a is seven lots of a multiplied together. You add the powers.",
+    "hint": "Write out all the a's and count them.",
+    "variant": {
+      "question": "Simplify a² x a⁶.",
+      "options": [
+        "2a⁸",
+        "a⁴",
+        "a¹²",
+        "a⁸"
+      ],
+      "answer": "a⁸",
+      "explanation": "Two lots of a times six lots of a makes eight multiplied together. You add the powers."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-008",
+    "subject": "maths",
+    "topic": "standard-form",
+    "level": 5,
+    "question": "What is 45,000 in standard form?",
+    "options": [
+      "4.5 x 10⁵",
+      "4.5 x 10⁴",
+      "4.5 x 10³",
+      "45 x 10³"
+    ],
+    "answer": "4.5 x 10⁴",
+    "explanation": "The first number has to be between 1 and 10, and 4.5 x 10,000 = 45,000.",
+    "hint": "How many times do you multiply 4.5 by 10?",
+    "variant": {
+      "question": "What is 6,200,000 in standard form?",
+      "options": [
+        "6.2 x 10⁵",
+        "6.2 x 10⁶",
+        "6.2 x 10⁷",
+        "62 x 10⁵"
+      ],
+      "answer": "6.2 x 10⁶",
+      "explanation": "The first number has to be between 1 and 10, and 6.2 x 1,000,000 = 6,200,000."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-009",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 5,
+    "question": "Expand and simplify 3(x + 4) - 2(x - 1).",
+    "options": [
+      "x + 14",
+      "x + 11",
+      "5x + 14",
+      "x + 10"
+    ],
+    "answer": "x + 14",
+    "explanation": "3(x + 4) is 3x + 12 and -2(x - 1) is -2x + 2. Together that's x + 14.",
+    "hint": "-2 times -1 is positive.",
+    "variant": {
+      "question": "Expand and simplify 4(x + 3) - 3(x - 2).",
+      "options": [
+        "7x + 18",
+        "x + 18",
+        "x + 6",
+        "x + 10"
+      ],
+      "answer": "x + 18",
+      "explanation": "4(x + 3) is 4x + 12 and -3(x - 2) is -3x + 6. Together that's x + 18."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-010",
+    "subject": "maths",
+    "topic": "volume",
+    "level": 5,
+    "question": "A prism is 10 cm long. Its end is a triangle with a base of 6 cm and a height of 4 cm. What is its volume?",
+    "options": [
+      "120 cm³",
+      "20 cm³",
+      "60 cm³",
+      "240 cm³"
+    ],
+    "answer": "120 cm³",
+    "explanation": "The triangle's area is half of 6 x 4, which is 12. Then 12 x 10 = 120.",
+    "hint": "Find the area of the triangle first.",
+    "variant": {
+      "question": "A prism is 5 cm long. Its end is a triangle with a base of 8 cm and a height of 3 cm. What is its volume?",
+      "options": [
+        "60 cm³",
+        "55 cm³",
+        "16 cm³",
+        "120 cm³"
+      ],
+      "answer": "60 cm³",
+      "explanation": "The triangle's area is half of 8 x 3, which is 12. Then 12 x 5 = 60."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-011",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 5,
+    "question": "A straight line goes through (0, 1) and (2, 7). What is its gradient?",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "1/3"
+    ],
+    "answer": "3",
+    "explanation": "It goes up 6 while it goes across 2, so the gradient is 6 ÷ 2 = 3.",
+    "hint": "How far up does it go for each step across?",
+    "variant": {
+      "question": "A straight line goes through (1, 2) and (4, 14). What is its gradient?",
+      "options": [
+        "3",
+        "1/4",
+        "12",
+        "4"
+      ],
+      "answer": "4",
+      "explanation": "It goes up 12 while it goes across 3, so the gradient is 12 ÷ 3 = 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-012",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 5,
+    "question": "Which of these points is on the line y = 2x - 5?",
+    "options": [
+      "(0, 5)",
+      "(5, 0)",
+      "(4, 3)",
+      "(3, 4)"
+    ],
+    "answer": "(4, 3)",
+    "explanation": "When x = 4, y = 2 x 4 - 5 = 3.",
+    "hint": "Put each x value into the equation.",
+    "variant": {
+      "question": "Which of these points is on the line y = 3x - 2?",
+      "options": [
+        "(4, 2)",
+        "(1, 5)",
+        "(0, 2)",
+        "(2, 4)"
+      ],
+      "answer": "(2, 4)",
+      "explanation": "When x = 2, y = 3 x 2 - 2 = 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-013",
+    "subject": "maths",
+    "topic": "inequalities",
+    "level": 5,
+    "question": "Solve 3x + 2 > 14.",
+    "options": [
+      "x < 4",
+      "x > 12",
+      "x > 5.3",
+      "x > 4"
+    ],
+    "answer": "x > 4",
+    "explanation": "Take away 2 to get 3x > 12, then divide by 3 to get x > 4.",
+    "hint": "Solve it like an equation, but keep the sign.",
+    "variant": {
+      "question": "Solve 2x - 1 < 9.",
+      "options": [
+        "x > 5",
+        "x < 5",
+        "x < 4",
+        "x < 10"
+      ],
+      "answer": "x < 5",
+      "explanation": "Add 1 to get 2x < 10, then divide by 2 to get x < 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-014",
+    "subject": "maths",
+    "topic": "proportion",
+    "level": 5,
+    "question": "It takes 5 builders 12 days to build a wall. How long would 4 builders take at the same speed?",
+    "options": [
+      "13 days",
+      "11 days",
+      "15 days",
+      "9.6 days"
+    ],
+    "answer": "15 days",
+    "explanation": "The job is 5 x 12 = 60 days of work for one person. Shared between 4, that's 15 days.",
+    "hint": "Fewer builders take longer.",
+    "variant": {
+      "question": "It takes 6 painters 10 days to paint a school. How long would 5 painters take at the same speed?",
+      "options": [
+        "8.3 days",
+        "11 days",
+        "9 days",
+        "12 days"
+      ],
+      "answer": "12 days",
+      "explanation": "The job is 6 x 10 = 60 days of work for one person. Shared between 5, that's 12 days."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-015",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 5,
+    "question": "A team scores 0 goals in 2 matches, 1 goal in 3, 2 goals in 4 and 3 goals in 1. What is the mean number of goals?",
+    "options": [
+      "3.5",
+      "1.4",
+      "1.5",
+      "2"
+    ],
+    "answer": "1.4",
+    "explanation": "The goals add up to 0 + 3 + 8 + 3 = 14, over 10 matches. 14 ÷ 10 = 1.4.",
+    "hint": "Work out the total goals, then the total matches.",
+    "variant": {
+      "question": "A team scores 0 goals in 1 match, 1 goal in 4, 2 goals in 3 and 4 goals in 2. What is the mean number of goals?",
+      "options": [
+        "2",
+        "4.5",
+        "1.75",
+        "1.8"
+      ],
+      "answer": "1.8",
+      "explanation": "The goals add up to 0 + 4 + 6 + 8 = 18, over 10 matches. 18 ÷ 10 = 1.8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-016",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 5,
+    "question": "You flip two fair coins. What is the probability that both land on heads?",
+    "options": [
+      "2/3",
+      "1/3",
+      "1/4",
+      "1/2"
+    ],
+    "answer": "1/4",
+    "explanation": "There are four equal outcomes: HH, HT, TH and TT. Only one is two heads.",
+    "hint": "List every way the two coins could land.",
+    "variant": {
+      "question": "You flip three fair coins. What is the probability that all three land on heads?",
+      "options": [
+        "1/4",
+        "1/6",
+        "1/3",
+        "1/8"
+      ],
+      "answer": "1/8",
+      "explanation": "There are 2 x 2 x 2 = 8 equal outcomes, and only one is three heads."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-017",
+    "subject": "maths",
+    "topic": "speed",
+    "level": 5,
+    "question": "A car goes 90 km at 60 km/h, then 90 km at 30 km/h. What is its average speed for the whole trip?",
+    "options": [
+      "90 km/h",
+      "35 km/h",
+      "45 km/h",
+      "40 km/h"
+    ],
+    "answer": "40 km/h",
+    "explanation": "It takes 1.5 hours, then 3 hours. That's 180 km in 4.5 hours, which is 40 km/h.",
+    "hint": "Use the total distance and the total time.",
+    "variant": {
+      "question": "A car goes 120 km at 60 km/h, then 120 km at 40 km/h. What is its average speed for the whole trip?",
+      "options": [
+        "50 km/h",
+        "48 km/h",
+        "45 km/h",
+        "100 km/h"
+      ],
+      "answer": "48 km/h",
+      "explanation": "It takes 2 hours, then 3 hours. That's 240 km in 5 hours, which is 48 km/h."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-018",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 5,
+    "question": "A tank is 2/5 full and holds 36 litres of water. How much does it hold when it's full?",
+    "options": [
+      "14.4 litres",
+      "72 litres",
+      "180 litres",
+      "90 litres"
+    ],
+    "answer": "90 litres",
+    "explanation": "2/5 is 36 litres, so 1/5 is 18 litres and 5/5 is 90 litres.",
+    "hint": "Find 1/5 first.",
+    "variant": {
+      "question": "A tank is 3/4 full and holds 60 litres of water. How much does it hold when it's full?",
+      "options": [
+        "240 litres",
+        "75 litres",
+        "80 litres",
+        "45 litres"
+      ],
+      "answer": "80 litres",
+      "explanation": "3/4 is 60 litres, so 1/4 is 20 litres and 4/4 is 80 litres."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-019",
+    "subject": "maths",
+    "topic": "primes",
+    "level": 5,
+    "question": "What is 60 as a product of prime factors?",
+    "options": [
+      "2² x 3 x 5",
+      "4 x 3 x 5",
+      "2 x 3 x 10",
+      "2 x 3² x 5"
+    ],
+    "answer": "2² x 3 x 5",
+    "explanation": "60 = 2 x 2 x 3 x 5, and all of those are prime. 4 and 10 aren't.",
+    "hint": "Every number you multiply has to be prime.",
+    "variant": {
+      "question": "What is 90 as a product of prime factors?",
+      "options": [
+        "2 x 5 x 9",
+        "3 x 3 x 10",
+        "2 x 3² x 5",
+        "2² x 3 x 5"
+      ],
+      "answer": "2 x 3² x 5",
+      "explanation": "90 = 2 x 3 x 3 x 5, and all of those are prime. 9 and 10 aren't."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-020",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 5,
+    "question": "What is the nth term of 2, 5, 10, 17, ...?",
+    "options": [
+      "n² + 3",
+      "2n²",
+      "3n - 1",
+      "n² + 1"
+    ],
+    "answer": "n² + 1",
+    "explanation": "The square numbers are 1, 4, 9, 16. Each term is one more than those.",
+    "hint": "Compare it with the square numbers.",
+    "variant": {
+      "question": "What is the nth term of 0, 3, 8, 15, ...?",
+      "options": [
+        "3n - 3",
+        "2n² - 2",
+        "n² - 1",
+        "n² + 1"
+      ],
+      "answer": "n² - 1",
+      "explanation": "The square numbers are 1, 4, 9, 16. Each term is one less than those."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-021",
+    "subject": "maths",
+    "topic": "area",
+    "level": 5,
+    "question": "A trapezium has parallel sides of 6 cm and 10 cm and a height of 5 cm. What is its area?",
+    "options": [
+      "50 cm²",
+      "40 cm²",
+      "80 cm²",
+      "300 cm²"
+    ],
+    "answer": "40 cm²",
+    "explanation": "Halfway between 6 and 10 is 8, and 8 x 5 = 40.",
+    "hint": "Find the average of the two parallel sides.",
+    "variant": {
+      "question": "A trapezium has parallel sides of 4 cm and 8 cm and a height of 7 cm. What is its area?",
+      "options": [
+        "224 cm²",
+        "42 cm²",
+        "84 cm²",
+        "56 cm²"
+      ],
+      "answer": "42 cm²",
+      "explanation": "Halfway between 4 and 8 is 6, and 6 x 7 = 42."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-022",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 5,
+    "question": "Each exterior angle of a regular polygon is 40°. How many sides does it have?",
+    "options": [
+      "8",
+      "14",
+      "9",
+      "5"
+    ],
+    "answer": "9",
+    "explanation": "Exterior angles always add up to 360°, and 360 ÷ 40 = 9.",
+    "hint": "Walk all the way round the shape and you turn 360°.",
+    "variant": {
+      "question": "Each exterior angle of a regular polygon is 30°. How many sides does it have?",
+      "options": [
+        "15",
+        "6",
+        "10",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "Exterior angles always add up to 360°, and 360 ÷ 30 = 12."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-023",
+    "subject": "maths",
+    "topic": "ratio",
+    "level": 5,
+    "question": "A:B is 1:2 and B:C is 4:5. What is A:B:C?",
+    "options": [
+      "1:2:5",
+      "1:2:4",
+      "2:4:5",
+      "1:4:5"
+    ],
+    "answer": "2:4:5",
+    "explanation": "Double 1:2 to get 2:4, so that B is 4 in both ratios. Then join them up.",
+    "hint": "Make B the same number in both ratios.",
+    "variant": {
+      "question": "A:B is 1:3 and B:C is 6:7. What is A:B:C?",
+      "options": [
+        "1:3:7",
+        "2:6:7",
+        "1:6:7",
+        "3:6:7"
+      ],
+      "answer": "2:6:7",
+      "explanation": "Double 1:3 to get 2:6, so that B is 6 in both ratios. Then join them up."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-024",
+    "subject": "maths",
+    "topic": "estimating",
+    "level": 5,
+    "question": "Which is the best estimate for (19.8 x 41.2) ÷ 0.51?",
+    "options": [
+      "160",
+      "400",
+      "1,600",
+      "800"
+    ],
+    "answer": "1,600",
+    "explanation": "Round to 20 x 40 = 800. Dividing by 0.5 is the same as doubling, so it's 1,600.",
+    "hint": "Dividing by a half makes a number bigger.",
+    "variant": {
+      "question": "Which is the best estimate for (31.2 x 9.7) ÷ 0.49?",
+      "options": [
+        "300",
+        "600",
+        "60",
+        "150"
+      ],
+      "answer": "600",
+      "explanation": "Round to 30 x 10 = 300. Dividing by 0.5 is the same as doubling, so it's 600."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-025",
+    "subject": "maths",
+    "topic": "formulas",
+    "level": 5,
+    "question": "Make x the subject of y = 3x + 2.",
+    "options": [
+      "x = (y - 2) ÷ 3",
+      "x = (y + 2) ÷ 3",
+      "x = y ÷ 3 - 2",
+      "x = 3(y - 2)"
+    ],
+    "answer": "x = (y - 2) ÷ 3",
+    "explanation": "Take 2 from both sides to get y - 2 = 3x, then divide both sides by 3.",
+    "hint": "Undo the + 2 before you undo the x 3.",
+    "variant": {
+      "question": "Make x the subject of y = 5x - 4.",
+      "options": [
+        "x = y ÷ 5 + 4",
+        "x = (y - 4) ÷ 5",
+        "x = 5(y + 4)",
+        "x = (y + 4) ÷ 5"
+      ],
+      "answer": "x = (y + 4) ÷ 5",
+      "explanation": "Add 4 to both sides to get y + 4 = 5x, then divide both sides by 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-026",
+    "subject": "maths",
+    "topic": "money",
+    "level": 5,
+    "question": "£1 is worth €1.15. How many pounds do you get for €92?",
+    "options": [
+      "£80",
+      "£90.85",
+      "£78.20",
+      "£105.80"
+    ],
+    "answer": "£80",
+    "explanation": "To go from euros back to pounds, divide: 92 ÷ 1.15 = 80.",
+    "hint": "You should end up with fewer pounds than euros.",
+    "variant": {
+      "question": "£1 is worth $1.25. How many pounds do you get for $75?",
+      "options": [
+        "£93.75",
+        "£56.25",
+        "£60",
+        "£73.75"
+      ],
+      "answer": "£60",
+      "explanation": "To go from dollars back to pounds, divide: 75 ÷ 1.25 = 60."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-027",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 5,
+    "question": "A phone drops from £250 to £200. What is the percentage decrease?",
+    "options": [
+      "80%",
+      "20%",
+      "50%",
+      "25%"
+    ],
+    "answer": "20%",
+    "explanation": "It fell by £50. 50 out of the original 250 is 1/5, which is 20%.",
+    "hint": "Compare the drop with the original price.",
+    "variant": {
+      "question": "A bike drops from £80 to £60. What is the percentage decrease?",
+      "options": [
+        "33%",
+        "20%",
+        "25%",
+        "75%"
+      ],
+      "answer": "25%",
+      "explanation": "It fell by £20. 20 out of the original 80 is 1/4, which is 25%."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-028",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 5,
+    "question": "What are all the solutions of x² = 81?",
+    "options": [
+      "x = 81 or x = -81",
+      "x = 9 only",
+      "x = 9 or x = -9",
+      "x = 40.5"
+    ],
+    "answer": "x = 9 or x = -9",
+    "explanation": "9 x 9 = 81, and -9 x -9 = 81 as well.",
+    "hint": "A negative times a negative is positive.",
+    "variant": {
+      "question": "What are all the solutions of x² = 49?",
+      "options": [
+        "x = 24.5",
+        "x = 7 or x = -7",
+        "x = 7 only",
+        "x = 49 or x = -49"
+      ],
+      "answer": "x = 7 or x = -7",
+      "explanation": "7 x 7 = 49, and -7 x -7 = 49 as well."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-029",
+    "subject": "maths",
+    "topic": "surface-area",
+    "level": 5,
+    "question": "A cube has sides of 4 cm. What is its total surface area?",
+    "options": [
+      "16 cm²",
+      "48 cm²",
+      "64 cm²",
+      "96 cm²"
+    ],
+    "answer": "96 cm²",
+    "explanation": "Each face is 4 x 4 = 16 cm², and there are 6 faces. 6 x 16 = 96.",
+    "hint": "How many faces does a cube have?",
+    "variant": {
+      "question": "A cube has sides of 5 cm. What is its total surface area?",
+      "options": [
+        "25 cm²",
+        "150 cm²",
+        "125 cm²",
+        "100 cm²"
+      ],
+      "answer": "150 cm²",
+      "explanation": "Each face is 5 x 5 = 25 cm², and there are 6 faces. 6 x 25 = 150."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-030",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 5,
+    "question": "Factorise 12x² + 8x fully.",
+    "options": [
+      "2x(6x + 4)",
+      "4(3x² + 2x)",
+      "4x(3x + 8)",
+      "4x(3x + 2)"
+    ],
+    "answer": "4x(3x + 2)",
+    "explanation": "4 and x go into both parts. 4x x 3x = 12x² and 4x x 2 = 8x.",
+    "hint": "Take out the biggest number and an x.",
+    "variant": {
+      "question": "Factorise 10x² + 15x fully.",
+      "options": [
+        "x(10x + 15)",
+        "5x(2x + 15)",
+        "5x(2x + 3)",
+        "5(2x² + 3x)"
+      ],
+      "answer": "5x(2x + 3)",
+      "explanation": "5 and x go into both parts. 5x x 2x = 10x² and 5x x 3 = 15x."
+    },
+    "checkBy": null
+  }
+]

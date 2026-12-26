@@ -1,0 +1,342 @@
+[
+  {
+    "id": "international-football-l6-001",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Who scored 10 goals for West Germany at the 1970 World Cup?",
+    "options": [
+      "Franz Beckenbauer",
+      "Gerd Müller",
+      "Helmut Rahn",
+      "Uwe Seeler"
+    ],
+    "answer": "Gerd Müller",
+    "explanation": "He also scored the winner in the 1974 final. His 14 World Cup goals were a record until 2006.",
+    "hint": "He was nicknamed 'Der Bomber'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-002",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Which Portugal striker scored nine goals at the 1966 World Cup?",
+    "options": [
+      "Mário Coluna",
+      "Luís Figo",
+      "Pauleta",
+      "Eusébio"
+    ],
+    "answer": "Eusébio",
+    "explanation": "Four of them came against North Korea, who had been 3-0 up.",
+    "hint": "He was nicknamed the 'Black Panther'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-003",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Which team knocked Italy out of the 1966 World Cup in a huge shock?",
+    "options": [
+      "North Korea",
+      "Chile",
+      "Japan",
+      "South Korea"
+    ],
+    "answer": "North Korea",
+    "explanation": "They won 1-0 at Middlesbrough's Ayresome Park, where local fans took them to their hearts.",
+    "hint": "They're from Asia.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-004",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Which Italian scored a hat-trick against Brazil in 1982 and won the Golden Boot?",
+    "options": [
+      "Roberto Baggio",
+      "Dino Zoff",
+      "Paolo Rossi",
+      "Marco Tardelli"
+    ],
+    "answer": "Paolo Rossi",
+    "explanation": "He'd only just come back from a two-year ban. Italy went on to win the World Cup.",
+    "hint": "He shares a surname with a motorbike champion.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-005",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "What was unusual about the last match of the 1950 World Cup?",
+    "options": [
+      "It had two referees",
+      "There was no official final",
+      "It was replayed three times",
+      "It was played in snow"
+    ],
+    "answer": "There was no official final",
+    "explanation": "The last four teams played a mini league. Uruguay beat Brazil in a match that happened to decide it.",
+    "hint": "The last four teams were in a group.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-006",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Who was the first person to win the World Cup as both a player and a manager?",
+    "options": [
+      "Pelé",
+      "Franz Beckenbauer",
+      "Didier Deschamps",
+      "Mário Zagallo"
+    ],
+    "answer": "Mário Zagallo",
+    "explanation": "He won as a player in 1958 and 1962, and managed the 1970 team. The other two did it later.",
+    "hint": "He was Brazilian.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-007",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Which Colombian defender was killed days after scoring an own goal at the 1994 World Cup?",
+    "options": [
+      "Andrés Escobar",
+      "René Higuita",
+      "Carlos Valderrama",
+      "Faustino Asprilla"
+    ],
+    "answer": "Andrés Escobar",
+    "explanation": "He was shot in Medellín. A statue there remembers him, and his calm, fair way of playing.",
+    "hint": "Fans called him 'the Gentleman of Football'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-008",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Who was the oldest player to win a World Cup, aged 40 in 1982?",
+    "options": [
+      "Lev Yashin",
+      "Peter Shilton",
+      "Dino Zoff",
+      "Gianluigi Buffon"
+    ],
+    "answer": "Dino Zoff",
+    "explanation": "He was Italy's goalkeeper and captain. He'd also won the 1968 Euros.",
+    "hint": "He was a goalkeeper.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l6-009",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Which goalkeeper is the only one to win the World Cup's Golden Ball, in 2002?",
+    "options": [
+      "Iker Casillas",
+      "Oliver Kahn",
+      "Manuel Neuer",
+      "Gianluigi Buffon"
+    ],
+    "answer": "Oliver Kahn",
+    "explanation": "He let in only one goal before the final, but then made a mistake that helped Brazil to win.",
+    "hint": "He was German.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l6-010",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "What happened to goalkeeper Moacir Barbosa after Brazil lost in 1950?",
+    "options": [
+      "He was blamed for the rest of his life",
+      "He moved to Uruguay and played for them",
+      "He was made captain and won it in 1958",
+      "He was banned from football for life"
+    ],
+    "answer": "He was blamed for the rest of his life",
+    "explanation": "He said in 2000 that the longest prison sentence in Brazil was 30 years, but he'd served 50.",
+    "hint": "Brazil found it hard to forgive.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-011",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "In 1982, which two teams seemed happy with a 1-0 result that knocked out Algeria?",
+    "options": [
+      "Spain and France",
+      "Brazil and Argentina",
+      "West Germany and Austria",
+      "Italy and Poland"
+    ],
+    "answer": "West Germany and Austria",
+    "explanation": "It's called the Disgrace of Gijón. Since then, the last group matches kick off at the same time.",
+    "hint": "They're neighbours who both speak German.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-012",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 6,
+    "question": "How was the semi-final between Italy and the Soviet Union decided at Euro 1968?",
+    "options": [
+      "Number of corners",
+      "A coin toss",
+      "A golden goal",
+      "Penalties"
+    ],
+    "answer": "A coin toss",
+    "explanation": "It was 0-0 after extra time and shoot-outs hadn't come in yet. Italy won the toss, then the tournament.",
+    "hint": "There were no shoot-outs yet.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-013",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 6,
+    "question": "Who scored Portugal's winner in the Euro 2016 final after coming on as a substitute?",
+    "options": [
+      "Ricardo Quaresma",
+      "Nani",
+      "Renato Sanches",
+      "Eder"
+    ],
+    "answer": "Eder",
+    "explanation": "Cristiano Ronaldo had gone off injured early on. The shot from 25 yards beat France in extra time.",
+    "hint": "Ronaldo was off injured, so it wasn't him.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-014",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "Who scored the 'ghost goal' against Germany in 2010 that wasn't given?",
+    "options": [
+      "Wayne Rooney",
+      "Steven Gerrard",
+      "Frank Lampard",
+      "Jermain Defoe"
+    ],
+    "answer": "Frank Lampard",
+    "explanation": "The ball bounced well over the line. It helped persuade FIFA to bring in goal-line technology.",
+    "hint": "He's Chelsea's record scorer.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-015",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "Who was England's manager when they reached the 1990 World Cup semi-final?",
+    "options": [
+      "Graham Taylor",
+      "Bobby Robson",
+      "Terry Venables",
+      "Ron Greenwood"
+    ],
+    "answer": "Bobby Robson",
+    "explanation": "He'd also won the FA Cup and UEFA Cup with Ipswich Town. He left after the tournament.",
+    "hint": "He later managed Newcastle United.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-016",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "Which country did England lose to at the 'Wally with the Brolly' match in 2007?",
+    "options": [
+      "Croatia",
+      "Israel",
+      "Macedonia",
+      "Russia"
+    ],
+    "answer": "Croatia",
+    "explanation": "The 3-2 defeat at Wembley meant England missed Euro 2008. Steve McClaren had stood under an umbrella.",
+    "hint": "Their shirts are red and white checks.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-017",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 6,
+    "question": "Who scored a hat-trick in the first 16 minutes of the 2015 Women's World Cup final?",
+    "options": [
+      "Abby Wambach",
+      "Carli Lloyd",
+      "Megan Rapinoe",
+      "Alex Morgan"
+    ],
+    "answer": "Carli Lloyd",
+    "explanation": "Her third was a shot from the halfway line. The USA beat Japan 5-2.",
+    "hint": "She's American.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-018",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 6,
+    "question": "Which country won the second Women's World Cup, in 1995?",
+    "options": [
+      "Sweden",
+      "Germany",
+      "Norway",
+      "China"
+    ],
+    "answer": "Norway",
+    "explanation": "They beat Germany 2-0 in the final. They'd lost the first final to the USA in 1991.",
+    "hint": "It's in Scandinavia.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-019",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 6,
+    "question": "Which country won the 2012 Africa Cup of Nations, near where its team had died in a 1993 plane crash?",
+    "options": [
+      "Zambia",
+      "Ivory Coast",
+      "Gabon",
+      "Mali"
+    ],
+    "answer": "Zambia",
+    "explanation": "The final was in Libreville, Gabon, close to the crash site. They won it on penalties.",
+    "hint": "It's in southern Africa and is known for the Victoria Falls.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-020",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 6,
+    "question": "Which team won the football gold medal at the 1952 Olympics and were unbeaten for four years?",
+    "options": [
+      "Austria",
+      "Brazil",
+      "Soviet Union",
+      "Hungary"
+    ],
+    "answer": "Hungary",
+    "explanation": "They were called the Mighty Magyars. Their run ended in the 1954 World Cup final.",
+    "hint": "Ferenc Puskás was their captain.",
+    "checkBy": null
+  }
+]

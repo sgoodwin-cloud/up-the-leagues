@@ -1,0 +1,342 @@
+[
+  {
+    "id": "european-football-l5-001",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Which club has lost the most European Cup and Champions League finals?",
+    "options": [
+      "Juventus",
+      "Bayern Munich",
+      "Liverpool",
+      "Benfica"
+    ],
+    "answer": "Juventus",
+    "explanation": "They've lost seven and won two, in 1985 and 1996.",
+    "hint": "They're from Turin.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l5-002",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Where was the 2005 final, when Liverpool came back from 3-0 down?",
+    "options": [
+      "Rome",
+      "Istanbul",
+      "Moscow",
+      "Athens"
+    ],
+    "answer": "Istanbul",
+    "explanation": "It's often called the Miracle of Istanbul. Liverpool won on penalties.",
+    "hint": "The match is often called the 'Miracle of' this city.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-003",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Which two Spanish clubs met in the 2014 and 2016 Champions League finals?",
+    "options": [
+      "Barcelona and Valencia",
+      "Atlético Madrid and Sevilla",
+      "Real Madrid and Atlético Madrid",
+      "Barcelona and Real Madrid"
+    ],
+    "answer": "Real Madrid and Atlético Madrid",
+    "explanation": "Real won both, once in extra time and once on penalties.",
+    "hint": "They're from the same city.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-004",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Which two clubs met in the first all-German Champions League final, in 2013?",
+    "options": [
+      "Bayer Leverkusen and Werder Bremen",
+      "Bayern Munich and Borussia Dortmund",
+      "Bayern Munich and Schalke 04",
+      "Borussia Dortmund and Hamburg"
+    ],
+    "answer": "Bayern Munich and Borussia Dortmund",
+    "explanation": "Arjen Robben scored Bayern's winner in the 89th minute at Wembley.",
+    "hint": "One of them wears yellow.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-005",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Which Spanish club lost the Champions League final in both 2000 and 2001?",
+    "options": [
+      "Barcelona",
+      "Valencia",
+      "Sevilla",
+      "Atlético Madrid"
+    ],
+    "answer": "Valencia",
+    "explanation": "They lost to Real Madrid, then to Bayern Munich on penalties.",
+    "hint": "It's also the name of a type of orange.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-006",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Who scored both goals when AC Milan beat Liverpool in the 2007 final?",
+    "options": [
+      "Andriy Shevchenko",
+      "Paolo Maldini",
+      "Kaká",
+      "Filippo Inzaghi"
+    ],
+    "answer": "Filippo Inzaghi",
+    "explanation": "Milan won 2-1 in Athens, two years after losing to Liverpool in Istanbul.",
+    "hint": "His brother Simone is a well-known manager.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-007",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Which club won the European Cup in 1977, 1978, 1981 and 1984?",
+    "options": [
+      "Liverpool",
+      "Juventus",
+      "Bayern Munich",
+      "Nottingham Forest"
+    ],
+    "answer": "Liverpool",
+    "explanation": "They won all their first four finals. English clubs won seven of the eight cups from 1977 to 1984.",
+    "hint": "They're an English club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-008",
+    "subject": "european-football",
+    "topic": "semi-finals",
+    "level": 5,
+    "question": "Which team scored a 96th-minute winner at Ajax in 2019 to reach the Champions League final?",
+    "options": [
+      "Tottenham Hotspur",
+      "Liverpool",
+      "Barcelona",
+      "Chelsea"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "Lucas Moura scored all three goals in the second half. They'd been 3-0 down over the two matches.",
+    "hint": "Lucas Moura got a hat-trick.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-009",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which club won the European Cup in 1974, 1975 and 1976?",
+    "options": [
+      "Ajax",
+      "Bayern Munich",
+      "Borussia Mönchengladbach",
+      "Real Madrid"
+    ],
+    "answer": "Bayern Munich",
+    "explanation": "Franz Beckenbauer was the captain and Gerd Müller scored the goals.",
+    "hint": "Franz Beckenbauer was the captain.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-010",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which club won the European Cup in 1961 and 1962, but has lost every European final since?",
+    "options": [
+      "Feyenoord",
+      "Porto",
+      "Ajax",
+      "Benfica"
+    ],
+    "answer": "Benfica",
+    "explanation": "People blame a curse from their old manager, Béla Guttmann, who left after being refused a pay rise.",
+    "hint": "Eusébio played for them.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-011",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which German club was relegated for the first time in 2018, after 55 seasons without a break in the Bundesliga?",
+    "options": [
+      "Schalke 04",
+      "VfB Stuttgart",
+      "Hamburg",
+      "Werder Bremen"
+    ],
+    "answer": "Hamburg",
+    "explanation": "A clock in the stadium had counted every second since the league began.",
+    "hint": "They're from a big port in northern Germany.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-012",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Swedish striker won league titles with Ajax, Inter, Barcelona, AC Milan and PSG?",
+    "options": [
+      "Alexander Isak",
+      "Freddie Ljungberg",
+      "Henrik Larsson",
+      "Zlatan Ibrahimović"
+    ],
+    "answer": "Zlatan Ibrahimović",
+    "explanation": "He never won the Champions League, even though he played for so many big clubs.",
+    "hint": "He often talks about himself in the third person.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-013",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Brazilian won the Ballon d'Or in 2007, before Messi and Ronaldo won the next ten?",
+    "options": [
+      "Rivaldo",
+      "Ronaldinho",
+      "Kaká",
+      "Neymar"
+    ],
+    "answer": "Kaká",
+    "explanation": "He'd just won the Champions League with AC Milan.",
+    "hint": "He played for AC Milan.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-014",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 5,
+    "question": "Who broke Messi and Ronaldo's run by winning the 2018 Ballon d'Or?",
+    "options": [
+      "Luka Modrić",
+      "Kylian Mbappé",
+      "Andrés Iniesta",
+      "Antoine Griezmann"
+    ],
+    "answer": "Luka Modrić",
+    "explanation": "He won the Champions League with Real Madrid and reached the World Cup final with Croatia.",
+    "hint": "He's from Croatia.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-015",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 5,
+    "question": "Who won three Ballons d'Or in a row, from 1983 to 1985, with Juventus?",
+    "options": [
+      "Paolo Rossi",
+      "Roberto Baggio",
+      "Zinedine Zidane",
+      "Michel Platini"
+    ],
+    "answer": "Michel Platini",
+    "explanation": "The midfielder was Serie A's top scorer in all three seasons as well.",
+    "hint": "He's French.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-016",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 5,
+    "question": "Which club did Barcelona sell Luís Figo to in 2000, which made their fans furious?",
+    "options": [
+      "Atlético Madrid",
+      "Real Madrid",
+      "Inter",
+      "Juventus"
+    ],
+    "answer": "Real Madrid",
+    "explanation": "When he went back, someone threw a pig's head onto the pitch.",
+    "hint": "It's Barcelona's biggest rival.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-017",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 5,
+    "question": "Which Welsh player became the world's most expensive when Real Madrid signed him in 2013?",
+    "options": [
+      "Ryan Giggs",
+      "Aaron Ramsey",
+      "Gareth Bale",
+      "Ian Rush"
+    ],
+    "answer": "Gareth Bale",
+    "explanation": "He came from Tottenham for about £85 million and won five Champions Leagues.",
+    "hint": "He loves golf.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-018",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 5,
+    "question": "Which club's home ground is the Velodrome, which once had a cycling track?",
+    "options": [
+      "Lyon",
+      "Monaco",
+      "Lille",
+      "Marseille"
+    ],
+    "answer": "Marseille",
+    "explanation": "It's the biggest club ground in France.",
+    "hint": "This club is from the south coast of France.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-019",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 5,
+    "question": "Which club plays at the Estádio do Dragão, the Stadium of the Dragon?",
+    "options": [
+      "Sporting CP",
+      "Benfica",
+      "Braga",
+      "Porto"
+    ],
+    "answer": "Porto",
+    "explanation": "It opened in 2003, ready for Euro 2004.",
+    "hint": "The city shares its name with a type of wine.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-020",
+    "subject": "european-football",
+    "topic": "rules",
+    "level": 5,
+    "question": "What did UEFA scrap in 2021 for its club competitions?",
+    "options": [
+      "Yellow cards",
+      "The away goals rule",
+      "Extra time",
+      "Penalty shoot-outs"
+    ],
+    "answer": "The away goals rule",
+    "explanation": "Away goals used to count as the tie-breaker if a two-legged match finished level.",
+    "hint": "It helped the team that scored on their travels.",
+    "checkBy": null
+  }
+]

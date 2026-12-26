@@ -168,5 +168,175 @@
     "explanation": "After Charles I was executed, England became a republic. Oliver Cromwell led it as Lord Protector from 1653 to 1658.",
     "hint": "Think about what happened to Charles I in 1649.",
     "checkBy": null
+  },
+  {
+    "id": "history-l4-011",
+    "subject": "history",
+    "topic": "romans",
+    "level": 4,
+    "question": "Why did the Romans build long, straight roads in Britain?",
+    "options": [
+      "To keep out the sea",
+      "To race chariots",
+      "So soldiers could move quickly",
+      "To mark the edges of farms"
+    ],
+    "answer": "So soldiers could move quickly",
+    "explanation": "Roads let the army get to trouble fast. Traders used them as well.",
+    "hint": "Who needed to get about in a hurry?",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-012",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 4,
+    "question": "What was a medieval guild?",
+    "options": [
+      "A court that punished thieves in a town",
+      "A tax paid to the lord of a village",
+      "A band of soldiers hired by a lord",
+      "A group that controlled a craft or trade in a town"
+    ],
+    "answer": "A group that controlled a craft or trade in a town",
+    "explanation": "Guilds set prices and standards, and trained young workers called apprentices.",
+    "hint": "Think of bakers and weavers teaming up.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-013",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 4,
+    "question": "How did William I mainly keep control of England after 1066?",
+    "options": [
+      "He paid the English to like him",
+      "He built castles and gave land to loyal Normans",
+      "He let everyone vote",
+      "He moved everybody to Normandy"
+    ],
+    "answer": "He built castles and gave land to loyal Normans",
+    "explanation": "Castles let a few Normans watch over many English people.",
+    "hint": "What did the Normans build all over England?",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-014",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 4,
+    "question": "What did Henry VIII become in 1534?",
+    "options": [
+      "Archbishop of Canterbury",
+      "Lord Protector of England",
+      "Supreme Head of the Church of England",
+      "Holy Roman Emperor"
+    ],
+    "answer": "Supreme Head of the Church of England",
+    "explanation": "The Act of Supremacy put him in charge of the Church in place of the Pope.",
+    "hint": "It took power away from the Pope.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-015",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 4,
+    "question": "Which king was invited back to rule in 1660?",
+    "options": [
+      "James I",
+      "Charles II",
+      "William III",
+      "Charles I"
+    ],
+    "answer": "Charles II",
+    "explanation": "This is called the Restoration. His father, Charles I, had been executed in 1649.",
+    "hint": "He had the same name as his father.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-016",
+    "subject": "history",
+    "topic": "empire",
+    "level": 4,
+    "question": "What did the East India Company trade in when it began?",
+    "options": [
+      "Coal and iron",
+      "Oil and cars",
+      "Spices, cotton and silk",
+      "Gold from Australia"
+    ],
+    "answer": "Spices, cotton and silk",
+    "explanation": "It was set up in 1600. It later ruled large parts of India with its own army.",
+    "hint": "Think of things people wanted from Asia.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-017",
+    "subject": "history",
+    "topic": "industry",
+    "level": 4,
+    "question": "Who invented the spinning jenny, which spun many threads at once?",
+    "options": [
+      "Isambard Kingdom Brunel",
+      "George Stephenson",
+      "James Watt",
+      "James Hargreaves"
+    ],
+    "answer": "James Hargreaves",
+    "explanation": "He came up with it in Lancashire in the 1760s.",
+    "hint": "He shares a first name with the steam engine man.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-018",
+    "subject": "history",
+    "topic": "industry",
+    "level": 4,
+    "question": "Which railway, opened in 1830, was the first to run all its trains between two cities by steam to a timetable?",
+    "options": [
+      "London and Brighton",
+      "Liverpool and Manchester",
+      "London and Birmingham",
+      "Stockton and Darlington"
+    ],
+    "answer": "Liverpool and Manchester",
+    "explanation": "Stephenson's Rocket won the trials to pick its engines.",
+    "hint": "Both cities are in the north-west.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-019",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 4,
+    "question": "Why did soldiers dig trenches on the Western Front?",
+    "options": [
+      "To stop tanks from crossing their land",
+      "To tunnel into enemy towns",
+      "To store food through the winter",
+      "To shelter from machine guns and shells"
+    ],
+    "answer": "To shelter from machine guns and shells",
+    "explanation": "Modern guns made open ground deadly, so both sides dug in and neither could move far.",
+    "hint": "What would hit you if you stood in the open?",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-020",
+    "subject": "history",
+    "topic": "sources",
+    "level": 4,
+    "question": "A diary from 1666 describes the Great Fire of London. Who wrote the most famous one?",
+    "options": [
+      "Christopher Wren",
+      "Samuel Pepys",
+      "William Shakespeare",
+      "Isaac Newton"
+    ],
+    "answer": "Samuel Pepys",
+    "explanation": "He even buried his wine and Parmesan cheese to save them.",
+    "hint": "His surname sounds like 'peeps'.",
+    "checkBy": null
   }
 ]

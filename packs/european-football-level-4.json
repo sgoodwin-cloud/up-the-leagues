@@ -168,5 +168,175 @@
     "explanation": "Real Madrid beat Bayer Leverkusen 2-1 in Glasgow. Zidane later won it three times as their manager.",
     "hint": "He later managed the club.",
     "checkBy": null
+  },
+  {
+    "id": "european-football-l4-011",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 4,
+    "question": "Which club beat Liverpool in both the 2018 and 2022 Champions League finals?",
+    "options": [
+      "Real Madrid",
+      "Bayern Munich",
+      "AC Milan",
+      "Barcelona"
+    ],
+    "answer": "Real Madrid",
+    "explanation": "It was 3-1 in Kyiv in 2018 and 1-0 in Paris in 2022.",
+    "hint": "They play in white.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-012",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 4,
+    "question": "Which club won the 2020 Champions League, after beating Barcelona 8-2 on the way?",
+    "options": [
+      "Chelsea",
+      "Paris Saint-Germain",
+      "Liverpool",
+      "Bayern Munich"
+    ],
+    "answer": "Bayern Munich",
+    "explanation": "They beat PSG 1-0 in the final, which was played in an empty stadium because of Covid.",
+    "hint": "They're from Germany.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-013",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 4,
+    "question": "Who managed Barcelona when they won the Champions League in 2009 and 2011?",
+    "options": [
+      "José Mourinho",
+      "Luis Enrique",
+      "Frank Rijkaard",
+      "Pep Guardiola"
+    ],
+    "answer": "Pep Guardiola",
+    "explanation": "He'd also won the European Cup with Barcelona as a player, in 1992.",
+    "hint": "He later moved to Manchester.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-014",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which city are Sporting CP and Benfica both from?",
+    "options": [
+      "Porto",
+      "Seville",
+      "Madrid",
+      "Lisbon"
+    ],
+    "answer": "Lisbon",
+    "explanation": "Their match is called the Derby de Lisboa.",
+    "hint": "It's a capital city.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-015",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club is nicknamed the 'Old Lady' of Italian football?",
+    "options": [
+      "Juventus",
+      "Napoli",
+      "AC Milan",
+      "Roma"
+    ],
+    "answer": "Juventus",
+    "explanation": "It's an odd nickname, as 'Juventus' comes from the Latin word for youth.",
+    "hint": "They play in Turin.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-016",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club did Diego Maradona lead to its first two Italian titles, in 1987 and 1990?",
+    "options": [
+      "Napoli",
+      "Juventus",
+      "Roma",
+      "Inter"
+    ],
+    "answer": "Napoli",
+    "explanation": "Their stadium is now named after him.",
+    "hint": "The city is famous for pizza.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-017",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Which striker left Tottenham to join Bayern Munich in 2023?",
+    "options": [
+      "Gareth Bale",
+      "Son Heung-min",
+      "Harry Kane",
+      "Dele Alli"
+    ],
+    "answer": "Harry Kane",
+    "explanation": "He scored 36 league goals in his first season in Germany.",
+    "hint": "He's Tottenham's record goalscorer.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-018",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Who won the Ballon d'Or in 2008, 2013, 2014, 2016 and 2017?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Luka Modrić",
+      "Lionel Messi",
+      "Kaká"
+    ],
+    "answer": "Cristiano Ronaldo",
+    "explanation": "Lionel Messi won it in most of the years in between.",
+    "hint": "He's from Portugal.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-019",
+    "subject": "european-football",
+    "topic": "leagues",
+    "level": 4,
+    "question": "Which country's top league is called the Primeira Liga?",
+    "options": [
+      "Spain",
+      "Italy",
+      "Portugal",
+      "Brazil"
+    ],
+    "answer": "Portugal",
+    "explanation": "Benfica, Porto and Sporting have won nearly all the titles between them.",
+    "hint": "Benfica play in it.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-020",
+    "subject": "european-football",
+    "topic": "derbies",
+    "level": 4,
+    "question": "Fenerbahçe and Galatasaray are rivals in which city?",
+    "options": [
+      "Belgrade",
+      "Athens",
+      "Istanbul",
+      "Ankara"
+    ],
+    "answer": "Istanbul",
+    "explanation": "One club is on the city's Asian side and the other is on its European side.",
+    "hint": "It's the biggest city in Turkey.",
+    "checkBy": null
   }
 ]

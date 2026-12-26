@@ -278,5 +278,565 @@
       "explanation": "The volume is 40 x 25 x 20 = 20,000 cm³. Divide by 1,000 to get 20 litres."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l4-011",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 4,
+    "question": "Solve 2(x + 3) = 16.",
+    "options": [
+      "x = 11",
+      "x = 5",
+      "x = 8",
+      "x = 6.5"
+    ],
+    "answer": "x = 5",
+    "explanation": "Divide both sides by 2 to get x + 3 = 8, so x = 5.",
+    "hint": "What must the bracket be worth?",
+    "variant": {
+      "question": "Solve 3(x + 2) = 24.",
+      "options": [
+        "x = 22",
+        "x = 10",
+        "x = 6",
+        "x = 8"
+      ],
+      "answer": "x = 6",
+      "explanation": "Divide both sides by 3 to get x + 2 = 8, so x = 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-012",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 4,
+    "question": "Expand and simplify 2(x + 5) + 3x.",
+    "options": [
+      "5x + 5",
+      "6x + 10",
+      "5x + 10",
+      "15x"
+    ],
+    "answer": "5x + 10",
+    "explanation": "2(x + 5) is 2x + 10. Add 3x to get 5x + 10.",
+    "hint": "Multiply everything in the bracket by 2 first.",
+    "variant": {
+      "question": "Expand and simplify 4(x + 2) + x.",
+      "options": [
+        "5x + 2",
+        "4x + 8",
+        "13x",
+        "5x + 8"
+      ],
+      "answer": "5x + 8",
+      "explanation": "4(x + 2) is 4x + 8. Add x to get 5x + 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-013",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 4,
+    "question": "Factorise 6x + 9.",
+    "options": [
+      "3(2x + 3)",
+      "6(x + 3)",
+      "3(2x + 9)",
+      "3(3x + 2)"
+    ],
+    "answer": "3(2x + 3)",
+    "explanation": "3 goes into both 6 and 9. 3 x 2x = 6x and 3 x 3 = 9.",
+    "hint": "What is the biggest number that goes into both 6 and 9?",
+    "variant": {
+      "question": "Factorise 8x + 12.",
+      "options": [
+        "4(3x + 2)",
+        "4(2x + 3)",
+        "4(2x + 12)",
+        "8(x + 4)"
+      ],
+      "answer": "4(2x + 3)",
+      "explanation": "4 goes into both 8 and 12. 4 x 2x = 8x and 4 x 3 = 12."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-014",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 4,
+    "question": "What is the 20th term of 7, 11, 15, 19, ...?",
+    "options": [
+      "99",
+      "83",
+      "80",
+      "87"
+    ],
+    "answer": "83",
+    "explanation": "It goes up in 4s, so the nth term is 4n + 3. When n = 20, that's 80 + 3 = 83.",
+    "hint": "Find the nth term first.",
+    "variant": {
+      "question": "What is the 20th term of 5, 8, 11, 14, ...?",
+      "options": [
+        "62",
+        "100",
+        "60",
+        "65"
+      ],
+      "answer": "62",
+      "explanation": "It goes up in 3s, so the nth term is 3n + 2. When n = 20, that's 60 + 2 = 62."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-015",
+    "subject": "maths",
+    "topic": "factors",
+    "level": 4,
+    "question": "You have 24 red pens and 36 blue pens. What is the largest number of identical packs you can make, using them all?",
+    "options": [
+      "4",
+      "6",
+      "60",
+      "12"
+    ],
+    "answer": "12",
+    "explanation": "12 is the highest common factor of 24 and 36. Each pack has 2 red and 3 blue.",
+    "hint": "The number of packs has to divide into both 24 and 36.",
+    "variant": {
+      "question": "You have 18 apples and 30 pears. What is the largest number of identical bags you can make, using them all?",
+      "options": [
+        "3",
+        "48",
+        "6",
+        "9"
+      ],
+      "answer": "6",
+      "explanation": "6 is the highest common factor of 18 and 30. Each bag has 3 apples and 5 pears."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-016",
+    "subject": "maths",
+    "topic": "multiples",
+    "level": 4,
+    "question": "One bus leaves every 12 minutes and another every 15 minutes. They leave together at 9:00. When do they next leave together?",
+    "options": [
+      "10:00",
+      "12:00",
+      "9:30",
+      "9:27"
+    ],
+    "answer": "10:00",
+    "explanation": "60 is the lowest common multiple of 12 and 15, so it's 60 minutes later.",
+    "hint": "Find the first number in both the 12 and 15 times tables.",
+    "variant": {
+      "question": "One light flashes every 8 seconds and another every 10 seconds. They flash together. How long until they next do?",
+      "options": [
+        "40 seconds",
+        "18 seconds",
+        "20 seconds",
+        "80 seconds"
+      ],
+      "answer": "40 seconds",
+      "explanation": "40 is the lowest common multiple of 8 and 10."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-017",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 4,
+    "question": "What is 2 1/2 + 1 3/4?",
+    "options": [
+      "3 1/4",
+      "4 1/2",
+      "4 1/4",
+      "3 4/6"
+    ],
+    "answer": "4 1/4",
+    "explanation": "2 + 1 = 3, and 1/2 + 3/4 = 1 1/4. Together that's 4 1/4.",
+    "hint": "Add the whole numbers and the fractions separately.",
+    "variant": {
+      "question": "What is 3 2/3 + 1 1/2?",
+      "options": [
+        "5 1/3",
+        "5 1/6",
+        "4 1/6",
+        "4 3/5"
+      ],
+      "answer": "5 1/6",
+      "explanation": "3 + 1 = 4, and 2/3 + 1/2 = 4/6 + 3/6 = 1 1/6. Together that's 5 1/6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-018",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 4,
+    "question": "What is 1 1/2 x 2/5?",
+    "options": [
+      "3/5",
+      "1 1/5",
+      "1 9/10",
+      "2/10"
+    ],
+    "answer": "3/5",
+    "explanation": "1 1/2 is 3/2. Then 3/2 x 2/5 = 6/10, which simplifies to 3/5.",
+    "hint": "Change 1 1/2 into a top-heavy fraction first.",
+    "variant": {
+      "question": "What is 2 1/4 x 2/3?",
+      "options": [
+        "2 1/6",
+        "2/3",
+        "1 1/2",
+        "2 11/12"
+      ],
+      "answer": "1 1/2",
+      "explanation": "2 1/4 is 9/4. Then 9/4 x 2/3 = 18/12, which simplifies to 1 1/2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-019",
+    "subject": "maths",
+    "topic": "money",
+    "level": 4,
+    "question": "Juice comes in packs of 6 for £2.10 or 8 for £2.64. What is the lowest price per carton?",
+    "options": [
+      "35p",
+      "54p",
+      "34p",
+      "33p"
+    ],
+    "answer": "33p",
+    "explanation": "£2.10 ÷ 6 = 35p and £2.64 ÷ 8 = 33p, so the pack of 8 is better value.",
+    "hint": "Work out the cost of one carton in each pack.",
+    "variant": {
+      "question": "Pens come in packs of 4 for £1.80 or 10 for £4.20. What is the lowest price per pen?",
+      "options": [
+        "42p",
+        "44p",
+        "24p",
+        "45p"
+      ],
+      "answer": "42p",
+      "explanation": "£1.80 ÷ 4 = 45p and £4.20 ÷ 10 = 42p, so the pack of 10 is better value."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-020",
+    "subject": "maths",
+    "topic": "area",
+    "level": 4,
+    "question": "A parallelogram has a base of 9 cm, a slanted side of 7 cm and a height of 6 cm. What is its area?",
+    "options": [
+      "42 cm²",
+      "63 cm²",
+      "54 cm²",
+      "27 cm²"
+    ],
+    "answer": "54 cm²",
+    "explanation": "The area is base x height, so 9 x 6 = 54. The slanted side isn't needed.",
+    "hint": "You need the height that goes straight up, not the slanted side.",
+    "variant": {
+      "question": "A parallelogram has a base of 12 cm, a slanted side of 6 cm and a height of 5 cm. What is its area?",
+      "options": [
+        "60 cm²",
+        "360 cm²",
+        "30 cm²",
+        "72 cm²"
+      ],
+      "answer": "60 cm²",
+      "explanation": "The area is base x height, so 12 x 5 = 60. The slanted side isn't needed."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-021",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 4,
+    "question": "A circle has a diameter of 10 cm. What is its circumference? Use 3.14 for π.",
+    "options": [
+      "78.5 cm",
+      "31.4 cm",
+      "13.14 cm",
+      "62.8 cm"
+    ],
+    "answer": "31.4 cm",
+    "explanation": "Circumference = π x diameter, so 3.14 x 10 = 31.4.",
+    "hint": "The circumference is π times the diameter.",
+    "variant": {
+      "question": "A circle has a diameter of 20 cm. What is its circumference? Use 3.14 for π.",
+      "options": [
+        "62.8 cm",
+        "125.6 cm",
+        "314 cm",
+        "23.14 cm"
+      ],
+      "answer": "62.8 cm",
+      "explanation": "Circumference = π x diameter, so 3.14 x 20 = 62.8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-022",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 4,
+    "question": "A straight line crosses two parallel lines. The bigger angles it makes are all 112°. What are the smaller ones?",
+    "options": [
+      "112°",
+      "68°",
+      "22°",
+      "78°"
+    ],
+    "answer": "68°",
+    "explanation": "A bigger and a smaller angle sit together on a straight line, so they add up to 180°. 180 - 112 = 68.",
+    "hint": "Angles on a straight line add up to 180°.",
+    "variant": {
+      "question": "A straight line crosses two parallel lines. The bigger angles it makes are all 125°. What are the smaller ones?",
+      "options": [
+        "55°",
+        "65°",
+        "125°",
+        "35°"
+      ],
+      "answer": "55°",
+      "explanation": "A bigger and a smaller angle sit together on a straight line, so they add up to 180°. 180 - 125 = 55."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-023",
+    "subject": "maths",
+    "topic": "speed",
+    "level": 4,
+    "question": "A coach travels 150 km in 2 and a half hours. What is its average speed?",
+    "options": [
+      "375 km/h",
+      "50 km/h",
+      "60 km/h",
+      "75 km/h"
+    ],
+    "answer": "60 km/h",
+    "explanation": "Speed = distance ÷ time, so 150 ÷ 2.5 = 60.",
+    "hint": "How far does it go in half an hour?",
+    "variant": {
+      "question": "A cyclist rides 70 km in 3 and a half hours. What is their average speed?",
+      "options": [
+        "245 km/h",
+        "23 km/h",
+        "20 km/h",
+        "35 km/h"
+      ],
+      "answer": "20 km/h",
+      "explanation": "Speed = distance ÷ time, so 70 ÷ 3.5 = 20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-024",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 4,
+    "question": "A ticket goes up from £40 to £50. What is the percentage increase?",
+    "options": [
+      "10%",
+      "80%",
+      "25%",
+      "20%"
+    ],
+    "answer": "25%",
+    "explanation": "It went up by £10. 10 out of the original 40 is a quarter, which is 25%.",
+    "hint": "Compare the rise with the original price.",
+    "variant": {
+      "question": "A ticket goes up from £50 to £80. What is the percentage increase?",
+      "options": [
+        "30%",
+        "37.5%",
+        "60%",
+        "80%"
+      ],
+      "answer": "60%",
+      "explanation": "It went up by £30. 30 out of the original 50 is 60 out of 100, which is 60%."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-025",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 4,
+    "question": "What is the median of 4, 9, 7, 12, 5 and 10?",
+    "options": [
+      "9",
+      "7",
+      "9.5",
+      "8"
+    ],
+    "answer": "8",
+    "explanation": "In order they are 4, 5, 7, 9, 10, 12. The middle two are 7 and 9, and halfway between them is 8.",
+    "hint": "Put them in order. There are two in the middle.",
+    "variant": {
+      "question": "What is the median of 3, 8, 6, 15, 11 and 10?",
+      "options": [
+        "9",
+        "8",
+        "10.5",
+        "10"
+      ],
+      "answer": "9",
+      "explanation": "In order they are 3, 6, 8, 10, 11, 15. The middle two are 8 and 10, and halfway between them is 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-026",
+    "subject": "maths",
+    "topic": "scale",
+    "level": 4,
+    "question": "A house plan has a scale of 1:50. A room is 8 cm long on the plan. How long is the real room?",
+    "options": [
+      "0.4 m",
+      "40 m",
+      "4 m",
+      "6.25 m"
+    ],
+    "answer": "4 m",
+    "explanation": "8 cm x 50 = 400 cm, and 400 cm is 4 m.",
+    "hint": "Multiply, then change centimetres into metres.",
+    "variant": {
+      "question": "A house plan has a scale of 1:50. A garden is 24 cm long on the plan. How long is the real garden?",
+      "options": [
+        "12 m",
+        "120 m",
+        "2.4 m",
+        "1.2 m"
+      ],
+      "answer": "12 m",
+      "explanation": "24 cm x 50 = 1,200 cm, and 1,200 cm is 12 m."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-027",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 4,
+    "question": "You roll a fair dice. What is the probability of getting a prime number?",
+    "options": [
+      "1/3",
+      "1/6",
+      "2/3",
+      "1/2"
+    ],
+    "answer": "1/2",
+    "explanation": "The prime numbers on a dice are 2, 3 and 5. That's 3 out of 6, or 1/2.",
+    "hint": "1 isn't a prime number.",
+    "variant": {
+      "question": "You roll a fair dice. What is the probability of getting more than 4?",
+      "options": [
+        "1/6",
+        "1/2",
+        "2/3",
+        "1/3"
+      ],
+      "answer": "1/3",
+      "explanation": "Only 5 and 6 are more than 4. That's 2 out of 6, or 1/3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-028",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 4,
+    "question": "What is 3³ + 4²?",
+    "options": [
+      "43",
+      "35",
+      "25",
+      "17"
+    ],
+    "answer": "43",
+    "explanation": "3³ = 3 x 3 x 3 = 27 and 4² = 16. Add them to get 43.",
+    "hint": "3³ isn't 3 x 3.",
+    "variant": {
+      "question": "What is 2³ + 5²?",
+      "options": [
+        "33",
+        "19",
+        "16",
+        "31"
+      ],
+      "answer": "33",
+      "explanation": "2³ = 2 x 2 x 2 = 8 and 5² = 25. Add them to get 33."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-029",
+    "subject": "maths",
+    "topic": "substitution",
+    "level": 4,
+    "question": "If x = -3, what is x² + 2x?",
+    "options": [
+      "15",
+      "-15",
+      "-3",
+      "3"
+    ],
+    "answer": "3",
+    "explanation": "(-3)² = 9 and 2 x -3 = -6. Then 9 - 6 = 3.",
+    "hint": "A negative times a negative is positive.",
+    "variant": {
+      "question": "If x = -4, what is x² + 2x?",
+      "options": [
+        "-8",
+        "24",
+        "8",
+        "-24"
+      ],
+      "answer": "8",
+      "explanation": "(-4)² = 16 and 2 x -4 = -8. Then 16 - 8 = 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-030",
+    "subject": "maths",
+    "topic": "venn-diagrams",
+    "level": 4,
+    "question": "In a class of 32, 18 play football, 12 play tennis and 6 play both. How many play neither?",
+    "options": [
+      "20",
+      "8",
+      "2",
+      "14"
+    ],
+    "answer": "8",
+    "explanation": "18 + 12 counts the 6 twice, so 24 play at least one. 32 - 24 = 8.",
+    "hint": "Don't count the ones who play both twice.",
+    "variant": {
+      "question": "In a class of 28, 15 have a cat, 11 have a dog and 4 have both. How many have neither?",
+      "options": [
+        "6",
+        "2",
+        "10",
+        "17"
+      ],
+      "answer": "6",
+      "explanation": "15 + 11 counts the 4 twice, so 22 have at least one. 28 - 22 = 6."
+    },
+    "checkBy": null
   }
 ]

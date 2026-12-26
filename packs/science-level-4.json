@@ -179,5 +179,345 @@
     "explanation": "The tilt gives longer days and more direct sunlight. The Earth is actually furthest from the Sun in early July.",
     "hint": "It has nothing to do with distance.",
     "checkBy": null
+  },
+  {
+    "id": "science-l4-011",
+    "subject": "science",
+    "topic": "cells",
+    "level": 4,
+    "question": "What is the correct order, from smallest to largest?",
+    "options": [
+      "Cell, organ, tissue, organ system",
+      "Cell, tissue, organ, organ system",
+      "Tissue, cell, organ, organ system",
+      "Organ, tissue, cell, organ system"
+    ],
+    "answer": "Cell, tissue, organ, organ system",
+    "explanation": "Similar cells make a tissue, tissues make an organ, and organs work together in a system.",
+    "hint": "Start with the smallest living part.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-012",
+    "subject": "science",
+    "topic": "digestion",
+    "level": 4,
+    "question": "What do enzymes do in digestion?",
+    "options": [
+      "Squeeze food along the gut",
+      "Join small food molecules into bigger ones",
+      "Break big food molecules into smaller ones",
+      "Carry food molecules around the body"
+    ],
+    "answer": "Break big food molecules into smaller ones",
+    "explanation": "Smaller molecules can pass through the gut wall into the blood.",
+    "hint": "Big molecules can't get through the gut wall.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-013",
+    "subject": "science",
+    "topic": "breathing",
+    "level": 4,
+    "question": "Which gas moves from the blood into the air sacs in your lungs?",
+    "options": [
+      "Carbon dioxide",
+      "Hydrogen",
+      "Nitrogen",
+      "Oxygen"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "Your cells make it as waste. Oxygen goes the other way, from the air into the blood.",
+    "hint": "It's the one you need to get rid of.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-014",
+    "subject": "science",
+    "topic": "respiration",
+    "level": 4,
+    "question": "What are the two products of aerobic respiration, as well as energy?",
+    "options": [
+      "Glucose and carbon dioxide",
+      "Carbon dioxide and water",
+      "Oxygen and glucose",
+      "Oxygen and water"
+    ],
+    "answer": "Carbon dioxide and water",
+    "explanation": "Cells use glucose and oxygen, and make carbon dioxide and water.",
+    "hint": "You breathe both of them out.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-015",
+    "subject": "science",
+    "topic": "plants",
+    "level": 4,
+    "question": "What are the holes on the underside of a leaf that let gases in and out?",
+    "options": [
+      "Stomata",
+      "Petals",
+      "Root hairs",
+      "Chloroplasts"
+    ],
+    "answer": "Stomata",
+    "explanation": "Stomata open to let carbon dioxide in. Water vapour and oxygen can get out.",
+    "hint": "The word comes from the Greek for 'mouth'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-016",
+    "subject": "science",
+    "topic": "food-webs",
+    "level": 4,
+    "question": "Rabbits eat grass. Foxes and hawks eat rabbits. If the foxes disappear, what happens first?",
+    "options": [
+      "There are more rabbits, so there is more grass",
+      "There are fewer rabbits, so hawks go hungry",
+      "Nothing, because hawks don't eat foxes",
+      "There are more rabbits, so hawks have more food"
+    ],
+    "answer": "There are more rabbits, so hawks have more food",
+    "explanation": "Fewer rabbits get eaten, so their numbers rise. The hawks then have more to eat.",
+    "hint": "What were the foxes eating?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-017",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 4,
+    "question": "What is an element?",
+    "options": [
+      "Any substance that is a solid",
+      "Two types of atom joined together",
+      "A substance made of only one type of atom",
+      "A mixture of two metals"
+    ],
+    "answer": "A substance made of only one type of atom",
+    "explanation": "Oxygen, gold and iron are all elements. Water isn't, because it has hydrogen and oxygen atoms joined up.",
+    "hint": "Think about what all the things in the periodic table have in common.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-018",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 4,
+    "question": "How many atoms are there altogether in one molecule of water, H₂O?",
+    "options": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "answer": "Three",
+    "explanation": "There are two hydrogen atoms and one oxygen atom.",
+    "hint": "The little 2 only belongs to the H.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-019",
+    "subject": "science",
+    "topic": "changes",
+    "level": 4,
+    "question": "You dissolve 5 g of salt in 100 g of water. What does the salty water weigh?",
+    "options": [
+      "105 g",
+      "100 g",
+      "500 g",
+      "95 g"
+    ],
+    "answer": "105 g",
+    "explanation": "The salt spreads out so you can't see it, but none of it has gone.",
+    "hint": "Has any salt disappeared?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-020",
+    "subject": "science",
+    "topic": "acids",
+    "level": 4,
+    "question": "What does indigestion medicine do to the acid in your stomach?",
+    "options": [
+      "Turns it into a metal",
+      "Makes it stronger",
+      "Freezes it",
+      "Neutralises it"
+    ],
+    "answer": "Neutralises it",
+    "explanation": "Indigestion tablets contain a base, which reacts with some of the acid.",
+    "hint": "The tablet contains a base.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-021",
+    "subject": "science",
+    "topic": "reactivity",
+    "level": 4,
+    "question": "You put an iron nail in blue copper sulfate solution and it turns coppery. Why?",
+    "options": [
+      "The nail has melted",
+      "The nail has gone rusty",
+      "Copper is more reactive than iron",
+      "Iron is more reactive, so it pushes the copper out"
+    ],
+    "answer": "Iron is more reactive, so it pushes the copper out",
+    "explanation": "This is called displacement. The iron takes the copper's place in the solution.",
+    "hint": "Which metal is the more reactive one?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-022",
+    "subject": "science",
+    "topic": "gas-pressure",
+    "level": 4,
+    "question": "You heat the air in a sealed metal can. What happens to the pressure inside?",
+    "options": [
+      "It goes down, as the particles shrink",
+      "It goes up, as particles hit the sides harder and more often",
+      "It stays the same, as no air gets in",
+      "It goes down, as the particles spread out"
+    ],
+    "answer": "It goes up, as particles hit the sides harder and more often",
+    "explanation": "Hotter particles move faster, so they push harder on the walls.",
+    "hint": "What do particles do when they get hotter?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-023",
+    "subject": "science",
+    "topic": "forces",
+    "level": 4,
+    "question": "A skydiver falls at a steady speed. What do you know about the forces?",
+    "options": [
+      "Their weight is bigger",
+      "Air resistance is zero",
+      "Air resistance equals their weight",
+      "There is no gravity"
+    ],
+    "answer": "Air resistance equals their weight",
+    "explanation": "When forces balance, the speed stays the same. For a falling object this is called terminal velocity.",
+    "hint": "The speed isn't changing.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-024",
+    "subject": "science",
+    "topic": "moments",
+    "level": 4,
+    "question": "What happens to the turning effect if you push a door further from its hinge?",
+    "options": [
+      "It stays the same",
+      "It disappears",
+      "It gets bigger",
+      "It gets smaller"
+    ],
+    "answer": "It gets bigger",
+    "explanation": "Turning effect is force times distance from the pivot. That's why handles are far from the hinge.",
+    "hint": "Why are door handles on that side?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-025",
+    "subject": "science",
+    "topic": "energy",
+    "level": 4,
+    "question": "A light bulb gets 100 J of energy and gives out 20 J as light. What happens to the other 80 J?",
+    "options": [
+      "It heats up the bulb and the room",
+      "It goes back to the battery",
+      "It is destroyed",
+      "It becomes electricity again"
+    ],
+    "answer": "It heats up the bulb and the room",
+    "explanation": "Energy is never destroyed. It has just spread out as heat, which isn't useful here.",
+    "hint": "Old light bulbs get too hot to touch.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-026",
+    "subject": "science",
+    "topic": "light",
+    "level": 4,
+    "question": "Why does a red jumper look red in white light?",
+    "options": [
+      "It bends the light until it's red",
+      "It makes its own red light",
+      "It reflects red light and absorbs the other colours",
+      "It absorbs red light and reflects the others"
+    ],
+    "answer": "It reflects red light and absorbs the other colours",
+    "explanation": "White light has every colour in it. Your eyes see the ones that bounce back.",
+    "hint": "Which colour reaches your eyes?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-027",
+    "subject": "science",
+    "topic": "sound",
+    "level": 4,
+    "question": "You see lightning, then hear the thunder a few seconds later. Why?",
+    "options": [
+      "Light travels much faster than sound",
+      "The thunder happens later",
+      "Your ears work slower than your eyes",
+      "Sound can't travel through rain"
+    ],
+    "answer": "Light travels much faster than sound",
+    "explanation": "They happen together. Light arrives almost at once, but sound takes about 3 seconds per kilometre.",
+    "hint": "They both leave the storm at the same time.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-028",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 4,
+    "question": "What does a voltmeter measure?",
+    "options": [
+      "The energy left in a battery",
+      "The potential difference across a component",
+      "The current through a wire",
+      "How long a circuit is"
+    ],
+    "answer": "The potential difference across a component",
+    "explanation": "It connects either side of a component. An ammeter measures current instead.",
+    "hint": "It's measured in volts.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-029",
+    "subject": "science",
+    "topic": "space",
+    "level": 4,
+    "question": "Why does the Moon have so many craters that are still there today?",
+    "options": [
+      "It has no wind or rain to wear them away",
+      "Volcanoes keep making new ones",
+      "It's hit far more often than Earth",
+      "It's made of softer rock"
+    ],
+    "answer": "It has no wind or rain to wear them away",
+    "explanation": "The Moon has almost no atmosphere, so old craters last for billions of years.",
+    "hint": "What wears down rocks on Earth?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-030",
+    "subject": "science",
+    "topic": "rocks",
+    "level": 4,
+    "question": "Which type of rock forms when melted rock cools?",
+    "options": [
+      "Sedimentary",
+      "Igneous",
+      "Fossil",
+      "Metamorphic"
+    ],
+    "answer": "Igneous",
+    "explanation": "Granite and basalt are both igneous. The name comes from the Latin word for fire.",
+    "hint": "Think of a volcano.",
+    "checkBy": null
   }
 ]

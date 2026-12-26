@@ -168,5 +168,175 @@
     "explanation": "They lost to Leicester at home, then to Manchester United away.",
     "hint": "They play at St Mary's.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-011",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 4,
+    "question": "Which manager took over at Manchester United straight after Sir Alex Ferguson, in 2013?",
+    "options": [
+      "Ole Gunnar Solskjær",
+      "José Mourinho",
+      "David Moyes",
+      "Louis van Gaal"
+    ],
+    "answer": "David Moyes",
+    "explanation": "He came from Everton but was sacked before the end of his first season.",
+    "hint": "He had spent 11 years at Everton.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-012",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 4,
+    "question": "Who managed Manchester City when they won their first Premier League title in 2011/12?",
+    "options": [
+      "Manuel Pellegrini",
+      "Roberto Mancini",
+      "Mark Hughes",
+      "Pep Guardiola"
+    ],
+    "answer": "Roberto Mancini",
+    "explanation": "The Italian led City to the title on goal difference, with almost the last kick of the season.",
+    "hint": "He's Italian.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-013",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 4,
+    "question": "Which club did Arsenal sell Robin van Persie to in 2012?",
+    "options": [
+      "Chelsea",
+      "Manchester United",
+      "Manchester City",
+      "Liverpool"
+    ],
+    "answer": "Manchester United",
+    "explanation": "He won the title in his first season there and was the league's top scorer.",
+    "hint": "He won the title there straight away.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-014",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 4,
+    "question": "Which Leicester City midfielder joined Chelsea in 2016 and won the title again?",
+    "options": [
+      "Danny Drinkwater",
+      "Wes Morgan",
+      "Riyad Mahrez",
+      "N'Golo Kanté"
+    ],
+    "answer": "N'Golo Kanté",
+    "explanation": "He won the league two years in a row with two different clubs.",
+    "hint": "He's a tireless Frenchman.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-015",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 4,
+    "question": "Jack Grealish became the first £100 million British player in 2021. Which club sold him?",
+    "options": [
+      "Leicester City",
+      "Everton",
+      "Aston Villa",
+      "Birmingham City"
+    ],
+    "answer": "Aston Villa",
+    "explanation": "Manchester City bought him. He'd supported the club that sold him since he was a boy.",
+    "hint": "They play in claret and blue.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-016",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 4,
+    "question": "Fabian Hürzeler became Brighton's manager in 2024. What made him stand out?",
+    "options": [
+      "He was still playing",
+      "He was only 31",
+      "He was Brighton's captain",
+      "He had never seen a match"
+    ],
+    "answer": "He was only 31",
+    "explanation": "He was the youngest person ever to be a permanent Premier League manager.",
+    "hint": "Some of his players were older than him.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-017",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 4,
+    "question": "Which country does Brighton's Kaoru Mitoma play for?",
+    "options": [
+      "Japan",
+      "China",
+      "South Korea",
+      "Ecuador"
+    ],
+    "answer": "Japan",
+    "explanation": "He wrote about dribbling for his university degree.",
+    "hint": "Its flag has a red circle on it.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-018",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Which country did Chelsea striker Didier Drogba play for?",
+    "options": [
+      "Cameroon",
+      "Ivory Coast",
+      "Senegal",
+      "Ghana"
+    ],
+    "answer": "Ivory Coast",
+    "explanation": "He won four Premier League titles with Chelsea and is his country's top scorer.",
+    "hint": "It's in West Africa.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-019",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Who won the 2013/14 Golden Boot with 31 goals for Liverpool?",
+    "options": [
+      "Fernando Torres",
+      "Daniel Sturridge",
+      "Luis Suárez",
+      "Steven Gerrard"
+    ],
+    "answer": "Luis Suárez",
+    "explanation": "He got them in only 33 matches. He joined Barcelona that summer.",
+    "hint": "He's from Uruguay.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-020",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Which player scored 31 league goals for Manchester United in 2007/08?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Wayne Rooney",
+      "Ruud van Nistelrooy",
+      "Carlos Tevez"
+    ],
+    "answer": "Cristiano Ronaldo",
+    "explanation": "He won the Golden Boot, the Champions League and the Ballon d'Or that year.",
+    "hint": "He won his first Ballon d'Or that year.",
+    "checkBy": null
   }
 ]

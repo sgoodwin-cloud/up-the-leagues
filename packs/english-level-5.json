@@ -1,0 +1,342 @@
+[
+  {
+    "id": "english-l5-001",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 5,
+    "question": "Which of these sentences uses a semicolon correctly?",
+    "options": [
+      "Ben likes tea; and coffee.",
+      "Ben; likes tea, Rosa prefers coffee.",
+      "Ben likes; tea Rosa prefers coffee.",
+      "Ben likes tea; Rosa prefers coffee."
+    ],
+    "answer": "Ben likes tea; Rosa prefers coffee.",
+    "explanation": "A semicolon joins two complete sentences that are closely linked.",
+    "hint": "Both sides should be able to stand alone.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-002",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 5,
+    "question": "Which one is punctuated correctly?",
+    "options": [
+      "The childrens' coats were wet.",
+      "The childrens coats were wet.",
+      "The children's coats were wet.",
+      "The childrens's coats were wet."
+    ],
+    "answer": "The children's coats were wet.",
+    "explanation": "'Children' is already plural and doesn't end in s, so you add an apostrophe and then s.",
+    "hint": "Start with the word 'children', then add what it needs.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-003",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 5,
+    "question": "Which sentence is in the active voice?",
+    "options": [
+      "The postman was chased by the dog.",
+      "The letters were delivered late.",
+      "The dog chased the postman.",
+      "The gate was left open."
+    ],
+    "answer": "The dog chased the postman.",
+    "explanation": "In the active voice, the subject does the action. The dog is doing the chasing.",
+    "hint": "Who is doing the action?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-004",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 5,
+    "question": "What is wrong with 'Running for the bus, my bag split open'?",
+    "options": [
+      "It should be two questions",
+      "It has no verb",
+      "It sounds as if the bag was running",
+      "It needs a capital B"
+    ],
+    "answer": "It sounds as if the bag was running",
+    "explanation": "The opening describes whatever comes next, which is 'my bag'. Try 'As I ran for the bus, my bag split open'.",
+    "hint": "Who or what was running?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-005",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 5,
+    "question": "Which sentence uses the subjunctive?",
+    "options": [
+      "You were right to apologise.",
+      "I was sorry, so I apologised.",
+      "If you see him, say hello.",
+      "If I were you, I'd apologise."
+    ],
+    "answer": "If I were you, I'd apologise.",
+    "explanation": "We use 'were' instead of 'was' for things that are imagined and not real.",
+    "hint": "Look for something imagined.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-006",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "Which word means 'able to recover quickly from problems'?",
+    "options": [
+      "Resilient",
+      "Reluctant",
+      "Redundant",
+      "Resentful"
+    ],
+    "answer": "Resilient",
+    "explanation": "A resilient team can go a goal down and still play well.",
+    "hint": "Think of a team that never gives up.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-007",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "Which word is closest in meaning to 'ambiguous'?",
+    "options": [
+      "Unclear",
+      "Honest",
+      "Huge",
+      "Ambitious"
+    ],
+    "answer": "Unclear",
+    "explanation": "Something ambiguous has more than one possible meaning.",
+    "hint": "It could mean two different things.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-008",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "What does the root 'bene' mean in 'benefit' and 'benevolent'?",
+    "options": [
+      "Many",
+      "Good",
+      "Under",
+      "Against"
+    ],
+    "answer": "Good",
+    "explanation": "It comes from Latin. A benevolent person wants to do good.",
+    "hint": "Is a benefit a nice thing or a nasty thing?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-009",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "'Your essay was concise.' What does the teacher mean?",
+    "options": [
+      "It said a lot in few words",
+      "It was copied",
+      "It was far too long",
+      "It was hard to read"
+    ],
+    "answer": "It said a lot in few words",
+    "explanation": "Concise writing leaves out anything it doesn't need.",
+    "hint": "It's usually a compliment.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-010",
+    "subject": "english",
+    "topic": "language",
+    "level": 5,
+    "question": "What is the difference between the words 'slim' and 'scrawny'?",
+    "options": [
+      "They mean something similar but 'scrawny' sounds negative",
+      "They mean opposite things",
+      "'Slim' is about people but 'scrawny' is about weather",
+      "'Slim' sounds negative but 'scrawny' sounds kind"
+    ],
+    "answer": "They mean something similar but 'scrawny' sounds negative",
+    "explanation": "The feelings a word carries are called its connotations.",
+    "hint": "Which would you rather be called?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-011",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 5,
+    "question": "Which technique is used in 'deafening silence'?",
+    "options": [
+      "Oxymoron",
+      "Simile",
+      "Alliteration",
+      "Personification"
+    ],
+    "answer": "Oxymoron",
+    "explanation": "The two words contradict each other, which makes you notice how quiet it is.",
+    "hint": "Can silence really be deafening?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-012",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 5,
+    "question": "What is 'pathetic fallacy'?",
+    "options": [
+      "Weather or nature reflecting a mood",
+      "A weak main character",
+      "A sad ending to a story",
+      "A mistake in an argument"
+    ],
+    "answer": "Weather or nature reflecting a mood",
+    "explanation": "A storm might break just as two characters start to argue.",
+    "hint": "Think of a storm in a scary story.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-013",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 5,
+    "question": "A speech repeats 'We will fight' at the start of every sentence. What is this called?",
+    "options": [
+      "Irony",
+      "Sibilance",
+      "Hyperbole",
+      "Anaphora"
+    ],
+    "answer": "Anaphora",
+    "explanation": "Repeating the start of each sentence makes a speech build up and stick in your mind.",
+    "hint": "It's a type of repetition.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-014",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 5,
+    "question": "A detective story leads you to suspect the wrong person. What is the false clue called?",
+    "options": [
+      "A cliffhanger",
+      "A red herring",
+      "A subplot",
+      "A flashback"
+    ],
+    "answer": "A red herring",
+    "explanation": "Writers use them to keep you guessing until the end.",
+    "hint": "It's named after a fish.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-015",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 5,
+    "question": "A narrator knows what every character is thinking. What sort of narrator is it?",
+    "options": [
+      "Unreliable",
+      "Omniscient",
+      "First-person",
+      "Silent"
+    ],
+    "answer": "Omniscient",
+    "explanation": "'Omni' means 'all' and 'scient' is to do with knowing, so it means 'all-knowing'.",
+    "hint": "'Omni' means 'all'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-016",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 5,
+    "question": "What is the rhyme scheme of four lines ending 'day, light, way, night'?",
+    "options": [
+      "AABB",
+      "AAAA",
+      "ABAB",
+      "ABBA"
+    ],
+    "answer": "ABAB",
+    "explanation": "Each new sound gets a new letter. 'Day' and 'way' are A, and 'light' and 'night' are B.",
+    "hint": "Give each new sound the next letter.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-017",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 5,
+    "question": "What is a poem called when it has no regular rhyme or rhythm?",
+    "options": [
+      "A ballad",
+      "A limerick",
+      "A sonnet",
+      "Free verse"
+    ],
+    "answer": "Free verse",
+    "explanation": "Poets choose it when they want a poem to sound more like natural speech.",
+    "hint": "The poet can do what they like.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-018",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 5,
+    "question": "In A Midsummer Night's Dream, what is Bottom's head turned into?",
+    "options": [
+      "A goat's head",
+      "A donkey's head",
+      "A pig's head",
+      "A lion's head"
+    ],
+    "answer": "A donkey's head",
+    "explanation": "Puck does it as a trick. Titania, the fairy queen, is under a spell and falls in love with him.",
+    "hint": "Another word for this animal is 'ass'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-019",
+    "subject": "english",
+    "topic": "literature",
+    "level": 5,
+    "question": "Who wrote Animal Farm?",
+    "options": [
+      "Roald Dahl",
+      "Charles Dickens",
+      "J.R.R. Tolkien",
+      "George Orwell"
+    ],
+    "answer": "George Orwell",
+    "explanation": "The animals' revolution goes wrong when the pigs take over. It was published in 1945.",
+    "hint": "He also wrote Nineteen Eighty-Four.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-020",
+    "subject": "english",
+    "topic": "literature",
+    "level": 5,
+    "question": "What is Animal Farm an allegory for?",
+    "options": [
+      "The French Revolution and Napoleon's wars",
+      "The Russian Revolution and Stalin's rule",
+      "The Industrial Revolution and its factories",
+      "The First World War and its trenches"
+    ],
+    "answer": "The Russian Revolution and Stalin's rule",
+    "explanation": "In an allegory, the characters stand for something else. Napoleon the pig stands for Stalin.",
+    "hint": "Think about Russia.",
+    "checkBy": null
+  }
+]

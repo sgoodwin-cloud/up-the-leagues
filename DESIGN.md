@@ -2,7 +2,7 @@
 
 **Status:** Milestones 1 and 2 built. The real-world checks on the player's computer and phone are left
 **Name:** working title, may change before launch
-**Last updated:** 25 December 2026
+**Last updated:** 26 December 2026
 
 This is the single source of truth for the design. Update it when a decision changes. Never paste app code into it.
 
@@ -124,7 +124,7 @@ In a simulation of 400 seasons, with players getting about 45%, 55%, 70% and 80%
 - The other results are invented to keep the promises about 22 and 13 points. At most two other clubs can reach 22, and at least three always finish below 13, even if they beat the player.
 - They are worked out from the season's number, division and fixtures, and never saved. Every device shows the same table, and finished seasons can be looked back on. Changing how they are made would rewrite old tables, and a test guards against that.
 
-If a level has fewer than 10 usable questions, the match uses the nearest lower level that has enough. Divisions 3 and up need more packs before they are properly harder.
+If a level has fewer than 10 usable questions, the match uses the nearest lower level that has enough. Divisions 5 and up need Levels 7 to 10 before they are properly harder.
 
 ## 4. Rematches: learning from mistakes
 
@@ -191,7 +191,7 @@ This allows a second version with a different theme later, without rewriting the
 
 Packs are JSON files, one per subject and level, such as `packs/maths-level-1.json`. Each file is a list of questions. `packs/index.json` lists every pack, with its subject, group (school or football), level and question count.
 
-There are 860 questions so far. At each of Levels 1 to 3, maths, science and Premier League have 30 and the other eight subjects and categories have 20. Level 4 has 10 for each of the eleven.
+There are 1,470 questions so far, covering Levels 1 to 6. At each level, maths and science have 30 and the other nine subjects and categories have 20, except that Premier League has 30 at Levels 1 to 3.
 
 ```json
 {
@@ -365,6 +365,7 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 24 Dec 2026 | Name the divisions after the real pyramid | In real football, Division 1 is above Division 2 |
 | 24 Dec 2026 | Spread the cup through the season | It breaks up the league matches |
 | 25 Dec 2026 | Add 330 questions at Levels 1 to 3 before starting sync | The player is enjoying the game, and starting over would otherwise repeat questions he has just seen |
+| 26 Dec 2026 | Add 610 questions: more at Level 4, and the first at Levels 5 and 6 | The player has reached division 4, where every match was falling back to Level 4. Levels 7 to 10 can wait until we see how he copes |
 
 - Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.
 - Lesson: When a rule changes, mark new records with it and let anything already under way finish under the old one.

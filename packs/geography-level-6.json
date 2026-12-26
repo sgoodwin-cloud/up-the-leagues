@@ -1,0 +1,342 @@
+[
+  {
+    "id": "geography-l6-001",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 6,
+    "question": "Two points are 4 cm apart on a 1:25,000 map. One is 150 m high and the other is 50 m. What is the average slope?",
+    "options": [
+      "1 in 100",
+      "1 in 10",
+      "1 in 4",
+      "1 in 25"
+    ],
+    "answer": "1 in 10",
+    "explanation": "4 cm is 1 km, or 1,000 m, and the height changes by 100 m. 1,000 ÷ 100 = 10.",
+    "hint": "Work out the real distance in metres first.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-002",
+    "subject": "geography",
+    "topic": "time-zones",
+    "level": 6,
+    "question": "The Earth turns 360° in 24 hours. How many degrees is that every hour?",
+    "options": [
+      "24°",
+      "10°",
+      "15°",
+      "30°"
+    ],
+    "answer": "15°",
+    "explanation": "360 ÷ 24 = 15. That's why time zones are roughly 15° of longitude wide.",
+    "hint": "Divide.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-003",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 6,
+    "question": "Which gas from cows and rice fields warms the planet more strongly than the same amount of carbon dioxide?",
+    "options": [
+      "Methane",
+      "Helium",
+      "Oxygen",
+      "Nitrogen"
+    ],
+    "answer": "Methane",
+    "explanation": "It traps far more heat, but only stays in the air for about 12 years.",
+    "hint": "Cows burp it out.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-004",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 6,
+    "question": "How do ice cores tell scientists about past climates?",
+    "options": [
+      "They have writing on them",
+      "They contain tiny bubbles of ancient air",
+      "They have fossils of dinosaurs",
+      "They show how salty the sea was"
+    ],
+    "answer": "They contain tiny bubbles of ancient air",
+    "explanation": "Snow traps air as it builds up. The deepest layers are hundreds of thousands of years old.",
+    "hint": "What gets trapped in snow?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-005",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 6,
+    "question": "What is the difference between mitigation and adaptation?",
+    "options": [
+      "One is for rich countries only",
+      "They mean the same thing",
+      "One cuts climate change, the other copes with it",
+      "One is about weather, the other about rocks"
+    ],
+    "answer": "One cuts climate change, the other copes with it",
+    "explanation": "Wind farms are mitigation, because they cut emissions. Flood walls are adaptation.",
+    "hint": "Compare a wind farm with a flood wall.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-006",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 6,
+    "question": "What happens in the Pacific during El Niño?",
+    "options": [
+      "The winds along the Equator get much stronger",
+      "The surface water in the east gets unusually warm",
+      "The surface water in the east gets unusually cold",
+      "The sea level drops by several metres"
+    ],
+    "answer": "The surface water in the east gets unusually warm",
+    "explanation": "It changes weather around the world, with floods in some places and droughts in others.",
+    "hint": "It's about the temperature of the sea.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-007",
+    "subject": "geography",
+    "topic": "atmosphere",
+    "level": 6,
+    "question": "Why are many of the world's hot deserts at about 30° north and south?",
+    "options": [
+      "There are no rivers nearby",
+      "They're closest to the Sun",
+      "Dry air sinks there",
+      "The land is highest there"
+    ],
+    "answer": "Dry air sinks there",
+    "explanation": "Air rises at the Equator, drops its rain, then sinks at about 30°. This loop is called a Hadley cell.",
+    "hint": "Clouds form when air rises, not when it sinks.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-008",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 6,
+    "question": "Two earthquakes have the same strength. Why might one kill far more people?",
+    "options": [
+      "It happened in winter only",
+      "Its plates were bigger",
+      "Earthquakes choose big cities",
+      "Its buildings weren't built to survive shaking"
+    ],
+    "answer": "Its buildings weren't built to survive shaking",
+    "explanation": "Poorer places often can't afford strong buildings or fast rescues, so the effects are worse.",
+    "hint": "What usually hurts people in an earthquake?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-009",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 6,
+    "question": "What type of volcano is wide with gentle slopes, like those in Hawaii?",
+    "options": [
+      "A stratovolcano",
+      "An extinct volcano",
+      "A supervolcano",
+      "A shield volcano"
+    ],
+    "answer": "A shield volcano",
+    "explanation": "Its lava is runny, so it flows a long way before it sets. Sticky lava makes steep cones.",
+    "hint": "It looks like something a warrior put on the ground.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-010",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 6,
+    "question": "Why might groynes at one beach cause problems further along the coast?",
+    "options": [
+      "Less sand reaches the next beach",
+      "They warm up the sea",
+      "They make the waves bigger",
+      "They attract more tourists"
+    ],
+    "answer": "Less sand reaches the next beach",
+    "explanation": "Groynes trap sand moving along the shore. Beaches further on get thinner, so cliffs there wear away faster.",
+    "hint": "Where was the trapped sand heading?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-011",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 6,
+    "question": "What is 'managed retreat'?",
+    "options": [
+      "Moving a beach inland by lorry",
+      "Building a bigger sea wall",
+      "Closing beaches in winter",
+      "Letting the sea flood some land on purpose"
+    ],
+    "answer": "Letting the sea flood some land on purpose",
+    "explanation": "It creates salt marshes, which soak up wave energy and protect the land behind.",
+    "hint": "'Retreat' means to move back.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-012",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 6,
+    "question": "What does a flood hydrograph show?",
+    "options": [
+      "How clean a river is over a year",
+      "How a river's flow changes after rain",
+      "How much water a town uses in a day",
+      "How a river's width changes downstream"
+    ],
+    "answer": "How a river's flow changes after rain",
+    "explanation": "The gap between the heaviest rain and the highest flow is called the lag time.",
+    "hint": "'Hydro' means water and 'graph' means graph.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-013",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 6,
+    "question": "A river's drainage basin is covered with new roads and houses. What happens to the lag time after rain?",
+    "options": [
+      "It gets longer",
+      "It gets shorter",
+      "It stays the same",
+      "It disappears for good"
+    ],
+    "answer": "It gets shorter",
+    "explanation": "Water runs off concrete and down drains, so it reaches the river faster.",
+    "hint": "Can rain soak into concrete?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-014",
+    "subject": "geography",
+    "topic": "population",
+    "level": 6,
+    "question": "In the demographic transition model, what falls first as a country develops?",
+    "options": [
+      "The average age",
+      "The death rate",
+      "The birth rate",
+      "The number of cities"
+    ],
+    "answer": "The death rate",
+    "explanation": "Better food, water and medicine help people live longer. Birth rates fall later, so the population grows fast.",
+    "hint": "What does better medicine change?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-015",
+    "subject": "geography",
+    "topic": "population",
+    "level": 6,
+    "question": "What problem does an ageing population cause?",
+    "options": [
+      "Fewer workers to pay for more pensions",
+      "Too many schools are needed",
+      "Cities become empty overnight",
+      "There are too many babies"
+    ],
+    "answer": "Fewer workers to pay for more pensions",
+    "explanation": "Japan is a well-known example, with more than a quarter of people over 65.",
+    "hint": "Think about who pays taxes.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-016",
+    "subject": "geography",
+    "topic": "development",
+    "level": 6,
+    "question": "What is the 'multiplier effect'?",
+    "options": [
+      "One factory's pollution spreads to other towns",
+      "Prices rise every time wages rise",
+      "One new business leads to more jobs and spending",
+      "A bigger population needs more food"
+    ],
+    "answer": "One new business leads to more jobs and spending",
+    "explanation": "A new factory's workers spend their wages in local shops, which then need staff too.",
+    "hint": "One good thing leads to another.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-017",
+    "subject": "geography",
+    "topic": "cities",
+    "level": 6,
+    "question": "What is gentrification?",
+    "options": [
+      "A city spreading out over the land around it",
+      "Factories closing down and leaving empty buildings",
+      "People leaving the countryside to live in cities",
+      "Wealthier people moving into a poorer area and changing it"
+    ],
+    "answer": "Wealthier people moving into a poorer area and changing it",
+    "explanation": "Buildings get done up, but rents rise and people who already lived there may have to leave.",
+    "hint": "Old cafés close and expensive ones open.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-018",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 6,
+    "question": "Which country has the most people in Africa?",
+    "options": [
+      "Nigeria",
+      "Kenya",
+      "Egypt",
+      "South Africa"
+    ],
+    "answer": "Nigeria",
+    "explanation": "It has more than 200 million people. Lagos is its biggest city.",
+    "hint": "Its biggest city is Lagos.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-019",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 6,
+    "question": "Which country is in both Europe and Asia, with its biggest city split between the two?",
+    "options": [
+      "Egypt",
+      "Greece",
+      "India",
+      "Turkey"
+    ],
+    "answer": "Turkey",
+    "explanation": "A narrow stretch of water called the Bosphorus runs through Istanbul and divides them.",
+    "hint": "Its biggest city used to be called Constantinople.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-020",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 6,
+    "question": "Which sea is so salty that people float in it easily?",
+    "options": [
+      "The North Sea",
+      "The Black Sea",
+      "The Baltic Sea",
+      "The Dead Sea"
+    ],
+    "answer": "The Dead Sea",
+    "explanation": "It lies between Israel, the West Bank and Jordan. Its shore is the lowest land on Earth.",
+    "hint": "Almost nothing can live in it.",
+    "checkBy": null
+  }
+]

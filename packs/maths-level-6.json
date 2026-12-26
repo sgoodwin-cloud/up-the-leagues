@@ -1,0 +1,842 @@
+[
+  {
+    "id": "maths-l6-001",
+    "subject": "maths",
+    "topic": "simultaneous-equations",
+    "level": 6,
+    "question": "x + y = 11 and x - y = 3. What is x?",
+    "options": [
+      "8",
+      "4",
+      "7",
+      "14"
+    ],
+    "answer": "7",
+    "explanation": "Add the two equations and the y's cancel, so 2x = 14 and x = 7.",
+    "hint": "What happens if you add the two equations together?",
+    "variant": {
+      "question": "x + y = 15 and x - y = 5. What is x?",
+      "options": [
+        "20",
+        "7.5",
+        "5",
+        "10"
+      ],
+      "answer": "10",
+      "explanation": "Add the two equations and the y's cancel, so 2x = 20 and x = 10."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-002",
+    "subject": "maths",
+    "topic": "simultaneous-equations",
+    "level": 6,
+    "question": "3 coffees and 2 teas cost £12. 1 coffee and 2 teas cost £7. How much is a coffee?",
+    "options": [
+      "£2.50",
+      "£5",
+      "£2.40",
+      "£2.25"
+    ],
+    "answer": "£2.50",
+    "explanation": "The difference is 2 coffees and £5, so one coffee is £2.50.",
+    "hint": "What is different about the two orders?",
+    "variant": {
+      "question": "4 burgers and 1 drink cost £22. 2 burgers and 1 drink cost £12. How much is a burger?",
+      "options": [
+        "£4.40",
+        "£5",
+        "£10",
+        "£2"
+      ],
+      "answer": "£5",
+      "explanation": "The difference is 2 burgers and £10, so one burger is £5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-003",
+    "subject": "maths",
+    "topic": "pythagoras",
+    "level": 6,
+    "question": "A right-angled triangle's longest side is 17 cm and another side is 8 cm. How long is the third side?",
+    "options": [
+      "15 cm",
+      "9 cm",
+      "25 cm",
+      "12.5 cm"
+    ],
+    "answer": "15 cm",
+    "explanation": "17² - 8² = 289 - 64 = 225, and the square root of 225 is 15.",
+    "hint": "You already have the longest side, so subtract the squares.",
+    "variant": {
+      "question": "A right-angled triangle's longest side is 25 cm and another side is 7 cm. How long is the third side?",
+      "options": [
+        "24 cm",
+        "16 cm",
+        "18 cm",
+        "32 cm"
+      ],
+      "answer": "24 cm",
+      "explanation": "25² - 7² = 625 - 49 = 576, and the square root of 576 is 24."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-004",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 6,
+    "question": "Expand (x + 3)(x + 5).",
+    "options": [
+      "x² + 15",
+      "x² + 15x + 8",
+      "2x + 8",
+      "x² + 8x + 15"
+    ],
+    "answer": "x² + 8x + 15",
+    "explanation": "Multiply every pair: x², 5x, 3x and 15. Then 5x + 3x = 8x.",
+    "hint": "There are four multiplications to do.",
+    "variant": {
+      "question": "Expand (x + 2)(x + 6).",
+      "options": [
+        "2x + 8",
+        "x² + 12x + 8",
+        "x² + 8x + 12",
+        "x² + 12"
+      ],
+      "answer": "x² + 8x + 12",
+      "explanation": "Multiply every pair: x², 6x, 2x and 12. Then 6x + 2x = 8x."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-005",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 6,
+    "question": "Factorise x² + 7x + 12.",
+    "options": [
+      "(x + 2)(x + 6)",
+      "(x + 1)(x + 12)",
+      "(x + 3)(x + 4)",
+      "(x + 7)(x + 5)"
+    ],
+    "answer": "(x + 3)(x + 4)",
+    "explanation": "3 and 4 multiply to make 12 and add to make 7.",
+    "hint": "Find two numbers that multiply to 12 and add to 7.",
+    "variant": {
+      "question": "Factorise x² + 9x + 20.",
+      "options": [
+        "(x + 9)(x + 11)",
+        "(x + 4)(x + 5)",
+        "(x + 1)(x + 20)",
+        "(x + 2)(x + 10)"
+      ],
+      "answer": "(x + 4)(x + 5)",
+      "explanation": "4 and 5 multiply to make 20 and add to make 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-006",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 6,
+    "question": "Solve x² - 5x + 6 = 0.",
+    "options": [
+      "x = 1 or x = 6",
+      "x = 5 or x = 6",
+      "x = 2 or x = 3",
+      "x = -2 or x = -3"
+    ],
+    "answer": "x = 2 or x = 3",
+    "explanation": "It factorises to (x - 2)(x - 3) = 0, so one of the brackets must be 0.",
+    "hint": "Find two numbers that multiply to 6 and add to -5.",
+    "variant": {
+      "question": "Solve x² - 7x + 10 = 0.",
+      "options": [
+        "x = 7 or x = 10",
+        "x = 1 or x = 10",
+        "x = 2 or x = 5",
+        "x = -2 or x = -5"
+      ],
+      "answer": "x = 2 or x = 5",
+      "explanation": "It factorises to (x - 2)(x - 5) = 0, so one of the brackets must be 0."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-007",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 6,
+    "question": "What is 2⁻³?",
+    "options": [
+      "-6",
+      "-8",
+      "1/6",
+      "1/8"
+    ],
+    "answer": "1/8",
+    "explanation": "A negative power means 1 divided by the positive power, so it's 1/2³ = 1/8.",
+    "hint": "Carry on the pattern: 2² = 4, 2¹ = 2, 2⁰ = 1, 2⁻¹ = 1/2.",
+    "variant": {
+      "question": "What is 5⁻²?",
+      "options": [
+        "1/25",
+        "-10",
+        "-25",
+        "1/10"
+      ],
+      "answer": "1/25",
+      "explanation": "A negative power means 1 divided by the positive power, so it's 1/5² = 1/25."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-008",
+    "subject": "maths",
+    "topic": "standard-form",
+    "level": 6,
+    "question": "What is (3 x 10⁴) x (2 x 10⁵)?",
+    "options": [
+      "5 x 10⁹",
+      "6 x 10⁹",
+      "6 x 10²⁰",
+      "6 x 10¹"
+    ],
+    "answer": "6 x 10⁹",
+    "explanation": "3 x 2 = 6, and you add the powers of 10: 4 + 5 = 9.",
+    "hint": "Multiply the numbers, then deal with the powers of 10.",
+    "variant": {
+      "question": "What is (4 x 10³) x (2 x 10⁵)?",
+      "options": [
+        "8 x 10¹⁵",
+        "8 x 10⁸",
+        "6 x 10⁸",
+        "8 x 10²"
+      ],
+      "answer": "8 x 10⁸",
+      "explanation": "4 x 2 = 8, and you add the powers of 10: 3 + 5 = 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-009",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 6,
+    "question": "A £10,000 car loses 20% of its value every year. What is it worth after 2 years?",
+    "options": [
+      "£8,000",
+      "£9,600",
+      "£6,000",
+      "£6,400"
+    ],
+    "answer": "£6,400",
+    "explanation": "After one year it's £8,000. 20% of £8,000 is £1,600, which leaves £6,400.",
+    "hint": "The second year's 20% is taken from a smaller number.",
+    "variant": {
+      "question": "An £8,000 car loses 10% of its value every year. What is it worth after 2 years?",
+      "options": [
+        "£7,920",
+        "£7,200",
+        "£6,400",
+        "£6,480"
+      ],
+      "answer": "£6,480",
+      "explanation": "After one year it's £7,200. 10% of £7,200 is £720, which leaves £6,480."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-010",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 6,
+    "question": "A bag has 3 red and 2 blue counters. You take two without putting any back. What is the probability that both are red?",
+    "options": [
+      "6/25",
+      "3/10",
+      "9/25",
+      "1/2"
+    ],
+    "answer": "3/10",
+    "explanation": "The first is 3/5. That leaves 2 reds out of 4, so 3/5 x 2/4 = 6/20 = 3/10.",
+    "hint": "How many counters are left for the second pick?",
+    "variant": {
+      "question": "A bag has 4 red and 2 blue counters. You take two without putting any back. What is the probability that both are red?",
+      "options": [
+        "4/9",
+        "1/2",
+        "2/5",
+        "1/3"
+      ],
+      "answer": "2/5",
+      "explanation": "The first is 4/6. That leaves 3 reds out of 5, so 4/6 x 3/5 = 12/30 = 2/5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-011",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 6,
+    "question": "You flip a fair coin three times. What is the probability of at least one head?",
+    "options": [
+      "3/8",
+      "7/8",
+      "1/2",
+      "1/8"
+    ],
+    "answer": "7/8",
+    "explanation": "The only way to fail is three tails, which has a probability of 1/8. 1 - 1/8 = 7/8.",
+    "hint": "Work out the chance of getting no heads at all.",
+    "variant": {
+      "question": "You roll two fair dice. What is the probability of at least one six?",
+      "options": [
+        "1/3",
+        "25/36",
+        "1/36",
+        "11/36"
+      ],
+      "answer": "11/36",
+      "explanation": "The chance of no sixes is 5/6 x 5/6 = 25/36. 1 - 25/36 = 11/36."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-012",
+    "subject": "maths",
+    "topic": "similar-shapes",
+    "level": 6,
+    "question": "Two triangles are similar. One has sides of 4 cm and 6 cm. The other's matching sides are 10 cm and what?",
+    "options": [
+      "12 cm",
+      "16 cm",
+      "24 cm",
+      "15 cm"
+    ],
+    "answer": "15 cm",
+    "explanation": "4 has been multiplied by 2.5 to make 10, and 6 x 2.5 = 15.",
+    "hint": "What do you multiply 4 by to get 10?",
+    "variant": {
+      "question": "Two triangles are similar. One has sides of 3 cm and 5 cm. The other's matching sides are 12 cm and what?",
+      "options": [
+        "14 cm",
+        "60 cm",
+        "20 cm",
+        "15 cm"
+      ],
+      "answer": "20 cm",
+      "explanation": "3 has been multiplied by 4 to make 12, and 5 x 4 = 20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-013",
+    "subject": "maths",
+    "topic": "similar-shapes",
+    "level": 6,
+    "question": "A photo is enlarged so that every side is 3 times as long. How many times bigger is its area?",
+    "options": [
+      "3 times",
+      "6 times",
+      "9 times",
+      "27 times"
+    ],
+    "answer": "9 times",
+    "explanation": "It's 3 times as wide and 3 times as tall, so the area is 3 x 3 = 9 times as big.",
+    "hint": "Try it with a 1 cm by 2 cm photo.",
+    "variant": {
+      "question": "A box is enlarged so that every side is twice as long. How many times bigger is its volume?",
+      "options": [
+        "4 times",
+        "8 times",
+        "2 times",
+        "6 times"
+      ],
+      "answer": "8 times",
+      "explanation": "It's twice as long, wide and tall, so the volume is 2 x 2 x 2 = 8 times as big."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-014",
+    "subject": "maths",
+    "topic": "volume",
+    "level": 6,
+    "question": "A cylinder has a radius of 3 cm and a height of 10 cm. What is its volume, in terms of π?",
+    "options": [
+      "30π cm³",
+      "900π cm³",
+      "60π cm³",
+      "90π cm³"
+    ],
+    "answer": "90π cm³",
+    "explanation": "The circle's area is π x 3² = 9π. Then 9π x 10 = 90π.",
+    "hint": "Find the area of the circle, then multiply by the height.",
+    "variant": {
+      "question": "A cylinder has a radius of 4 cm and a height of 5 cm. What is its volume, in terms of π?",
+      "options": [
+        "400π cm³",
+        "40π cm³",
+        "80π cm³",
+        "20π cm³"
+      ],
+      "answer": "80π cm³",
+      "explanation": "The circle's area is π x 4² = 16π. Then 16π x 5 = 80π."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-015",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 6,
+    "question": "What is the area of a quarter of a circle with a radius of 8 cm, in terms of π?",
+    "options": [
+      "64π cm²",
+      "16π cm²",
+      "32π cm²",
+      "4π cm²"
+    ],
+    "answer": "16π cm²",
+    "explanation": "The whole circle is π x 8² = 64π, and a quarter of that is 16π.",
+    "hint": "Find the whole circle first.",
+    "variant": {
+      "question": "What is the area of half a circle with a radius of 6 cm, in terms of π?",
+      "options": [
+        "36π cm²",
+        "18π cm²",
+        "72π cm²",
+        "6π cm²"
+      ],
+      "answer": "18π cm²",
+      "explanation": "The whole circle is π x 6² = 36π, and half of that is 18π."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-016",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 6,
+    "question": "A right-angled triangle has a 30° angle and its longest side is 12 cm. Sin 30° is 0.5. How long is the side opposite the 30° angle?",
+    "options": [
+      "24 cm",
+      "6 cm",
+      "4 cm",
+      "10.4 cm"
+    ],
+    "answer": "6 cm",
+    "explanation": "Sin is the opposite side divided by the longest side, so the opposite side is 12 x 0.5 = 6.",
+    "hint": "Sin = opposite ÷ hypotenuse.",
+    "variant": {
+      "question": "A right-angled triangle has a 30° angle and its longest side is 18 cm. Sin 30° is 0.5. How long is the side opposite the 30° angle?",
+      "options": [
+        "15.6 cm",
+        "36 cm",
+        "6 cm",
+        "9 cm"
+      ],
+      "answer": "9 cm",
+      "explanation": "Sin is the opposite side divided by the longest side, so the opposite side is 18 x 0.5 = 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-017",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 6,
+    "question": "A line has a gradient of 2 and goes through (3, 10). What is its equation?",
+    "options": [
+      "y = 2x + 7",
+      "y = 2x + 4",
+      "y = 3x + 1",
+      "y = 2x + 10"
+    ],
+    "answer": "y = 2x + 4",
+    "explanation": "It starts y = 2x + c. Put in x = 3 and y = 10 to get 10 = 6 + c, so c = 4.",
+    "hint": "Use the point to find where it crosses the y-axis.",
+    "variant": {
+      "question": "A line has a gradient of 3 and goes through (2, 5). What is its equation?",
+      "options": [
+        "y = 3x - 1",
+        "y = 3x + 3",
+        "y = 3x + 5",
+        "y = 2x + 1"
+      ],
+      "answer": "y = 3x - 1",
+      "explanation": "It starts y = 3x + c. Put in x = 2 and y = 5 to get 5 = 6 + c, so c = -1."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-018",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 6,
+    "question": "Where does the line y = 2x - 6 cross the x-axis?",
+    "options": [
+      "(-6, 0)",
+      "(6, 0)",
+      "(3, 0)",
+      "(0, -6)"
+    ],
+    "answer": "(3, 0)",
+    "explanation": "On the x-axis y is 0, so 2x - 6 = 0 and x = 3.",
+    "hint": "What is y everywhere on the x-axis?",
+    "variant": {
+      "question": "Where does the line y = 4x - 20 cross the x-axis?",
+      "options": [
+        "(16, 0)",
+        "(0, -20)",
+        "(-20, 0)",
+        "(5, 0)"
+      ],
+      "answer": "(5, 0)",
+      "explanation": "On the x-axis y is 0, so 4x - 20 = 0 and x = 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-019",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 6,
+    "question": "A ticket costs £54 after going up by 20%. What did it cost before?",
+    "options": [
+      "£45",
+      "£44",
+      "£34",
+      "£43.20"
+    ],
+    "answer": "£45",
+    "explanation": "£54 is 120% of the old price, so 10% is £4.50 and 100% is £45.",
+    "hint": "What percentage of the old price is £54?",
+    "variant": {
+      "question": "A ticket costs £66 after going up by 10%. What did it cost before?",
+      "options": [
+        "£62",
+        "£60",
+        "£56",
+        "£59.40"
+      ],
+      "answer": "£60",
+      "explanation": "£66 is 110% of the old price, so 10% is £6 and 100% is £60."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-020",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 6,
+    "question": "The angles inside a polygon add up to 1,260°. How many sides does it have?",
+    "options": [
+      "7",
+      "9",
+      "8",
+      "10"
+    ],
+    "answer": "9",
+    "explanation": "1,260 ÷ 180 = 7 triangles, and the number of sides is always two more than that.",
+    "hint": "How many triangles does 1,260° make?",
+    "variant": {
+      "question": "The angles inside a polygon add up to 1,080°. How many sides does it have?",
+      "options": [
+        "8",
+        "10",
+        "7",
+        "6"
+      ],
+      "answer": "8",
+      "explanation": "1,080 ÷ 180 = 6 triangles, and the number of sides is always two more than that."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-021",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 6,
+    "question": "The mean of x, x + 2 and x + 7 is 10. What is x?",
+    "options": [
+      "7",
+      "3",
+      "10",
+      "1"
+    ],
+    "answer": "7",
+    "explanation": "They must add up to 30, so 3x + 9 = 30. Then 3x = 21 and x = 7.",
+    "hint": "What must the three numbers add up to?",
+    "variant": {
+      "question": "The mean of x, x + 1 and x + 5 is 8. What is x?",
+      "options": [
+        "8",
+        "4",
+        "6",
+        "2"
+      ],
+      "answer": "6",
+      "explanation": "They must add up to 24, so 3x + 6 = 24. Then 3x = 18 and x = 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-022",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 6,
+    "question": "What is 0.777... (the 7s go on for ever) as a fraction?",
+    "options": [
+      "7/10",
+      "77/100",
+      "7/9",
+      "7/11"
+    ],
+    "answer": "7/9",
+    "explanation": "Call it x. Then 10x = 7.777..., so 9x = 7 and x = 7/9.",
+    "hint": "It's a tiny bit more than 7/10.",
+    "variant": {
+      "question": "What is 0.444... (the 4s go on for ever) as a fraction?",
+      "options": [
+        "4/11",
+        "4/9",
+        "44/100",
+        "4/10"
+      ],
+      "answer": "4/9",
+      "explanation": "Call it x. Then 10x = 4.444..., so 9x = 4 and x = 4/9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-023",
+    "subject": "maths",
+    "topic": "roots",
+    "level": 6,
+    "question": "The square root of 50 is between which two whole numbers?",
+    "options": [
+      "5 and 6",
+      "6 and 7",
+      "7 and 8",
+      "24 and 26"
+    ],
+    "answer": "7 and 8",
+    "explanation": "7² = 49 and 8² = 64, and 50 is between them.",
+    "hint": "Which square numbers are either side of 50?",
+    "variant": {
+      "question": "The square root of 90 is between which two whole numbers?",
+      "options": [
+        "44 and 46",
+        "9 and 10",
+        "8 and 9",
+        "10 and 11"
+      ],
+      "answer": "9 and 10",
+      "explanation": "9² = 81 and 10² = 100, and 90 is between them."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-024",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 6,
+    "question": "Simplify (a³)⁴.",
+    "options": [
+      "a¹²",
+      "a⁷",
+      "4a³",
+      "a⁸¹"
+    ],
+    "answer": "a¹²",
+    "explanation": "It means a³ x a³ x a³ x a³, so you add 3 four times. That's the same as 3 x 4.",
+    "hint": "Write it out as a³ multiplied by itself.",
+    "variant": {
+      "question": "Simplify (a²)⁵.",
+      "options": [
+        "a¹⁰",
+        "a³²",
+        "a⁷",
+        "5a²"
+      ],
+      "answer": "a¹⁰",
+      "explanation": "It means a² multiplied together five times, so you add 2 five times. That's the same as 2 x 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-025",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 6,
+    "question": "Solve (2x + 1) ÷ 3 = 5.",
+    "options": [
+      "x = 8",
+      "x = 14",
+      "x = 2",
+      "x = 7"
+    ],
+    "answer": "x = 7",
+    "explanation": "Multiply both sides by 3 to get 2x + 1 = 15. Then 2x = 14, so x = 7.",
+    "hint": "Undo the ÷ 3 first.",
+    "variant": {
+      "question": "Solve (3x - 2) ÷ 4 = 4.",
+      "options": [
+        "x = 18",
+        "x = 4.7",
+        "x = 2",
+        "x = 6"
+      ],
+      "answer": "x = 6",
+      "explanation": "Multiply both sides by 4 to get 3x - 2 = 16. Then 3x = 18, so x = 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-026",
+    "subject": "maths",
+    "topic": "units",
+    "level": 6,
+    "question": "What is 72 km/h in metres per second?",
+    "options": [
+      "72 m/s",
+      "200 m/s",
+      "1.2 m/s",
+      "20 m/s"
+    ],
+    "answer": "20 m/s",
+    "explanation": "72 km is 72,000 m and an hour is 3,600 seconds. 72,000 ÷ 3,600 = 20.",
+    "hint": "Change the kilometres to metres and the hour to seconds.",
+    "variant": {
+      "question": "What is 54 km/h in metres per second?",
+      "options": [
+        "0.9 m/s",
+        "15 m/s",
+        "54 m/s",
+        "150 m/s"
+      ],
+      "answer": "15 m/s",
+      "explanation": "54 km is 54,000 m and an hour is 3,600 seconds. 54,000 ÷ 3,600 = 15."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-027",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 6,
+    "question": "The nth term of a sequence is n² + 2n. What is the 10th term?",
+    "options": [
+      "40",
+      "120",
+      "102",
+      "144"
+    ],
+    "answer": "120",
+    "explanation": "10² = 100 and 2 x 10 = 20. Add them to get 120.",
+    "hint": "Put 10 in place of each n.",
+    "variant": {
+      "question": "The nth term of a sequence is 2n² - 1. What is the 6th term?",
+      "options": [
+        "143",
+        "71",
+        "23",
+        "72"
+      ],
+      "answer": "71",
+      "explanation": "6² = 36, and 2 x 36 = 72. Then take away 1 to get 71."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-028",
+    "subject": "maths",
+    "topic": "ratio",
+    "level": 6,
+    "question": "A bag has 24 counters. Red to blue is 3:5. You add 3 more red ones. What is the ratio of red to blue now?",
+    "options": [
+      "4:6",
+      "6:5",
+      "4:5",
+      "3:8"
+    ],
+    "answer": "4:5",
+    "explanation": "There were 9 red and 15 blue. Now it's 12:15, which simplifies to 4:5.",
+    "hint": "Work out how many of each colour there were.",
+    "variant": {
+      "question": "A bag has 20 counters. Red to blue is 1:3. You add 4 more red ones. What is the ratio of red to blue now?",
+      "options": [
+        "4:3",
+        "3:5",
+        "1:7",
+        "5:3"
+      ],
+      "answer": "3:5",
+      "explanation": "There were 5 red and 15 blue. Now it's 9:15, which simplifies to 3:5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-029",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 6,
+    "question": "A rectangle is x cm wide and 2x + 1 cm long. Its perimeter is 38 cm. What is x?",
+    "options": [
+      "9",
+      "6",
+      "12",
+      "19"
+    ],
+    "answer": "6",
+    "explanation": "Width plus length is 3x + 1, and twice that is 6x + 2 = 38. So 6x = 36 and x = 6.",
+    "hint": "Add up all four sides.",
+    "variant": {
+      "question": "A rectangle is x + 2 cm wide and 3x cm long. Its perimeter is 44 cm. What is x?",
+      "options": [
+        "10.5",
+        "10",
+        "5",
+        "11"
+      ],
+      "answer": "5",
+      "explanation": "Width plus length is 4x + 2, and twice that is 8x + 4 = 44. So 8x = 40 and x = 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-030",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 6,
+    "question": "A price goes up by 20%, then down by 25%. What is the overall change?",
+    "options": [
+      "No change",
+      "A 5% increase",
+      "A 10% decrease",
+      "A 5% decrease"
+    ],
+    "answer": "A 10% decrease",
+    "explanation": "Try it with £100. It goes up to £120, then a quarter of that comes off, leaving £90.",
+    "hint": "Try it with a starting price of £100.",
+    "variant": {
+      "question": "A price goes up by 50%, then down by 20%. What is the overall change?",
+      "options": [
+        "A 30% increase",
+        "A 20% increase",
+        "A 30% decrease",
+        "A 10% increase"
+      ],
+      "answer": "A 20% increase",
+      "explanation": "Try it with £100. It goes up to £150, then a fifth of that comes off, leaving £120."
+    },
+    "checkBy": null
+  }
+]

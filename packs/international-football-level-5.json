@@ -1,0 +1,342 @@
+[
+  {
+    "id": "international-football-l5-001",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Who won the Golden Boot at the 1986 World Cup with six goals for England?",
+    "options": [
+      "Peter Beardsley",
+      "Gary Lineker",
+      "Kevin Keegan",
+      "Bryan Robson"
+    ],
+    "answer": "Gary Lineker",
+    "explanation": "Three of them came in one match against Poland.",
+    "hint": "He became a TV presenter.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-002",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Which country hosted the men's World Cup in both 1970 and 1986?",
+    "options": [
+      "Mexico",
+      "Brazil",
+      "Argentina",
+      "Italy"
+    ],
+    "answer": "Mexico",
+    "explanation": "Colombia was meant to host in 1986 but pulled out. It was the first country to host twice.",
+    "hint": "A crowd wave is named after it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-003",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Which country won the men's World Cup in 1934 and 1938?",
+    "options": [
+      "Brazil",
+      "Italy",
+      "Uruguay",
+      "Germany"
+    ],
+    "answer": "Italy",
+    "explanation": "Only one other country has won two in a row: Brazil in 1958 and 1962.",
+    "hint": "They hosted it in 1934.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-004",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Who won the Golden Ball for best player at both the 2014 and 2022 World Cups?",
+    "options": [
+      "Kylian Mbappé",
+      "Luka Modrić",
+      "Lionel Messi",
+      "Cristiano Ronaldo"
+    ],
+    "answer": "Lionel Messi",
+    "explanation": "He's the only player to win it twice. He lost the 2014 final but won in 2022.",
+    "hint": "He's from Argentina.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l5-005",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Which team did Roger Milla dance at the corner flag for in 1990?",
+    "options": [
+      "Senegal",
+      "Cameroon",
+      "Nigeria",
+      "Ivory Coast"
+    ],
+    "answer": "Cameroon",
+    "explanation": "He was 38. He scored again in 1994, aged 42.",
+    "hint": "They were the first African team to reach the quarter-finals.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-006",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Which country surprised everyone by finishing third in their first World Cup, in 1998?",
+    "options": [
+      "Morocco",
+      "Croatia",
+      "South Korea",
+      "Turkey"
+    ],
+    "answer": "Croatia",
+    "explanation": "Davor Šuker won the Golden Boot. They'd only been an independent country since 1991.",
+    "hint": "Their shirts look like a chessboard.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-007",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Which hosts reached the World Cup semi-finals in 2002, beating Italy and Spain on the way?",
+    "options": [
+      "South Korea",
+      "USA",
+      "Japan",
+      "Qatar"
+    ],
+    "answer": "South Korea",
+    "explanation": "Their manager was Guus Hiddink. They shared the hosting with Japan.",
+    "hint": "They shared the tournament with a neighbour.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-008",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Who scored twice in the 2002 World Cup final and won the Golden Boot?",
+    "options": [
+      "Ronaldinho",
+      "Ronaldo (Brazil)",
+      "Rivaldo",
+      "Miroslav Klose"
+    ],
+    "answer": "Ronaldo (Brazil)",
+    "explanation": "He scored eight in the tournament, four years after a mystery illness before the 1998 final.",
+    "hint": "He had a very strange haircut.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-009",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 5,
+    "question": "Which country has won the men's Euros the most times?",
+    "options": [
+      "France",
+      "Spain",
+      "Italy",
+      "Germany"
+    ],
+    "answer": "Spain",
+    "explanation": "They won in 1964, 2008, 2012 and 2024. Germany have won three.",
+    "hint": "They won it in 2024.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l5-010",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 5,
+    "question": "Who scored a hat-trick against England at Euro 88, then a famous volley in the final?",
+    "options": [
+      "Dennis Bergkamp",
+      "Johan Cruyff",
+      "Marco van Basten",
+      "Ruud Gullit"
+    ],
+    "answer": "Marco van Basten",
+    "explanation": "His volley from a tight angle helped the Netherlands beat the Soviet Union 2-0.",
+    "hint": "He was a Dutch striker.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-011",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 5,
+    "question": "Who scored nine goals at Euro 1984, still the record for one Euros?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Michel Platini",
+      "Gerd Müller",
+      "Alan Shearer"
+    ],
+    "answer": "Michel Platini",
+    "explanation": "He scored in all five of France's matches, including the final, and he was a midfielder.",
+    "hint": "He was a midfielder for the winners, France.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l5-012",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 5,
+    "question": "How did the winner of the Euro 96 final get decided?",
+    "options": [
+      "A coin toss",
+      "Penalties",
+      "A replay",
+      "A golden goal"
+    ],
+    "answer": "A golden goal",
+    "explanation": "Oliver Bierhoff scored for Germany in extra time, which ended the match at once.",
+    "hint": "The next goal won it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-013",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 5,
+    "question": "Which goalkeeper has played the most matches for England's men?",
+    "options": [
+      "Peter Shilton",
+      "Jordan Pickford",
+      "David Seaman",
+      "Gordon Banks"
+    ],
+    "answer": "Peter Shilton",
+    "explanation": "He played 125 times between 1970 and 1990, more than any other England man.",
+    "hint": "He played in the 1986 'Hand of God' match.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l5-014",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 5,
+    "question": "Whose penalty was saved in the Euro 96 semi-final, before he became England manager?",
+    "options": [
+      "Steve McClaren",
+      "Glenn Hoddle",
+      "Gareth Southgate",
+      "Stuart Pearce"
+    ],
+    "answer": "Gareth Southgate",
+    "explanation": "He went on to lead England to two Euros finals.",
+    "hint": "He later led England to two finals.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-015",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 5,
+    "question": "Which country did England beat 5-1 away in 2001, with a Michael Owen hat-trick?",
+    "options": [
+      "Argentina",
+      "Italy",
+      "Netherlands",
+      "Germany"
+    ],
+    "answer": "Germany",
+    "explanation": "It was in Munich, and it was a World Cup qualifier.",
+    "hint": "It was played in Munich.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-016",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 5,
+    "question": "Who has scored the most goals at Women's World Cups?",
+    "options": [
+      "Abby Wambach",
+      "Birgit Prinz",
+      "Alex Morgan",
+      "Marta"
+    ],
+    "answer": "Marta",
+    "explanation": "She scored 17 for Brazil, at five different World Cups.",
+    "hint": "She's from Brazil.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l5-017",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 5,
+    "question": "Who scored a penalty in the 2019 final and won both the Golden Boot and the Golden Ball?",
+    "options": [
+      "Megan Rapinoe",
+      "Alex Morgan",
+      "Ellen White",
+      "Carli Lloyd"
+    ],
+    "answer": "Megan Rapinoe",
+    "explanation": "The USA beat the Netherlands 2-0. She also won the Ballon d'Or that year.",
+    "hint": "She had pink hair at the tournament.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-018",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 5,
+    "question": "Which country won the Women's Euros six times in a row from 1995 to 2013?",
+    "options": [
+      "Netherlands",
+      "Germany",
+      "Norway",
+      "Sweden"
+    ],
+    "answer": "Germany",
+    "explanation": "England ended their hopes in the 2022 final at Wembley, winning 2-1.",
+    "hint": "England beat them in the 2022 final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-019",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 5,
+    "question": "Up to 2022, which was the smallest country by population to play at a men's World Cup?",
+    "options": [
+      "Jamaica",
+      "Northern Ireland",
+      "Iceland",
+      "Trinidad and Tobago"
+    ],
+    "answer": "Iceland",
+    "explanation": "About 350,000 people lived there when they qualified for 2018. They drew with Argentina.",
+    "hint": "They knocked England out of Euro 2016.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-020",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 5,
+    "question": "Which country has won the Africa Cup of Nations the most times?",
+    "options": [
+      "Nigeria",
+      "Cameroon",
+      "Egypt",
+      "Ghana"
+    ],
+    "answer": "Egypt",
+    "explanation": "They've won it seven times, including three in a row from 2006 to 2010.",
+    "hint": "Mohamed Salah plays for them.",
+    "checkBy": "2027-06-30"
+  }
+]

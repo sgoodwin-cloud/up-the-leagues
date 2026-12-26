@@ -1,0 +1,342 @@
+[
+  {
+    "id": "german-l6-001",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Ich bin um sieben Uhr aufgestanden' mean?",
+    "options": [
+      "I'm getting up at seven o'clock",
+      "I went to bed at seven o'clock",
+      "I left at seven o'clock",
+      "I got up at seven o'clock"
+    ],
+    "answer": "I got up at seven o'clock",
+    "explanation": "'Aufstehen' is to get up. The 'ge' goes in the middle in the past.",
+    "hint": "It comes from 'aufstehen'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-002",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Er hat das Buch ___.' (He forgot the book.)",
+    "options": [
+      "vergessen",
+      "vergisst",
+      "vergesst",
+      "gevergessen"
+    ],
+    "answer": "vergessen",
+    "explanation": "Verbs that start with 'ver-' don't add 'ge-' in the past.",
+    "hint": "Some verbs don't need 'ge-'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-003",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Als ich klein war, wohnte ich in Köln' mean?",
+    "options": [
+      "When I was little, I lived in Cologne",
+      "When I'm older, I'll live in Cologne",
+      "I live in a small flat in Cologne",
+      "I was in Cologne for a little while"
+    ],
+    "answer": "When I was little, I lived in Cologne",
+    "explanation": "'Als' means when for something in the past. 'Köln' is the German name for Cologne.",
+    "hint": "'War' and 'wohnte' are both in the past.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-004",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'es gab' mean in 'Es gab viele Leute'?",
+    "options": [
+      "There will be",
+      "There were",
+      "There are",
+      "It gave"
+    ],
+    "answer": "There were",
+    "explanation": "'Es gibt' is there is or there are, and 'es gab' is the past.",
+    "hint": "It's the past of 'es gibt'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-005",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 6,
+    "question": "Which sentence means 'If it rains, I'll stay at home'?",
+    "options": [
+      "Wenn es regnet, ich zu Hause bleibe",
+      "Wenn es regnet, ich bleibe zu Hause",
+      "Wenn regnet es, bleibe ich zu Hause",
+      "Wenn es regnet, bleibe ich zu Hause"
+    ],
+    "answer": "Wenn es regnet, bleibe ich zu Hause",
+    "explanation": "'Wenn' sends its verb to the end. The next part then starts with its verb.",
+    "hint": "The two verbs end up next to each other.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-006",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 6,
+    "question": "Which sentence has time, manner and place in the usual German order?",
+    "options": [
+      "Ich fahre heute mit dem Bus nach Köln",
+      "Ich fahre nach Köln heute mit dem Bus",
+      "Ich fahre nach Köln mit dem Bus heute",
+      "Ich fahre mit dem Bus nach Köln heute"
+    ],
+    "answer": "Ich fahre heute mit dem Bus nach Köln",
+    "explanation": "German usually says when, then how, then where.",
+    "hint": "When, how, where.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-007",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 6,
+    "question": "What does 'Ich lerne Deutsch, um in Berlin zu arbeiten' mean?",
+    "options": [
+      "I'm learning German and working in Berlin",
+      "I learned German when I worked in Berlin",
+      "I'm learning German in order to work in Berlin",
+      "I teach German in Berlin"
+    ],
+    "answer": "I'm learning German in order to work in Berlin",
+    "explanation": "'Um ... zu' with a verb means in order to.",
+    "hint": "It gives the reason.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-008",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 6,
+    "question": "What does 'Wenn ich reich wäre, würde ich ein Haus kaufen' mean?",
+    "options": [
+      "If I were rich, I would buy a house",
+      "If I buy a house, I'll be rich",
+      "When I was rich, I bought a house",
+      "I'm rich, so I'm buying a house"
+    ],
+    "answer": "If I were rich, I would buy a house",
+    "explanation": "'Wäre' is were and 'würde' is would. They show that it's imaginary.",
+    "hint": "It's imaginary.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-009",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 6,
+    "question": "What does 'Das könnte schwierig sein' mean?",
+    "options": [
+      "That was difficult",
+      "That must be difficult",
+      "That can't be difficult",
+      "That could be difficult"
+    ],
+    "answer": "That could be difficult",
+    "explanation": "'Kann' is can, 'konnte' is was able to and 'könnte' is could.",
+    "hint": "The umlaut changes the meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-010",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 6,
+    "question": "What does 'Du musst nicht kommen' mean?",
+    "options": [
+      "You don't have to come",
+      "You can't come",
+      "You didn't come",
+      "You mustn't come"
+    ],
+    "answer": "You don't have to come",
+    "explanation": "It's a trap. 'You mustn't' is 'du darfst nicht'.",
+    "hint": "It isn't what it looks like in English.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-011",
+    "subject": "german",
+    "topic": "cases",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Ich gebe ___ Mann das Buch.' (I give the man the book.)",
+    "options": [
+      "den",
+      "das",
+      "dem",
+      "der"
+    ],
+    "answer": "dem",
+    "explanation": "The man is receiving it, so he's in the dative. 'Der' becomes 'dem'.",
+    "hint": "The book is given to him.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-012",
+    "subject": "german",
+    "topic": "cases",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Das ist das Auto ___ Vaters.' (my father's car)",
+    "options": [
+      "meinen",
+      "mein",
+      "meinem",
+      "meines"
+    ],
+    "answer": "meines",
+    "explanation": "This is the genitive, which shows who owns something. Masculine nouns often add an s too.",
+    "hint": "It shows who owns it.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-013",
+    "subject": "german",
+    "topic": "cases",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Ich helfe ___.' (I'm helping him.)",
+    "options": [
+      "er",
+      "ihm",
+      "ihn",
+      "sein"
+    ],
+    "answer": "ihm",
+    "explanation": "'Helfen' is always followed by the dative, so 'er' becomes 'ihm'.",
+    "hint": "'Helfen' takes the dative.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-014",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Der Mann, ___ dort steht, ist mein Lehrer.' (who is standing there)",
+    "options": [
+      "das",
+      "den",
+      "der",
+      "wer"
+    ],
+    "answer": "der",
+    "explanation": "The word for 'who' matches 'der Mann', and the verb goes to the end.",
+    "hint": "Look at the word for 'the' at the start.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-015",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "What does 'Niemand war da' mean?",
+    "options": [
+      "I was never there",
+      "Everybody was there",
+      "Nobody was there",
+      "Somebody was there"
+    ],
+    "answer": "Nobody was there",
+    "explanation": "'Niemand' is nobody, 'jemand' is somebody and 'jeder' is everybody.",
+    "hint": "It starts like 'nie', which means never.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-016",
+    "subject": "german",
+    "topic": "reflexive-verbs",
+    "level": 6,
+    "question": "What does 'Ich freue mich auf die Ferien' mean?",
+    "options": [
+      "I'm looking forward to the holidays",
+      "I enjoyed the holidays",
+      "I'm free in the holidays",
+      "I'm tired of the holidays"
+    ],
+    "answer": "I'm looking forward to the holidays",
+    "explanation": "'Sich freuen auf' is to look forward to. With 'über' it means to be happy about.",
+    "hint": "The holidays haven't started yet.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-017",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 6,
+    "question": "What does 'Er ist sehr brav' mean about a child?",
+    "options": [
+      "He is very naughty",
+      "He is very well behaved",
+      "He is very strong",
+      "He is very brave"
+    ],
+    "answer": "He is very well behaved",
+    "explanation": "'Brav' looks like brave, but brave is 'mutig' or 'tapfer'.",
+    "hint": "It looks like an English word, but it isn't.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-018",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 6,
+    "question": "What does 'Ich habe es fast geschafft' mean?",
+    "options": [
+      "I did it twice",
+      "I've almost done it",
+      "I've never done it",
+      "I did it quickly"
+    ],
+    "answer": "I've almost done it",
+    "explanation": "'Fast' means almost in German. Quickly is 'schnell'.",
+    "hint": "'Fast' isn't about speed.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-019",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 6,
+    "question": "A German says, 'Ich drücke dir die Daumen.' What do they mean?",
+    "options": [
+      "I'm really angry with you",
+      "I've hurt my hand helping you",
+      "I agree with what you said",
+      "I'm keeping my fingers crossed for you"
+    ],
+    "answer": "I'm keeping my fingers crossed for you",
+    "explanation": "It means 'I'm pressing my thumbs for you'. Germans squeeze their thumbs for luck.",
+    "hint": "They're wishing you luck.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-020",
+    "subject": "german",
+    "topic": "reading",
+    "level": 6,
+    "question": "'Obwohl er verletzt war, spielte er weiter.' What happened?",
+    "options": [
+      "He got injured after the match",
+      "He was injured but carried on playing",
+      "He pretended to be injured",
+      "He was injured, so he stopped"
+    ],
+    "answer": "He was injured but carried on playing",
+    "explanation": "'Obwohl' means although, and 'weiter' shows that he carried on.",
+    "hint": "'Obwohl' means 'although'.",
+    "checkBy": null
+  }
+]

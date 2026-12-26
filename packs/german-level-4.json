@@ -168,5 +168,175 @@
     "explanation": "The verb is always the second idea in a German sentence, so 'gehen' comes straight after 'Am Wochenende'.",
     "hint": "The verb has to come second.",
     "checkBy": null
+  },
+  {
+    "id": "german-l4-011",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 4,
+    "question": "Which sentence is correct for 'Tomorrow I'm going to school'?",
+    "options": [
+      "Morgen ich gehe in die Schule",
+      "Ich morgen gehe in die Schule",
+      "Morgen in die Schule ich gehe",
+      "Morgen gehe ich in die Schule"
+    ],
+    "answer": "Morgen gehe ich in die Schule",
+    "explanation": "The verb always comes second, so 'gehe' comes straight after 'morgen'.",
+    "hint": "The verb has to be the second idea.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-012",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Ich habe Musik ___.' (I listened to music.)",
+    "options": [
+      "gehören",
+      "gehört",
+      "hören",
+      "höre"
+    ],
+    "answer": "gehört",
+    "explanation": "Most verbs add 'ge-' at the start and '-t' at the end in the past.",
+    "hint": "It needs 'ge-' and '-t'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-013",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 4,
+    "question": "What does 'Du darfst hier nicht rauchen' mean?",
+    "options": [
+      "You're not allowed to smoke here",
+      "You don't have to smoke here",
+      "You can smoke here",
+      "You don't want to smoke here"
+    ],
+    "answer": "You're not allowed to smoke here",
+    "explanation": "'Dürfen' means to be allowed to.",
+    "hint": "You might see it on a sign.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-014",
+    "subject": "german",
+    "topic": "comparatives",
+    "level": 4,
+    "question": "What does 'Mein Bruder ist älter als ich' mean?",
+    "options": [
+      "My brother is as old as me",
+      "My brother is younger than me",
+      "My brother is taller than me",
+      "My brother is older than me"
+    ],
+    "answer": "My brother is older than me",
+    "explanation": "'Alt' is old, and 'älter' is older. 'Als' means than.",
+    "hint": "'Alt' means 'old'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-015",
+    "subject": "german",
+    "topic": "prepositions",
+    "level": 4,
+    "question": "'Die Katze ist zwischen dem Sofa und dem Tisch.' Where is the cat?",
+    "options": [
+      "On the sofa",
+      "Under the table",
+      "Between the sofa and the table",
+      "Behind the sofa and the table"
+    ],
+    "answer": "Between the sofa and the table",
+    "explanation": "'Zwischen' means between.",
+    "hint": "The cat has something on each side.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-016",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 4,
+    "question": "Which number is 'zweihundertvierzehn'?",
+    "options": [
+      "240",
+      "214",
+      "241",
+      "2,014"
+    ],
+    "answer": "214",
+    "explanation": "'Zweihundert' is 200 and 'vierzehn' is 14. 'Vierzig' would be 40.",
+    "hint": "'-zehn' is a teen number.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-017",
+    "subject": "german",
+    "topic": "food",
+    "level": 4,
+    "question": "What does 'Ich hätte gern ein Eis' mean?",
+    "options": [
+      "I don't have any ice cream",
+      "I like ice cream",
+      "I'd like an ice cream",
+      "I had an ice cream"
+    ],
+    "answer": "I'd like an ice cream",
+    "explanation": "It's a polite way to order something in a café.",
+    "hint": "You'd say this to a waiter.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-018",
+    "subject": "german",
+    "topic": "time",
+    "level": 4,
+    "question": "What does 'vor zwei Wochen' mean?",
+    "options": [
+      "Two weeks ago",
+      "For two weeks",
+      "Every two weeks",
+      "In two weeks"
+    ],
+    "answer": "Two weeks ago",
+    "explanation": "'Vor' with a time means ago. 'In zwei Wochen' is in two weeks.",
+    "hint": "It's in the past.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-019",
+    "subject": "german",
+    "topic": "questions",
+    "level": 4,
+    "question": "What does 'Warum bist du müde?' mean?",
+    "options": [
+      "Who is tired?",
+      "Why are you tired?",
+      "When are you tired?",
+      "Where are you tired?"
+    ],
+    "answer": "Why are you tired?",
+    "explanation": "'Warum' is why, 'wann' is when, 'wer' is who and 'wo' is where.",
+    "hint": "You'd answer it with 'weil' (because).",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-020",
+    "subject": "german",
+    "topic": "negatives",
+    "level": 4,
+    "question": "What does 'Ich spiele nie Tennis' mean?",
+    "options": [
+      "I sometimes play tennis",
+      "I always play tennis",
+      "I never play tennis",
+      "I now play tennis"
+    ],
+    "answer": "I never play tennis",
+    "explanation": "'Nie' is never, 'immer' is always and 'manchmal' is sometimes.",
+    "hint": "It rhymes with 'knee'.",
+    "checkBy": null
   }
 ]

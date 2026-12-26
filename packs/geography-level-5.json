@@ -1,0 +1,342 @@
+[
+  {
+    "id": "geography-l5-001",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 5,
+    "question": "What shape is a valley carved by a glacier?",
+    "options": [
+      "W-shaped",
+      "V-shaped",
+      "U-shaped",
+      "Perfectly flat"
+    ],
+    "answer": "U-shaped",
+    "explanation": "Rivers cut V shapes. Ice is much wider, so it scrapes the sides as well as the bottom.",
+    "hint": "A river makes a narrow, pointed valley. Ice doesn't.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-002",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 5,
+    "question": "What is a corrie?",
+    "options": [
+      "A deep crack in the surface of a glacier",
+      "A bowl-shaped hollow high on a mountain, made by ice",
+      "A steep valley cut by a fast river",
+      "A long ridge of rock dropped by melting ice"
+    ],
+    "answer": "A bowl-shaped hollow high on a mountain, made by ice",
+    "explanation": "Ice digs it out. When the ice melts it often leaves a round lake called a tarn.",
+    "hint": "A round lake often sits in one.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-003",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 5,
+    "question": "What is a wave-cut platform?",
+    "options": [
+      "A ridge of sand joined to the land at one end",
+      "A tall pillar of rock standing in the sea",
+      "Flat rock left at the bottom of a cliff as it wears back",
+      "A bay with a narrow opening to the sea"
+    ],
+    "answer": "Flat rock left at the bottom of a cliff as it wears back",
+    "explanation": "Waves cut a notch, the cliff above falls, and the cliff moves back again and again.",
+    "hint": "You can see one at low tide.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-004",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 5,
+    "question": "How does an ox-bow lake form?",
+    "options": [
+      "A river cuts through the neck of a bend",
+      "A glacier digs a hole",
+      "A volcano fills with rain",
+      "A dam is built across a valley"
+    ],
+    "answer": "A river cuts through the neck of a bend",
+    "explanation": "The river takes the shorter route, usually in a flood, and the old bend is cut off.",
+    "hint": "It starts out as a meander.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-005",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 5,
+    "question": "What is a delta?",
+    "options": [
+      "Land built up where a river drops its mud at the sea",
+      "A steep valley cut by a river near its source",
+      "A wide river mouth where the tide comes in",
+      "The area of land drained by one river"
+    ],
+    "answer": "Land built up where a river drops its mud at the sea",
+    "explanation": "The river slows as it meets the sea, so it can't carry its load. The Nile has a famous one.",
+    "hint": "The Nile has a famous one.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-006",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 5,
+    "question": "What happens at a destructive plate boundary when an ocean plate meets a continental one?",
+    "options": [
+      "The ocean plate sinks under the other",
+      "The continental plate melts",
+      "The plates drift apart",
+      "Both plates sink"
+    ],
+    "answer": "The ocean plate sinks under the other",
+    "explanation": "The ocean plate is denser. This makes deep trenches, volcanoes and big earthquakes.",
+    "hint": "The denser plate loses.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-007",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 5,
+    "question": "What is the 'Ring of Fire'?",
+    "options": [
+      "The hot, dry deserts near the Equator",
+      "The circle of forests that burn each summer",
+      "A chain of volcanoes across the middle of Africa",
+      "A belt of volcanoes and earthquakes around the Pacific"
+    ],
+    "answer": "A belt of volcanoes and earthquakes around the Pacific",
+    "explanation": "About 90% of the world's earthquakes happen there, because of all the plate boundaries.",
+    "hint": "It goes around an ocean.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-008",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 5,
+    "question": "What do tropical storms need to form?",
+    "options": [
+      "Snow on mountains",
+      "Warm sea water",
+      "A volcano nearby",
+      "Cold, dry land"
+    ],
+    "answer": "Warm sea water",
+    "explanation": "The sea usually needs to be at least about 27°C. They lose strength when they reach land.",
+    "hint": "They always start over the ocean.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-009",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 5,
+    "question": "What is the difference between a hurricane and a typhoon?",
+    "options": [
+      "Typhoons only happen on land",
+      "Typhoons don't have wind",
+      "Hurricanes are colder",
+      "Only where in the world they happen"
+    ],
+    "answer": "Only where in the world they happen",
+    "explanation": "They're the same kind of storm. It's a hurricane in the Atlantic and a typhoon in the north-west Pacific.",
+    "hint": "They're really the same thing.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-010",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 5,
+    "question": "Clouds form as air is pushed up over mountains. What is the rain called?",
+    "options": [
+      "Acid rain",
+      "Relief rainfall",
+      "Frontal rainfall",
+      "Convectional rainfall"
+    ],
+    "answer": "Relief rainfall",
+    "explanation": "The air cools as it rises, so water vapour condenses. The far side is often dry.",
+    "hint": "'Relief' means the shape of the land.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-011",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 5,
+    "question": "What does high pressure in summer usually bring to the UK?",
+    "options": [
+      "Heavy rain",
+      "Strong gales",
+      "Thick snow",
+      "Dry, sunny weather"
+    ],
+    "answer": "Dry, sunny weather",
+    "explanation": "The air is sinking, so clouds don't form easily. Low pressure brings wind and rain.",
+    "hint": "Weather forecasters call it 'settled'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-012",
+    "subject": "geography",
+    "topic": "ecosystems",
+    "level": 5,
+    "question": "What happens to most of the nutrients in a tropical rainforest?",
+    "options": [
+      "They're washed in by the sea",
+      "They're made by insects",
+      "They're deep in the soil",
+      "They're stored in the plants, not the soil"
+    ],
+    "answer": "They're stored in the plants, not the soil",
+    "explanation": "That's why farmland made by clearing rainforest quickly becomes poor.",
+    "hint": "The soil is surprisingly poor.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-013",
+    "subject": "geography",
+    "topic": "ecosystems",
+    "level": 5,
+    "question": "What is permafrost?",
+    "options": [
+      "Ground that freezes every winter",
+      "Ground that stays frozen for at least two years",
+      "A sheet of ice floating on the sea",
+      "Snow that has been squashed into ice"
+    ],
+    "answer": "Ground that stays frozen for at least two years",
+    "explanation": "It's found in the Arctic. As it thaws, it releases greenhouse gases and buildings can sink.",
+    "hint": "It's short for 'permanent frost'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-014",
+    "subject": "geography",
+    "topic": "population",
+    "level": 5,
+    "question": "A population pyramid has a very wide base. What does that tell you?",
+    "options": [
+      "There are lots of old people",
+      "The population is shrinking",
+      "There are lots of young children",
+      "Most people are men"
+    ],
+    "answer": "There are lots of young children",
+    "explanation": "The youngest ages are at the bottom, so a wide base means a high birth rate.",
+    "hint": "The youngest people are at the bottom.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-015",
+    "subject": "geography",
+    "topic": "population",
+    "level": 5,
+    "question": "Which of these is a 'pull factor' for migration?",
+    "options": [
+      "Drought",
+      "War",
+      "Better-paid jobs",
+      "A lack of schools"
+    ],
+    "answer": "Better-paid jobs",
+    "explanation": "Pull factors attract people to a place. Push factors make them want to leave.",
+    "hint": "Which would attract you to a place?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-016",
+    "subject": "geography",
+    "topic": "development",
+    "level": 5,
+    "question": "What does HDI combine to measure development?",
+    "options": [
+      "Height, diet and income",
+      "Houses, dogs and internet",
+      "Life expectancy, education and income",
+      "Hours of daylight and income"
+    ],
+    "answer": "Life expectancy, education and income",
+    "explanation": "It stands for Human Development Index and goes from 0 to 1.",
+    "hint": "It measures more than money.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-017",
+    "subject": "geography",
+    "topic": "development",
+    "level": 5,
+    "question": "What is a TNC?",
+    "options": [
+      "A company that works in several countries",
+      "A tax on goods from abroad",
+      "A charity that helps poor farmers",
+      "A group of countries that trade freely"
+    ],
+    "answer": "A company that works in several countries",
+    "explanation": "It stands for transnational corporation. Coca-Cola, Nike and Apple are examples.",
+    "hint": "Nike is one.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-018",
+    "subject": "geography",
+    "topic": "resources",
+    "level": 5,
+    "question": "What does 'fracking' get out of the ground?",
+    "options": [
+      "Gas and oil",
+      "Coal",
+      "Gold",
+      "Drinking water"
+    ],
+    "answer": "Gas and oil",
+    "explanation": "Water, sand and chemicals are pumped in at high pressure to crack the rock.",
+    "hint": "They're fossil fuels.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-019",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 5,
+    "question": "Which is the smallest country in the world?",
+    "options": [
+      "Malta",
+      "San Marino",
+      "Monaco",
+      "Vatican City"
+    ],
+    "answer": "Vatican City",
+    "explanation": "It's inside the city of Rome and is where the Pope lives.",
+    "hint": "The Pope lives there.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-020",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 5,
+    "question": "Which canal lets ships go from Europe to Asia without going around Africa?",
+    "options": [
+      "The Kiel Canal",
+      "The Grand Canal",
+      "The Suez Canal",
+      "The Panama Canal"
+    ],
+    "answer": "The Suez Canal",
+    "explanation": "It's in Egypt and joins the Mediterranean and the Red Sea. It opened in 1869.",
+    "hint": "It's in Egypt.",
+    "checkBy": null
+  }
+]
