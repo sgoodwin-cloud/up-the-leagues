@@ -1,0 +1,342 @@
+[
+  {
+    "id": "european-football-l8-001",
+    "subject": "european-football",
+    "topic": "rules",
+    "level": 8,
+    "question": "Most German clubs follow the '50+1 rule'. What does it mean?",
+    "options": [
+      "Clubs need 51 points to stay up",
+      "Members must hold most of the votes",
+      "Tickets can't cost over €51",
+      "Half the squad must be German"
+    ],
+    "answer": "Members must hold most of the votes",
+    "explanation": "It stops one rich owner from taking control. It's one reason tickets are cheap.",
+    "hint": "It's about who is in charge of a club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-002",
+    "subject": "european-football",
+    "topic": "hat-tricks",
+    "level": 8,
+    "question": "Who scored a hat-trick for Atalanta in the 2024 Europa League final?",
+    "options": [
+      "Gianluca Scamacca",
+      "Charles De Ketelaere",
+      "Ademola Lookman",
+      "Teun Koopmeiners"
+    ],
+    "answer": "Ademola Lookman",
+    "explanation": "He was born in London and plays for Nigeria. He was named African Footballer of the Year.",
+    "hint": "He plays for Nigeria.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-003",
+    "subject": "european-football",
+    "topic": "records",
+    "level": 8,
+    "question": "How many goals did Lionel Messi score for club and country in 2012, a record for one year?",
+    "options": [
+      "105",
+      "61",
+      "91",
+      "73"
+    ],
+    "answer": "91",
+    "explanation": "He got 79 for Barcelona and 12 for Argentina. Gerd Müller's 85 had been the record since 1972.",
+    "hint": "It beat Gerd Müller's 85.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-004",
+    "subject": "european-football",
+    "topic": "records",
+    "level": 8,
+    "question": "Cristiano Ronaldo set the record for goals in one Champions League season in 2013/14. How many did he score?",
+    "options": [
+      "17",
+      "12",
+      "14",
+      "21"
+    ],
+    "answer": "17",
+    "explanation": "The last was a penalty in the final against Atlético. His goals helped Real Madrid win their tenth title.",
+    "hint": "It was more than one a game.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-005",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Fans of which Berlin club helped to rebuild their stadium with their own hands?",
+    "options": [
+      "Tennis Borussia Berlin",
+      "Union Berlin",
+      "Hertha Berlin",
+      "Dynamo Berlin"
+    ],
+    "answer": "Union Berlin",
+    "explanation": "More than 2,000 of them worked on it in 2008 and 2009, because the club couldn't afford builders.",
+    "hint": "Their name means 'joined together'.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-006",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Which Champions League club plays inside the Arctic Circle, in northern Norway?",
+    "options": [
+      "Bodø/Glimt",
+      "Brann",
+      "Molde",
+      "Rosenborg"
+    ],
+    "answer": "Bodø/Glimt",
+    "explanation": "They play on artificial grass because of the long winter. They knocked Lazio out in 2025.",
+    "hint": "Their name has a slash in it.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-007",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Why hasn't Shakhtar Donetsk played home matches in Donetsk since 2014?",
+    "options": [
+      "Because of unpaid bills",
+      "Because of war",
+      "Because of crowd trouble",
+      "Because of an earthquake"
+    ],
+    "answer": "Because of war",
+    "explanation": "They're from Ukraine. They've since played in Lviv, Kharkiv, Kyiv and even in Germany and Poland.",
+    "hint": "It's in eastern Ukraine.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-008",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Which Spanish club is nicknamed the 'Yellow Submarine'?",
+    "options": [
+      "Las Palmas",
+      "Valencia",
+      "Villarreal",
+      "Cádiz"
+    ],
+    "answer": "Villarreal",
+    "explanation": "They started wearing yellow in the 1940s, and fans sang a version of the Beatles song in the 1960s.",
+    "hint": "Their town has only about 50,000 people.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-009",
+    "subject": "european-football",
+    "topic": "shootouts",
+    "level": 8,
+    "question": "Which goalkeeper saved Liverpool in the 2005 Champions League final shoot-out?",
+    "options": [
+      "Simon Mignolet",
+      "Pepe Reina",
+      "Jerzy Dudek",
+      "Sander Westerveld"
+    ],
+    "answer": "Jerzy Dudek",
+    "explanation": "He wobbled his legs to put the penalty takers off, copying Bruce Grobbelaar in 1984.",
+    "hint": "He's from Poland.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-010",
+    "subject": "european-football",
+    "topic": "famous-finals",
+    "level": 8,
+    "question": "Teddy Sheringham equalised in the 91st minute of a European final. Who won it two minutes later?",
+    "options": [
+      "Chelsea",
+      "Liverpool",
+      "Manchester United",
+      "Tottenham Hotspur"
+    ],
+    "answer": "Manchester United",
+    "explanation": "It was the 1999 final against Bayern Munich, and it completed the treble.",
+    "hint": "It was in 1999.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-011",
+    "subject": "european-football",
+    "topic": "famous-finals",
+    "level": 8,
+    "question": "Who lost 5-4 to Liverpool in the 2001 UEFA Cup final, to an own goal in extra time?",
+    "options": [
+      "Barcelona",
+      "Alavés",
+      "Porto",
+      "Roma"
+    ],
+    "answer": "Alavés",
+    "explanation": "It was a golden goal, so the match ended on the spot. The small Spanish club never gave up.",
+    "hint": "They're from the Basque Country.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-012",
+    "subject": "european-football",
+    "topic": "scandals",
+    "level": 8,
+    "question": "Which club lost its 1993 French title for match-fixing, days after winning the Champions League?",
+    "options": [
+      "Paris Saint-Germain",
+      "Bordeaux",
+      "Monaco",
+      "Marseille"
+    ],
+    "answer": "Marseille",
+    "explanation": "They had paid Valenciennes players to go easy in a league match, so they'd be fresh for the final.",
+    "hint": "They play at the Velodrome.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-013",
+    "subject": "european-football",
+    "topic": "odd-facts",
+    "level": 8,
+    "question": "Which Scottish club has played Barcelona four times in Europe and won every one?",
+    "options": [
+      "Celtic",
+      "Dundee United",
+      "Rangers",
+      "Aberdeen"
+    ],
+    "answer": "Dundee United",
+    "explanation": "They beat them twice in 1966 and twice in 1987.",
+    "hint": "They play in orange.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-014",
+    "subject": "european-football",
+    "topic": "competitions",
+    "level": 8,
+    "question": "Which European competition ended in 1999, with Lazio as its last winners?",
+    "options": [
+      "Intertoto Cup",
+      "Super Cup",
+      "Cup Winners' Cup",
+      "Fairs Cup"
+    ],
+    "answer": "Cup Winners' Cup",
+    "explanation": "It was for clubs that had won their country's cup. After that, they went into the UEFA Cup.",
+    "hint": "Its name tells you who was in it.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-015",
+    "subject": "european-football",
+    "topic": "awards",
+    "level": 8,
+    "question": "What is the 'Pichichi' trophy given for in Spain?",
+    "options": [
+      "Being the best young player",
+      "Keeping the most clean sheets",
+      "Being top scorer in La Liga",
+      "Scoring the best goal"
+    ],
+    "answer": "Being top scorer in La Liga",
+    "explanation": "Pichichi was the nickname of an Athletic Bilbao striker from about 100 years ago.",
+    "hint": "Pichichi himself was a striker.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-016",
+    "subject": "european-football",
+    "topic": "academies",
+    "level": 8,
+    "question": "What is La Masia?",
+    "options": [
+      "A Spanish cup competition",
+      "Barcelona's youth academy",
+      "A style of passing",
+      "Real Madrid's training ground"
+    ],
+    "answer": "Barcelona's youth academy",
+    "explanation": "It means 'the farmhouse'. Messi, Xavi, Iniesta and Lamine Yamal all came through it.",
+    "hint": "Messi, Xavi and Iniesta were all there.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-017",
+    "subject": "european-football",
+    "topic": "trebles",
+    "level": 8,
+    "question": "Which club is the only one from Italy to win the league, cup and Champions League in one season?",
+    "options": [
+      "Inter",
+      "Juventus",
+      "AC Milan",
+      "Napoli"
+    ],
+    "answer": "Inter",
+    "explanation": "José Mourinho was the manager, in 2009/10. He left for Real Madrid straight afterwards.",
+    "hint": "José Mourinho was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-018",
+    "subject": "european-football",
+    "topic": "tactics",
+    "level": 8,
+    "question": "What does a 'false nine' do?",
+    "options": [
+      "Dives to win penalties",
+      "Marks the other team's striker",
+      "Drops deep instead of staying up front",
+      "Wears number 9 but plays in goal"
+    ],
+    "answer": "Drops deep instead of staying up front",
+    "explanation": "Defenders don't know whether to follow. Messi did it for Barcelona from 2009.",
+    "hint": "It's a striker who isn't where you expect.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-019",
+    "subject": "european-football",
+    "topic": "streaks",
+    "level": 8,
+    "question": "Which club won three Champions Leagues in a row, from 2016 to 2018?",
+    "options": [
+      "Bayern Munich",
+      "Barcelona",
+      "Real Madrid",
+      "Juventus"
+    ],
+    "answer": "Real Madrid",
+    "explanation": "Zinedine Zidane was manager for all three. Nobody had done it since the 1970s.",
+    "hint": "Zinedine Zidane was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-020",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 8,
+    "question": "Who won La Liga in 2014, breaking up ten years of Real Madrid and Barcelona?",
+    "options": [
+      "Atlético Madrid",
+      "Sevilla",
+      "Valencia",
+      "Athletic Bilbao"
+    ],
+    "answer": "Atlético Madrid",
+    "explanation": "They got the draw they needed at Barcelona on the last day. Diego Simeone was the manager.",
+    "hint": "They won it again in 2021.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "maths-l7-001",
+    "subject": "maths",
+    "topic": "simultaneous-equations",
+    "level": 7,
+    "question": "2x + 3y = 16 and 2x - y = 8. What is x?",
+    "options": [
+      "5",
+      "6",
+      "2",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "Subtract the equations and the x's cancel, so 4y = 8 and y = 2. Then 2x - 2 = 8, so x = 5.",
+    "hint": "What happens if you subtract one equation from the other?",
+    "variant": {
+      "question": "3x + 2y = 24 and 3x - y = 15. What is x?",
+      "options": [
+        "3",
+        "6",
+        "13",
+        "5"
+      ],
+      "answer": "6",
+      "explanation": "Subtract the equations and the x's cancel, so 3y = 9 and y = 3. Then 3x - 3 = 15, so x = 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-002",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 7,
+    "question": "Solve x² + 3x - 10 = 0.",
+    "options": [
+      "x = 10 or x = -1",
+      "x = 2 or x = -5",
+      "x = -2 or x = 5",
+      "x = 5 or x = 2"
+    ],
+    "answer": "x = 2 or x = -5",
+    "explanation": "It factorises to (x - 2)(x + 5) = 0, so one of the brackets must be zero.",
+    "hint": "Find two numbers that multiply to make -10 and add to make 3.",
+    "variant": {
+      "question": "Solve x² + 2x - 15 = 0.",
+      "options": [
+        "x = 5 or x = 3",
+        "x = -3 or x = 5",
+        "x = 15 or x = -1",
+        "x = 3 or x = -5"
+      ],
+      "answer": "x = 3 or x = -5",
+      "explanation": "It factorises to (x - 3)(x + 5) = 0, so one of the brackets must be zero."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-003",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 7,
+    "question": "Factorise x² - 49.",
+    "options": [
+      "(x - 7)²",
+      "x(x - 49)",
+      "(x + 7)(x - 7)",
+      "(x + 49)(x - 1)"
+    ],
+    "answer": "(x + 7)(x - 7)",
+    "explanation": "This is the difference of two squares. When you expand it, the 7x and the -7x cancel out.",
+    "hint": "Both parts are square numbers.",
+    "variant": {
+      "question": "Factorise x² - 36.",
+      "options": [
+        "(x - 6)²",
+        "x(x - 36)",
+        "(x + 36)(x - 1)",
+        "(x + 6)(x - 6)"
+      ],
+      "answer": "(x + 6)(x - 6)",
+      "explanation": "This is the difference of two squares. When you expand it, the 6x and the -6x cancel out."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-004",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 7,
+    "question": "Expand (x + 4)(x - 6).",
+    "options": [
+      "x² - 2x + 24",
+      "x² + 2x - 24",
+      "x² - 2x - 24",
+      "x² - 10x - 24"
+    ],
+    "answer": "x² - 2x - 24",
+    "explanation": "The four parts are x², -6x, 4x and -24. Then -6x + 4x = -2x.",
+    "hint": "Watch the minus sign in all the multiplications.",
+    "variant": {
+      "question": "Expand (x + 3)(x - 8).",
+      "options": [
+        "x² + 5x - 24",
+        "x² - 5x + 24",
+        "x² - 11x - 24",
+        "x² - 5x - 24"
+      ],
+      "answer": "x² - 5x - 24",
+      "explanation": "The four parts are x², -8x, 3x and -24. Then -8x + 3x = -5x."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-005",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 7,
+    "question": "Expand (x - 5)².",
+    "options": [
+      "x² - 25",
+      "x² - 10x - 25",
+      "x² - 10x + 25",
+      "x² + 25"
+    ],
+    "answer": "x² - 10x + 25",
+    "explanation": "Squaring means (x - 5)(x - 5). That gives x², -5x, -5x and +25.",
+    "hint": "Write the bracket out twice first.",
+    "variant": {
+      "question": "Expand (x - 3)².",
+      "options": [
+        "x² - 6x + 9",
+        "x² + 9",
+        "x² - 9",
+        "x² - 6x - 9"
+      ],
+      "answer": "x² - 6x + 9",
+      "explanation": "Squaring means (x - 3)(x - 3). That gives x², -3x, -3x and +9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-006",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 7,
+    "question": "Simplify (2a³)².",
+    "options": [
+      "4a⁶",
+      "4a⁹",
+      "4a⁵",
+      "2a⁶"
+    ],
+    "answer": "4a⁶",
+    "explanation": "Square the 2 to get 4, and multiply the powers to get a⁶.",
+    "hint": "The 2 gets squared as well.",
+    "variant": {
+      "question": "Simplify (3a²)³.",
+      "options": [
+        "3a⁶",
+        "27a⁵",
+        "9a⁶",
+        "27a⁶"
+      ],
+      "answer": "27a⁶",
+      "explanation": "Cube the 3 to get 27, and multiply the powers to get a⁶."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-007",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 7,
+    "question": "What is 27 to the power of 1/3?",
+    "options": [
+      "9",
+      "3",
+      "13.5",
+      "81"
+    ],
+    "answer": "3",
+    "explanation": "A power of 1/3 means the cube root, and 3 x 3 x 3 = 27.",
+    "hint": "A power of 1/2 means the square root. What would 1/3 mean?",
+    "variant": {
+      "question": "What is 64 to the power of 1/3?",
+      "options": [
+        "4",
+        "32",
+        "192",
+        "8"
+      ],
+      "answer": "4",
+      "explanation": "A power of 1/3 means the cube root, and 4 x 4 x 4 = 64."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-008",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 7,
+    "question": "Which of these is the same as √12?",
+    "options": [
+      "4√3",
+      "2√3",
+      "6",
+      "3√2"
+    ],
+    "answer": "2√3",
+    "explanation": "√12 = √4 x √3, and √4 is 2.",
+    "hint": "Which square number goes into 12?",
+    "variant": {
+      "question": "Which of these is the same as √45?",
+      "options": [
+        "3√5",
+        "5√3",
+        "9√5",
+        "15"
+      ],
+      "answer": "3√5",
+      "explanation": "√45 = √9 x √5, and √9 is 3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-009",
+    "subject": "maths",
+    "topic": "standard-form",
+    "level": 7,
+    "question": "What is (8 x 10⁷) ÷ (2 x 10³)?",
+    "options": [
+      "4 x 10²¹",
+      "4 x 10¹⁰",
+      "6 x 10⁴",
+      "4 x 10⁴"
+    ],
+    "answer": "4 x 10⁴",
+    "explanation": "Divide the numbers to get 4, and subtract the powers to get 10⁴.",
+    "hint": "Do the numbers and the powers of ten separately.",
+    "variant": {
+      "question": "What is (9 x 10⁸) ÷ (3 x 10²)?",
+      "options": [
+        "3 x 10¹⁰",
+        "3 x 10⁶",
+        "3 x 10⁴",
+        "6 x 10⁶"
+      ],
+      "answer": "3 x 10⁶",
+      "explanation": "Divide the numbers to get 3, and subtract the powers to get 10⁶."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-010",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 7,
+    "question": "£2,000 earns 5% compound interest a year. How much is there after 2 years?",
+    "options": [
+      "£2,205",
+      "£2,200",
+      "£2,210",
+      "£2,100"
+    ],
+    "answer": "£2,205",
+    "explanation": "The first year adds £100. The second adds 5% of £2,100, which is £105.",
+    "hint": "The second year's interest is a bit more than the first's.",
+    "variant": {
+      "question": "£4,000 earns 5% compound interest a year. How much is there after 2 years?",
+      "options": [
+        "£4,400",
+        "£4,410",
+        "£4,200",
+        "£4,420"
+      ],
+      "answer": "£4,410",
+      "explanation": "The first year adds £200. The second adds 5% of £4,200, which is £210."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-011",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 7,
+    "question": "A coat costs £68 with 15% off. What did it cost before?",
+    "options": [
+      "£78.20",
+      "£80",
+      "£57.80",
+      "£83"
+    ],
+    "answer": "£80",
+    "explanation": "£68 is 85% of the old price, so 1% is £0.80 and 100% is £80.",
+    "hint": "What percentage of the old price is £68?",
+    "variant": {
+      "question": "Boots cost £63 with 30% off. What did they cost before?",
+      "options": [
+        "£90",
+        "£44.10",
+        "£81.90",
+        "£93"
+      ],
+      "answer": "£90",
+      "explanation": "£63 is 70% of the old price, so 10% is £9 and 100% is £90."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-012",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 7,
+    "question": "In a right-angled triangle, tan of an angle is 0.75. The side next to it is 12 cm. How long is the side opposite it?",
+    "options": [
+      "9 cm",
+      "12.75 cm",
+      "16 cm",
+      "15 cm"
+    ],
+    "answer": "9 cm",
+    "explanation": "Tan is opposite ÷ adjacent, so the opposite side is 0.75 x 12 = 9 cm.",
+    "hint": "Remember the 'TOA' in SOH CAH TOA.",
+    "variant": {
+      "question": "In a right-angled triangle, tan of an angle is 0.4. The side next to it is 15 cm. How long is the side opposite it?",
+      "options": [
+        "37.5 cm",
+        "15.4 cm",
+        "9 cm",
+        "6 cm"
+      ],
+      "answer": "6 cm",
+      "explanation": "Tan is opposite ÷ adjacent, so the opposite side is 0.4 x 15 = 6 cm."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-013",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 7,
+    "question": "A right-angled triangle's longest side is 10 cm. The side opposite one angle is 5 cm. How big is that angle?",
+    "options": [
+      "30°",
+      "45°",
+      "50°",
+      "60°"
+    ],
+    "answer": "30°",
+    "explanation": "Sin is opposite ÷ hypotenuse, which is 0.5 here. Sin 30° is 0.5.",
+    "hint": "Which angle has a sine of a half?",
+    "variant": {
+      "question": "A right-angled triangle's longest side is 12 cm. The side next to one angle is 6 cm. How big is that angle?",
+      "options": [
+        "60°",
+        "50°",
+        "45°",
+        "30°"
+      ],
+      "answer": "60°",
+      "explanation": "Cos is adjacent ÷ hypotenuse, which is 0.5 here. Cos 60° is 0.5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-014",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 7,
+    "question": "A triangle's corners are all on a circle, and one side is the diameter. One angle is 35°. What is the smallest angle that isn't 35°?",
+    "options": [
+      "65°",
+      "145°",
+      "90°",
+      "55°"
+    ],
+    "answer": "55°",
+    "explanation": "The angle opposite the diameter is always 90°, which leaves 180 - 90 - 35 = 55°.",
+    "hint": "The angle opposite a diameter is always the same size.",
+    "variant": {
+      "question": "A triangle's corners are all on a circle, and one side is the diameter. One angle is 28°. What is the smallest angle that isn't 28°?",
+      "options": [
+        "90°",
+        "62°",
+        "152°",
+        "72°"
+      ],
+      "answer": "62°",
+      "explanation": "The angle opposite the diameter is always 90°, which leaves 180 - 90 - 28 = 62°."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-015",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 7,
+    "question": "Two points on a circle make an angle of 110° at the centre. What angle do they make at the edge, on the same side as the centre?",
+    "options": [
+      "110°",
+      "220°",
+      "70°",
+      "55°"
+    ],
+    "answer": "55°",
+    "explanation": "The angle at the centre is always twice the angle at the edge.",
+    "hint": "One angle is double the other.",
+    "variant": {
+      "question": "Two points on a circle make an angle of 84° at the centre. What angle do they make at the edge, on the same side as the centre?",
+      "options": [
+        "96°",
+        "168°",
+        "84°",
+        "42°"
+      ],
+      "answer": "42°",
+      "explanation": "The angle at the centre is always twice the angle at the edge."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-016",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 7,
+    "question": "A slice of a circle has a radius of 9 cm and an angle of 80°. How long is its curved edge, in terms of π?",
+    "options": [
+      "9π cm",
+      "4π cm",
+      "2π cm",
+      "18π cm"
+    ],
+    "answer": "4π cm",
+    "explanation": "80° is 2/9 of a full turn. The whole circumference is 18π, and 2/9 of that is 4π.",
+    "hint": "What fraction of the whole circle is it?",
+    "variant": {
+      "question": "A slice of a circle has a radius of 12 cm and an angle of 45°. How long is its curved edge, in terms of π?",
+      "options": [
+        "3π cm",
+        "24π cm",
+        "1.5π cm",
+        "12π cm"
+      ],
+      "answer": "3π cm",
+      "explanation": "45° is 1/8 of a full turn. The whole circumference is 24π, and 1/8 of that is 3π."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-017",
+    "subject": "maths",
+    "topic": "volume",
+    "level": 7,
+    "question": "A cone has a radius of 3 cm and a height of 7 cm. What is its volume, in terms of π?",
+    "options": [
+      "7π cm³",
+      "21π cm³",
+      "49π cm³",
+      "63π cm³"
+    ],
+    "answer": "21π cm³",
+    "explanation": "A cone is a third of the cylinder around it. The cylinder is 9 x 7 x π = 63π.",
+    "hint": "How does a cone compare with a cylinder of the same size?",
+    "variant": {
+      "question": "A cone has a radius of 6 cm and a height of 5 cm. What is its volume, in terms of π?",
+      "options": [
+        "50π cm³",
+        "180π cm³",
+        "10π cm³",
+        "60π cm³"
+      ],
+      "answer": "60π cm³",
+      "explanation": "A cone is a third of the cylinder around it. The cylinder is 36 x 5 x π = 180π."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-018",
+    "subject": "maths",
+    "topic": "similar-shapes",
+    "level": 7,
+    "question": "Two bottles are the same shape, but one is twice as tall. The small one holds 200 ml. What does the big one hold?",
+    "options": [
+      "400 ml",
+      "1,200 ml",
+      "800 ml",
+      "1,600 ml"
+    ],
+    "answer": "1,600 ml",
+    "explanation": "It's twice as tall, twice as wide and twice as deep, so it holds 2 x 2 x 2 = 8 times as much.",
+    "hint": "It's bigger in three directions, not just one.",
+    "variant": {
+      "question": "Two jars are the same shape, but one is three times as tall. The small one holds 50 ml. What does the big one hold?",
+      "options": [
+        "450 ml",
+        "150 ml",
+        "1,350 ml",
+        "900 ml"
+      ],
+      "answer": "1,350 ml",
+      "explanation": "It's three times bigger in every direction, so it holds 3 x 3 x 3 = 27 times as much."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-019",
+    "subject": "maths",
+    "topic": "bounds",
+    "level": 7,
+    "question": "A pencil is 8 cm long to the nearest centimetre. What is the shortest it could be?",
+    "options": [
+      "7 cm",
+      "7.9 cm",
+      "7.5 cm",
+      "7.4 cm"
+    ],
+    "answer": "7.5 cm",
+    "explanation": "Anything from 7.5 cm up to 8.5 cm rounds to 8 cm.",
+    "hint": "Which lengths would round to 8?",
+    "variant": {
+      "question": "A field is 120 m long to the nearest 10 metres. What is the shortest it could be?",
+      "options": [
+        "115 m",
+        "119.5 m",
+        "110 m",
+        "119 m"
+      ],
+      "answer": "115 m",
+      "explanation": "Anything from 115 m up to 125 m rounds to 120 m."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-020",
+    "subject": "maths",
+    "topic": "proportion",
+    "level": 7,
+    "question": "y is directly proportional to x. When x = 8, y = 12. What is y when x = 20?",
+    "options": [
+      "13.3",
+      "30",
+      "32",
+      "24"
+    ],
+    "answer": "30",
+    "explanation": "12 ÷ 8 = 1.5, so y is always 1.5 times x. Then 1.5 x 20 = 30.",
+    "hint": "What do you multiply x by to get y?",
+    "variant": {
+      "question": "y is directly proportional to x. When x = 6, y = 15. What is y when x = 16?",
+      "options": [
+        "6.4",
+        "25",
+        "30",
+        "40"
+      ],
+      "answer": "40",
+      "explanation": "15 ÷ 6 = 2.5, so y is always 2.5 times x. Then 2.5 x 16 = 40."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-021",
+    "subject": "maths",
+    "topic": "proportion",
+    "level": 7,
+    "question": "y is inversely proportional to x. When x = 4, y = 6. What is y when x = 3?",
+    "options": [
+      "8",
+      "5",
+      "4.5",
+      "7"
+    ],
+    "answer": "8",
+    "explanation": "In inverse proportion, x times y stays the same. Here it's always 24, and 24 ÷ 3 = 8.",
+    "hint": "When one goes down, the other goes up.",
+    "variant": {
+      "question": "y is inversely proportional to x. When x = 6, y = 10. What is y when x = 15?",
+      "options": [
+        "19",
+        "25",
+        "1",
+        "4"
+      ],
+      "answer": "4",
+      "explanation": "In inverse proportion, x times y stays the same. Here it's always 60, and 60 ÷ 15 = 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-022",
+    "subject": "maths",
+    "topic": "inequalities",
+    "level": 7,
+    "question": "Solve 5 - 2x < 11.",
+    "options": [
+      "x > 3",
+      "x > -3",
+      "x < -3",
+      "x < 3"
+    ],
+    "answer": "x > -3",
+    "explanation": "Take away 5 to get -2x < 6. Dividing by a negative number flips the sign, so x > -3.",
+    "hint": "Test your answer with x = 0.",
+    "variant": {
+      "question": "Solve 7 - 3x < 19.",
+      "options": [
+        "x > 4",
+        "x < 4",
+        "x < -4",
+        "x > -4"
+      ],
+      "answer": "x > -4",
+      "explanation": "Take away 7 to get -3x < 12. Dividing by a negative number flips the sign, so x > -4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-023",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 7,
+    "question": "A line has a gradient of 2. What is the gradient of a line at right angles to it?",
+    "options": [
+      "1/2",
+      "-2",
+      "-1/2",
+      "2"
+    ],
+    "answer": "-1/2",
+    "explanation": "The two gradients always multiply to make -1, and 2 x -1/2 = -1.",
+    "hint": "If one line goes uphill, the other goes downhill.",
+    "variant": {
+      "question": "A line has a gradient of 4. What is the gradient of a line at right angles to it?",
+      "options": [
+        "4",
+        "-1/4",
+        "1/4",
+        "-4"
+      ],
+      "answer": "-1/4",
+      "explanation": "The two gradients always multiply to make -1, and 4 x -1/4 = -1."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-024",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 7,
+    "question": "What is the equation of the line through (1, 5) and (3, 11)?",
+    "options": [
+      "y = 3x + 2",
+      "y = 6x - 1",
+      "y = 2x + 3",
+      "y = 3x + 5"
+    ],
+    "answer": "y = 3x + 2",
+    "explanation": "It goes up 6 for every 2 across, so the gradient is 3. When x is 1, 3 + 2 = 5.",
+    "hint": "Find the gradient first.",
+    "variant": {
+      "question": "What is the equation of the line through (1, 1) and (4, 13)?",
+      "options": [
+        "y = 3x - 2",
+        "y = 12x - 11",
+        "y = 4x - 3",
+        "y = 4x + 1"
+      ],
+      "answer": "y = 4x - 3",
+      "explanation": "It goes up 12 for every 3 across, so the gradient is 4. When x is 1, 4 - 3 = 1."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-025",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 7,
+    "question": "What is the nth term of 3, 9, 19, 33, ...?",
+    "options": [
+      "n² + 2",
+      "6n - 3",
+      "2n² - 1",
+      "2n² + 1"
+    ],
+    "answer": "2n² + 1",
+    "explanation": "The gaps are 6, 10 and 14, which go up by 4. Half of 4 gives 2n², and then you add 1.",
+    "hint": "Work out the gaps, then the gaps between the gaps.",
+    "variant": {
+      "question": "What is the nth term of 1, 7, 17, 31, ...?",
+      "options": [
+        "2n² + 1",
+        "2n² - 1",
+        "n² + 3",
+        "6n - 5"
+      ],
+      "answer": "2n² - 1",
+      "explanation": "The gaps are 6, 10 and 14, which go up by 4. Half of 4 gives 2n², and then you subtract 1."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-026",
+    "subject": "maths",
+    "topic": "formulas",
+    "level": 7,
+    "question": "Make r the subject of A = πr².",
+    "options": [
+      "r = √(A ÷ π)",
+      "r = A ÷ 2π",
+      "r = (A ÷ π)²",
+      "r = √A ÷ π"
+    ],
+    "answer": "r = √(A ÷ π)",
+    "explanation": "Divide both sides by π first, then take the square root of the whole thing.",
+    "hint": "Undo the π before you undo the square.",
+    "variant": {
+      "question": "Make t the subject of s = 5t².",
+      "options": [
+        "t = √(s ÷ 5)",
+        "t = √s ÷ 5",
+        "t = (s ÷ 5)²",
+        "t = s ÷ 10"
+      ],
+      "answer": "t = √(s ÷ 5)",
+      "explanation": "Divide both sides by 5 first, then take the square root of the whole thing."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-027",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 7,
+    "question": "The chance of rain is 0.3. A bus is late with probability 0.6 if it rains and 0.2 if it doesn't. What is the chance it's late?",
+    "options": [
+      "0.32",
+      "0.18",
+      "0.4",
+      "0.8"
+    ],
+    "answer": "0.32",
+    "explanation": "Rain and late is 0.3 x 0.6 = 0.18. Dry and late is 0.7 x 0.2 = 0.14. Add them.",
+    "hint": "There are two different ways for the bus to be late.",
+    "variant": {
+      "question": "The chance of snow is 0.4. A train is late with probability 0.5 if it snows and 0.1 if it doesn't. What is the chance it's late?",
+      "options": [
+        "0.2",
+        "0.6",
+        "0.3",
+        "0.26"
+      ],
+      "answer": "0.26",
+      "explanation": "Snow and late is 0.4 x 0.5 = 0.2. No snow and late is 0.6 x 0.1 = 0.06. Add them."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-028",
+    "subject": "maths",
+    "topic": "sets",
+    "level": 7,
+    "question": "In a class of 30, 18 play football, 12 play tennis and 5 play both. How many play neither?",
+    "options": [
+      "5",
+      "0",
+      "10",
+      "25"
+    ],
+    "answer": "5",
+    "explanation": "18 + 12 counts the 5 twice, so 25 people play something. That leaves 5.",
+    "hint": "Don't count the people who play both twice.",
+    "variant": {
+      "question": "In a class of 28, 15 learn French, 10 learn German and 4 learn both. How many learn neither?",
+      "options": [
+        "3",
+        "7",
+        "21",
+        "11"
+      ],
+      "answer": "7",
+      "explanation": "15 + 10 counts the 4 twice, so 21 people learn something. That leaves 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-029",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 7,
+    "question": "Five numbers have a mean of 8. A sixth number is added and the mean goes up to 9. What is the sixth number?",
+    "options": [
+      "14",
+      "9",
+      "10",
+      "13"
+    ],
+    "answer": "14",
+    "explanation": "The five add up to 40. Six numbers with a mean of 9 add up to 54, and 54 - 40 = 14.",
+    "hint": "Work out the totals, before and after.",
+    "variant": {
+      "question": "Four numbers have a mean of 10. A fifth number is added and the mean goes up to 12. What is the fifth number?",
+      "options": [
+        "14",
+        "22",
+        "20",
+        "12"
+      ],
+      "answer": "20",
+      "explanation": "The four add up to 40. Five numbers with a mean of 12 add up to 60, and 60 - 40 = 20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-030",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 7,
+    "question": "Simplify (x² - 9) ÷ (x + 3).",
+    "options": [
+      "x + 3",
+      "x - 3",
+      "x - 9",
+      "x² - 3"
+    ],
+    "answer": "x - 3",
+    "explanation": "x² - 9 factorises to (x + 3)(x - 3). Dividing by (x + 3) leaves x - 3.",
+    "hint": "Can you factorise the first part?",
+    "variant": {
+      "question": "Simplify (x² - 16) ÷ (x + 4).",
+      "options": [
+        "x - 16",
+        "x - 4",
+        "x + 4",
+        "x² - 4"
+      ],
+      "answer": "x - 4",
+      "explanation": "x² - 16 factorises to (x + 4)(x - 4). Dividing by (x + 4) leaves x - 4."
+    },
+    "checkBy": null
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "history-l8-001",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 8,
+    "question": "What was the Anarchy, from 1138 to 1153?",
+    "options": [
+      "A civil war between Stephen and Matilda",
+      "A plague that killed half of London",
+      "A time with no laws after the Romans left",
+      "A peasants' revolt against the king"
+    ],
+    "answer": "A civil war between Stephen and Matilda",
+    "explanation": "Matilda was Henry I's daughter, but her cousin Stephen took the throne first.",
+    "hint": "Two cousins both wanted the throne.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-002",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 8,
+    "question": "After the Black Death, what did the Statute of Labourers of 1351 try to do?",
+    "options": [
+      "Make children go to school",
+      "Pay for more doctors",
+      "Stop wages from rising",
+      "Give peasants their own land"
+    ],
+    "answer": "Stop wages from rising",
+    "explanation": "Workers were scarce and could ask for more. Landowners in Parliament wanted wages kept at the old level.",
+    "hint": "Landowners didn't like what workers were asking for.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-003",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 8,
+    "question": "For centuries doctors believed in four 'humours'. They were blood, phlegm, black bile and what?",
+    "options": [
+      "Sweat",
+      "Saliva",
+      "Yellow bile",
+      "Bone marrow"
+    ],
+    "answer": "Yellow bile",
+    "explanation": "They thought illness came from the four being out of balance, so they often bled their patients.",
+    "hint": "It's a different colour of something already on the list.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-004",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 8,
+    "question": "What did William Harvey show in 1628?",
+    "options": [
+      "The heart pumps blood round the body in a loop",
+      "Blood is made fresh each day in the liver",
+      "Germs cause disease",
+      "The brain controls the muscles"
+    ],
+    "answer": "The heart pumps blood round the body in a loop",
+    "explanation": "The old idea was that the liver kept making new blood and the body used it up.",
+    "hint": "It overturned an old idea about the liver.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-005",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 8,
+    "question": "Which of Henry VIII's ministers organised the closing of the monasteries?",
+    "options": [
+      "Thomas Wolsey",
+      "Oliver Cromwell",
+      "Thomas Cromwell",
+      "Thomas More"
+    ],
+    "answer": "Thomas Cromwell",
+    "explanation": "He was executed in 1540, after arranging Henry's failed marriage to Anne of Cleves.",
+    "hint": "He was a distant relative of a later Lord Protector.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-006",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 8,
+    "question": "What did soldiers and officers argue about at the Putney Debates in 1647?",
+    "options": [
+      "What uniform to wear",
+      "Whether to join the king's side",
+      "How to attack Scotland",
+      "Who should have the vote"
+    ],
+    "answer": "Who should have the vote",
+    "explanation": "Some said that even 'the poorest he' should have a say. The generals wanted only property owners to vote.",
+    "hint": "The Levellers wanted ordinary men to have more of it.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-007",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 8,
+    "question": "Which battle in June 1645 destroyed Charles I's main army?",
+    "options": [
+      "Marston Moor",
+      "Edgehill",
+      "Naseby",
+      "Culloden"
+    ],
+    "answer": "Naseby",
+    "explanation": "Parliament's New Model Army also captured the king's private letters and printed them.",
+    "hint": "It was the New Model Army's first great victory.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-008",
+    "subject": "history",
+    "topic": "politics",
+    "level": 8,
+    "question": "Who is usually called Britain's first Prime Minister?",
+    "options": [
+      "Robert Walpole",
+      "Benjamin Disraeli",
+      "William Pitt",
+      "Lord Liverpool"
+    ],
+    "answer": "Robert Walpole",
+    "explanation": "He led the government from 1721 to 1742, longer than anyone since.",
+    "hint": "He led the government for about 20 years from 1721.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-009",
+    "subject": "history",
+    "topic": "jacobites",
+    "level": 8,
+    "question": "What ended at the Battle of Culloden in 1746?",
+    "options": [
+      "The last Jacobite rising",
+      "The Hundred Years' War",
+      "The English Civil War",
+      "The War of Independence"
+    ],
+    "answer": "The last Jacobite rising",
+    "explanation": "Bonnie Prince Charlie wanted the throne back for the Stuarts. He escaped to France.",
+    "hint": "Bonnie Prince Charlie was on the losing side.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-010",
+    "subject": "history",
+    "topic": "slavery",
+    "level": 8,
+    "question": "What was special about the revolution that ended in Haiti in 1804?",
+    "options": [
+      "It lasted only one day",
+      "It was led by British soldiers",
+      "It was the first to use tanks",
+      "Enslaved people won and formed a country"
+    ],
+    "answer": "Enslaved people won and formed a country",
+    "explanation": "They beat armies from France, Britain and Spain. Toussaint Louverture was its best-known leader.",
+    "hint": "Think about who was fighting for freedom.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-011",
+    "subject": "history",
+    "topic": "slavery",
+    "level": 8,
+    "question": "When Britain abolished slavery in the 1830s, who did the government pay compensation to?",
+    "options": [
+      "The slave owners",
+      "The sailors who lost work",
+      "The enslaved people",
+      "The Church of England"
+    ],
+    "answer": "The slave owners",
+    "explanation": "They got £20 million, a huge part of what the government spent that year. Enslaved people got nothing.",
+    "hint": "It wasn't the people who had suffered.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-012",
+    "subject": "history",
+    "topic": "germany",
+    "level": 8,
+    "question": "Which Prussian leader brought the German states together as one country in 1871?",
+    "options": [
+      "Otto von Bismarck",
+      "Kaiser Wilhelm II",
+      "Karl Marx",
+      "Frederick the Great"
+    ],
+    "answer": "Otto von Bismarck",
+    "explanation": "He used three short wars to do it, against Denmark, Austria and France.",
+    "hint": "He was called the 'Iron Chancellor'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-013",
+    "subject": "history",
+    "topic": "public-health",
+    "level": 8,
+    "question": "What did the 'Great Stink' of 1858 lead to in London?",
+    "options": [
+      "A huge new sewer system",
+      "The first police force",
+      "A ban on horses",
+      "The first public toilets"
+    ],
+    "answer": "A huge new sewer system",
+    "explanation": "The Thames smelled so bad that MPs could hardly work. Joseph Bazalgette built the sewers.",
+    "hint": "The Thames was full of human waste.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-014",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 8,
+    "question": "What did Louis Pasteur prove about germs?",
+    "options": [
+      "They are made by bad smells",
+      "They come from other germs, not from nothing",
+      "They can't be killed by heat",
+      "They only live in dirty water"
+    ],
+    "answer": "They come from other germs, not from nothing",
+    "explanation": "His experiments showed that boiled broth only goes off if germs can get in from outside.",
+    "hint": "People used to think they appeared by themselves.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-015",
+    "subject": "history",
+    "topic": "votes",
+    "level": 8,
+    "question": "What changed in Britain in 1928?",
+    "options": [
+      "All 18-year-olds could vote",
+      "Women could vote for the first time",
+      "Voting became compulsory",
+      "Women could vote at 21, the same as men"
+    ],
+    "answer": "Women could vote at 21, the same as men",
+    "explanation": "From 1918 most women had to be over 30. The voting age became 18 in 1969.",
+    "hint": "It made things equal.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-016",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 8,
+    "question": "What was Germany's Schlieffen Plan meant to do?",
+    "options": [
+      "Beat France quickly, then turn on Russia",
+      "Make peace with Belgium",
+      "Beat Russia first, then France",
+      "Sink the British navy in its ports"
+    ],
+    "answer": "Beat France quickly, then turn on Russia",
+    "explanation": "Going through Belgium brought Britain into the war, and the plan stalled at the Marne.",
+    "hint": "Germany feared fighting on two sides at once.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-017",
+    "subject": "history",
+    "topic": "empire",
+    "level": 8,
+    "question": "In 1930, Gandhi walked about 240 miles to the sea. What was he protesting against?",
+    "options": [
+      "A British tax on salt",
+      "The building of a railway",
+      "A ban on fishing",
+      "The cost of cotton"
+    ],
+    "answer": "A British tax on salt",
+    "explanation": "Indians weren't allowed to make their own, so he picked some up from the beach.",
+    "hint": "What can you get from the sea?",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-018",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 8,
+    "question": "What did Britain and France let Hitler take at Munich in September 1938?",
+    "options": [
+      "Belgium",
+      "Part of Poland",
+      "Part of Czechoslovakia",
+      "Austria"
+    ],
+    "answer": "Part of Czechoslovakia",
+    "explanation": "It was called the Sudetenland. Chamberlain came home talking of 'peace for our time'.",
+    "hint": "The area was called the Sudetenland.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-019",
+    "subject": "history",
+    "topic": "cold-war",
+    "level": 8,
+    "question": "What was the Cuban Missile Crisis of 1962 about?",
+    "options": [
+      "The USA selling missiles to Cuba",
+      "Cuba bombing Florida",
+      "Soviet nuclear missiles close to the USA",
+      "A stolen American submarine"
+    ],
+    "answer": "Soviet nuclear missiles close to the USA",
+    "explanation": "For 13 days, nuclear war seemed possible. The Soviets removed them, and the USA agreed not to invade.",
+    "hint": "Cuba is only about 90 miles from Florida.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-020",
+    "subject": "history",
+    "topic": "post-war",
+    "level": 8,
+    "question": "What is the 'Windrush generation' named after?",
+    "options": [
+      "A ship that came from the Caribbean in 1948",
+      "A hurricane that hit Jamaica",
+      "A politician who invited them",
+      "A street in London where many settled"
+    ],
+    "answer": "A ship that came from the Caribbean in 1948",
+    "explanation": "Many people came to Britain to help to rebuild it after the war, and worked in jobs such as nursing.",
+    "hint": "It docked at Tilbury in 1948.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "german-l7-001",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'Ich bin zu Hause geblieben' mean?",
+    "options": [
+      "I stayed at home",
+      "I was believed at home",
+      "I went home",
+      "I left home"
+    ],
+    "answer": "I stayed at home",
+    "explanation": "'Geblieben' comes from 'bleiben', to stay. It uses 'sein', although you don't go anywhere.",
+    "hint": "It comes from 'bleiben'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-002",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'Er ging nach Hause' mean?",
+    "options": [
+      "He goes home",
+      "He went home",
+      "He stayed at home",
+      "He'll go home"
+    ],
+    "answer": "He went home",
+    "explanation": "'Ging' is the simple past of 'gehen'. You see it a lot in stories.",
+    "hint": "'Ging' is an irregular past tense.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-003",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 7,
+    "question": "What does 'Ich konnte nicht schlafen' mean?",
+    "options": [
+      "I couldn't sleep",
+      "I didn't want to sleep",
+      "I wasn't allowed to sleep",
+      "I can't sleep"
+    ],
+    "answer": "I couldn't sleep",
+    "explanation": "'Konnte' is the past of 'können'. Notice that it loses its dots.",
+    "hint": "It's the past of 'ich kann'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-004",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 7,
+    "question": "What does 'Wir wollten ins Kino gehen' mean?",
+    "options": [
+      "We wanted to go to the cinema",
+      "We went to the cinema",
+      "We had to go to the cinema",
+      "We will go to the cinema"
+    ],
+    "answer": "We wanted to go to the cinema",
+    "explanation": "'Wollten' is the past of 'wollen', to want. It's a false friend for 'will'.",
+    "hint": "'Wollen' is a false friend.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-005",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 7,
+    "question": "Which word completes the sentence? '___ ich zehn war, wohnte ich in Wien.' (When I was ten)",
+    "options": [
+      "Wenn",
+      "Wann",
+      "Als",
+      "Ob"
+    ],
+    "answer": "Als",
+    "explanation": "Use 'als' for one time in the past, 'wenn' for things that happen often and 'wann' in questions.",
+    "hint": "It was one period in the past.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-006",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 7,
+    "question": "Which sentence means 'I'm sad because I've lost my phone'?",
+    "options": [
+      "Ich bin traurig, weil ich habe verloren mein Handy",
+      "Ich bin traurig, weil ich habe mein Handy verloren",
+      "Ich bin traurig, weil habe ich mein Handy verloren",
+      "Ich bin traurig, weil ich mein Handy verloren habe"
+    ],
+    "answer": "Ich bin traurig, weil ich mein Handy verloren habe",
+    "explanation": "After 'weil', the verb that changes goes right to the end.",
+    "hint": "Where does 'habe' go after 'weil'?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-007",
+    "subject": "german",
+    "topic": "cases",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Ich spiele mit meinen ___.' (I play with my friends.)",
+    "options": [
+      "Freund",
+      "Freunden",
+      "Freundes",
+      "Freunde"
+    ],
+    "answer": "Freunden",
+    "explanation": "'Mit' needs the dative, and most plural nouns add an '-n' in the dative.",
+    "hint": "'Mit' needs the dative plural.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-008",
+    "subject": "german",
+    "topic": "cases",
+    "level": 7,
+    "question": "What does 'trotz des Wetters' mean?",
+    "options": [
+      "Because of the weather",
+      "Despite the weather",
+      "Without the weather",
+      "During the weather"
+    ],
+    "answer": "Despite the weather",
+    "explanation": "'Trotz' usually takes the genitive, so 'das Wetter' becomes 'des Wetters'.",
+    "hint": "'We played ___ des Wetters', and it was pouring.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-009",
+    "subject": "german",
+    "topic": "adjectives",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Das ist ein ___ Hund.' (That's a big dog.)",
+    "options": [
+      "großes",
+      "große",
+      "großen",
+      "großer"
+    ],
+    "answer": "großer",
+    "explanation": "'Der Hund' is masculine. After 'ein', the adjective takes the '-er' from 'der'.",
+    "hint": "'Hund' is a 'der' word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-010",
+    "subject": "german",
+    "topic": "adjectives",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Ich habe einen ___ Hund.' (I have a big dog.)",
+    "options": [
+      "großes",
+      "großen",
+      "große",
+      "großer"
+    ],
+    "answer": "großen",
+    "explanation": "The dog is the object, so 'ein' becomes 'einen' and the adjective ends in '-en' too.",
+    "hint": "The adjective matches the end of 'einen'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-011",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 7,
+    "question": "What does 'Das Buch gehört mir' mean?",
+    "options": [
+      "The book belongs to me",
+      "The book is about me",
+      "I'm reading the book",
+      "I hear about the book"
+    ],
+    "answer": "The book belongs to me",
+    "explanation": "'Gehören' takes the dative. It looks like 'gehört', heard, but it means something else.",
+    "hint": "It has nothing to do with hearing.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-012",
+    "subject": "german",
+    "topic": "reflexive-verbs",
+    "level": 7,
+    "question": "What does 'Ich putze mir die Zähne' mean?",
+    "options": [
+      "I have toothache",
+      "I'm combing my hair",
+      "I'm washing my hands",
+      "I'm brushing my teeth"
+    ],
+    "answer": "I'm brushing my teeth",
+    "explanation": "German says 'I clean to me the teeth', so it doesn't need a word for 'my'.",
+    "hint": "You do it twice a day.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-013",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "What does 'Wo hast du ihn gesehen?' mean?",
+    "options": [
+      "When did you see her?",
+      "Where did you see him?",
+      "Who did you see?",
+      "Where did he see you?"
+    ],
+    "answer": "Where did you see him?",
+    "explanation": "'Wo' is where, not who. 'Ihn' is 'him' when he's the object.",
+    "hint": "'Wo' and 'wer' are easy to mix up.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-014",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Die Frau, ___ ich kenne, ist Ärztin.' (whom I know)",
+    "options": [
+      "der",
+      "den",
+      "das",
+      "die"
+    ],
+    "answer": "die",
+    "explanation": "'Die Frau' is feminine, and 'die' stays the same when she's the object.",
+    "hint": "It has to match 'Frau', which is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-015",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 7,
+    "question": "What does 'Ich weiß nicht, ob er kommt' mean?",
+    "options": [
+      "I don't know if he's coming",
+      "I know he isn't coming",
+      "I don't know when he's coming",
+      "I don't know why he's coming"
+    ],
+    "answer": "I don't know if he's coming",
+    "explanation": "'Ob' means 'whether'. The verb goes to the end after it.",
+    "hint": "Maybe he will, and maybe he won't.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-016",
+    "subject": "german",
+    "topic": "time",
+    "level": 7,
+    "question": "What does 'Ich lerne seit drei Jahren Deutsch' mean?",
+    "options": [
+      "I'll learn German in three years",
+      "I've been learning German for three years",
+      "I learned German three years ago",
+      "I learned German when I was three"
+    ],
+    "answer": "I've been learning German for three years",
+    "explanation": "German uses the present with 'seit', because you're still doing it.",
+    "hint": "Are you still learning it?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-017",
+    "subject": "german",
+    "topic": "comparatives",
+    "level": 7,
+    "question": "What does 'Ich trinke lieber Tee' mean?",
+    "options": [
+      "I drink less tea",
+      "I love my tea",
+      "I drink tea every day",
+      "I prefer to drink tea"
+    ],
+    "answer": "I prefer to drink tea",
+    "explanation": "'Lieber' is the comparative of 'gern', so it says what you'd rather do.",
+    "hint": "It's what you say when someone offers you coffee.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-018",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 7,
+    "question": "Who is 'mein Chef'?",
+    "options": [
+      "My best friend",
+      "My cook",
+      "My teacher",
+      "My boss"
+    ],
+    "answer": "My boss",
+    "explanation": "A cook is 'der Koch'. 'Chef' has kept its older meaning of 'head'.",
+    "hint": "You might not find them in a kitchen.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-019",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "What is a 'Krankenwagen'?",
+    "options": [
+      "A broken-down car",
+      "An ambulance",
+      "A hearse",
+      "A crane"
+    ],
+    "answer": "An ambulance",
+    "explanation": "'Krank' means ill and 'Wagen' is a car or van. A 'Krankenhaus' is a hospital.",
+    "hint": "'Krank' means ill.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-020",
+    "subject": "german",
+    "topic": "reading",
+    "level": 7,
+    "question": "'Das Spiel fällt heute aus.' What has happened to today's match?",
+    "options": [
+      "It starts late",
+      "It's on TV",
+      "It's been won",
+      "It's been called off"
+    ],
+    "answer": "It's been called off",
+    "explanation": "'Ausfallen' means to be cancelled. The 'aus' splits off and goes to the end.",
+    "hint": "You'd be disappointed if you had tickets.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "football-history-l7-001",
+    "subject": "football-history",
+    "topic": "laws",
+    "level": 7,
+    "question": "What did Ken Aston see that gave him the idea for yellow and red cards?",
+    "options": [
+      "Traffic lights",
+      "A box of paints",
+      "A pack of playing cards",
+      "Two parked cars"
+    ],
+    "answer": "Traffic lights",
+    "explanation": "He was driving home in London after a match in 1966 where players hadn't understood the referee.",
+    "hint": "He was in his car at the time.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-002",
+    "subject": "football-history",
+    "topic": "technology",
+    "level": 7,
+    "question": "What was used at a men's World Cup for the first time in 2014?",
+    "options": [
+      "Goal-line technology",
+      "Video assistant referees",
+      "Penalty shoot-outs",
+      "Squad numbers"
+    ],
+    "answer": "Goal-line technology",
+    "explanation": "Frank Lampard's 'ghost goal' in 2010 had helped to change people's minds. VAR came in 2018.",
+    "hint": "It would have helped Frank Lampard in 2010.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-003",
+    "subject": "football-history",
+    "topic": "technology",
+    "level": 7,
+    "question": "In which season did the Premier League start using VAR?",
+    "options": [
+      "2019/20",
+      "2021/22",
+      "2016/17",
+      "2017/18"
+    ],
+    "answer": "2019/20",
+    "explanation": "The World Cup had already used it in 2018.",
+    "hint": "Liverpool won the title that season.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-004",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "What did Wimbledon fans do in 2002, when their club was allowed to move to Milton Keynes?",
+    "options": [
+      "Started a new club, AFC Wimbledon",
+      "Bought the old club back",
+      "Started supporting Chelsea",
+      "Moved to Milton Keynes too"
+    ],
+    "answer": "Started a new club, AFC Wimbledon",
+    "explanation": "They held trials on Wimbledon Common. By 2011 the new club had climbed into the Football League.",
+    "hint": "They held trials on a common.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-005",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "West Ham are called the Hammers because of the workers who started the club. What did they make?",
+    "options": [
+      "Swords",
+      "Ships",
+      "Pianos",
+      "Nails"
+    ],
+    "answer": "Ships",
+    "explanation": "It began as Thames Ironworks in 1895. The crossed hammers on the badge are for riveting.",
+    "hint": "The company was on the banks of the Thames.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-006",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Juventus used to wear pink. Which English club's kit did they copy in 1903?",
+    "options": [
+      "Fulham's",
+      "Notts County's",
+      "Newcastle United's",
+      "Grimsby Town's"
+    ],
+    "answer": "Notts County's",
+    "explanation": "A friend in Nottingham sent some shirts over. Notts County are nicknamed the Magpies.",
+    "hint": "Their nickname is the Magpies, but they aren't from the north-east.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-007",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Why is AC Milan called 'Milan' and not 'Milano', the Italian name of the city?",
+    "options": [
+      "English people started the club",
+      "Inter already used 'Milano'",
+      "It was a spelling mistake",
+      "The city used to be French"
+    ],
+    "answer": "English people started the club",
+    "explanation": "Herbert Kilpin and Alfred Edwards were among the founders in 1899.",
+    "hint": "Which language calls the city 'Milan'?",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-008",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Which big club began as a church team, St Mark's, in 1880?",
+    "options": [
+      "Liverpool",
+      "Chelsea",
+      "Manchester City",
+      "Newcastle United"
+    ],
+    "answer": "Manchester City",
+    "explanation": "It was set up in West Gorton to give local men something better to do than fight.",
+    "hint": "They later became Ardwick.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-009",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 7,
+    "question": "Which skill, first seen at the 1974 World Cup, is named after a Dutch star?",
+    "options": [
+      "The rabona",
+      "The rainbow flick",
+      "The Panenka",
+      "The Cruyff turn"
+    ],
+    "answer": "The Cruyff turn",
+    "explanation": "He pretended to pass, then dragged the ball behind his own leg. It left Sweden's Jan Olsson lost.",
+    "hint": "He was the star of Total Football.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-010",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 7,
+    "question": "What did Colombia's goalkeeper René Higuita do at Wembley in 1995?",
+    "options": [
+      "Caught the ball with his hat",
+      "Dribbled past six players",
+      "Saved a shot with a scorpion kick",
+      "Scored from his own half"
+    ],
+    "answer": "Saved a shot with a scorpion kick",
+    "explanation": "He dived forward and kicked the ball away with both heels behind his back.",
+    "hint": "It's named after an animal with a sting.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-011",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 7,
+    "question": "Which player broke the world transfer record twice, joining Barcelona and then Napoli?",
+    "options": [
+      "Ronaldo of Brazil",
+      "Diego Maradona",
+      "Michel Platini",
+      "Johan Cruyff"
+    ],
+    "answer": "Diego Maradona",
+    "explanation": "It was in 1982 and 1984. He then took Napoli to their first ever league title.",
+    "hint": "He's from Argentina.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-012",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 7,
+    "question": "Which New York team did Pelé play for at the end of his career?",
+    "options": [
+      "The Yankees",
+      "The Giants",
+      "The Red Bulls",
+      "The Cosmos"
+    ],
+    "answer": "The Cosmos",
+    "explanation": "He joined in 1975, and huge crowds came to see him. Franz Beckenbauer played there too.",
+    "hint": "It's a word for the universe.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-013",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 7,
+    "question": "Which brilliant Manchester United player died at 21, after the Munich air disaster?",
+    "options": [
+      "Dennis Viollet",
+      "Bobby Charlton",
+      "Duncan Edwards",
+      "Harry Gregg"
+    ],
+    "answer": "Duncan Edwards",
+    "explanation": "He had already played 18 times for England. Many think he'd have been one of the greatest ever.",
+    "hint": "His initials are DE.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-014",
+    "subject": "football-history",
+    "topic": "womens-football",
+    "level": 7,
+    "question": "When did the Women's Super League start in England?",
+    "options": [
+      "1993",
+      "2011",
+      "2018",
+      "2001"
+    ],
+    "answer": "2011",
+    "explanation": "It began with eight teams, and it became fully professional in 2018.",
+    "hint": "It was the year before the London Olympics.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-015",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 7,
+    "question": "Wigan won the 2013 FA Cup with a last-minute header. Who did they shock?",
+    "options": [
+      "Manchester City",
+      "Chelsea",
+      "Arsenal",
+      "Manchester United"
+    ],
+    "answer": "Manchester City",
+    "explanation": "Ben Watson scored it. Wigan were relegated three days later.",
+    "hint": "Their manager, Roberto Mancini, was sacked two days later.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-016",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 7,
+    "question": "In 2017 Lincoln City did something no non-League club had managed for 103 years. What was it?",
+    "options": [
+      "Beat the Premier League champions",
+      "Reached the FA Cup quarter-finals",
+      "Won at Wembley",
+      "Got promoted twice in a year"
+    ],
+    "answer": "Reached the FA Cup quarter-finals",
+    "explanation": "They won 1-0 at Burnley, of the Premier League, then lost to Arsenal.",
+    "hint": "They won 1-0 at Burnley to do it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-017",
+    "subject": "football-history",
+    "topic": "tv",
+    "level": 7,
+    "question": "Which TV programme started in 1964, with highlights of Liverpool against Arsenal?",
+    "options": [
+      "Football Focus",
+      "Soccer Saturday",
+      "Match of the Day",
+      "Grandstand"
+    ],
+    "answer": "Match of the Day",
+    "explanation": "Only about 20,000 people watched, because it was on BBC2 and few TVs could get it.",
+    "hint": "It's still on the BBC on Saturday nights.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-018",
+    "subject": "football-history",
+    "topic": "disasters",
+    "level": 7,
+    "question": "Why were English clubs banned from Europe for five years from 1985?",
+    "options": [
+      "Not paying their players",
+      "Refusing to play in Italy",
+      "The Heysel Stadium disaster",
+      "Fixing matches for money"
+    ],
+    "answer": "The Heysel Stadium disaster",
+    "explanation": "39 people died after trouble at the European Cup final between Liverpool and Juventus in Brussels.",
+    "hint": "It happened at a final in Brussels.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-019",
+    "subject": "football-history",
+    "topic": "brighton",
+    "level": 7,
+    "question": "What happened to Brighton's Goldstone Ground in 1997?",
+    "options": [
+      "It was sold and became shops",
+      "It burned down",
+      "It became a cricket ground",
+      "It was flooded"
+    ],
+    "answer": "It was sold and became shops",
+    "explanation": "Brighton then had to play 70 miles away in Gillingham for two years.",
+    "hint": "Brighton had to play in Gillingham after that.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-020",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 7,
+    "question": "What did a 'golden goal' do?",
+    "options": [
+      "Ended the match straight away",
+      "Meant the scorer got a gold boot",
+      "Counted as two goals",
+      "Won extra money for charity"
+    ],
+    "answer": "Ended the match straight away",
+    "explanation": "It was used in extra time in the 1990s and early 2000s, but it made teams too scared to attack.",
+    "hint": "It was used in extra time.",
+    "checkBy": null
+  }
+]

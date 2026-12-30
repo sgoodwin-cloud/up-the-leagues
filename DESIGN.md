@@ -124,7 +124,7 @@ In a simulation of 400 seasons, with players getting about 45%, 55%, 70% and 80%
 - The other results are invented to keep the promises about 22 and 13 points. At most two other clubs can reach 22, and at least three always finish below 13, even if they beat the player.
 - They are worked out from the season's number, division and fixtures, and never saved. Every device shows the same table, and finished seasons can be looked back on. Changing how they are made would rewrite old tables, and a test guards against that.
 
-If a level has fewer than 10 usable questions, the match uses the nearest lower level that has enough. Divisions 5 and up need Levels 7 to 10 before they are properly harder.
+If a level has fewer than 10 usable questions, the match uses the nearest lower level that has enough. Divisions 7 and up need Levels 9 and 10 before they are properly harder.
 
 ## 4. Rematches: learning from mistakes
 
@@ -191,7 +191,7 @@ This allows a second version with a different theme later, without rewriting the
 
 Packs are JSON files, one per subject and level, such as `packs/maths-level-1.json`. Each file is a list of questions. `packs/index.json` lists every pack, with its subject, group (school or football), level and question count.
 
-There are 1,470 questions so far, covering Levels 1 to 6. At each level, maths and science have 30 and the other nine subjects and categories have 20, except that Premier League has 30 at Levels 1 to 3.
+There are 1,950 questions so far, covering Levels 1 to 8. At each level, maths and science have 30 and the other nine subjects and categories have 20, except that Premier League has 30 at Levels 1 to 3.
 
 ```json
 {
@@ -386,6 +386,7 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 30 Dec 2026 | Start Milestone 3, using the shared Supabase project | It's free, and the only other data there is limited to its owner. The player's computer can reach it |
 | 30 Dec 2026 | Only listed logins can use the game's part of the project | A login for another app shouldn't open this one, or the other way round |
 | 30 Dec 2026 | Settle clashes in the database, not on each device | Two devices can then never disagree about the outcome |
+| 30 Dec 2026 | Add 480 questions, the first at Levels 7 and 8 | League Two needs Level 7 for its hard matches, and League One needs Levels 7 and 8. Levels 9 and 10 can wait until they are needed |
 
 - Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.
 - Lesson: When a rule changes, mark new records with it and let anything already under way finish under the old one.

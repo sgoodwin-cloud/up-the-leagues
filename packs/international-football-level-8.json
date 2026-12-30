@@ -1,0 +1,342 @@
+[
+  {
+    "id": "international-football-l8-001",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 8,
+    "question": "Who scored Spain's winner against England in the Euro 2024 final?",
+    "options": [
+      "Álvaro Morata",
+      "Mikel Oyarzabal",
+      "Lamine Yamal",
+      "Nico Williams"
+    ],
+    "answer": "Mikel Oyarzabal",
+    "explanation": "It was in the 86th minute. Cole Palmer had made it 1-1 just before.",
+    "hint": "He plays for Real Sociedad.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-002",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "Who scored Argentina's winning penalty in the 2022 World Cup final shoot-out?",
+    "options": [
+      "Gonzalo Montiel",
+      "Lionel Messi",
+      "Leandro Paredes",
+      "Paulo Dybala"
+    ],
+    "answer": "Gonzalo Montiel",
+    "explanation": "He had given away the penalty that made it 3-3 in extra time.",
+    "hint": "He was a defender who came on as a sub.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-003",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "Who scored in every match when Brazil won the 1970 World Cup?",
+    "options": [
+      "Jairzinho",
+      "Rivelino",
+      "Pelé",
+      "Tostão"
+    ],
+    "answer": "Jairzinho",
+    "explanation": "He was a winger, and scored seven goals in six matches.",
+    "hint": "He was a right winger.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-004",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "How did referee Graham Poll go wrong in the match between Croatia and Australia in 2006?",
+    "options": [
+      "He sent off the wrong player",
+      "He forgot to add stoppage time",
+      "He gave a player three yellow cards",
+      "He blew for full time too early"
+    ],
+    "answer": "He gave a player three yellow cards",
+    "explanation": "He forgot to send Josip Šimunić off after the second one.",
+    "hint": "How many is a player supposed to get?",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-005",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "In 1974 Zaire's Mwepu Ilunga ran out of the wall and did something strange. What was it?",
+    "options": [
+      "Swapped shirts with Rivelino",
+      "Kicked away Brazil's free kick",
+      "Picked up the ball and ran off",
+      "Sat down on the ball"
+    ],
+    "answer": "Kicked away Brazil's free kick",
+    "explanation": "People laughed, but he later said he was protesting at how the team was being treated.",
+    "hint": "Brazil were about to take a free kick.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-006",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "Who is the youngest player ever to appear at a men's World Cup, aged 17 years and 41 days?",
+    "options": [
+      "Kylian Mbappé",
+      "Michael Owen",
+      "Norman Whiteside",
+      "Pelé"
+    ],
+    "answer": "Norman Whiteside",
+    "explanation": "He played for Northern Ireland in 1982, and broke Pelé's record.",
+    "hint": "He played for Manchester United.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l8-007",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "What was the 'Battle of Santiago' in 1962?",
+    "options": [
+      "A final played in heavy snow",
+      "Fighting between fans in Spain",
+      "A very violent match between Chile and Italy",
+      "A match stopped by an earthquake"
+    ],
+    "answer": "A very violent match between Chile and Italy",
+    "explanation": "Two Italians were sent off and police came on to the pitch several times.",
+    "hint": "Santiago is the capital of the hosts, Chile.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-008",
+    "subject": "international-football",
+    "topic": "northern-ireland",
+    "level": 8,
+    "question": "Who scored when Northern Ireland shocked the hosts, Spain, at the 1982 World Cup?",
+    "options": [
+      "Pat Jennings",
+      "Martin O'Neill",
+      "George Best",
+      "Gerry Armstrong"
+    ],
+    "answer": "Gerry Armstrong",
+    "explanation": "It finished 1-0, although they'd had a player sent off. George Best never played at a World Cup.",
+    "hint": "He played for Watford.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-009",
+    "subject": "international-football",
+    "topic": "records",
+    "level": 8,
+    "question": "Australia won a World Cup qualifier 31-0 in 2001, a world record. Who did they beat?",
+    "options": [
+      "Tonga",
+      "Fiji",
+      "New Zealand",
+      "American Samoa"
+    ],
+    "answer": "American Samoa",
+    "explanation": "Archie Thompson scored 13. The losing side had passport problems and had to use teenagers.",
+    "hint": "It's a group of Pacific islands that belongs to the USA.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-010",
+    "subject": "international-football",
+    "topic": "records",
+    "level": 8,
+    "question": "Whose men's record for international goals did Cristiano Ronaldo break in 2021?",
+    "options": [
+      "Ali Daei of Iran",
+      "Sunil Chhetri of India",
+      "Pelé of Brazil",
+      "Ferenc Puskás of Hungary"
+    ],
+    "answer": "Ali Daei of Iran",
+    "explanation": "Daei scored for Iran between 1993 and 2006. He was the first man to reach 100. Ronaldo has since gone past 140.",
+    "hint": "He was from Asia.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-011",
+    "subject": "international-football",
+    "topic": "records",
+    "level": 8,
+    "question": "Which Canadian scored 190 international goals, more than anyone else?",
+    "options": [
+      "Alphonso Davies",
+      "Janine Beckie",
+      "Christine Sinclair",
+      "Jonathan David"
+    ],
+    "answer": "Christine Sinclair",
+    "explanation": "She played for Canada for 23 years and won Olympic gold in 2021.",
+    "hint": "She was captain when Canada won Olympic gold.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-012",
+    "subject": "international-football",
+    "topic": "records",
+    "level": 8,
+    "question": "Who has played the most times for England, men or women, with 172 caps?",
+    "options": [
+      "Fara Williams",
+      "Peter Shilton",
+      "Jill Scott",
+      "Wayne Rooney"
+    ],
+    "answer": "Fara Williams",
+    "explanation": "She played from 2001 to 2019. She was homeless for part of that time, and kept it from her team-mates.",
+    "hint": "She was a midfielder known for scoring penalties and free kicks.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l8-013",
+    "subject": "international-football",
+    "topic": "olympics",
+    "level": 8,
+    "question": "Which country won the women's football gold at the Tokyo Olympics in 2021?",
+    "options": [
+      "Brazil",
+      "Canada",
+      "Sweden",
+      "USA"
+    ],
+    "answer": "Canada",
+    "explanation": "They beat Sweden on penalties, after knocking out the USA in the semi-final.",
+    "hint": "It has a maple leaf on its shirts.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-014",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 8,
+    "question": "Which goalkeeper scored a penalty and saved another with bare hands against England at Euro 2004?",
+    "options": [
+      "Ricardo of Portugal",
+      "Oliver Kahn of Germany",
+      "Iker Casillas of Spain",
+      "Gianluigi Buffon of Italy"
+    ],
+    "answer": "Ricardo of Portugal",
+    "explanation": "He took his gloves off before saving from Darius Vassell, then scored the winner himself.",
+    "hint": "The hosts knocked England out.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-015",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 8,
+    "question": "What happened to Christian Eriksen during Denmark's first match at Euro 2020?",
+    "options": [
+      "He was sent off by mistake",
+      "He scored after ten seconds",
+      "His heart stopped, but he survived",
+      "He broke his leg but played on"
+    ],
+    "answer": "His heart stopped, but he survived",
+    "explanation": "Team-mates and doctors saved him on the pitch. He was back playing eight months later.",
+    "hint": "It was very frightening, but it ended well.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-016",
+    "subject": "international-football",
+    "topic": "south-america",
+    "level": 8,
+    "question": "What happened at the 1950 World Cup's deciding match to make Brazil change its white shirts?",
+    "options": [
+      "The other team also wore white",
+      "They lost, so the shirts seemed unlucky",
+      "FIFA banned plain white",
+      "The shirts tore in the rain"
+    ],
+    "answer": "They lost, so the shirts seemed unlucky",
+    "explanation": "A newspaper ran a competition for a new kit, and a teenager called Aldyr Schlee designed the yellow one.",
+    "hint": "The match is called the 'Maracanazo'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-017",
+    "subject": "international-football",
+    "topic": "managers",
+    "level": 8,
+    "question": "Which Dutch manager took South Korea to the semi-finals in 2002 and Australia to the knockouts in 2006?",
+    "options": [
+      "Louis van Gaal",
+      "Dick Advocaat",
+      "Guus Hiddink",
+      "Ronald Koeman"
+    ],
+    "answer": "Guus Hiddink",
+    "explanation": "South Korea made him an honorary citizen. He also managed Chelsea twice for short spells.",
+    "hint": "He won the FA Cup with Chelsea in 2009.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-018",
+    "subject": "international-football",
+    "topic": "africa",
+    "level": 8,
+    "question": "Which was the first African country to win a match at a men's World Cup, in 1978?",
+    "options": [
+      "Morocco",
+      "Tunisia",
+      "Cameroon",
+      "Algeria"
+    ],
+    "answer": "Tunisia",
+    "explanation": "They beat Mexico 3-1. After that, Africa was given more places at the tournament.",
+    "hint": "It's on the Mediterranean, next to Libya and Algeria.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-019",
+    "subject": "international-football",
+    "topic": "africa",
+    "level": 8,
+    "question": "Which team beat the champions, France, in the opening match of the 2002 World Cup?",
+    "options": [
+      "Nigeria",
+      "Cameroon",
+      "Senegal",
+      "Ghana"
+    ],
+    "answer": "Senegal",
+    "explanation": "Papa Bouba Diop scored, and the players danced around his shirt. They got to the quarter-finals.",
+    "hint": "Sadio Mané plays for this country now.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-020",
+    "subject": "international-football",
+    "topic": "womens-world-cup",
+    "level": 8,
+    "question": "What did Brandi Chastain do in 1999 after scoring the penalty that won the World Cup for the USA?",
+    "options": [
+      "Pulled off her shirt and knelt down",
+      "Climbed on to the crossbar",
+      "Kicked the ball into the crowd",
+      "Ran out of the stadium"
+    ],
+    "answer": "Pulled off her shirt and knelt down",
+    "explanation": "It was in front of 90,000 people in California, and the photo went around the world.",
+    "hint": "Lots of male players had celebrated the same way.",
+    "checkBy": null
+  }
+]

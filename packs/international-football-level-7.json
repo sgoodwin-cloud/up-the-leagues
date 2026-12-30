@@ -1,0 +1,342 @@
+[
+  {
+    "id": "international-football-l7-001",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Who scored Spain's extra-time winner in the 2026 World Cup final?",
+    "options": [
+      "Dani Olmo",
+      "Mikel Oyarzabal",
+      "Lamine Yamal",
+      "Ferran Torres"
+    ],
+    "answer": "Ferran Torres",
+    "explanation": "Spain beat Argentina 1-0, after Nico Williams headed the ball to him.",
+    "hint": "He started at Valencia, then played for Manchester City and Barcelona.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-002",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Where did England's men finish at the 2026 World Cup?",
+    "options": [
+      "Fourth",
+      "Fifth",
+      "Second",
+      "Third"
+    ],
+    "answer": "Third",
+    "explanation": "It was their best World Cup since they won it in 1966. Thomas Tuchel was the manager.",
+    "hint": "It was their best World Cup since 1966.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-003",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Who became the World Cup's record scorer in 2026, with 22 goals altogether?",
+    "options": [
+      "Harry Kane",
+      "Lionel Messi",
+      "Kylian Mbappé",
+      "Miroslav Klose"
+    ],
+    "answer": "Kylian Mbappé",
+    "explanation": "Lionel Messi has 21. Both of them passed Miroslav Klose's 16 at the 2026 tournament.",
+    "hint": "He also won the Golden Boot in 2022 and 2026.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-004",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Which Caribbean island became the smallest country to play at a men's World Cup, in 2026?",
+    "options": [
+      "Haiti",
+      "Trinidad and Tobago",
+      "Jamaica",
+      "Curaçao"
+    ],
+    "answer": "Curaçao",
+    "explanation": "Only about 156,000 people live there. Iceland held the record before.",
+    "hint": "It's just off the coast of Venezuela.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-005",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Scotland's men played at the 2026 World Cup. When had they last been at one?",
+    "options": [
+      "1990",
+      "2010",
+      "1998",
+      "2002"
+    ],
+    "answer": "1998",
+    "explanation": "They lost the opening match to Brazil that year, and had missed six World Cups in a row since.",
+    "hint": "France hosted it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-006",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Wales's men played at the 2022 World Cup. When had they last been at one?",
+    "options": [
+      "2002",
+      "1966",
+      "1982",
+      "1958"
+    ],
+    "answer": "1958",
+    "explanation": "They got to the quarter-finals that year, and lost to a goal by the 17-year-old Pelé.",
+    "hint": "A teenager called Pelé knocked them out.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-007",
+    "subject": "international-football",
+    "topic": "shocks",
+    "level": 7,
+    "question": "Which team beat Argentina in their first match of the 2022 World Cup, which Argentina went on to win?",
+    "options": [
+      "Poland",
+      "Saudi Arabia",
+      "Australia",
+      "Mexico"
+    ],
+    "answer": "Saudi Arabia",
+    "explanation": "They won 2-1, and the next day was made a public holiday there.",
+    "hint": "The next day was a public holiday in the winners' country.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-008",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 7,
+    "question": "Which team knocked England out of the 2022 World Cup in the quarter-finals?",
+    "options": [
+      "Portugal",
+      "Croatia",
+      "Argentina",
+      "France"
+    ],
+    "answer": "France",
+    "explanation": "They won 2-1, and Harry Kane missed a late penalty.",
+    "hint": "They went on to lose the final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-009",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 7,
+    "question": "Who scored a free kick after five minutes of England's 2018 World Cup semi-final?",
+    "options": [
+      "Kieran Trippier",
+      "Marcus Rashford",
+      "Harry Kane",
+      "Ashley Young"
+    ],
+    "answer": "Kieran Trippier",
+    "explanation": "Croatia came back to win 2-1 after extra time.",
+    "hint": "He was a right-back.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-010",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 7,
+    "question": "Jude Bellingham's overhead kick in the 95th minute saved England at Euro 2024. Who were they playing?",
+    "options": [
+      "Slovenia",
+      "Serbia",
+      "Switzerland",
+      "Slovakia"
+    ],
+    "answer": "Slovakia",
+    "explanation": "It made it 1-1, and Harry Kane won it in extra time.",
+    "hint": "The country split from its neighbour in 1993.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-011",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 7,
+    "question": "Which substitute scored a last-minute winner against the Netherlands in the Euro 2024 semi-final?",
+    "options": [
+      "Cole Palmer",
+      "Ollie Watkins",
+      "Ivan Toney",
+      "Jarrod Bowen"
+    ],
+    "answer": "Ollie Watkins",
+    "explanation": "He had only been on for about ten minutes. Cole Palmer made the pass.",
+    "hint": "He plays for Aston Villa.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-012",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 7,
+    "question": "Whose record of 49 England goals did Wayne Rooney pass in 2015?",
+    "options": [
+      "Jimmy Greaves's",
+      "Bobby Charlton's",
+      "Gary Lineker's",
+      "Alan Shearer's"
+    ],
+    "answer": "Bobby Charlton's",
+    "explanation": "It had stood for 45 years. Rooney finished on 53, before Harry Kane passed him.",
+    "hint": "He won the World Cup in 1966.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-013",
+    "subject": "international-football",
+    "topic": "lionesses",
+    "level": 7,
+    "question": "Which 19-year-old came on to score late equalisers in the quarter-final and semi-final of Euro 2025?",
+    "options": [
+      "Lauren James",
+      "Michelle Agyemang",
+      "Aggie Beever-Jones",
+      "Chloe Kelly"
+    ],
+    "answer": "Michelle Agyemang",
+    "explanation": "She scored against Sweden and Italy. Four years earlier, she'd been a ball girl at Wembley.",
+    "hint": "She was once a ball girl at an England match.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-014",
+    "subject": "international-football",
+    "topic": "lionesses",
+    "level": 7,
+    "question": "Which goalkeeper saved a penalty in the 2023 World Cup final and won the Golden Glove?",
+    "options": [
+      "Karen Bardsley",
+      "Hannah Hampton",
+      "Mary Earps",
+      "Ellie Roebuck"
+    ],
+    "answer": "Mary Earps",
+    "explanation": "Spain still won 1-0. She was also BBC Sports Personality of the Year in 2023.",
+    "hint": "She played for Manchester United at the time.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-015",
+    "subject": "international-football",
+    "topic": "goalkeepers",
+    "level": 7,
+    "question": "Which goalkeeper, then at Aston Villa, won the Golden Glove at the 2022 World Cup?",
+    "options": [
+      "Thibaut Courtois",
+      "Jordan Pickford",
+      "Emiliano Martínez",
+      "Hugo Lloris"
+    ],
+    "answer": "Emiliano Martínez",
+    "explanation": "He made a huge save at the end of the final, then another in the shoot-out.",
+    "hint": "His nickname is 'Dibu'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-016",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 7,
+    "question": "Who was the top scorer at Euro 96, with five goals?",
+    "options": [
+      "Alan Shearer",
+      "Jürgen Klinsmann",
+      "Teddy Sheringham",
+      "Davor Šuker"
+    ],
+    "answer": "Alan Shearer",
+    "explanation": "He hadn't scored for England for 21 months before the tournament.",
+    "hint": "He has the most Premier League goals too.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-017",
+    "subject": "international-football",
+    "topic": "fans",
+    "level": 7,
+    "question": "Which country's fans made the slow 'thunderclap' famous at Euro 2016?",
+    "options": [
+      "Iceland",
+      "Wales",
+      "Sweden",
+      "Denmark"
+    ],
+    "answer": "Iceland",
+    "explanation": "They did it with the players after beating England. It's sometimes called the Viking clap.",
+    "hint": "It's also called the Viking clap.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-018",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Paul picked the winners of eight matches in a row at the 2010 World Cup. What was Paul?",
+    "options": [
+      "A penguin",
+      "An octopus",
+      "A parrot",
+      "A camel"
+    ],
+    "answer": "An octopus",
+    "explanation": "He lived in a German aquarium. He chose between two boxes of food with flags on them.",
+    "hint": "He lived in an aquarium.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-019",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Which Colombian won the Golden Boot at the 2014 World Cup, with six goals?",
+    "options": [
+      "Juan Cuadrado",
+      "James Rodríguez",
+      "Radamel Falcao",
+      "Jackson Martínez"
+    ],
+    "answer": "James Rodríguez",
+    "explanation": "His chest and volley against Uruguay was voted goal of the tournament. Real Madrid then bought him.",
+    "hint": "Real Madrid signed him that summer.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-020",
+    "subject": "international-football",
+    "topic": "africa",
+    "level": 7,
+    "question": "How old was Roger Milla when he scored for Cameroon at the 1994 World Cup, the oldest scorer ever?",
+    "options": [
+      "42",
+      "36",
+      "38",
+      "45"
+    ],
+    "answer": "42",
+    "explanation": "He'd come back from retirement before the 1990 World Cup, where he scored four.",
+    "hint": "He was over 40.",
+    "checkBy": "2027-06-30"
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "history-l7-001",
+    "subject": "history",
+    "topic": "anglo-saxons",
+    "level": 7,
+    "question": "Which king of Wessex beat the Vikings at Edington in 878?",
+    "options": [
+      "Ethelred the Unready",
+      "Edward the Confessor",
+      "Alfred the Great",
+      "Cnut"
+    ],
+    "answer": "Alfred the Great",
+    "explanation": "He had been hiding in the marshes of Somerset. After the battle, the Viking leader Guthrum was baptised.",
+    "hint": "He is the only English king called 'the Great'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-002",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 7,
+    "question": "What did Henry II and Archbishop Thomas Becket fall out over?",
+    "options": [
+      "Who should lead the Crusades",
+      "How much power the Church should have",
+      "How much Becket was paid",
+      "Whether to go to war with France"
+    ],
+    "answer": "How much power the Church should have",
+    "explanation": "Becket wouldn't let the king's courts punish priests. Knights killed him in his cathedral in 1170.",
+    "hint": "It was a quarrel between a king and an archbishop.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-003",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 7,
+    "question": "About how long did the Hundred Years' War between England and France last?",
+    "options": [
+      "86 years",
+      "116 years",
+      "150 years",
+      "100 years"
+    ],
+    "answer": "116 years",
+    "explanation": "It ran from 1337 to 1453, but with long breaks between the fighting.",
+    "hint": "The name isn't quite right.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-004",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 7,
+    "question": "Which king conquered Wales and built huge castles there, such as Caernarfon?",
+    "options": [
+      "Edward I",
+      "Henry III",
+      "William II",
+      "Richard I"
+    ],
+    "answer": "Edward I",
+    "explanation": "He conquered it in the 1280s. A ring of castles helped him to keep control.",
+    "hint": "He was also nicknamed 'Longshanks' and 'the Hammer of the Scots'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-005",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 7,
+    "question": "Who led the Scots to victory over England at Bannockburn in 1314?",
+    "options": [
+      "Bonnie Prince Charlie",
+      "William Wallace",
+      "Robert the Bruce",
+      "Macbeth"
+    ],
+    "answer": "Robert the Bruce",
+    "explanation": "His smaller army beat Edward II's. William Wallace had been executed nine years earlier.",
+    "hint": "There's a legend about him watching a spider.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-006",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 7,
+    "question": "Which city was home to the House of Wisdom, a great centre of learning in the Islamic world?",
+    "options": [
+      "Cairo",
+      "Baghdad",
+      "Istanbul",
+      "Mecca"
+    ],
+    "answer": "Baghdad",
+    "explanation": "Scholars there translated Greek, Persian and Indian books and made discoveries of their own.",
+    "hint": "It's the capital of Iraq today.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-007",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 7,
+    "question": "How did the English break up the Spanish Armada's formation near Calais in 1588?",
+    "options": [
+      "They cut its anchor ropes by hand",
+      "They blocked the port with chains",
+      "They captured its commander",
+      "They sent burning ships towards it"
+    ],
+    "answer": "They sent burning ships towards it",
+    "explanation": "The Spanish cut their anchors in panic and scattered. Storms then wrecked many of their ships.",
+    "hint": "Wooden ships have one great fear.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-008",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 7,
+    "question": "Why did the Gunpowder Plotters want to kill James I in 1605?",
+    "options": [
+      "They wanted a Catholic ruler",
+      "They wanted lower taxes",
+      "They wanted to end the monarchy",
+      "They wanted war with Spain"
+    ],
+    "answer": "They wanted a Catholic ruler",
+    "explanation": "Catholics had hoped James would treat them better, and he hadn't.",
+    "hint": "It was about religion.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-009",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 7,
+    "question": "In 1665 the village of Eyam cut itself off from the world. Why?",
+    "options": [
+      "To practise a banned religion",
+      "To avoid paying taxes",
+      "To hide from Cromwell's army",
+      "To stop the plague spreading"
+    ],
+    "answer": "To stop the plague spreading",
+    "explanation": "Many villagers died, but it helped to protect the places around them.",
+    "hint": "A deadly disease had arrived, perhaps in a parcel of cloth.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-010",
+    "subject": "history",
+    "topic": "america",
+    "level": 7,
+    "question": "Who wrote most of the American Declaration of Independence in 1776?",
+    "options": [
+      "Thomas Jefferson",
+      "Abraham Lincoln",
+      "Benjamin Franklin",
+      "George Washington"
+    ],
+    "answer": "Thomas Jefferson",
+    "explanation": "It said that 'all men are created equal', although Jefferson himself owned enslaved people.",
+    "hint": "He later became the third US president.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-011",
+    "subject": "history",
+    "topic": "france",
+    "level": 7,
+    "question": "Who was the most powerful leader during France's Reign of Terror?",
+    "options": [
+      "Maximilien Robespierre",
+      "Napoleon Bonaparte",
+      "Voltaire",
+      "Louis XVI"
+    ],
+    "answer": "Maximilien Robespierre",
+    "explanation": "Thousands were sent to the guillotine. In 1794 he was sent there himself.",
+    "hint": "He ended up at the guillotine himself.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-012",
+    "subject": "history",
+    "topic": "napoleon",
+    "level": 7,
+    "question": "What did Nelson's victory at Trafalgar in 1805 prevent?",
+    "options": [
+      "The loss of India",
+      "The end of the slave trade",
+      "A French invasion of Britain",
+      "A revolution in London"
+    ],
+    "answer": "A French invasion of Britain",
+    "explanation": "The British destroyed much of the French and Spanish fleets. Nelson was shot and died during the battle.",
+    "hint": "What does an army need to cross the Channel?",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-013",
+    "subject": "history",
+    "topic": "industry",
+    "level": 7,
+    "question": "What did the Luddites do in the 1810s?",
+    "options": [
+      "Marched to London for the vote",
+      "Built the first railways",
+      "Smashed machines they thought would cost jobs",
+      "Ran schools for factory children"
+    ],
+    "answer": "Smashed machines they thought would cost jobs",
+    "explanation": "They were mostly skilled textile workers. Today, 'Luddite' means someone who dislikes technology.",
+    "hint": "Today the word means someone who dislikes new technology.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-014",
+    "subject": "history",
+    "topic": "politics",
+    "level": 7,
+    "question": "What happened at 'Peterloo' in Manchester in 1819?",
+    "options": [
+      "The first railway opened",
+      "Factory owners locked workers out",
+      "Cavalry charged a crowd asking for the vote",
+      "A cotton mill burned down"
+    ],
+    "answer": "Cavalry charged a crowd asking for the vote",
+    "explanation": "About 18 people were killed. The name was a bitter joke about the Battle of Waterloo.",
+    "hint": "The name mocks a famous battle.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-015",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 7,
+    "question": "What did Florence Nightingale improve during the Crimean War?",
+    "options": [
+      "How clean army hospitals were",
+      "How quickly guns could be loaded",
+      "How soldiers were paid",
+      "How maps were drawn"
+    ],
+    "answer": "How clean army hospitals were",
+    "explanation": "Far more soldiers were dying of disease than of wounds. She used charts to prove her case.",
+    "hint": "She was a nurse.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-016",
+    "subject": "history",
+    "topic": "empire",
+    "level": 7,
+    "question": "What did European countries agree at the Berlin Conference of 1884-85?",
+    "options": [
+      "Rules for dividing up Africa",
+      "The borders of a new Germany",
+      "A single European army",
+      "The end of the slave trade in America"
+    ],
+    "answer": "Rules for dividing up Africa",
+    "explanation": "No African rulers were invited. By 1914, Europeans controlled about nine-tenths of the continent.",
+    "hint": "It sped up a 'scramble'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-017",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 7,
+    "question": "Which country joined the Allies in April 1917, after German submarines sank its ships?",
+    "options": [
+      "Russia",
+      "Japan",
+      "Turkey",
+      "The USA"
+    ],
+    "answer": "The USA",
+    "explanation": "Germany had also secretly offered Mexico an alliance against it, in the Zimmermann telegram.",
+    "hint": "It had stayed out of the war for nearly three years.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-018",
+    "subject": "history",
+    "topic": "between-the-wars",
+    "level": 7,
+    "question": "In 1923, some Germans needed huge piles of cash to buy bread. Why?",
+    "options": [
+      "Banks had stopped making notes",
+      "Money had lost nearly all its value",
+      "Bakers only took small coins",
+      "There was a tax on wheat"
+    ],
+    "answer": "Money had lost nearly all its value",
+    "explanation": "The government had printed far too much of it. This is called hyperinflation.",
+    "hint": "What happens if you print too much of something?",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-019",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 7,
+    "question": "Why was the Battle of Britain in 1940 so important?",
+    "options": [
+      "It ended the war in Europe",
+      "It freed France from Germany",
+      "It stopped Germany from invading",
+      "It sank the German navy"
+    ],
+    "answer": "It stopped Germany from invading",
+    "explanation": "Germany needed control of the skies before it could cross the Channel, and the RAF stopped it.",
+    "hint": "It was fought in the air.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-020",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 7,
+    "question": "What happened on Kristallnacht, in November 1938?",
+    "options": [
+      "German troops marched into Austria and Poland",
+      "Nazis attacked Jewish homes, shops and synagogues",
+      "Allied planes dropped bombs on Berlin",
+      "Hitler was made Chancellor of Germany"
+    ],
+    "answer": "Nazis attacked Jewish homes, shops and synagogues",
+    "explanation": "The name means 'night of broken glass'. About 30,000 Jewish men were sent to concentration camps.",
+    "hint": "Its name refers to broken glass.",
+    "checkBy": null
+  }
+]

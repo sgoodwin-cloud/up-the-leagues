@@ -1,0 +1,342 @@
+[
+  {
+    "id": "english-l7-001",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 7,
+    "question": "Which sentence uses semicolons correctly in a list?",
+    "options": [
+      "We; visited York, Bath; and Dover, in the south.",
+      "We visited York, in the north; Bath, in the west; and Dover, in the south.",
+      "We visited; York, Bath and Dover, in the south.",
+      "We visited York; in the north, Bath; in the west, and Dover; in the south."
+    ],
+    "answer": "We visited York, in the north; Bath, in the west; and Dover, in the south.",
+    "explanation": "When the items in a list have commas inside them, semicolons keep the items apart.",
+    "hint": "Each item on the list already has a comma in it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-002",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 7,
+    "question": "Which phrase means a shark that eats people?",
+    "options": [
+      "A man, eating shark",
+      "A man eating-shark",
+      "A man-eating shark",
+      "A man eating shark"
+    ],
+    "answer": "A man-eating shark",
+    "explanation": "Without the hyphen, it's a man who is eating some shark.",
+    "hint": "Which two words need joining together?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-003",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 7,
+    "question": "Which sentence uses 'each' correctly?",
+    "options": [
+      "Each of the teams has its own kit.",
+      "Each of the teams have its own kit.",
+      "Each of the teams have it's own kit.",
+      "Each of the teams has it's own kit."
+    ],
+    "answer": "Each of the teams has its own kit.",
+    "explanation": "'Each' is singular, so it needs 'has'. 'Its' has no apostrophe when something belongs to it.",
+    "hint": "'Each' means you look at them one at a time.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-004",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 7,
+    "question": "Which of these is a comma splice, a common mistake?",
+    "options": [
+      "When it was late, we went home.",
+      "It was late. We went home.",
+      "It was late, so we went home.",
+      "It was late, we went home."
+    ],
+    "answer": "It was late, we went home.",
+    "explanation": "A comma isn't strong enough to join two complete sentences without a joining word.",
+    "hint": "Look for two full sentences with only a comma between them.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-005",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 7,
+    "question": "'When I arrived, the bus had left.' What does 'had left' tell you?",
+    "options": [
+      "The bus was about to go",
+      "The bus went before I got there",
+      "The bus went after I got there",
+      "The bus went as I got there"
+    ],
+    "answer": "The bus went before I got there",
+    "explanation": "This is the past perfect. It's for something that happened before another past event.",
+    "hint": "Which of the two things happened first?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-006",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 7,
+    "question": "What sort of word is 'Swimming' in 'Swimming is good for you'?",
+    "options": [
+      "A noun",
+      "A preposition",
+      "An adverb",
+      "An adjective"
+    ],
+    "answer": "A noun",
+    "explanation": "It names an activity and it's the subject of the sentence. A verb used like this is called a gerund.",
+    "hint": "Could you put 'football' in its place?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-007",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "Which word is closest in meaning to 'candid'?",
+    "options": [
+      "Sweet",
+      "Honest",
+      "Secret",
+      "Nervous"
+    ],
+    "answer": "Honest",
+    "explanation": "A candid person says what they really think, even if it's awkward.",
+    "hint": "'To be candid with you, I didn't enjoy it.'",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-008",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "A detective makes a 'meticulous' search. What sort of search is it?",
+    "options": [
+      "Very noisy",
+      "Very lucky",
+      "Very careful",
+      "Very quick"
+    ],
+    "answer": "Very careful",
+    "explanation": "Someone meticulous checks every tiny detail.",
+    "hint": "Nothing would get missed.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-009",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "The prefix 'a-' in 'apathy' means 'without'. What is apathy?",
+    "options": [
+      "Being angry all the time",
+      "Disliking a person strongly",
+      "Not caring about something",
+      "Feeling very sorry for someone"
+    ],
+    "answer": "Not caring about something",
+    "explanation": "'Pathos' is Greek for feeling. Sympathy and empathy come from it too.",
+    "hint": "'Pathy' is to do with feelings.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-010",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "Which sentence uses 'infer' or 'imply' correctly?",
+    "options": [
+      "His yawn inferred that he was bored.",
+      "From her frown, I implied that she was cross.",
+      "From her frown, I inferred that she was cross.",
+      "She inferred that I was late by tapping her watch."
+    ],
+    "answer": "From her frown, I inferred that she was cross.",
+    "explanation": "The person giving the clue implies. The person working it out infers.",
+    "hint": "One is giving a clue, and the other is working it out.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-011",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 7,
+    "question": "A writer describes a palace, then the slum next to it. What is putting opposites side by side called?",
+    "options": [
+      "Repetition",
+      "Onomatopoeia",
+      "Alliteration",
+      "Juxtaposition"
+    ],
+    "answer": "Juxtaposition",
+    "explanation": "It makes the difference between them stand out more.",
+    "hint": "The word starts with the Latin for 'next to'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-012",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 7,
+    "question": "Saying 'he passed away' instead of 'he died' is an example of what?",
+    "options": [
+      "Personification",
+      "Euphemism",
+      "Metonymy",
+      "Hyperbole"
+    ],
+    "answer": "Euphemism",
+    "explanation": "It's a gentler way of saying something unpleasant.",
+    "hint": "'Eu' is Greek for 'good' or 'well'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-013",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 7,
+    "question": "A match report uses 'attack', 'defend', 'battle' and 'surrender'. What do these words create?",
+    "options": [
+      "A rhyming pattern",
+      "A flashback",
+      "A list of three verbs",
+      "A semantic field of war"
+    ],
+    "answer": "A semantic field of war",
+    "explanation": "A semantic field is a group of words linked to the same subject. It gives the writing a mood.",
+    "hint": "What other subject could all four words belong to?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-014",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 7,
+    "question": "What is a pause in the middle of a line of poetry called?",
+    "options": [
+      "A caesura",
+      "A stanza",
+      "A couplet",
+      "A refrain"
+    ],
+    "answer": "A caesura",
+    "explanation": "It's often made with a full stop, a comma or a dash, and it breaks up the rhythm.",
+    "hint": "It comes from the Latin for 'cutting'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-015",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 7,
+    "question": "What is the 'volta' in a sonnet?",
+    "options": [
+      "The point where the argument or mood turns",
+      "The first word of every line",
+      "The rhythm of each line",
+      "The poet's signature at the end"
+    ],
+    "answer": "The point where the argument or mood turns",
+    "explanation": "It often comes after line 8 or just before the last two lines.",
+    "hint": "It's Italian for 'turn'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-016",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 7,
+    "question": "How does a sonnet by Shakespeare usually end?",
+    "options": [
+      "With two lines that rhyme",
+      "With a question",
+      "With a line that doesn't rhyme",
+      "With the first line again"
+    ],
+    "answer": "With two lines that rhyme",
+    "explanation": "The pattern is ABAB CDCD EFEF GG. The last pair is called a rhyming couplet.",
+    "hint": "The rhyme scheme ends in GG.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-017",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 7,
+    "question": "Which flaw leads Macbeth to murder the king?",
+    "options": [
+      "Cowardice",
+      "Ambition",
+      "Laziness",
+      "Jealousy over love"
+    ],
+    "answer": "Ambition",
+    "explanation": "The witches tell him he'll be king, and he can't wait for it to happen naturally.",
+    "hint": "He wants to rise higher.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-018",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 7,
+    "question": "Why is Romeo sent away from Verona?",
+    "options": [
+      "He insulted the Prince",
+      "He married Juliet",
+      "He stole from the Capulets",
+      "He killed Tybalt"
+    ],
+    "answer": "He killed Tybalt",
+    "explanation": "Tybalt had killed Romeo's friend Mercutio, so Romeo took revenge.",
+    "hint": "He was getting revenge for Mercutio.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-019",
+    "subject": "english",
+    "topic": "literature",
+    "level": 7,
+    "question": "Who wrote Strange Case of Dr Jekyll and Mr Hyde?",
+    "options": [
+      "Bram Stoker",
+      "Arthur Conan Doyle",
+      "Robert Louis Stevenson",
+      "Charles Dickens"
+    ],
+    "answer": "Robert Louis Stevenson",
+    "explanation": "He was Scottish, and he also wrote Treasure Island.",
+    "hint": "He also wrote Treasure Island.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-020",
+    "subject": "english",
+    "topic": "literature",
+    "level": 7,
+    "question": "In A Christmas Carol, whose ghost warns Scrooge that three more are coming?",
+    "options": [
+      "Tiny Tim's",
+      "Bob Cratchit's",
+      "Mr Fezziwig's",
+      "Jacob Marley's"
+    ],
+    "answer": "Jacob Marley's",
+    "explanation": "Marley was Scrooge's business partner. He drags the chains he made by being greedy.",
+    "hint": "He was Scrooge's old business partner.",
+    "checkBy": null
+  }
+]

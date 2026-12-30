@@ -1,0 +1,342 @@
+[
+  {
+    "id": "geography-l7-001",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 7,
+    "question": "Which line runs around the Earth at about 23.5° north?",
+    "options": [
+      "The Tropic of Cancer",
+      "The Tropic of Capricorn",
+      "The Arctic Circle",
+      "The Equator"
+    ],
+    "answer": "The Tropic of Cancer",
+    "explanation": "It's the furthest north that the Sun can be directly overhead, which happens in June.",
+    "hint": "Its partner in the south is Capricorn.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-002",
+    "subject": "geography",
+    "topic": "time-zones",
+    "level": 7,
+    "question": "It's noon at 0° longitude. The Earth turns 15° an hour. What time is it at 75° west?",
+    "options": [
+      "7 am",
+      "5 pm",
+      "7 pm",
+      "5 am"
+    ],
+    "answer": "7 am",
+    "explanation": "75 ÷ 15 = 5 hours. Places to the west are behind, because the Sun reaches them later.",
+    "hint": "Is New York ahead of London or behind it?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-003",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 7,
+    "question": "What is hydraulic action?",
+    "options": [
+      "Sand being blown up the beach",
+      "Pebbles knocking into each other",
+      "Acid in the sea dissolving rock",
+      "Waves forcing air into cracks in a cliff"
+    ],
+    "answer": "Waves forcing air into cracks in a cliff",
+    "explanation": "The air is squeezed, then bursts out when the wave pulls back. Over time, the rock breaks.",
+    "hint": "'Hydraulic' is to do with the force of water.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-004",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 7,
+    "question": "How does a river move small stones by 'saltation'?",
+    "options": [
+      "They float on the surface",
+      "They dissolve in the water",
+      "They bounce along the river bed",
+      "They roll without leaving the bed"
+    ],
+    "answer": "They bounce along the river bed",
+    "explanation": "Bigger rocks roll along, which is called traction. Fine mud is carried in the water.",
+    "hint": "It comes from the Latin for 'leaping'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-005",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 7,
+    "question": "A river's cross-section is 10 m² and its water moves at 2 m/s. What is its discharge?",
+    "options": [
+      "5 m³/s",
+      "8 m³/s",
+      "20 m³/s",
+      "12 m³/s"
+    ],
+    "answer": "20 m³/s",
+    "explanation": "Discharge is the area times the speed. It's how much water goes past every second.",
+    "hint": "Multiply the two numbers.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-006",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 7,
+    "question": "What is an arête?",
+    "options": [
+      "A crack in the ice",
+      "A pile of rocks at a glacier's end",
+      "A sharp ridge between two corries",
+      "A lake left behind by a glacier"
+    ],
+    "answer": "A sharp ridge between two corries",
+    "explanation": "Two glaciers wear away the mountain from both sides. Striding Edge in the Lake District is one.",
+    "hint": "The word is French for 'edge' or 'fish bone'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-007",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 7,
+    "question": "Hawaii is in the middle of a plate. Why does it have volcanoes?",
+    "options": [
+      "Its rocks are lighter than others",
+      "It sits over a hot spot",
+      "Two plates are pulling apart there",
+      "One plate is sinking under another"
+    ],
+    "answer": "It sits over a hot spot",
+    "explanation": "The plate moves slowly over the hot spot, which has made a long chain of islands.",
+    "hint": "There is something extra hot underneath.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-008",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 7,
+    "question": "What is the epicentre of an earthquake?",
+    "options": [
+      "The point on the surface above where it starts",
+      "The edge of the area that shakes",
+      "The point underground where it starts",
+      "The town with the most damage"
+    ],
+    "answer": "The point on the surface above where it starts",
+    "explanation": "The place underground where it starts is called the focus.",
+    "hint": "'Epi-' means 'on top of'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-009",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 7,
+    "question": "What is it like in the eye of a hurricane?",
+    "options": [
+      "Freezing cold and snowing",
+      "Full of thunder and hail",
+      "The windiest part of all",
+      "Calm, with light winds"
+    ],
+    "answer": "Calm, with light winds",
+    "explanation": "The strongest winds are in the wall of cloud around it, so the calm doesn't last.",
+    "hint": "It's not what you might expect.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-010",
+    "subject": "geography",
+    "topic": "ecosystems",
+    "level": 7,
+    "question": "Which biome is a huge belt of conifer forest across Canada and Russia?",
+    "options": [
+      "Savanna",
+      "Steppe",
+      "Tundra",
+      "Taiga"
+    ],
+    "answer": "Taiga",
+    "explanation": "It's also called the boreal forest. Conifers can cope with long, snowy winters.",
+    "hint": "Tundra is further north and has hardly any trees.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-011",
+    "subject": "geography",
+    "topic": "ecosystems",
+    "level": 7,
+    "question": "Which of these can cause desertification?",
+    "options": [
+      "Too many animals eating the plants",
+      "Too much rain falling",
+      "Planting lots of new trees",
+      "Farmers leaving fields to rest"
+    ],
+    "answer": "Too many animals eating the plants",
+    "explanation": "With no roots to hold it, the soil blows away. The Sahel, south of the Sahara, is badly affected.",
+    "hint": "What holds soil in place?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-012",
+    "subject": "geography",
+    "topic": "settlement",
+    "level": 7,
+    "question": "What is counter-urbanisation?",
+    "options": [
+      "People moving out of cities to the countryside",
+      "Cities growing upwards, not outwards",
+      "Two towns growing until they join up",
+      "People moving into cities for work"
+    ],
+    "answer": "People moving out of cities to the countryside",
+    "explanation": "Cars, trains and working from home make it easier to live further out.",
+    "hint": "'Counter' means against or opposite.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-013",
+    "subject": "geography",
+    "topic": "rocks",
+    "level": 7,
+    "question": "Slate forms when mudstone is squeezed and heated. What type of rock is it?",
+    "options": [
+      "Volcanic",
+      "Sedimentary",
+      "Metamorphic",
+      "Igneous"
+    ],
+    "answer": "Metamorphic",
+    "explanation": "It means 'changed form'. Marble is another one, and it starts out as limestone.",
+    "hint": "Its name means 'changed'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-014",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 7,
+    "question": "Which of these countries has no coast?",
+    "options": [
+      "Colombia",
+      "Peru",
+      "Ecuador",
+      "Bolivia"
+    ],
+    "answer": "Bolivia",
+    "explanation": "It lost its coast to Chile in a war in the 1880s, but it still has a navy on Lake Titicaca.",
+    "hint": "It shares Lake Titicaca with a country that does have a coast.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-015",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 7,
+    "question": "Which country has the most people?",
+    "options": [
+      "The USA",
+      "China",
+      "Indonesia",
+      "India"
+    ],
+    "answer": "India",
+    "explanation": "It overtook China in 2023. Both have about 1.4 billion people.",
+    "hint": "It took over the top spot in 2023.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-016",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 7,
+    "question": "Which river flows through more countries than any other, and reaches the Black Sea?",
+    "options": [
+      "The Amazon",
+      "The Danube",
+      "The Rhine",
+      "The Volga"
+    ],
+    "answer": "The Danube",
+    "explanation": "It passes through ten countries and four capitals: Vienna, Bratislava, Budapest and Belgrade.",
+    "hint": "A famous waltz calls it blue.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-017",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 7,
+    "question": "Which two countries face each other across the Strait of Gibraltar?",
+    "options": [
+      "Spain and Morocco",
+      "France and Algeria",
+      "Greece and Turkey",
+      "Italy and Tunisia"
+    ],
+    "answer": "Spain and Morocco",
+    "explanation": "At its narrowest it's only about 13 km wide. It joins the Atlantic to the Mediterranean.",
+    "hint": "One is in Europe and the other is in Africa.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-018",
+    "subject": "geography",
+    "topic": "economy",
+    "level": 7,
+    "question": "Which of these is a tertiary job?",
+    "options": [
+      "Miner",
+      "Nurse",
+      "Car factory worker",
+      "Farmer"
+    ],
+    "answer": "Nurse",
+    "explanation": "Tertiary jobs provide a service. Primary jobs collect raw materials and secondary jobs make things.",
+    "hint": "Which one helps people instead of making or collecting something?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-019",
+    "subject": "geography",
+    "topic": "resources",
+    "level": 7,
+    "question": "Why can Iceland get so much heat and electricity from under the ground?",
+    "options": [
+      "It has huge coal mines",
+      "It has the deepest oil wells",
+      "Its ice traps heat below",
+      "It sits where two plates move apart"
+    ],
+    "answer": "It sits where two plates move apart",
+    "explanation": "Magma is close to the surface, so it heats the water in the rocks.",
+    "hint": "Iceland has lots of volcanoes too.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-020",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 7,
+    "question": "What do the bars on a climate graph usually show?",
+    "options": [
+      "Hours of sunshine",
+      "Temperature each month",
+      "Wind speed",
+      "Rainfall each month"
+    ],
+    "answer": "Rainfall each month",
+    "explanation": "The line shows the temperature. You read the two of them from different scales.",
+    "hint": "The line is for temperature.",
+    "checkBy": null
+  }
+]

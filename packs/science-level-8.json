@@ -1,0 +1,512 @@
+[
+  {
+    "id": "science-l8-001",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 8,
+    "question": "DNA has four bases: A, T, C and G. Which one always pairs with A?",
+    "options": [
+      "T",
+      "C",
+      "G",
+      "Another A"
+    ],
+    "answer": "T",
+    "explanation": "A pairs with T, and C pairs with G. That's how a cell can copy its DNA exactly.",
+    "hint": "The other two pair with each other.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-002",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 8,
+    "question": "Two healthy parents each carry a faulty gene for cystic fibrosis, which is recessive. How likely is a child to be a healthy carrier?",
+    "options": [
+      "1 in 8",
+      "1 in 2",
+      "3 in 4",
+      "1 in 4"
+    ],
+    "answer": "1 in 2",
+    "explanation": "Of the four combinations, one has no faulty gene, two have one and one has two.",
+    "hint": "Draw a two-by-two grid. How many boxes have just one faulty gene?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-003",
+    "subject": "science",
+    "topic": "cells",
+    "level": 8,
+    "question": "What is special about stem cells?",
+    "options": [
+      "They never die or divide",
+      "They're only found in plants",
+      "They can turn into other types of cell",
+      "They carry twice as much DNA"
+    ],
+    "answer": "They can turn into other types of cell",
+    "explanation": "Doctors use the ones in bone marrow to treat some blood diseases.",
+    "hint": "They haven't settled on a job yet.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-004",
+    "subject": "science",
+    "topic": "hormones",
+    "level": 8,
+    "question": "Your blood sugar has dropped too low. What does glucagon do?",
+    "options": [
+      "Makes the kidneys remove sugar",
+      "Makes the liver store more sugar",
+      "Makes the stomach empty faster",
+      "Makes the liver release stored sugar"
+    ],
+    "answer": "Makes the liver release stored sugar",
+    "explanation": "It does the opposite of insulin. Between them they keep your blood sugar steady.",
+    "hint": "It's the opposite of insulin.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-005",
+    "subject": "science",
+    "topic": "kidneys",
+    "level": 8,
+    "question": "You haven't had a drink for hours. What does the hormone ADH make your kidneys do?",
+    "options": [
+      "Make extra blood",
+      "Stop working until you drink",
+      "Put more water back into the blood",
+      "Let more water into the urine"
+    ],
+    "answer": "Put more water back into the blood",
+    "explanation": "So you make a small amount of dark urine. The brain releases less ADH when you've drunk plenty.",
+    "hint": "Your body wants to save water.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-006",
+    "subject": "science",
+    "topic": "plants",
+    "level": 8,
+    "question": "Why does a shoot bend towards the light?",
+    "options": [
+      "The sunny side dries out and shrinks",
+      "Light pulls on the cells in the stem",
+      "Auxin makes the shaded side grow faster",
+      "The leaves are heavier on the sunny side"
+    ],
+    "answer": "Auxin makes the shaded side grow faster",
+    "explanation": "Auxin is a plant hormone. It gathers on the darker side and makes the cells there longer.",
+    "hint": "Which side has to get longer for it to bend?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-007",
+    "subject": "science",
+    "topic": "immunity",
+    "level": 8,
+    "question": "What do phagocytes, a type of white blood cell, do?",
+    "options": [
+      "Swallow and digest microbes",
+      "Make antibodies",
+      "Clot the blood at a cut",
+      "Carry oxygen to a wound"
+    ],
+    "answer": "Swallow and digest microbes",
+    "explanation": "Other white blood cells, called lymphocytes, make the antibodies.",
+    "hint": "'Phago' comes from the Greek for 'to eat'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-008",
+    "subject": "science",
+    "topic": "cells",
+    "level": 8,
+    "question": "A cube has sides of 2 cm. What is its surface area to volume ratio?",
+    "options": [
+      "3:1",
+      "4:1",
+      "6:1",
+      "1:3"
+    ],
+    "answer": "3:1",
+    "explanation": "The surface is 6 x 4 = 24 and the volume is 8. That makes 24:8, or 3:1.",
+    "hint": "Work out the area of all six faces first.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-009",
+    "subject": "science",
+    "topic": "ecosystems",
+    "level": 8,
+    "question": "Fertiliser washes into a lake and the algae grow quickly. Why do the fish then die?",
+    "options": [
+      "Microbes rotting the dead algae use up the oxygen",
+      "The algae make too much oxygen",
+      "The fertiliser makes the lake too cold",
+      "The algae eat the smaller fish"
+    ],
+    "answer": "Microbes rotting the dead algae use up the oxygen",
+    "explanation": "This is eutrophication. The algae also block the light, so plants under the water die too.",
+    "hint": "What do fish need from the water?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-010",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 8,
+    "question": "What did Gregor Mendel work out by breeding pea plants?",
+    "options": [
+      "Plants grow better when they're sung to",
+      "All living things are made of cells",
+      "DNA is shaped like a double helix",
+      "Features are passed on in separate units"
+    ],
+    "answer": "Features are passed on in separate units",
+    "explanation": "We now call those units genes. He did it in the 1800s, long before anyone knew about DNA's shape.",
+    "hint": "We now call his discovery 'genes'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-011",
+    "subject": "science",
+    "topic": "microscopes",
+    "level": 8,
+    "question": "A cell is 0.1 mm wide. In a picture it's 40 mm wide. What is the magnification?",
+    "options": [
+      "x 40",
+      "x 400",
+      "x 4,000",
+      "x 4"
+    ],
+    "answer": "x 400",
+    "explanation": "Magnification is image size ÷ real size, and 40 ÷ 0.1 = 400.",
+    "hint": "How many 0.1s fit into 40?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-012",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 8,
+    "question": "75% of chlorine atoms have a mass of 35 and 25% have a mass of 37. What is the average mass?",
+    "options": [
+      "35.5",
+      "36.5",
+      "36",
+      "35.25"
+    ],
+    "answer": "35.5",
+    "explanation": "Out of 4 atoms, 3 are 35 and 1 is 37. That's 142 altogether, and 142 ÷ 4 = 35.5.",
+    "hint": "Imagine you had four atoms.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-013",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 8,
+    "question": "One mole of water has a mass of 18 g. How many moles are in 90 g?",
+    "options": [
+      "0.2",
+      "5",
+      "72",
+      "1,620"
+    ],
+    "answer": "5",
+    "explanation": "Moles are mass ÷ the mass of one mole, so 90 ÷ 18 = 5.",
+    "hint": "How many 18s are in 90?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-014",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 8,
+    "question": "12 g of carbon burns to make 44 g of carbon dioxide. How much does 3 g of carbon make?",
+    "options": [
+      "11 g",
+      "132 g",
+      "35 g",
+      "14.7 g"
+    ],
+    "answer": "11 g",
+    "explanation": "3 g is a quarter of 12 g, so you get a quarter of 44 g.",
+    "hint": "What fraction of 12 is 3?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-015",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 8,
+    "question": "Why can graphite conduct electricity, although it isn't a metal?",
+    "options": [
+      "Its atoms are free to swap places",
+      "It has iron atoms between its layers",
+      "It is slightly magnetic",
+      "It has electrons that are free to move"
+    ],
+    "answer": "It has electrons that are free to move",
+    "explanation": "Each carbon atom only makes three bonds, which leaves one electron free to move along the layers.",
+    "hint": "What moves when electricity flows through a metal?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-016",
+    "subject": "science",
+    "topic": "reactivity",
+    "level": 8,
+    "question": "Chlorine is added to potassium bromide solution, which turns orange. Why?",
+    "options": [
+      "Potassium has caught fire",
+      "The water has turned to acid",
+      "Chlorine is an orange liquid",
+      "Chlorine pushes out the bromine"
+    ],
+    "answer": "Chlorine pushes out the bromine",
+    "explanation": "Halogens get less reactive down the group. Chlorine is above bromine, so it takes its place.",
+    "hint": "Which of the two halogens is more reactive?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-017",
+    "subject": "science",
+    "topic": "industry",
+    "level": 8,
+    "question": "What does the Haber process make?",
+    "options": [
+      "Petrol, mostly for cars",
+      "Aluminium, mostly for cans",
+      "Ammonia, mostly for fertiliser",
+      "Chlorine, mostly for water"
+    ],
+    "answer": "Ammonia, mostly for fertiliser",
+    "explanation": "It joins nitrogen from the air with hydrogen, using an iron catalyst.",
+    "hint": "It's made from nitrogen and hydrogen.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-018",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 8,
+    "question": "N₂ + 3H₂ ⇌ 2NH₃ can go both ways, and all three are gases. What does higher pressure do?",
+    "options": [
+      "Makes more N₂ and H₂",
+      "Nothing at all",
+      "Stops both reactions",
+      "Makes more NH₃"
+    ],
+    "answer": "Makes more NH₃",
+    "explanation": "There are 4 molecules on the left and 2 on the right. High pressure favours the side with fewer.",
+    "hint": "Which side has fewer molecules?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-019",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 8,
+    "question": "Why does burning methane give out heat?",
+    "options": [
+      "The methane was storing heat before it was lit",
+      "Making new bonds releases more than breaking bonds needs",
+      "The oxygen in the air was already very hot",
+      "Breaking the old bonds releases a lot of energy"
+    ],
+    "answer": "Making new bonds releases more than breaking bonds needs",
+    "explanation": "Breaking bonds always takes in energy, and making them always gives it out.",
+    "hint": "Breaking bonds costs energy.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-020",
+    "subject": "science",
+    "topic": "acids",
+    "level": 8,
+    "question": "What makes hydrochloric acid 'strong' and vinegar 'weak'?",
+    "options": [
+      "It has a higher pH",
+      "All of its molecules split into ions",
+      "There is more of it in the bottle",
+      "It's always more concentrated"
+    ],
+    "answer": "All of its molecules split into ions",
+    "explanation": "You can have a dilute strong acid. 'Strong' is about how much it splits, not how much there is.",
+    "hint": "'Strong' doesn't mean concentrated.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-021",
+    "subject": "science",
+    "topic": "chemical-tests",
+    "level": 8,
+    "question": "Bromine water goes from orange to colourless when a gas bubbles through it. What is the gas?",
+    "options": [
+      "Pure oxygen",
+      "An alkene, such as ethene",
+      "A noble gas, such as argon",
+      "An alkane, such as methane"
+    ],
+    "answer": "An alkene, such as ethene",
+    "explanation": "Alkenes have a double bond between two carbon atoms, which opens up and grabs the bromine.",
+    "hint": "It has a carbon-to-carbon double bond.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-022",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 8,
+    "question": "An iron atom loses two electrons to become an ion. What is this called?",
+    "options": [
+      "Reduction",
+      "Neutralisation",
+      "Distillation",
+      "Oxidation"
+    ],
+    "answer": "Oxidation",
+    "explanation": "Remember OIL RIG: oxidation is loss of electrons, and reduction is gain.",
+    "hint": "Think of OIL RIG.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-023",
+    "subject": "science",
+    "topic": "electrolysis",
+    "level": 8,
+    "question": "Electricity is passed through strong salt water. Which gas forms at the positive electrode?",
+    "options": [
+      "Nitrogen",
+      "Chlorine",
+      "Hydrogen",
+      "Carbon dioxide"
+    ],
+    "answer": "Chlorine",
+    "explanation": "Chloride ions are negative, so they're pulled to the positive electrode. Hydrogen forms at the other one.",
+    "hint": "Which part of salt is a negative ion?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-024",
+    "subject": "science",
+    "topic": "motion",
+    "level": 8,
+    "question": "A bike starts from rest and speeds up at 2 m/s² for 25 m. How fast is it going? (v² = u² + 2as)",
+    "options": [
+      "12.5 m/s",
+      "10 m/s",
+      "100 m/s",
+      "50 m/s"
+    ],
+    "answer": "10 m/s",
+    "explanation": "It started at 0, so v² = 2 x 2 x 25 = 100. The square root of 100 is 10.",
+    "hint": "The formula gives you v². What is v?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-025",
+    "subject": "science",
+    "topic": "forces",
+    "level": 8,
+    "question": "A 2 kg trolley moving at 6 m/s hits a still 4 kg trolley and they stick together. How fast do they go?",
+    "options": [
+      "2 m/s",
+      "4 m/s",
+      "6 m/s",
+      "3 m/s"
+    ],
+    "answer": "2 m/s",
+    "explanation": "Momentum before is 2 x 6 = 12. It's still 12 after, but the mass is now 6 kg, so 12 ÷ 6 = 2.",
+    "hint": "The total momentum doesn't change.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-026",
+    "subject": "science",
+    "topic": "energy",
+    "level": 8,
+    "question": "It takes 4,200 J to heat 1 kg of water by 1°C. How much energy heats 2 kg by 10°C?",
+    "options": [
+      "8,400 J",
+      "84,000 J",
+      "50,400 J",
+      "42,000 J"
+    ],
+    "answer": "84,000 J",
+    "explanation": "Multiply the energy by the mass and the temperature rise: 4,200 x 2 x 10.",
+    "hint": "There's twice the water and ten times the rise.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-027",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 8,
+    "question": "A 4 Ω and an 8 Ω resistor are in series with a 12 V battery. What is the current?",
+    "options": [
+      "3 A",
+      "1.5 A",
+      "1 A",
+      "4.5 A"
+    ],
+    "answer": "1 A",
+    "explanation": "In series you add resistances, so there are 12 Ω. Then 12 V ÷ 12 Ω = 1 A.",
+    "hint": "Find the total resistance first.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-028",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 8,
+    "question": "A transformer has 100 turns on the first coil and 500 on the second. You put in 12 V. What comes out?",
+    "options": [
+      "6,000 V",
+      "2.4 V",
+      "412 V",
+      "60 V"
+    ],
+    "answer": "60 V",
+    "explanation": "The voltage goes up by the same number of times as the turns, and 500 is 5 times 100.",
+    "hint": "How many times more turns are there on the second coil?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-029",
+    "subject": "science",
+    "topic": "radioactivity",
+    "level": 8,
+    "question": "A source has a half-life of 6 hours. You start with 80 g. How much of it is left after 18 hours?",
+    "options": [
+      "10 g",
+      "26.7 g",
+      "20 g",
+      "0 g"
+    ],
+    "answer": "10 g",
+    "explanation": "18 hours is three half-lives, so it halves three times: 80, 40, 20, 10.",
+    "hint": "How many half-lives fit into 18 hours?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-030",
+    "subject": "science",
+    "topic": "space",
+    "level": 8,
+    "question": "Light from distant galaxies is stretched towards the red. What does this tell us?",
+    "options": [
+      "The light has been through dust",
+      "The galaxies are cooling down",
+      "The galaxies are full of red stars",
+      "The universe is expanding"
+    ],
+    "answer": "The universe is expanding",
+    "explanation": "The further away a galaxy is, the more its light is stretched. This is called red shift.",
+    "hint": "What happens to waves from something moving away?",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "english-l8-001",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 8,
+    "question": "Several girls share a bus. Which sentence is punctuated correctly?",
+    "options": [
+      "There was one problem; the girls bus' had broken down.",
+      "There was: one problem the girls' bus had broken down.",
+      "There was one problem, the girl's bus' had broken down.",
+      "There was one problem: the girls' bus had broken down."
+    ],
+    "answer": "There was one problem: the girls' bus had broken down.",
+    "explanation": "The colon introduces what the problem was. The bus belongs to several girls, so it's girls'.",
+    "hint": "The first part has to make you ask 'What was it?'",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-002",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 8,
+    "question": "'Suggest' can be followed by the subjunctive. Which sentence uses it?",
+    "options": [
+      "I suggest that he leaves now.",
+      "I think that he left now.",
+      "I know that he is leaving now.",
+      "I suggest that he leave now."
+    ],
+    "answer": "I suggest that he leave now.",
+    "explanation": "After words like 'suggest' and 'insist', formal English drops the 's'.",
+    "hint": "One of these verbs looks as if it's missing a letter.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-003",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 8,
+    "question": "Which sentence means that nobody but Sam ate the cake?",
+    "options": [
+      "Sam only ate the cake.",
+      "Sam ate the only cake.",
+      "Only Sam ate the cake.",
+      "Sam ate only the cake."
+    ],
+    "answer": "Only Sam ate the cake.",
+    "explanation": "'Only' usually changes the word next to it. Here it's next to Sam.",
+    "hint": "Which word does 'only' need to sit beside?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-004",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 8,
+    "question": "Formal writing often turns verbs into nouns. Which sentence does that to 'They decided quickly'?",
+    "options": [
+      "They quickly decided.",
+      "Their decision was quick.",
+      "They were quick deciders.",
+      "They made up their minds."
+    ],
+    "answer": "Their decision was quick.",
+    "explanation": "'Decided' has become the noun 'decision'. This is called nominalisation.",
+    "hint": "Which one has a noun made from 'decide'?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-005",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 8,
+    "question": "A politician says 'Mistakes were made'. Why might they use the passive?",
+    "options": [
+      "It makes the sentence a question",
+      "It puts the event in the future",
+      "It shows they're very sorry",
+      "It hides who made the mistakes"
+    ],
+    "answer": "It hides who made the mistakes",
+    "explanation": "'We made mistakes' would say who did it. The passive lets you leave that out.",
+    "hint": "Who does the sentence blame?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-006",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "Which of these is 'ephemeral'?",
+    "options": [
+      "A mountain",
+      "A rainbow",
+      "A motorway",
+      "A pyramid"
+    ],
+    "answer": "A rainbow",
+    "explanation": "'Ephemeral' means lasting for a very short time.",
+    "hint": "It means 'lasting only a short time'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-007",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "A 'magnanimous' winner does what?",
+    "options": [
+      "Boasts to everyone",
+      "Refuses to shake hands",
+      "Is generous to the loser",
+      "Forgets the score"
+    ],
+    "answer": "Is generous to the loser",
+    "explanation": "It comes from the Latin for 'great soul'.",
+    "hint": "'Magn-' means great, as in 'magnificent'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-008",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "Which word describes someone whose moods change suddenly and for no reason?",
+    "options": [
+      "Capricious",
+      "Gregarious",
+      "Conscientious",
+      "Tenacious"
+    ],
+    "answer": "Capricious",
+    "explanation": "'Tenacious' means not giving up, 'gregarious' means sociable and 'conscientious' means hard-working.",
+    "hint": "Think of a 'caprice', which is a sudden whim.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-009",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "Your teacher calls your essay 'verbose'. What should you do?",
+    "options": [
+      "Check your facts",
+      "Add more detail",
+      "Make it more formal",
+      "Cut some words"
+    ],
+    "answer": "Cut some words",
+    "explanation": "'Verbose' means using more words than you need.",
+    "hint": "It has the same root as 'verbal'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-010",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 8,
+    "question": "A captain shouts 'All hands on deck!' 'Hands' means whole sailors. What is this called?",
+    "options": [
+      "Synecdoche",
+      "Assonance",
+      "Simile",
+      "Oxymoron"
+    ],
+    "answer": "Synecdoche",
+    "explanation": "It's when a part of something stands for the whole, or the other way round.",
+    "hint": "It's a part standing for a whole.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-011",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 8,
+    "question": "Saying 'That's not bad' when you mean it's very good is an example of what?",
+    "options": [
+      "Sibilance",
+      "Hyperbole",
+      "Metaphor",
+      "Litotes"
+    ],
+    "answer": "Litotes",
+    "explanation": "It's a kind of understatement that uses a negative to say something positive.",
+    "hint": "It's the opposite of exaggerating.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-012",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 8,
+    "question": "Which sentence contains a zeugma, where one verb does two very different jobs?",
+    "options": [
+      "She broke his car like a toy.",
+      "She broke his car and his heart.",
+      "She broke, broke, broke his car.",
+      "She broke his car and cried."
+    ],
+    "answer": "She broke his car and his heart.",
+    "explanation": "'Broke' is literal for the car, but it's a metaphor for his heart.",
+    "hint": "Look for one verb with two objects.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-013",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 8,
+    "question": "'Ask not what your country can do for you - ask what you can do for your country.' What technique is this?",
+    "options": [
+      "Onomatopoeia",
+      "Euphemism",
+      "Chiasmus",
+      "Personification"
+    ],
+    "answer": "Chiasmus",
+    "explanation": "The second half mirrors the first, with the words swapped round. President Kennedy said it in 1961.",
+    "hint": "Look at how the second half flips the first.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-014",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 8,
+    "question": "You slowly realise that the narrator of a story has been lying to you. What sort of narrator is this?",
+    "options": [
+      "A silent narrator",
+      "A third-person narrator",
+      "An omniscient narrator",
+      "An unreliable narrator"
+    ],
+    "answer": "An unreliable narrator",
+    "explanation": "They may be lying, mistaken or too young to understand what's going on.",
+    "hint": "Can you trust them?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-015",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 8,
+    "question": "A story ends in the same place and with the same words as it began. What is this structure called?",
+    "options": [
+      "Episodic",
+      "Cyclical",
+      "Chronological",
+      "Linear"
+    ],
+    "answer": "Cyclical",
+    "explanation": "It can show that nothing has changed, or make a change stand out.",
+    "hint": "Think of a wheel.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-016",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 8,
+    "question": "In Browning's poem My Last Duchess, what is the Duke showing his visitor?",
+    "options": [
+      "A painting of his late wife",
+      "A statue of himself",
+      "His wife's empty bedroom",
+      "A letter from his new wife"
+    ],
+    "answer": "A painting of his late wife",
+    "explanation": "As he talks, he gives away how jealous and controlling he was.",
+    "hint": "She is 'painted on the wall'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-017",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 8,
+    "question": "In Shelley's poem Ozymandias, what is left of the king's great statue?",
+    "options": [
+      "A golden crown in a museum",
+      "Nothing but his sword",
+      "A tower in a busy city",
+      "Broken pieces in an empty desert"
+    ],
+    "answer": "Broken pieces in an empty desert",
+    "explanation": "The king boasts of his power, but the ruins show that power doesn't last.",
+    "hint": "'Nothing beside remains.'",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-018",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 8,
+    "question": "What is blank verse, which Shakespeare used in most of his plays?",
+    "options": [
+      "Neither rhythm nor rhyme",
+      "Rhyme with no rhythm",
+      "A page with no words on it",
+      "Regular rhythm with no rhyme"
+    ],
+    "answer": "Regular rhythm with no rhyme",
+    "explanation": "It's usually iambic pentameter: ten syllables with every second one stressed.",
+    "hint": "Only one of rhythm and rhyme is missing.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-019",
+    "subject": "english",
+    "topic": "literature",
+    "level": 8,
+    "question": "What is the main message of An Inspector Calls?",
+    "options": [
+      "Rich people work the hardest",
+      "The police can always be trusted",
+      "Crime never pays in the end",
+      "We are all responsible for each other"
+    ],
+    "answer": "We are all responsible for each other",
+    "explanation": "Each member of a rich family has played a part in ruining a young woman's life.",
+    "hint": "The Inspector says 'We are members of one body.'",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-020",
+    "subject": "english",
+    "topic": "literature",
+    "level": 8,
+    "question": "In Lord of the Flies, what does the conch shell stand for?",
+    "options": [
+      "Order and fair rules",
+      "Hunting and killing",
+      "Fear of the dark",
+      "The world of the adults at war"
+    ],
+    "answer": "Order and fair rules",
+    "explanation": "Whoever holds it is allowed to speak. When it's smashed, all order on the island has gone.",
+    "hint": "Boys may only speak when they're holding it.",
+    "checkBy": null
+  }
+]

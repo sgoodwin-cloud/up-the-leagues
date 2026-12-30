@@ -1,0 +1,842 @@
+[
+  {
+    "id": "maths-l8-001",
+    "subject": "maths",
+    "topic": "simultaneous-equations",
+    "level": 8,
+    "question": "3x + 2y = 16 and 2x - 3y = 2. What is x?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": "4",
+    "explanation": "Multiply the first by 3 and the second by 2, then add. That gives 13x = 52, so x = 4.",
+    "hint": "Make the y numbers match first.",
+    "variant": {
+      "question": "2x + 5y = 16 and 3x - 2y = 5. What is x?",
+      "options": [
+        "4",
+        "2",
+        "5",
+        "3"
+      ],
+      "answer": "3",
+      "explanation": "Multiply the first by 2 and the second by 5, then add. That gives 19x = 57, so x = 3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-002",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 8,
+    "question": "Solve 2x² + 5x - 3 = 0.",
+    "options": [
+      "x = 1/2 or x = -3",
+      "x = 2 or x = -3",
+      "x = -1/2 or x = 3",
+      "x = 1 or x = -3"
+    ],
+    "answer": "x = 1/2 or x = -3",
+    "explanation": "It factorises to (2x - 1)(x + 3) = 0. If 2x - 1 = 0, then x is 1/2.",
+    "hint": "One bracket starts with 2x.",
+    "variant": {
+      "question": "Solve 2x² + 7x - 4 = 0.",
+      "options": [
+        "x = 1 or x = -4",
+        "x = -1/2 or x = 4",
+        "x = 1/2 or x = -4",
+        "x = 2 or x = -4"
+      ],
+      "answer": "x = 1/2 or x = -4",
+      "explanation": "It factorises to (2x - 1)(x + 4) = 0. If 2x - 1 = 0, then x is 1/2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-003",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 8,
+    "question": "Which of these is the same as x² + 6x + 2?",
+    "options": [
+      "(x + 3)² + 2",
+      "(x + 3)² - 7",
+      "(x + 6)² - 34",
+      "(x + 3)² + 11"
+    ],
+    "answer": "(x + 3)² - 7",
+    "explanation": "(x + 3)² is x² + 6x + 9. That's 7 too many, so take 7 away. This is completing the square.",
+    "hint": "Expand (x + 3)² and see how far off it is.",
+    "variant": {
+      "question": "Which of these is the same as x² + 8x + 5?",
+      "options": [
+        "(x + 8)² - 59",
+        "(x + 4)² + 21",
+        "(x + 4)² + 5",
+        "(x + 4)² - 11"
+      ],
+      "answer": "(x + 4)² - 11",
+      "explanation": "(x + 4)² is x² + 8x + 16. That's 11 too many, so take 11 away. This is completing the square."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-004",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 8,
+    "question": "What is the lowest point on the curve y = (x - 4)² + 1?",
+    "options": [
+      "(4, 1)",
+      "(4, -1)",
+      "(1, 4)",
+      "(-4, 1)"
+    ],
+    "answer": "(4, 1)",
+    "explanation": "A square can't be less than 0. (x - 4)² is 0 when x = 4, and that leaves y = 1.",
+    "hint": "What is the smallest a squared number can be?",
+    "variant": {
+      "question": "What is the lowest point on the curve y = (x + 2)² - 5?",
+      "options": [
+        "(-2, -5)",
+        "(-5, -2)",
+        "(2, -5)",
+        "(-2, 5)"
+      ],
+      "answer": "(-2, -5)",
+      "explanation": "A square can't be less than 0. (x + 2)² is 0 when x = -2, and that leaves y = -5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-005",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 8,
+    "question": "How many real numbers solve x² + 2x + 5 = 0?",
+    "options": [
+      "Five",
+      "One",
+      "None",
+      "Two"
+    ],
+    "answer": "None",
+    "explanation": "It's the same as (x + 1)² + 4 = 0. A square is never negative, so that can't be 0.",
+    "hint": "What is the lowest value x² + 2x + 5 can have?",
+    "variant": {
+      "question": "How many real numbers solve x² + 6x + 9 = 0?",
+      "options": [
+        "One",
+        "None",
+        "Three",
+        "Two"
+      ],
+      "answer": "One",
+      "explanation": "It's the same as (x + 3)² = 0, so the only answer is x = -3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-006",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 8,
+    "question": "Which of these is the same as 6 ÷ √3?",
+    "options": [
+      "2√3",
+      "6√3",
+      "√2",
+      "3√2"
+    ],
+    "answer": "2√3",
+    "explanation": "Multiply top and bottom by √3 to get 6√3 ÷ 3, which is 2√3.",
+    "hint": "Multiply the top and bottom by √3.",
+    "variant": {
+      "question": "Which of these is the same as 10 ÷ √5?",
+      "options": [
+        "2√5",
+        "5√2",
+        "10√5",
+        "√2"
+      ],
+      "answer": "2√5",
+      "explanation": "Multiply top and bottom by √5 to get 10√5 ÷ 5, which is 2√5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-007",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 8,
+    "question": "What is (3 + √2)(3 - √2)?",
+    "options": [
+      "7",
+      "11",
+      "5",
+      "9 - √2"
+    ],
+    "answer": "7",
+    "explanation": "The √2 parts cancel, which leaves 9 - 2 = 7.",
+    "hint": "It's the difference of two squares.",
+    "variant": {
+      "question": "What is (5 + √3)(5 - √3)?",
+      "options": [
+        "25 - √3",
+        "16",
+        "28",
+        "22"
+      ],
+      "answer": "22",
+      "explanation": "The √3 parts cancel, which leaves 25 - 3 = 22."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-008",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 8,
+    "question": "What is 8 to the power of 2/3?",
+    "options": [
+      "16",
+      "4",
+      "5.3",
+      "2"
+    ],
+    "answer": "4",
+    "explanation": "The 3 means cube root, which gives 2. Then the 2 on top means square it.",
+    "hint": "Take the cube root first.",
+    "variant": {
+      "question": "What is 27 to the power of 2/3?",
+      "options": [
+        "3",
+        "18",
+        "81",
+        "9"
+      ],
+      "answer": "9",
+      "explanation": "The 3 means cube root, which gives 3. Then the 2 on top means square it."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-009",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 8,
+    "question": "What is 16 to the power of -1/2?",
+    "options": [
+      "-4",
+      "-8",
+      "1/4",
+      "1/8"
+    ],
+    "answer": "1/4",
+    "explanation": "The 1/2 means square root, which gives 4. The minus sign means 1 over that.",
+    "hint": "Negative powers don't make negative numbers.",
+    "variant": {
+      "question": "What is 25 to the power of -1/2?",
+      "options": [
+        "-5",
+        "2/25",
+        "-12.5",
+        "1/5"
+      ],
+      "answer": "1/5",
+      "explanation": "The 1/2 means square root, which gives 5. The minus sign means 1 over that."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-010",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 8,
+    "question": "What is 0.363636... (the 36 goes on for ever) as a fraction?",
+    "options": [
+      "36/100",
+      "4/11",
+      "9/25",
+      "3/8"
+    ],
+    "answer": "4/11",
+    "explanation": "Call it x. Then 100x - x = 36, so x = 36/99, which simplifies to 4/11.",
+    "hint": "Compare 100 times the number with the number itself.",
+    "variant": {
+      "question": "What is 0.272727... (the 27 goes on for ever) as a fraction?",
+      "options": [
+        "1/4",
+        "27/100",
+        "3/11",
+        "2/7"
+      ],
+      "answer": "3/11",
+      "explanation": "Call it x. Then 100x - x = 27, so x = 27/99, which simplifies to 3/11."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-011",
+    "subject": "maths",
+    "topic": "functions",
+    "level": 8,
+    "question": "f(x) = 2x + 1 and g(x) = x². What is g(f(3))?",
+    "options": [
+      "63",
+      "19",
+      "49",
+      "37"
+    ],
+    "answer": "49",
+    "explanation": "Start from the inside. f(3) is 7, and 7² is 49.",
+    "hint": "Work out f(3) first.",
+    "variant": {
+      "question": "f(x) = 3x - 1 and g(x) = x². What is g(f(2))?",
+      "options": [
+        "35",
+        "25",
+        "11",
+        "20"
+      ],
+      "answer": "25",
+      "explanation": "Start from the inside. f(2) is 5, and 5² is 25."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-012",
+    "subject": "maths",
+    "topic": "functions",
+    "level": 8,
+    "question": "f(x) = 3x - 5. What is the inverse of f?",
+    "options": [
+      "5 - 3x",
+      "x ÷ 3 + 5",
+      "(x - 5) ÷ 3",
+      "(x + 5) ÷ 3"
+    ],
+    "answer": "(x + 5) ÷ 3",
+    "explanation": "f multiplies by 3, then takes away 5. To undo it, add 5, then divide by 3.",
+    "hint": "Undo each step in the opposite order.",
+    "variant": {
+      "question": "f(x) = 4x + 1. What is the inverse of f?",
+      "options": [
+        "(x - 1) ÷ 4",
+        "(x + 1) ÷ 4",
+        "1 - 4x",
+        "x ÷ 4 - 1"
+      ],
+      "answer": "(x - 1) ÷ 4",
+      "explanation": "f multiplies by 4, then adds 1. To undo it, take away 1, then divide by 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-013",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 8,
+    "question": "In a triangle, side a is 10 cm, sin A = 0.5 and sin B = 0.8. How long is side b, opposite angle B?",
+    "options": [
+      "6.25 cm",
+      "16 cm",
+      "13 cm",
+      "4 cm"
+    ],
+    "answer": "16 cm",
+    "explanation": "The sine rule says a ÷ sin A = b ÷ sin B. 10 ÷ 0.5 = 20, and 20 x 0.8 = 16.",
+    "hint": "Use the sine rule: each side ÷ the sine of its opposite angle is the same.",
+    "variant": {
+      "question": "In a triangle, side a is 6 cm, sin A = 0.4 and sin B = 0.6. How long is side b, opposite angle B?",
+      "options": [
+        "3.6 cm",
+        "4 cm",
+        "8 cm",
+        "9 cm"
+      ],
+      "answer": "9 cm",
+      "explanation": "The sine rule says a ÷ sin A = b ÷ sin B. 6 ÷ 0.4 = 15, and 15 x 0.6 = 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-014",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 8,
+    "question": "Two sides of a triangle are 8 cm and 10 cm, with 30° between them. Sin 30° is 0.5. What is its area?",
+    "options": [
+      "20 cm²",
+      "80 cm²",
+      "9 cm²",
+      "40 cm²"
+    ],
+    "answer": "20 cm²",
+    "explanation": "The area is half of a x b x sin C, which is 0.5 x 8 x 10 x 0.5 = 20.",
+    "hint": "The area is ½ab sin C.",
+    "variant": {
+      "question": "Two sides of a triangle are 6 cm and 14 cm, with 30° between them. Sin 30° is 0.5. What is its area?",
+      "options": [
+        "84 cm²",
+        "42 cm²",
+        "10 cm²",
+        "21 cm²"
+      ],
+      "answer": "21 cm²",
+      "explanation": "The area is half of a x b x sin C, which is 0.5 x 6 x 14 x 0.5 = 21."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-015",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 8,
+    "question": "Two sides of a triangle are 5 cm and 8 cm, with 60° between them. Cos 60° is 0.5. How long is the third side?",
+    "options": [
+      "9.4 cm",
+      "13 cm",
+      "7 cm",
+      "6.5 cm"
+    ],
+    "answer": "7 cm",
+    "explanation": "The cosine rule gives 25 + 64 - 2 x 5 x 8 x 0.5 = 49, and √49 is 7.",
+    "hint": "Use the cosine rule: a² = b² + c² - 2bc cos A.",
+    "variant": {
+      "question": "Two sides of a triangle are 7 cm and 15 cm, with 60° between them. Cos 60° is 0.5. How long is the third side?",
+      "options": [
+        "13 cm",
+        "16.6 cm",
+        "11 cm",
+        "22 cm"
+      ],
+      "answer": "13 cm",
+      "explanation": "The cosine rule gives 49 + 225 - 2 x 7 x 15 x 0.5 = 169, and √169 is 13."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-016",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 8,
+    "question": "What is the exact value of cos 30°?",
+    "options": [
+      "√3",
+      "1 ÷ 2",
+      "√3 ÷ 2",
+      "√2 ÷ 2"
+    ],
+    "answer": "√3 ÷ 2",
+    "explanation": "Cut an equilateral triangle with sides of 2 in half. Its height is √3, and √3 ÷ 2 is cos 30°.",
+    "hint": "Imagine an equilateral triangle cut in half.",
+    "variant": {
+      "question": "What is the exact value of sin 45°?",
+      "options": [
+        "1 ÷ 2",
+        "√2 ÷ 2",
+        "√3 ÷ 2",
+        "√2"
+      ],
+      "answer": "√2 ÷ 2",
+      "explanation": "A right-angled triangle with two sides of 1 has a longest side of √2. 1 ÷ √2 is √2 ÷ 2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-017",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 8,
+    "question": "A four-sided shape has all its corners on a circle. One angle is 74°. What is the angle opposite it?",
+    "options": [
+      "74°",
+      "148°",
+      "16°",
+      "106°"
+    ],
+    "answer": "106°",
+    "explanation": "Opposite angles in a shape like this, called a cyclic quadrilateral, add up to 180°.",
+    "hint": "The two opposite angles add up to a straight line.",
+    "variant": {
+      "question": "A four-sided shape has all its corners on a circle. One angle is 118°. What is the angle opposite it?",
+      "options": [
+        "62°",
+        "59°",
+        "28°",
+        "118°"
+      ],
+      "answer": "62°",
+      "explanation": "Opposite angles in a shape like this, called a cyclic quadrilateral, add up to 180°."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-018",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 8,
+    "question": "A circle's radius is 5 cm. From a point 13 cm from its centre, a line just touches the circle. How far is it to where they touch?",
+    "options": [
+      "13.9 cm",
+      "8 cm",
+      "12 cm",
+      "18 cm"
+    ],
+    "answer": "12 cm",
+    "explanation": "A tangent meets the radius at 90°. So the distance is √(13² - 5²) = √144 = 12.",
+    "hint": "There's a right angle where the line touches the circle.",
+    "variant": {
+      "question": "A circle's radius is 8 cm. From a point 17 cm from its centre, a line just touches the circle. How far is it to where they touch?",
+      "options": [
+        "15 cm",
+        "25 cm",
+        "18.8 cm",
+        "9 cm"
+      ],
+      "answer": "15 cm",
+      "explanation": "A tangent meets the radius at 90°. So the distance is √(17² - 8²) = √225 = 15."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-019",
+    "subject": "maths",
+    "topic": "vectors",
+    "level": 8,
+    "question": "Vector a is (3, -2) and vector b is (1, 4). What is 2a - b?",
+    "options": [
+      "(2, -6)",
+      "(5, 0)",
+      "(7, 0)",
+      "(5, -8)"
+    ],
+    "answer": "(5, -8)",
+    "explanation": "2a is (6, -4). Then 6 - 1 = 5 and -4 - 4 = -8.",
+    "hint": "Double a first, then do the top and bottom numbers separately.",
+    "variant": {
+      "question": "Vector a is (2, 5) and vector b is (4, -1). What is 2a - b?",
+      "options": [
+        "(8, 9)",
+        "(-2, 6)",
+        "(0, 11)",
+        "(0, 9)"
+      ],
+      "answer": "(0, 11)",
+      "explanation": "2a is (4, 10). Then 4 - 4 = 0 and 10 - (-1) = 11."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-020",
+    "subject": "maths",
+    "topic": "inequalities",
+    "level": 8,
+    "question": "Solve x² < 16.",
+    "options": [
+      "x < 8",
+      "x < -4 or x > 4",
+      "x < 4",
+      "-4 < x < 4"
+    ],
+    "answer": "-4 < x < 4",
+    "explanation": "Numbers below -4 don't work either, because (-5)² is 25. x has to be between the two.",
+    "hint": "Try x = -10. Does it work?",
+    "variant": {
+      "question": "Solve x² < 49.",
+      "options": [
+        "x < -7 or x > 7",
+        "x < 24.5",
+        "x < 7",
+        "-7 < x < 7"
+      ],
+      "answer": "-7 < x < 7",
+      "explanation": "Numbers below -7 don't work either, because (-8)² is 64. x has to be between the two."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-021",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 8,
+    "question": "What is the nth term of 5, 12, 21, 32, ...?",
+    "options": [
+      "7n - 2",
+      "n² + 4n",
+      "n² + 4",
+      "2n² + 3"
+    ],
+    "answer": "n² + 4n",
+    "explanation": "The gaps are 7, 9 and 11, so it has n² in it. Take n² away and 4, 8, 12, 16 is left.",
+    "hint": "Take 1, 4, 9 and 16 away and see what's left.",
+    "variant": {
+      "question": "What is the nth term of 3, 8, 15, 24, ...?",
+      "options": [
+        "n² + 2",
+        "n² + 2n",
+        "5n - 2",
+        "2n² + 1"
+      ],
+      "answer": "n² + 2n",
+      "explanation": "The gaps are 5, 7 and 9, so it has n² in it. Take n² away and 2, 4, 6, 8 is left."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-022",
+    "subject": "maths",
+    "topic": "bounds",
+    "level": 8,
+    "question": "A rectangle is 6 cm by 4 cm, each to the nearest centimetre. Its area must be less than what?",
+    "options": [
+      "29.25 cm²",
+      "24.25 cm²",
+      "24.5 cm²",
+      "35 cm²"
+    ],
+    "answer": "29.25 cm²",
+    "explanation": "The sides must be under 6.5 cm and 4.5 cm, and 6.5 x 4.5 = 29.25.",
+    "hint": "How long could each side be before it rounds up?",
+    "variant": {
+      "question": "A rectangle is 5 cm by 3 cm, each to the nearest centimetre. Its area must be less than what?",
+      "options": [
+        "15.25 cm²",
+        "15.5 cm²",
+        "24 cm²",
+        "19.25 cm²"
+      ],
+      "answer": "19.25 cm²",
+      "explanation": "The sides must be under 5.5 cm and 3.5 cm, and 5.5 x 3.5 = 19.25."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-023",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 8,
+    "question": "A bag has 5 red and 3 blue counters. You take two without putting any back. What is the chance of getting one of each colour?",
+    "options": [
+      "15/56",
+      "1/2",
+      "15/28",
+      "15/32"
+    ],
+    "answer": "15/28",
+    "explanation": "Red then blue is 5/8 x 3/7 = 15/56. Blue then red is the same, so double it.",
+    "hint": "They could come out in either order.",
+    "variant": {
+      "question": "A bag has 4 red and 2 blue counters. You take two without putting any back. What is the chance of getting one of each colour?",
+      "options": [
+        "8/15",
+        "1/2",
+        "4/15",
+        "4/9"
+      ],
+      "answer": "8/15",
+      "explanation": "Red then blue is 4/6 x 2/5 = 4/15. Blue then red is the same, so double it."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-024",
+    "subject": "maths",
+    "topic": "proportion",
+    "level": 8,
+    "question": "y is proportional to x². When x = 2, y = 12. What is y when x = 5?",
+    "options": [
+      "300",
+      "60",
+      "75",
+      "30"
+    ],
+    "answer": "75",
+    "explanation": "12 ÷ 2² = 3, so y = 3x². Then 3 x 25 = 75.",
+    "hint": "Square x before you compare it with y.",
+    "variant": {
+      "question": "y is proportional to x². When x = 3, y = 18. What is y when x = 4?",
+      "options": [
+        "72",
+        "32",
+        "24",
+        "36"
+      ],
+      "answer": "32",
+      "explanation": "18 ÷ 3² = 2, so y = 2x². Then 2 x 16 = 32."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-025",
+    "subject": "maths",
+    "topic": "similar-shapes",
+    "level": 8,
+    "question": "Two solids are the same shape. Their surface areas are in the ratio 4:9. What is the ratio of their volumes?",
+    "options": [
+      "2:3",
+      "4:9",
+      "8:27",
+      "16:81"
+    ],
+    "answer": "8:27",
+    "explanation": "Square root the areas to get lengths of 2:3. Then cube them to get volumes of 8:27.",
+    "hint": "Work out the ratio of their lengths first.",
+    "variant": {
+      "question": "Two solids are the same shape. Their surface areas are in the ratio 9:25. What is the ratio of their volumes?",
+      "options": [
+        "27:125",
+        "9:25",
+        "3:5",
+        "81:625"
+      ],
+      "answer": "27:125",
+      "explanation": "Square root the areas to get lengths of 3:5. Then cube them to get volumes of 27:125."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-026",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 8,
+    "question": "A video's views go up by 20% every day. After how many days have they more than doubled?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": "4",
+    "explanation": "1.2 x 1.2 x 1.2 is about 1.73, and one more 1.2 takes it to about 2.07.",
+    "hint": "Each day's 20% is bigger than the last.",
+    "variant": {
+      "question": "A video's views go up by 30% every day. After how many days have they more than doubled?",
+      "options": [
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "answer": "3",
+      "explanation": "1.3 x 1.3 is 1.69, and one more 1.3 takes it to about 2.2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-027",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 8,
+    "question": "A car speeds up steadily from 0 to 20 m/s in 10 seconds, then stays at 20 m/s for 5 seconds. How far does it go?",
+    "options": [
+      "150 m",
+      "300 m",
+      "200 m",
+      "100 m"
+    ],
+    "answer": "200 m",
+    "explanation": "The distance is the area under a speed-time graph. That's a 100 m triangle and a 100 m rectangle.",
+    "hint": "Sketch speed against time and find the area underneath.",
+    "variant": {
+      "question": "A bike speeds up steadily from 0 to 12 m/s in 6 seconds, then stays at 12 m/s for 5 seconds. How far does it go?",
+      "options": [
+        "60 m",
+        "132 m",
+        "96 m",
+        "66 m"
+      ],
+      "answer": "96 m",
+      "explanation": "The distance is the area under a speed-time graph. That's a 36 m triangle and a 60 m rectangle."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-028",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 8,
+    "question": "Write 1/x + 1/(2x) as a single fraction.",
+    "options": [
+      "2/(2x²)",
+      "2/(3x)",
+      "1/(3x)",
+      "3/(2x)"
+    ],
+    "answer": "3/(2x)",
+    "explanation": "1/x is the same as 2/(2x). Then 2/(2x) + 1/(2x) = 3/(2x).",
+    "hint": "Make the bottoms the same first.",
+    "variant": {
+      "question": "Write 1/x + 1/(3x) as a single fraction.",
+      "options": [
+        "4/(3x)",
+        "1/(4x)",
+        "2/(3x²)",
+        "2/(4x)"
+      ],
+      "answer": "4/(3x)",
+      "explanation": "1/x is the same as 3/(3x). Then 3/(3x) + 1/(3x) = 4/(3x)."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-029",
+    "subject": "maths",
+    "topic": "histograms",
+    "level": 8,
+    "question": "A histogram bar covers ages 20 to 40 and has a frequency density of 1.5. How many people is that?",
+    "options": [
+      "1.5",
+      "30",
+      "60",
+      "13"
+    ],
+    "answer": "30",
+    "explanation": "The frequency is the area of the bar, which is 20 x 1.5 = 30.",
+    "hint": "The area of the bar matters, not its height.",
+    "variant": {
+      "question": "A histogram bar covers ages 25 to 40 and has a frequency density of 2.4. How many people is that?",
+      "options": [
+        "96",
+        "2.4",
+        "36",
+        "6"
+      ],
+      "answer": "36",
+      "explanation": "The frequency is the area of the bar, which is 15 x 2.4 = 36."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-030",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 8,
+    "question": "A circle has the equation x² + y² = 36. What is its radius?",
+    "options": [
+      "36",
+      "12",
+      "18",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "A circle centred on (0, 0) has the equation x² + y² = r², and 6² is 36.",
+    "hint": "The number on the right is the radius squared.",
+    "variant": {
+      "question": "A circle has the equation x² + y² = 100. What is its radius?",
+      "options": [
+        "20",
+        "100",
+        "50",
+        "10"
+      ],
+      "answer": "10",
+      "explanation": "A circle centred on (0, 0) has the equation x² + y² = r², and 10² is 100."
+    },
+    "checkBy": null
+  }
+]
