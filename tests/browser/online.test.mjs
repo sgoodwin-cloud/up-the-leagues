@@ -117,7 +117,7 @@ test('the same question answered on two devices settles on one answer and one sc
   await phone.context().setOffline(true);
   await page.getByRole('button', { name: 'Carry on' }).click();
   await page.locator('.option').nth(await findOption(page, false)).click();
-  await expect(page.locator('#feedback')).toBeVisible();
+  await expect(page.locator('#verdict')).toContainText('Not this time');
   await phone.getByRole('button', { name: 'Carry on' }).click();
   await playMatch(phone);
   await expect(phone.locator('#result-score')).toHaveText('10 out of 10 right');

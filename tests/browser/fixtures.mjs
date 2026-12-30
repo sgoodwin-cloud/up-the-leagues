@@ -75,6 +75,9 @@ export async function kickOff(page, site) {
 
 // Finds the option for the question on screen, right or wrong.
 export async function findOption(page, right) {
+  // Reopening a match shuffles the options again, so don't read the old ones
+  // while the screen is still hidden.
+  await expect(page.locator('#question')).toBeVisible();
   const answers = ANSWERS.get(await page.locator('#question').textContent());
   const options = await page.locator('.option').evaluateAll((all) => all.map((b) => b.dataset.option));
   return options.findIndex((option) => answers.includes(option) === right);

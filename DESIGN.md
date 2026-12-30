@@ -1,6 +1,6 @@
 # Up the Leagues: design doc
 
-**Status:** Milestones 1 and 2 built. Milestone 3 is built and needs its logins and a check on real devices
+**Status:** Milestones 1 and 2 built. Milestone 3 is built and in use on the computer and phone. Next is the two-week pause
 **Name:** working title, may change before launch
 **Last updated:** 30 December 2026
 
@@ -311,7 +311,7 @@ There was no fixture list until Milestone 2, so matches were a repeating run of 
 - [x] Row-level security, tested against the other data in the project
 - [x] Sync, with sign-in, and clashes settled the same way on every device
 - [x] Results that Claude can read when writing new packs
-- [ ] The player's login set up, and signed in on the computer and phone
+- [x] The player's login set up, and signed in on the computer and phone
 
 **Done when:** a match finished in Chrome shows up on the phone, and the login can't read any other data in the project.
 
