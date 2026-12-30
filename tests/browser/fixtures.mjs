@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { test as base, expect } from '@playwright/test';
 import { startServer } from '../../tools/serve.mjs';
+import { startCloud } from '../helpers/cloud.mjs';
 
 // Each test gets its own server, so its own web address and empty storage.
 // Set site.version to publish a new version part-way through a test.
@@ -8,14 +9,28 @@ export const test = base.extend({
   site: async ({}, use) => {
     const site = { version: null };
     const server = await startServer({
-      change: (file, body) =>
-        site.version && ['sw.js', 'js/version.js'].includes(file)
+      change: (file, body) => {
+        if (file === 'js/online-config.js') {
+          return body.toString().replace(/ONLINE_URL = '[^']+'/, `ONLINE_URL = '${site.cloud?.url ?? 'http://localhost:1'}'`);
+        }
+        return site.version && ['sw.js', 'js/version.js'].includes(file)
           ? body.toString().replace(/VERSION = '[^']+'/, `VERSION = '${site.version}'`)
-          : body,
+          : body;
+      },
     });
     site.url = server.url;
     await use(site);
     await server.close();
+  },
+});
+
+// The same, with an online copy to sign in to.
+export const onlineTest = test.extend({
+  cloud: async ({ site }, use) => {
+    const cloud = await startCloud();
+    site.cloud = cloud;
+    await use(cloud);
+    await cloud.close();
   },
 });
 

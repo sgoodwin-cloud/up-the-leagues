@@ -12,7 +12,7 @@ const PROBLEMS = {
 };
 
 // Returns false if the player changed their mind.
-async function handOver(file) {
+export async function handOver(file) {
   // Home Screen apps on iPhones can't download files, but they can share them.
   if (isAppleTouch() && navigator.canShare?.({ files: [file] })) {
     try {
@@ -31,11 +31,12 @@ async function handOver(file) {
   return true;
 }
 
-// onLoaded runs after a backup has been merged in.
-export function startBackup({ store, onLoaded }) {
+// onLoaded runs after a backup has been merged in. savedOnline says whether
+// there's a full copy online, which makes the weekly reminder unnecessary.
+export function startBackup({ store, onLoaded, savedOnline = async () => false }) {
   async function refresh() {
     const due = backupDue(await store.allAnswers(), await store.getSetting(LAST_BACKUP), Date.now());
-    $('backup-due').hidden = !due;
+    $('backup-due').hidden = !due || (await savedOnline());
   }
 
   async function save() {

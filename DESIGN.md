@@ -1,8 +1,8 @@
 # Up the Leagues: design doc
 
-**Status:** Milestones 1 and 2 built. The real-world checks on the player's computer and phone are left
+**Status:** Milestones 1 and 2 built. Milestone 3 is built and needs its logins and a check on real devices
 **Name:** working title, may change before launch
-**Last updated:** 26 December 2026
+**Last updated:** 30 December 2026
 
 This is the single source of truth for the design. Update it when a decision changes. Never paste app code into it.
 
@@ -223,10 +223,10 @@ There are 1,470 questions so far, covering Levels 1 to 6. At each level, maths a
 
 Progress is saved on the device first, in IndexedDB. Every answer is a separate record with an ID made on the device, the question ID, the time, the option chosen, whether it was right, whether the variant was used, whether it was in a match or training, and which match. Ratings, points and the rematch queue are worked out from these records and the finished matches. Each season is saved with its number, division, fixture list and whether relegation applies. The league table is worked out too, never saved.
 
-Chrome and a phone **don't share progress until Milestone 3**. Before then, use one main device. Clearing Chrome's site data or using a guest window loses progress, so Milestone 1 includes an export and import button.
+Devices share progress once each is signed in (see Sync). Without signing in, clearing Chrome's site data, using a guest window or deleting the home-screen app loses progress, so there's also an export and import button.
 
 - Other apps on the same GitHub Pages address share the browser's storage, so this app's database and offline files start with `up-the-leagues`, and it only cleans up its own.
-- Safari can delete a site's data after seven days without use, so the app asks the browser to keep it and reminds the player to export once results have gone a week without a backup.
+- Safari can delete a site's data after seven days without use, so the app asks the browser to keep it and reminds the player to export once results have gone a week without a backup, unless everything is saved online.
 - Importing a backup only ever adds. Answers are merged by ID, a finished match beats an unfinished one, the earliest start wins for a season, and otherwise the latest edit wins. Backups made before seasons existed still load.
 
 ### Releases
@@ -234,19 +234,36 @@ Chrome and a phone **don't share progress until Milestone 3**. Before then, use 
 - Raise the version in both `sw.js` and `js/version.js` on every release, and add any new app file to the list in `sw.js`.
 - `npm test`, `npm run check` and `npm run test:browser` cover the engine, the packs, the release and the app in Chrome at computer and phone sizes. GitHub runs them all on every pull request, and fails it if app files changed but the version didn't.
 
-### Sync (Milestone 3)
+### Sync
 
-- Use the existing shared Supabase project, with its own schema for this app.
-- **Give the player a separate login.** The same project holds other personal data, so row-level security must limit this login to its own quiz records. Test this before sharing a signed-in device.
-- Answer records merge easily because they are only ever added. For the current season, the latest edit wins, and the app pulls the latest state before each match starts.
+- Playing never waits for it. Every answer is saved on the device, marked as waiting, then sent online in the background. If there's no connection it tries again, and before a match the app spends up to three seconds fetching the latest.
+- Signing in is optional and happens once per device. An iPhone's home-screen app and Safari keep separate storage, so each needs its own sign-in.
+- The online copy is in the shared Supabase project, in its own schema, `up_the_leagues`. The setup is in `supabase/up-the-leagues.sql`. Changes to it are made there and in the project together.
+- **The player has a separate login.** The project holds other personal data, so row-level security keeps every login to its own records. Only logins listed in `up_the_leagues.players` can use the game's schema, and nobody can delete from it. Check the other apps' rules again whenever one is added to the project.
+- The device calls one database function, `sync`, which takes its changes and returns what it's missing. It gives each record a number in the order received, and devices ask for everything after the last number they saw.
+- When two copies clash, the online copy settles it and the device falls into line:
+
+| Clash | What counts |
+|---|---|
+| The same fixture played on two devices | The first one finished, for points. All the answers count for rematches and ratings |
+| The same question answered twice in one match | The answer that got online first. The match score is corrected to fit |
+| One copy of a match finished, the other not | The finished one. After that it never changes |
+| The same season started twice | The earliest start |
+| The club renamed on both | The latest name |
+
+- Signing in on a device that has a different club asks which to use. Using the online club sets the other aside on the device, where it can be saved as a file. Combining keeps the answers from both.
+- The sign-in is kept in the app's own database, not in the browser storage it shares with other apps, and never goes in a backup.
+- Tests run the real database setup inside a pretend Supabase project, so they never touch the real one.
 
 ### Privacy
 
 The repo and site are public, so the questions and answers are too. The player's name, school and results must never go in the repo. Anyone with the link can play, but only on their own device with their own progress.
 
+The online copy holds the club's name, answers, matches and seasons, and the login's email, which is a parent's. It never asks for the player's name, age or school, and the naming screen asks for a made-up club name. The project's address and publishable key are in the repo, which is how Supabase is meant to work: they identify the project but open nothing without a login.
+
 ## 7. Making new questions
 
-1. Claude reads recent results: first from an export file, then from Supabase after Milestone 3.
+1. Claude reads recent results from `up_the_leagues.results` in Supabase, or from an export file.
 2. It drafts a pack aimed at weak topics, what school is covering and levels running low.
 3. Every fact is checked, with football records checked against a current source.
 4. The pack checker runs.
@@ -291,9 +308,10 @@ There was no fixture list until Milestone 2, so matches were a repeating run of 
 
 ### Milestone 3: Same club, any device
 
-- [ ] Separate login and tested row-level security
-- [ ] Sync between Chrome and phone
-- [ ] Results that Claude can read when writing new packs
+- [x] Row-level security, tested against the other data in the project
+- [x] Sync, with sign-in, and clashes settled the same way on every device
+- [x] Results that Claude can read when writing new packs
+- [ ] The player's login set up, and signed in on the computer and phone
 
 **Done when:** a match finished in Chrome shows up on the phone, and the login can't read any other data in the project.
 
@@ -317,7 +335,6 @@ There was no fixture list until Milestone 2, so matches were a repeating run of 
 ## 9. Open questions
 
 - Which school topics come up each half-term? The first maths packs use general Year 7 topics instead.
-- Can the player's computer open Supabase? It can open GitHub Pages. Check before Milestone 3.
 - Final name, and should the player choose it?
 
 ## 10. Decisions log
@@ -366,7 +383,13 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 24 Dec 2026 | Spread the cup through the season | It breaks up the league matches |
 | 25 Dec 2026 | Add 330 questions at Levels 1 to 3 before starting sync | The player is enjoying the game, and starting over would otherwise repeat questions he has just seen |
 | 26 Dec 2026 | Add 610 questions: more at Level 4, and the first at Levels 5 and 6 | The player has reached division 4, where every match was falling back to Level 4. Levels 7 to 10 can wait until we see how he copes |
+| 30 Dec 2026 | Start Milestone 3, using the shared Supabase project | It's free, and the only other data there is limited to its owner. The player's computer can reach it |
+| 30 Dec 2026 | Only listed logins can use the game's part of the project | A login for another app shouldn't open this one, or the other way round |
+| 30 Dec 2026 | Settle clashes in the database, not on each device | Two devices can then never disagree about the outcome |
 
 - Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.
 - Lesson: When a rule changes, mark new records with it and let anything already under way finish under the old one.
 - Lesson: Work out scores and progress from saved records instead of storing running totals, so that merging a backup can't leave them wrong.
+- Lesson: When devices sync, let the server settle clashes and send back the winner, so every device ends up with the same answer.
+- Lesson: Keep an app's sign-in in its own named database, because apps on one web address share the browser's usual storage and can sign each other out.
+- Lesson: In a project shared between apps, list which logins may use each app, instead of letting in anyone who is signed in.

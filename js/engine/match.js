@@ -81,3 +81,14 @@ export function matchProgress(match, answers) {
 export function finishMatch(match, answers, now = Date.now()) {
   return { ...match, finishedAt: now, score: matchProgress(match, answers).score };
 }
+
+// Finished matches whose saved score no longer fits their answers, corrected.
+// It happens if two devices answered the same question before syncing.
+export function rescoreMatches(matches, answers) {
+  const byMatch = new Map();
+  for (const answer of answers) byMatch.set(answer.matchId, [...(byMatch.get(answer.matchId) ?? []), answer]);
+  return matches.filter(({ finishedAt }) => finishedAt).flatMap((match) => {
+    const { complete, score } = matchProgress(match, byMatch.get(match.id) ?? []);
+    return complete && score !== match.score ? [{ ...match, score }] : [];
+  });
+}
