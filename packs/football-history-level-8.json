@@ -1,0 +1,342 @@
+[
+  {
+    "id": "football-history-l8-001",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 8,
+    "question": "Which part of football came from the 'Sheffield Rules' of the 1860s?",
+    "options": [
+      "The throw-in with two hands",
+      "The offside trap",
+      "The corner kick",
+      "The penalty shoot-out"
+    ],
+    "answer": "The corner kick",
+    "explanation": "Sheffield also had free kicks for fouls and the crossbar before London did.",
+    "hint": "You take it from the edge of the pitch.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-002",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 8,
+    "question": "Why were goal nets invented in 1889?",
+    "options": [
+      "To settle arguments over goals",
+      "To make goals look bigger",
+      "To stop the ball hurting fans",
+      "To keep birds off the pitch"
+    ],
+    "answer": "To settle arguments over goals",
+    "explanation": "John Brodie, a Liverpool engineer, saw a good goal turned down because nobody was sure.",
+    "hint": "Think of VAR arguments today.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-003",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 8,
+    "question": "The amateur team Corinthian thought penalties were wrong. What did their goalkeeper do when they gave one away?",
+    "options": [
+      "Sat on the crossbar",
+      "Refused to give the ball back",
+      "Swapped places with the striker",
+      "Stood aside and let it go in"
+    ],
+    "answer": "Stood aside and let it go in",
+    "explanation": "They believed a gentleman would never foul on purpose, so they missed their own ones deliberately too.",
+    "hint": "They wanted to be fair to the other team.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-004",
+    "subject": "football-history",
+    "topic": "competitions",
+    "level": 8,
+    "question": "How has the last promotion place to the top division been decided since the late 1980s?",
+    "options": [
+      "Goals scored at home",
+      "A vote by the clubs",
+      "Play-offs",
+      "A coin toss"
+    ],
+    "answer": "Play-offs",
+    "explanation": "The first ones were in 1987. The final at Wembley is called the richest match in football.",
+    "hint": "The final is at Wembley in May.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-005",
+    "subject": "football-history",
+    "topic": "finals",
+    "level": 8,
+    "question": "Which club won the 'White Horse' FA Cup final, the first one at Wembley, in 1923?",
+    "options": [
+      "Huddersfield Town",
+      "Bolton Wanderers",
+      "Sheffield United",
+      "West Ham United"
+    ],
+    "answer": "Bolton Wanderers",
+    "explanation": "They beat West Ham 2-0. A crowd of up to 300,000 may have squeezed in.",
+    "hint": "Their nickname is the Trotters.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-006",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 8,
+    "question": "Who beat England 1-0 in the last match at the old Wembley, in October 2000?",
+    "options": [
+      "Scotland",
+      "Brazil",
+      "Germany",
+      "Argentina"
+    ],
+    "answer": "Germany",
+    "explanation": "Dietmar Hamann scored a free kick, and Kevin Keegan resigned as England manager straight after.",
+    "hint": "England got revenge 5-1 a year later.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-007",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 8,
+    "question": "Which non-League team knocked Coventry City out of the FA Cup in 1989, two years after Coventry won it?",
+    "options": [
+      "Yeovil Town",
+      "Sutton United",
+      "Woking",
+      "Altrincham"
+    ],
+    "answer": "Sutton United",
+    "explanation": "They won 2-1. No non-League team beat a top-division club again until 2013.",
+    "hint": "They're from south London.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-008",
+    "subject": "football-history",
+    "topic": "fashanu",
+    "level": 8,
+    "question": "What was Justin Fashanu the first professional footballer in England to do?",
+    "options": [
+      "Say publicly that he was gay",
+      "Play for ten different clubs",
+      "Play in contact lenses",
+      "Win both the FA Cup and an Oscar"
+    ],
+    "answer": "Say publicly that he was gay",
+    "explanation": "It was in 1990. He had also been the first Black player sold for £1 million, in 1981.",
+    "hint": "It took a lot of courage in 1990.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-009",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 8,
+    "question": "Which manager won the league and cup double with Tottenham in 1961?",
+    "options": [
+      "Keith Burkinshaw",
+      "Bertie Mee",
+      "Bill Shankly",
+      "Bill Nicholson"
+    ],
+    "answer": "Bill Nicholson",
+    "explanation": "Two years later, he made them the first British club to win a European trophy.",
+    "hint": "He shares a first name with Shankly.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-010",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Accrington Stanley were in the Football League until 1962. Why did they leave?",
+    "options": [
+      "They ran out of money",
+      "Their ground fell down",
+      "They were caught cheating",
+      "They moved to Scotland"
+    ],
+    "answer": "They ran out of money",
+    "explanation": "They resigned in the middle of the season. A new club with the same name got back in 2006.",
+    "hint": "They owed a lot of it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-011",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Boca Juniors chose blue and yellow from the first ship they saw in the port. What flag was it flying?",
+    "options": [
+      "Sweden's",
+      "Brazil's",
+      "Ukraine's",
+      "Romania's"
+    ],
+    "answer": "Sweden's",
+    "explanation": "The club is from the docks of Buenos Aires, and that's the story they tell about 1907.",
+    "hint": "It's a Scandinavian country.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-012",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Tottenham Hotspur are named after a real person. Who was Harry Hotspur?",
+    "options": [
+      "A medieval knight",
+      "The club's first captain",
+      "A local vicar",
+      "A Victorian engineer"
+    ],
+    "answer": "A medieval knight",
+    "explanation": "His real name was Sir Henry Percy. He's in Shakespeare's play Henry IV, and his family owned land in Tottenham.",
+    "hint": "He rode into battle, and he was quick to attack.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-013",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Which Italian club, the country's oldest still playing, began as an English cricket and athletics club?",
+    "options": [
+      "Inter",
+      "Lazio",
+      "Juventus",
+      "Genoa"
+    ],
+    "answer": "Genoa",
+    "explanation": "It started in 1893, and it still uses the English name for its city.",
+    "hint": "Italians call the city 'Genova'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-014",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Which club started in 1878 as a church team called St Domingo's?",
+    "options": [
+      "Southampton",
+      "Aston Villa",
+      "Fulham",
+      "Everton"
+    ],
+    "answer": "Everton",
+    "explanation": "People from outside the church wanted to join, so they renamed it after the local area.",
+    "hint": "Liverpool FC was later formed when they moved out of Anfield.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-015",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 8,
+    "question": "Eusébio played for Portugal, but he was born in a country it ruled at the time. Which one?",
+    "options": [
+      "Brazil",
+      "Angola",
+      "Cape Verde",
+      "Mozambique"
+    ],
+    "answer": "Mozambique",
+    "explanation": "He was the top scorer at the 1966 World Cup. He joined Benfica when he was 18.",
+    "hint": "It's on the east coast of Africa.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-016",
+    "subject": "football-history",
+    "topic": "games",
+    "level": 8,
+    "question": "Which football game was invented in 1946 with players on round bases that you flick?",
+    "options": [
+      "Subbuteo",
+      "Top Trumps",
+      "Table football",
+      "Blow football"
+    ],
+    "answer": "Subbuteo",
+    "explanation": "Peter Adolph wanted to call it 'Hobby'. He chose the Latin name of a bird called the hobby instead.",
+    "hint": "It's named after a bird of prey.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-017",
+    "subject": "football-history",
+    "topic": "brighton",
+    "level": 8,
+    "question": "How did Brighton avoid dropping out of the Football League in 1997?",
+    "options": [
+      "Another club went bust",
+      "A late win over Crystal Palace",
+      "A draw at Hereford on the last day",
+      "A vote by the other clubs"
+    ],
+    "answer": "A draw at Hereford on the last day",
+    "explanation": "Both teams had the same points, and Brighton stayed up on goals scored. Hereford went down.",
+    "hint": "They went to the home of the team below them.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-018",
+    "subject": "football-history",
+    "topic": "goalkeepers",
+    "level": 8,
+    "question": "Until 1912, where could goalkeepers handle the ball?",
+    "options": [
+      "Only if they wore gloves",
+      "Only on the goal line",
+      "Anywhere in their own half",
+      "Anywhere on the pitch"
+    ],
+    "answer": "Anywhere in their own half",
+    "explanation": "Leigh Richmond Roose kept bouncing it to halfway and starting attacks, which helped to change the rule.",
+    "hint": "Some of them started attacks from the halfway line.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-019",
+    "subject": "football-history",
+    "topic": "women",
+    "level": 8,
+    "question": "Why did the FA say it was banning women's football from its grounds in 1921?",
+    "options": [
+      "There weren't enough players",
+      "It said the game was unsuitable for women",
+      "The crowds were too small",
+      "The pitches were too muddy"
+    ],
+    "answer": "It said the game was unsuitable for women",
+    "explanation": "Crowds had in fact been huge, with 53,000 at one match. The FA apologised in 2008.",
+    "hint": "It was unfair, and the FA has since apologised.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-020",
+    "subject": "football-history",
+    "topic": "records",
+    "level": 8,
+    "question": "What was the score when Arbroath beat Bon Accord in 1885, a British record?",
+    "options": [
+      "36-0",
+      "50-2",
+      "21-1",
+      "13-0"
+    ],
+    "answer": "36-0",
+    "explanation": "On the same day, Dundee Harp won 35-0. Arbroath's keeper is said to have sheltered under an umbrella.",
+    "hint": "It was on average a goal every two and a half minutes.",
+    "checkBy": null
+  }
+]

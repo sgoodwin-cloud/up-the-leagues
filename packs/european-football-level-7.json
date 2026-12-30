@@ -1,0 +1,342 @@
+[
+  {
+    "id": "european-football-l7-001",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 7,
+    "question": "Which English club lost the 2026 Champions League final on penalties?",
+    "options": [
+      "Chelsea",
+      "Liverpool",
+      "Arsenal",
+      "Manchester City"
+    ],
+    "answer": "Arsenal",
+    "explanation": "They drew 1-1 with Paris Saint-Germain in Budapest. It was their first final for 20 years.",
+    "hint": "They were the English champions at the time.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-002",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 7,
+    "question": "Paris Saint-Germain won the 2025 Champions League final 5-0. Who did they beat?",
+    "options": [
+      "Barcelona",
+      "Bayern Munich",
+      "Arsenal",
+      "Inter"
+    ],
+    "answer": "Inter",
+    "explanation": "It was the biggest win ever in a European Cup final, and PSG's first title.",
+    "hint": "They play at the San Siro.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-003",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 7,
+    "question": "Which English club won the Europa League in 2026?",
+    "options": [
+      "Newcastle United",
+      "Aston Villa",
+      "Nottingham Forest",
+      "Crystal Palace"
+    ],
+    "answer": "Aston Villa",
+    "explanation": "They beat Freiburg of Germany 3-0 in Istanbul. It was their first European trophy since 1982.",
+    "hint": "They won the European Cup in 1982.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-004",
+    "subject": "european-football",
+    "topic": "awards",
+    "level": 7,
+    "question": "Which England captain won the Ballon d'Or in 2026?",
+    "options": [
+      "Jude Bellingham",
+      "Bukayo Saka",
+      "Harry Kane",
+      "Declan Rice"
+    ],
+    "answer": "Harry Kane",
+    "explanation": "He was the first English winner since Michael Owen in 2001.",
+    "hint": "He plays for Bayern Munich.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-005",
+    "subject": "european-football",
+    "topic": "awards",
+    "level": 7,
+    "question": "Which Paris Saint-Germain forward won the 2025 Ballon d'Or?",
+    "options": [
+      "Bradley Barcola",
+      "Désiré Doué",
+      "Kylian Mbappé",
+      "Ousmane Dembélé"
+    ],
+    "answer": "Ousmane Dembélé",
+    "explanation": "He had just helped them to win their first Champions League. He used to play for Barcelona.",
+    "hint": "He used to play for Barcelona.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-006",
+    "subject": "european-football",
+    "topic": "awards",
+    "level": 7,
+    "question": "Which Manchester City midfielder won the 2024 Ballon d'Or?",
+    "options": [
+      "Bernardo Silva",
+      "Rodri",
+      "Kevin De Bruyne",
+      "Phil Foden"
+    ],
+    "answer": "Rodri",
+    "explanation": "He had won the Premier League and the Euros that year. He was the first defensive midfielder to win it since 1990.",
+    "hint": "He's from Spain.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-007",
+    "subject": "european-football",
+    "topic": "rules",
+    "level": 7,
+    "question": "Since 2024/25, how many matches does each team play in the Champions League's opening league phase?",
+    "options": [
+      "Twelve",
+      "Six",
+      "Ten",
+      "Eight"
+    ],
+    "answer": "Eight",
+    "explanation": "All 36 teams are in one big table. It used to be six matches in groups of four.",
+    "hint": "It's two more than in the old groups.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-008",
+    "subject": "european-football",
+    "topic": "comebacks",
+    "level": 7,
+    "question": "Whose header in stoppage time saved Real Madrid in the 2014 Champions League final?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Karim Benzema",
+      "Sergio Ramos",
+      "Gareth Bale"
+    ],
+    "answer": "Sergio Ramos",
+    "explanation": "It made it 1-1 against Atlético in the 93rd minute. Real won 4-1 after extra time.",
+    "hint": "He was a defender.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-009",
+    "subject": "european-football",
+    "topic": "comebacks",
+    "level": 7,
+    "question": "Who equalised with an 88th-minute header for Chelsea in the 2012 Champions League final?",
+    "options": [
+      "Didier Drogba",
+      "John Terry",
+      "Frank Lampard",
+      "Fernando Torres"
+    ],
+    "answer": "Didier Drogba",
+    "explanation": "He then scored the winning penalty in the shoot-out, against Bayern in their own stadium.",
+    "hint": "He comes from Ivory Coast.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-010",
+    "subject": "european-football",
+    "topic": "comebacks",
+    "level": 7,
+    "question": "Whose quick corner caught Barcelona out for Liverpool's fourth goal in 2019?",
+    "options": [
+      "James Milner's",
+      "Andrew Robertson's",
+      "Trent Alexander-Arnold's",
+      "Xherdan Shaqiri's"
+    ],
+    "answer": "Trent Alexander-Arnold's",
+    "explanation": "He pretended to walk away, then turned and crossed for Divock Origi to score.",
+    "hint": "He grew up in Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-011",
+    "subject": "european-football",
+    "topic": "records",
+    "level": 7,
+    "question": "Who came on for Bayern Munich against Wolfsburg in 2015 and scored five goals in nine minutes?",
+    "options": [
+      "Thomas Müller",
+      "Arjen Robben",
+      "Robert Lewandowski",
+      "Mario Götze"
+    ],
+    "answer": "Robert Lewandowski",
+    "explanation": "Bayern were losing 1-0 at half-time. He even set a record for the fastest Bundesliga hat-trick.",
+    "hint": "He's Poland's record scorer.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-012",
+    "subject": "european-football",
+    "topic": "unbeaten-runs",
+    "level": 7,
+    "question": "Which club ended Bayer Leverkusen's 51-match unbeaten run, in the 2024 Europa League final?",
+    "options": [
+      "Atalanta",
+      "Roma",
+      "Sevilla",
+      "Marseille"
+    ],
+    "answer": "Atalanta",
+    "explanation": "They won 3-0, and Ademola Lookman scored all three.",
+    "hint": "They're from Bergamo in Italy.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-013",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 7,
+    "question": "How many Bundesliga titles in a row did Bayern Munich win between 2013 and 2023?",
+    "options": [
+      "9",
+      "11",
+      "14",
+      "7"
+    ],
+    "answer": "11",
+    "explanation": "Bayer Leverkusen finally stopped them in 2024, without losing a match.",
+    "hint": "Count both the first and the last season.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-014",
+    "subject": "european-football",
+    "topic": "rivalries",
+    "level": 7,
+    "question": "What is a match between Bayern Munich and Borussia Dortmund called?",
+    "options": [
+      "El Clásico",
+      "The Old Firm",
+      "Der Klassiker",
+      "Derby della Madonnina"
+    ],
+    "answer": "Der Klassiker",
+    "explanation": "It's the German for 'the classic'. They aren't from the same city, so it isn't a derby.",
+    "hint": "It's a German name.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-015",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 7,
+    "question": "How old was Lamine Yamal when he first played for Barcelona's first team, in April 2023?",
+    "options": [
+      "17",
+      "15",
+      "18",
+      "14"
+    ],
+    "answer": "15",
+    "explanation": "He was the club's youngest player for about 100 years. A year later, he won the Euros with Spain.",
+    "hint": "He was still too young to leave school in England.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-016",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 7,
+    "question": "Which club did both Erling Haaland and Jude Bellingham leave, in 2022 and 2023?",
+    "options": [
+      "RB Leipzig",
+      "Borussia Dortmund",
+      "Red Bull Salzburg",
+      "Bayern Munich"
+    ],
+    "answer": "Borussia Dortmund",
+    "explanation": "Haaland went to Manchester City and Bellingham went to Real Madrid.",
+    "hint": "Their fans stand on the Yellow Wall.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-017",
+    "subject": "european-football",
+    "topic": "scandals",
+    "level": 7,
+    "question": "Why were Juventus moved down to Serie B in 2006?",
+    "options": [
+      "A scandal over influencing referees",
+      "They fielded a banned player",
+      "They ran out of money",
+      "They finished bottom"
+    ],
+    "answer": "A scandal over influencing referees",
+    "explanation": "It's known as Calciopoli. They also lost two league titles, but came straight back up.",
+    "hint": "It had to do with who was picked to be in charge of matches.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-018",
+    "subject": "european-football",
+    "topic": "womens-football",
+    "level": 7,
+    "question": "Which club has won the Women's Champions League the most times?",
+    "options": [
+      "Arsenal",
+      "Lyon",
+      "Barcelona",
+      "Wolfsburg"
+    ],
+    "answer": "Lyon",
+    "explanation": "The French club won it eight times between 2011 and 2022, including five in a row.",
+    "hint": "They're from France.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l7-019",
+    "subject": "european-football",
+    "topic": "womens-football",
+    "level": 7,
+    "question": "Which English club won the Women's Champions League in 2025, beating Barcelona?",
+    "options": [
+      "Chelsea",
+      "Manchester City",
+      "Manchester United",
+      "Arsenal"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Stina Blackstenius scored the only goal. The same club had also won it in 2007.",
+    "hint": "They'd won it once before, in 2007.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-020",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 7,
+    "question": "With which club did Kylian Mbappé win his first league title, in 2017?",
+    "options": [
+      "Lille",
+      "Paris Saint-Germain",
+      "Monaco",
+      "Lyon"
+    ],
+    "answer": "Monaco",
+    "explanation": "He was 18. That team also reached the Champions League semi-finals, before he left for PSG.",
+    "hint": "It isn't technically in France.",
+    "checkBy": null
+  }
+]

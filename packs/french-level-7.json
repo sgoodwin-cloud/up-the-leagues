@@ -1,0 +1,342 @@
+[
+  {
+    "id": "french-l7-001",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'Elles se sont levées tôt' mean?",
+    "options": [
+      "They went to bed early",
+      "They get up early",
+      "They got up early",
+      "She got up early"
+    ],
+    "answer": "They got up early",
+    "explanation": "'Se lever' uses 'être' in the past. The '-es' shows it's more than one girl.",
+    "hint": "'Elles' is more than one, and it's in the past.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-002",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'J'avais déjà mangé' mean?",
+    "options": [
+      "I had already eaten",
+      "I'll have eaten soon",
+      "I was already hungry",
+      "I have never eaten"
+    ],
+    "answer": "I had already eaten",
+    "explanation": "This is the pluperfect. It goes one step further back than 'j'ai mangé'.",
+    "hint": "'J'avais' is 'I had'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-003",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Hier, il ___ beau.' (The weather was nice yesterday.)",
+    "options": [
+      "faire",
+      "faisait",
+      "fera",
+      "fait"
+    ],
+    "answer": "faisait",
+    "explanation": "You use the imperfect to describe what things were like. 'Fait' is now and 'fera' is the future.",
+    "hint": "You need the imperfect of 'faire'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-004",
+    "subject": "french",
+    "topic": "future",
+    "level": 7,
+    "question": "Which word completes the sentence? 'L'année prochaine, j'___ à Paris.' (I will go to Paris.)",
+    "options": [
+      "vais",
+      "allais",
+      "irai",
+      "allerai"
+    ],
+    "answer": "irai",
+    "explanation": "'Aller' has an unusual future: j'irai, tu iras, il ira.",
+    "hint": "'Aller' changes completely in the future.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-005",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Si j'avais de l'argent, j'___ en Italie.' (I would go)",
+    "options": [
+      "vais",
+      "allais",
+      "irais",
+      "irai"
+    ],
+    "answer": "irais",
+    "explanation": "'Si' with the imperfect is followed by the conditional, which ends in '-ais' for 'je'.",
+    "hint": "It means 'would go', not 'will go'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-006",
+    "subject": "french",
+    "topic": "future",
+    "level": 7,
+    "question": "What does 'Si j'ai le temps, je viendrai' mean?",
+    "options": [
+      "If I have time, I'll come",
+      "When I had time, I came",
+      "If I had time, I would come",
+      "I have time, so I'm coming"
+    ],
+    "answer": "If I have time, I'll come",
+    "explanation": "'Si' with the present is followed by the future. 'Viendrai' comes from 'venir'.",
+    "hint": "'Viendrai' is in the future.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-007",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "Which sentence means 'I give it to him'? ('It' is 'le livre'.)",
+    "options": [
+      "Je le lui donne",
+      "Je lui le donne",
+      "Je donne le lui",
+      "Je lui donne le"
+    ],
+    "answer": "Je le lui donne",
+    "explanation": "Both pronouns go before the verb, and 'le' comes before 'lui'.",
+    "hint": "Both little words go before the verb.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-008",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "What does 'Je les ai vus' mean?",
+    "options": [
+      "They saw me",
+      "I saw her",
+      "I saw them",
+      "I have seven of them"
+    ],
+    "answer": "I saw them",
+    "explanation": "'Les' is 'them'. 'Vu' gets an '-s' because 'les' comes before it.",
+    "hint": "'Les' is more than one.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-009",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "What does 'le film dont je parle' mean?",
+    "options": [
+      "The film I don't like",
+      "The film I'm talking about",
+      "The film that talks",
+      "The film I'm watching"
+    ],
+    "answer": "The film I'm talking about",
+    "explanation": "You say 'parler de', and 'dont' takes the place of the 'de'.",
+    "hint": "'Je parle' is 'I'm talking'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-010",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "What does 'Je ne comprends pas ce que tu dis' mean?",
+    "options": [
+      "I don't understand what you're saying",
+      "I don't understand who you are",
+      "I don't know what you're doing",
+      "I'm not saying what you think"
+    ],
+    "answer": "I don't understand what you're saying",
+    "explanation": "'Ce que' means 'what' in the middle of a sentence.",
+    "hint": "'Tu dis' comes from 'dire', to say.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-011",
+    "subject": "french",
+    "topic": "time",
+    "level": 7,
+    "question": "What does 'J'apprends le français depuis trois ans' mean?",
+    "options": [
+      "I'll learn French in three years",
+      "I learned French three years ago",
+      "I learned French when I was three",
+      "I've been learning French for three years"
+    ],
+    "answer": "I've been learning French for three years",
+    "explanation": "French uses the present with 'depuis', because you're still doing it.",
+    "hint": "Are you still learning it?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-012",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 7,
+    "question": "What does 'Il écoute de la musique en travaillant' mean?",
+    "options": [
+      "He listens to music while working",
+      "He listens to music after work",
+      "He stops the music to work",
+      "He works in the music business"
+    ],
+    "answer": "He listens to music while working",
+    "explanation": "'En' with a verb ending in '-ant' means 'while' doing something.",
+    "hint": "'Travaillant' is 'working'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-013",
+    "subject": "french",
+    "topic": "comparisons",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Elle chante ___ que moi.' (She sings better than me.)",
+    "options": [
+      "mieux",
+      "meilleur",
+      "plus bien",
+      "bonne"
+    ],
+    "answer": "mieux",
+    "explanation": "'Mieux' goes with a verb, such as 'chante'. 'Meilleur' goes with a noun.",
+    "hint": "It describes how she sings, so you need an adverb.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-014",
+    "subject": "french",
+    "topic": "comparisons",
+    "level": 7,
+    "question": "What does 'C'est le pire film de l'année' mean?",
+    "options": [
+      "It's the worst film of the year",
+      "It's the longest film of the year",
+      "It's the best film of the year",
+      "It's the scariest film of the year"
+    ],
+    "answer": "It's the worst film of the year",
+    "explanation": "'Pire' means 'worse', and 'le pire' means 'the worst'.",
+    "hint": "It's the opposite of 'le meilleur'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-015",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 7,
+    "question": "What does 'Je ne mange ni viande ni poisson' mean?",
+    "options": [
+      "I eat meat but not fish",
+      "I eat neither meat nor fish",
+      "I only eat meat and fish",
+      "I never eat meat with fish"
+    ],
+    "answer": "I eat neither meat nor fish",
+    "explanation": "'Ne ... ni ... ni' means 'neither ... nor'.",
+    "hint": "'Ni' looks a bit like 'nor'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-016",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 7,
+    "question": "How long does 'une journée' last?",
+    "options": [
+      "A year",
+      "A day",
+      "An hour",
+      "As long as the trip takes"
+    ],
+    "answer": "A day",
+    "explanation": "It looks like 'journey', but that's 'un voyage'.",
+    "hint": "Think of 'bonjour'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-017",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 7,
+    "question": "What does 'J'ai besoin d'un stylo' mean?",
+    "options": [
+      "I have a nice pen",
+      "I'm buying a pen",
+      "I've lost my pen",
+      "I need a pen"
+    ],
+    "answer": "I need a pen",
+    "explanation": "'Avoir besoin de' means 'to need'. Word for word, it's 'to have need of'.",
+    "hint": "You'd say it if you had nothing to write with.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-018",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 7,
+    "question": "What does 'Je suis en train de lire' mean?",
+    "options": [
+      "I'm reading on the train",
+      "I'm in the middle of reading",
+      "I'm learning to read",
+      "I'm about to read"
+    ],
+    "answer": "I'm in the middle of reading",
+    "explanation": "'Être en train de' means you're busy doing something right now. It isn't about trains.",
+    "hint": "It has nothing to do with railways.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-019",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "A shop assistant asks, 'Quel pull?' You say, 'Celui-ci.' What have you said?",
+    "options": [
+      "Neither of them",
+      "The blue one",
+      "Both of them",
+      "This one"
+    ],
+    "answer": "This one",
+    "explanation": "'Celui' is 'the one', and '-ci' means 'here'. 'Celui-là' is 'that one'.",
+    "hint": "You'd probably be pointing.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-020",
+    "subject": "french",
+    "topic": "reading",
+    "level": 7,
+    "question": "A sign says, 'Le train a une heure de retard.' What's the problem?",
+    "options": [
+      "The train takes an hour",
+      "The train is an hour late",
+      "The train left an hour ago",
+      "The train leaves at one o'clock"
+    ],
+    "answer": "The train is an hour late",
+    "explanation": "'En retard' means late, and 'le retard' is the delay.",
+    "hint": "You'll be waiting for a while.",
+    "checkBy": null
+  }
+]

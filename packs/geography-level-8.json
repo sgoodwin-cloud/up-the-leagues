@@ -1,0 +1,342 @@
+[
+  {
+    "id": "geography-l8-001",
+    "subject": "geography",
+    "topic": "population",
+    "level": 8,
+    "question": "A country has a high dependency ratio. What does that mean?",
+    "options": [
+      "Most people work for the government",
+      "Few people have the right to vote",
+      "Many people are too young or old to work",
+      "It buys most of its food from abroad"
+    ],
+    "answer": "Many people are too young or old to work",
+    "explanation": "Each worker has more people to support, through things like schools and pensions.",
+    "hint": "Who depends on workers?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-002",
+    "subject": "geography",
+    "topic": "population",
+    "level": 8,
+    "question": "A country has 25 births and 10 deaths per 1,000 people a year. What is its natural increase?",
+    "options": [
+      "2.5%",
+      "15%",
+      "1.5%",
+      "3.5%"
+    ],
+    "answer": "1.5%",
+    "explanation": "25 - 10 = 15 extra people for every 1,000, which is 1.5 for every 100.",
+    "hint": "Per cent means 'out of 100', not 1,000.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-003",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 8,
+    "question": "How did the Himalayas form?",
+    "options": [
+      "Volcanoes piled up lava",
+      "Glaciers pushed up the land",
+      "India's plate crashed into Asia's",
+      "The sea level dropped"
+    ],
+    "answer": "India's plate crashed into Asia's",
+    "explanation": "Neither plate would sink, so the land crumpled upwards. It is still rising.",
+    "hint": "Two pieces of land met.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-004",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 8,
+    "question": "An earthquake measures 7 and another measures 6. How much more energy does the first one release?",
+    "options": [
+      "About 32 times as much",
+      "About 1.2 times as much",
+      "About 7 times as much",
+      "Twice as much"
+    ],
+    "answer": "About 32 times as much",
+    "explanation": "Two steps up the scale means about 1,000 times more energy.",
+    "hint": "The scale goes up in very big steps.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-005",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 8,
+    "question": "What is a pyroclastic flow?",
+    "options": [
+      "A fast, burning cloud of gas, ash and rock",
+      "A slow river of melted rock",
+      "A landslide after an earthquake",
+      "A flood caused by melting snow"
+    ],
+    "answer": "A fast, burning cloud of gas, ash and rock",
+    "explanation": "It can go faster than a car on a motorway. One buried the Roman town of Herculaneum.",
+    "hint": "It is much faster than lava.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-006",
+    "subject": "geography",
+    "topic": "atmosphere",
+    "level": 8,
+    "question": "Why do winds curve as they blow across the Earth?",
+    "options": [
+      "Because the sea is salty",
+      "Because of the Moon's gravity",
+      "Because the Earth is spinning",
+      "Because the Earth is tilted"
+    ],
+    "answer": "Because the Earth is spinning",
+    "explanation": "This is the Coriolis effect. It bends winds to the right in the north and to the left in the south.",
+    "hint": "Imagine rolling a ball across a roundabout.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-007",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 8,
+    "question": "What are Milankovitch cycles?",
+    "options": [
+      "The Moon's effect on the tides",
+      "Changes in the number of sunspots",
+      "Slow changes in the Earth's orbit and tilt",
+      "Yearly changes in ocean currents"
+    ],
+    "answer": "Slow changes in the Earth's orbit and tilt",
+    "explanation": "They take tens of thousands of years, and they help to explain when ice ages come and go.",
+    "hint": "They are to do with how the Earth moves in space.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-008",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 8,
+    "question": "Why does melting Arctic ice make the planet warm even faster?",
+    "options": [
+      "The sea gets saltier",
+      "Dark sea absorbs more of the Sun's heat",
+      "Fresh water boils more easily",
+      "The ice gives out heat as it melts"
+    ],
+    "answer": "Dark sea absorbs more of the Sun's heat",
+    "explanation": "White ice reflects most sunlight. This is an example of positive feedback.",
+    "hint": "Think about wearing a black T-shirt on a sunny day.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-009",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 8,
+    "question": "The waves in Cornwall are often bigger than in Kent. What is the main reason?",
+    "options": [
+      "Wind has blown over more sea to get there",
+      "The sea is colder there",
+      "The Moon's pull is stronger there",
+      "The water is much saltier"
+    ],
+    "answer": "Wind has blown over more sea to get there",
+    "explanation": "The distance wind blows over open water is called the fetch. From Cornwall, it's the whole Atlantic.",
+    "hint": "What's out to the west of Cornwall?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-010",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 8,
+    "question": "What is a tombolo?",
+    "options": [
+      "A strip of sand joining an island to the land",
+      "A lagoon in a coral reef",
+      "A pillar of rock standing in the sea",
+      "A tunnel worn through a headland"
+    ],
+    "answer": "A strip of sand joining an island to the land",
+    "explanation": "Waves slow down behind the island and drop their sand there. Chesil Beach is often given as one.",
+    "hint": "It turns an island into something you can walk to.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-011",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 8,
+    "question": "How do natural levees form along a river?",
+    "options": [
+      "The river cuts down into its bed",
+      "Beavers build them from branches",
+      "Wind blows sand onto the banks",
+      "Floods drop their heaviest mud by the banks"
+    ],
+    "answer": "Floods drop their heaviest mud by the banks",
+    "explanation": "The water slows as it spreads out, so it drops the biggest bits first. Each flood adds a layer.",
+    "hint": "It happens every time the river bursts its banks.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-012",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 8,
+    "question": "Why do waterfalls often pour from 'hanging valleys'?",
+    "options": [
+      "The river dug the main valley first",
+      "The small valley was lifted by ice",
+      "A bigger glacier cut the main valley deeper",
+      "An earthquake dropped the main valley"
+    ],
+    "answer": "A bigger glacier cut the main valley deeper",
+    "explanation": "The small side glacier couldn't cut down as far, so its valley was left high up.",
+    "hint": "The two glaciers were different sizes.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-013",
+    "subject": "geography",
+    "topic": "farming",
+    "level": 8,
+    "question": "How can watering crops in a hot, dry country ruin the soil?",
+    "options": [
+      "Water evaporates and leaves salt behind",
+      "Water makes the soil too cold",
+      "Water turns the soil into rock",
+      "Water washes in too many worms"
+    ],
+    "answer": "Water evaporates and leaves salt behind",
+    "explanation": "This is called salinisation. Most plants can't grow in very salty soil.",
+    "hint": "What's left when salty water dries up?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-014",
+    "subject": "geography",
+    "topic": "development",
+    "level": 8,
+    "question": "What does a country's Gini coefficient measure?",
+    "options": [
+      "How many people can read",
+      "How much it sells abroad",
+      "How unequal its incomes are",
+      "How long people live"
+    ],
+    "answer": "How unequal its incomes are",
+    "explanation": "0 would mean everyone had the same. 1 would mean one person had everything.",
+    "hint": "It compares rich and poor in the same country.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-015",
+    "subject": "geography",
+    "topic": "development",
+    "level": 8,
+    "question": "In 1980 the Brandt Line split the world into a rich 'North' and a poor 'South'. Where did it put Australia?",
+    "options": [
+      "It was left off the map",
+      "In the North",
+      "In the South",
+      "Exactly on the line"
+    ],
+    "answer": "In the North",
+    "explanation": "The line dips around it. It was based on wealth, not on where places are.",
+    "hint": "It was about money, not the Equator.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-016",
+    "subject": "geography",
+    "topic": "globalisation",
+    "level": 8,
+    "question": "Which invention made it much cheaper to ship goods around the world from the 1950s?",
+    "options": [
+      "Standard metal containers",
+      "The compass",
+      "Refrigerated lorries",
+      "The steam engine"
+    ],
+    "answer": "Standard metal containers",
+    "explanation": "Cranes can move the same box from ship to train to lorry without unpacking it.",
+    "hint": "You see them stacked up on huge ships.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-017",
+    "subject": "geography",
+    "topic": "cities",
+    "level": 8,
+    "question": "In the Burgess model of a city, what is right in the middle?",
+    "options": [
+      "The park and gardens",
+      "The central business district",
+      "The factories",
+      "The most expensive houses"
+    ],
+    "answer": "The central business district",
+    "explanation": "Rings spread out from it: old industry and poorer housing first, then richer areas further out.",
+    "hint": "Think of shops and offices.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-018",
+    "subject": "geography",
+    "topic": "cities",
+    "level": 8,
+    "question": "Why are cities usually warmer than the countryside at night?",
+    "options": [
+      "Cities have less cloud",
+      "Concrete and roads store heat from the day",
+      "Street lights heat the air",
+      "Cities are closer to the Sun"
+    ],
+    "answer": "Concrete and roads store heat from the day",
+    "explanation": "This is the urban heat island effect. Trees and parks help to cool cities down.",
+    "hint": "What are cities made of?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-019",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 8,
+    "question": "Which is the deepest lake in the world?",
+    "options": [
+      "Lake Victoria",
+      "Lake Baikal",
+      "Lake Superior",
+      "Loch Ness"
+    ],
+    "answer": "Lake Baikal",
+    "explanation": "It's in Russia, it's over 1,600 m deep and it holds about a fifth of the world's fresh surface water.",
+    "hint": "It's in Siberia.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-020",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 8,
+    "question": "Which country has the most time zones, counting its overseas territories?",
+    "options": [
+      "The USA",
+      "China",
+      "Russia",
+      "France"
+    ],
+    "answer": "France",
+    "explanation": "It has 12, because of islands in the Caribbean, the Pacific and the Indian Ocean. Russia has 11.",
+    "hint": "It still has islands all over the world.",
+    "checkBy": null
+  }
+]

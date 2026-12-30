@@ -1,0 +1,342 @@
+[
+  {
+    "id": "german-l8-001",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "What does 'Ich hatte schon gegessen' mean?",
+    "options": [
+      "I have to eat now",
+      "I was going to eat",
+      "I had already eaten",
+      "I hated eating"
+    ],
+    "answer": "I had already eaten",
+    "explanation": "'Hatte' with a participle is the pluperfect. It goes a step further back than 'habe gegessen'.",
+    "hint": "'Hatte' is 'had'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-002",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 8,
+    "question": "What does 'Ich hätte gewonnen' mean?",
+    "options": [
+      "I would have won",
+      "I had won",
+      "I have won",
+      "I would like to win"
+    ],
+    "answer": "I would have won",
+    "explanation": "The dots matter: 'hatte' is 'had', but 'hätte' is 'would have'.",
+    "hint": "Look carefully at the dots on the 'a'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-003",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 8,
+    "question": "What does 'Wenn ich Zeit gehabt hätte, wäre ich gekommen' mean?",
+    "options": [
+      "If he had time, he'd come",
+      "When I had time, I came",
+      "If I have time, I'll come",
+      "If I'd had time, I would have come"
+    ],
+    "answer": "If I'd had time, I would have come",
+    "explanation": "Both halves are in the subjunctive, because it didn't happen.",
+    "hint": "Did the person come or not?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-004",
+    "subject": "german",
+    "topic": "passive",
+    "level": 8,
+    "question": "What does 'Das Haus wurde 1900 gebaut' mean?",
+    "options": [
+      "The house will be built in 1900",
+      "The house would cost 1,900",
+      "The house was built in 1900",
+      "They're building house 1900"
+    ],
+    "answer": "The house was built in 1900",
+    "explanation": "'Wurde' with a participle makes the passive in the past. 'Würde' would be 'would'.",
+    "hint": "'Wurde' has no dots, so it isn't 'would'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-005",
+    "subject": "german",
+    "topic": "passive",
+    "level": 8,
+    "question": "A shop sign says 'Hier wird Deutsch gesprochen'. What does it tell you?",
+    "options": [
+      "Please speak German here",
+      "No German speakers here",
+      "German is spoken here",
+      "You'll learn German here"
+    ],
+    "answer": "German is spoken here",
+    "explanation": "'Wird' with a participle makes the passive. Nobody says who does the speaking.",
+    "hint": "'Gesprochen' comes from 'sprechen'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-006",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 8,
+    "question": "What does 'Nachdem er gegessen hatte, ging er' mean?",
+    "options": [
+      "After he had eaten, he left",
+      "While he was eating, he left",
+      "Before he ate, he left",
+      "He left to get some food"
+    ],
+    "answer": "After he had eaten, he left",
+    "explanation": "'Nachdem' means 'after' and sends 'hatte' to the end. Then the next verb comes first.",
+    "hint": "'Nach' means 'after'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-007",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 8,
+    "question": "What does 'Er ging, ohne etwas zu sagen' mean?",
+    "options": [
+      "He left to say something",
+      "He said he was leaving",
+      "He left after saying something",
+      "He left without saying anything"
+    ],
+    "answer": "He left without saying anything",
+    "explanation": "'Ohne ... zu' means 'without' doing something.",
+    "hint": "'Ohne' is the opposite of 'mit'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-008",
+    "subject": "german",
+    "topic": "comparatives",
+    "level": 8,
+    "question": "What does 'Je mehr, desto besser' mean?",
+    "options": [
+      "Yes, that's much better",
+      "More or less",
+      "The more, the better",
+      "Better than ever"
+    ],
+    "answer": "The more, the better",
+    "explanation": "'Je ... desto' links two things that change together.",
+    "hint": "There are two comparatives in it.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-009",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Der Freund, mit ___ ich spiele' (the friend I play with)",
+    "options": [
+      "den",
+      "dessen",
+      "der",
+      "dem"
+    ],
+    "answer": "dem",
+    "explanation": "'Mit' needs the dative, and the dative of 'der' is 'dem'.",
+    "hint": "Which case does 'mit' need?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-010",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Der Mann, ___ Auto rot ist' (the man whose car is red)",
+    "options": [
+      "deren",
+      "dem",
+      "dessen",
+      "wessen"
+    ],
+    "answer": "dessen",
+    "explanation": "'Dessen' is 'whose' for masculine and neuter words. For feminine words it's 'deren'.",
+    "hint": "It has to match 'der Mann'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-011",
+    "subject": "german",
+    "topic": "cases",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Ich hänge das Bild an ___ Wand.' (I'm hanging the picture on the wall.)",
+    "options": [
+      "den",
+      "die",
+      "der",
+      "das"
+    ],
+    "answer": "die",
+    "explanation": "The picture is moving to the wall, so you need the accusative. Once it's there, it's 'an der Wand'.",
+    "hint": "Is the picture moving or already there?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-012",
+    "subject": "german",
+    "topic": "adjectives",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Wir fahren mit dem ___ Auto.' (with the new car)",
+    "options": [
+      "neuer",
+      "neue",
+      "neues",
+      "neuen"
+    ],
+    "answer": "neuen",
+    "explanation": "After 'dem', adjectives always end in '-en'.",
+    "hint": "After 'dem' there is only one choice.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-013",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 8,
+    "question": "What does 'Ich lasse mir die Haare schneiden' mean?",
+    "options": [
+      "I'm losing my hair",
+      "I'm letting my hair grow",
+      "I'm cutting my own hair",
+      "I'm having my hair cut"
+    ],
+    "answer": "I'm having my hair cut",
+    "explanation": "'Lassen' with another verb means getting someone to do something for you.",
+    "hint": "Someone else holds the scissors.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-014",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 8,
+    "question": "What does 'Du solltest mehr schlafen' mean?",
+    "options": [
+      "You were sleeping more",
+      "You could sleep more",
+      "You should sleep more",
+      "You would sleep more"
+    ],
+    "answer": "You should sleep more",
+    "explanation": "'Solltest' comes from 'sollen', and it's how you give advice.",
+    "hint": "It's advice.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-015",
+    "subject": "german",
+    "topic": "questions",
+    "level": 8,
+    "question": "What does 'Worauf wartest du?' mean?",
+    "options": [
+      "Where are you waiting?",
+      "How long will you wait?",
+      "Who are you waiting for?",
+      "What are you waiting for?"
+    ],
+    "answer": "What are you waiting for?",
+    "explanation": "You say 'warten auf'. For things, 'auf was' becomes 'worauf'.",
+    "hint": "'Wo-' here stands for 'what'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-016",
+    "subject": "german",
+    "topic": "connectives",
+    "level": 8,
+    "question": "What does 'Sie spricht sowohl Deutsch als auch Türkisch' mean?",
+    "options": [
+      "She speaks both German and Turkish",
+      "She speaks German but not Turkish",
+      "She speaks German better than Turkish",
+      "She speaks German or Turkish"
+    ],
+    "answer": "She speaks both German and Turkish",
+    "explanation": "'Sowohl ... als auch' means 'both ... and'.",
+    "hint": "How many languages does she speak?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-017",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 8,
+    "question": "What does 'Meine Schwester ist sehr sensibel' mean?",
+    "options": [
+      "My sister is very sensible",
+      "My sister is very clever",
+      "My sister is very silly",
+      "My sister is very sensitive"
+    ],
+    "answer": "My sister is very sensitive",
+    "explanation": "'Sensible' in the English sense is 'vernünftig'.",
+    "hint": "It's a false friend.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-018",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 8,
+    "question": "What does 'Ich komme eventuell' mean?",
+    "options": [
+      "I'll definitely come",
+      "I'll come in the end",
+      "I'll come every time",
+      "I might come"
+    ],
+    "answer": "I might come",
+    "explanation": "'Eventually' is 'schließlich' or 'endlich'.",
+    "hint": "It doesn't mean 'eventually'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-019",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 8,
+    "question": "A German says, 'Das ist mir Wurst.' What do they mean?",
+    "options": [
+      "That's disgusting",
+      "That's mine",
+      "I don't care",
+      "I'm hungry"
+    ],
+    "answer": "I don't care",
+    "explanation": "Word for word, it's 'that is sausage to me'.",
+    "hint": "It isn't about food.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-020",
+    "subject": "german",
+    "topic": "reading",
+    "level": 8,
+    "question": "'Er tat so, als ob er schliefe.' What was he doing?",
+    "options": [
+      "Dreaming about someone",
+      "Trying to wake up",
+      "Sleeping very deeply",
+      "Pretending to be asleep"
+    ],
+    "answer": "Pretending to be asleep",
+    "explanation": "'So tun, als ob' means to act as if something is true.",
+    "hint": "'Als ob' means 'as if'.",
+    "checkBy": null
+  }
+]

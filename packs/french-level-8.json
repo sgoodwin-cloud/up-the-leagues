@@ -1,0 +1,342 @@
+[
+  {
+    "id": "french-l8-001",
+    "subject": "french",
+    "topic": "subjunctive",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Il faut que tu ___ tes devoirs.' (You must do your homework.)",
+    "options": [
+      "fais",
+      "fasses",
+      "faire",
+      "feras"
+    ],
+    "answer": "fasses",
+    "explanation": "'Il faut que' needs the subjunctive. 'Faire' becomes 'que je fasse, que tu fasses'.",
+    "hint": "'Il faut que' needs a special form of the verb.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-002",
+    "subject": "french",
+    "topic": "subjunctive",
+    "level": 8,
+    "question": "What does 'Bien qu'il soit fatigué, il joue' mean?",
+    "options": [
+      "He's tired, so he should stop",
+      "He's so tired that he can't play",
+      "Although he's tired, he's playing",
+      "He's playing well because he's tired"
+    ],
+    "answer": "Although he's tired, he's playing",
+    "explanation": "'Bien que' means 'although' and needs the subjunctive. 'Soit' comes from 'être'.",
+    "hint": "'Bien que' doesn't mean 'well'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-003",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 8,
+    "question": "What does 'J'aurais aimé venir' mean?",
+    "options": [
+      "I would like to come",
+      "I would have liked to come",
+      "I will love to come",
+      "I loved coming"
+    ],
+    "answer": "I would have liked to come",
+    "explanation": "This is the conditional perfect: 'aurais' with a past participle.",
+    "hint": "It's too late now.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-004",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 8,
+    "question": "What does 'Si j'avais su, je ne serais pas venu' mean?",
+    "options": [
+      "I knew that I couldn't come",
+      "If I know, I won't come",
+      "If he comes, I'll know",
+      "If I'd known, I wouldn't have come"
+    ],
+    "answer": "If I'd known, I wouldn't have come",
+    "explanation": "'Si' with the pluperfect is followed by the conditional perfect.",
+    "hint": "'Su' comes from 'savoir', to know.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-005",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "Which word completes the sentence? 'La lettre que j'ai ___ est longue.' (that I wrote)",
+    "options": [
+      "écrit",
+      "écrire",
+      "écrite",
+      "écrits"
+    ],
+    "answer": "écrite",
+    "explanation": "With 'avoir', the participle matches an object that comes before it. 'La lettre' is feminine.",
+    "hint": "'La lettre' comes before the verb and is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-006",
+    "subject": "french",
+    "topic": "passive",
+    "level": 8,
+    "question": "What does 'Le but a été marqué par Mbappé' mean?",
+    "options": [
+      "Mbappé wants to score a goal",
+      "The goal was made for Mbappé",
+      "Mbappé's goal was ruled out",
+      "The goal was scored by Mbappé"
+    ],
+    "answer": "The goal was scored by Mbappé",
+    "explanation": "'A été' with a participle makes the passive. 'Par' says who did it.",
+    "hint": "'Par' means 'by'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-007",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "What does 'Après avoir mangé, il est sorti' mean?",
+    "options": [
+      "After eating, he went out",
+      "He went out to eat",
+      "He ate while he was out",
+      "Before eating, he went out"
+    ],
+    "answer": "After eating, he went out",
+    "explanation": "'Après avoir' with a participle means 'after having done' something.",
+    "hint": "Which did he do first?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-008",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "What does 'Il venait de partir' mean?",
+    "options": [
+      "He came to leave",
+      "He came from the party",
+      "He had just left",
+      "He was about to leave"
+    ],
+    "answer": "He had just left",
+    "explanation": "'Venir de' means to have just done something. In the imperfect, it's 'had just'.",
+    "hint": "You missed him by a moment.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-009",
+    "subject": "french",
+    "topic": "time",
+    "level": 8,
+    "question": "What does 'J'attendais depuis une heure' mean?",
+    "options": [
+      "I'll wait for an hour",
+      "I waited until one o'clock",
+      "I arrived an hour early",
+      "I had been waiting for an hour"
+    ],
+    "answer": "I had been waiting for an hour",
+    "explanation": "'Depuis' with the imperfect means 'had been' doing something.",
+    "hint": "'Attendre' is a false friend. It means 'to wait'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-010",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "Which word completes the sentence? 'La chaise sur ___ je suis assis' (the chair I'm sitting on)",
+    "options": [
+      "laquelle",
+      "lequel",
+      "dont",
+      "que"
+    ],
+    "answer": "laquelle",
+    "explanation": "After a word like 'sur', you use a form of 'lequel'. 'La chaise' is feminine.",
+    "hint": "It has to match 'la chaise'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-011",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "Someone picks up your phone. You say, 'C'est le mien.' What do you mean?",
+    "options": [
+      "It's yours",
+      "It's broken",
+      "It's new",
+      "It's mine"
+    ],
+    "answer": "It's mine",
+    "explanation": "'Le mien' is for a masculine thing, like 'le portable'. 'La mienne' is feminine.",
+    "hint": "You want it back.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-012",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "You ask for bread, and the baker says, 'Il n'y en a plus.' What does that mean?",
+    "options": [
+      "There's plenty",
+      "It'll be ready soon",
+      "It costs more now",
+      "There's none left"
+    ],
+    "answer": "There's none left",
+    "explanation": "'Il y a' is 'there is', 'en' means 'of it', and 'ne ... plus' means 'no more'.",
+    "hint": "You'd leave with nothing.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-013",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 8,
+    "question": "What does 'Tu me manques' mean?",
+    "options": [
+      "I miss you",
+      "You miss me",
+      "I missed the train",
+      "You forgot me"
+    ],
+    "answer": "I miss you",
+    "explanation": "Word for word, it's 'you are missing to me', so it works the opposite way round to English.",
+    "hint": "It works the opposite way round to English.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-014",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 8,
+    "question": "What does 'J'ai assisté au match' mean?",
+    "options": [
+      "I helped at the match",
+      "I set up a goal in the match",
+      "I missed the match",
+      "I was at the match"
+    ],
+    "answer": "I was at the match",
+    "explanation": "'Assister à' means to attend. To help is 'aider'.",
+    "hint": "It doesn't mean 'assist'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-015",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 8,
+    "question": "What does 'actuellement' mean?",
+    "options": [
+      "At last",
+      "Actually",
+      "At the moment",
+      "Absolutely"
+    ],
+    "answer": "At the moment",
+    "explanation": "'Actually' is 'en fait'.",
+    "hint": "'Les actualités' are the news, about what's happening now.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-016",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 8,
+    "question": "Your friend 't'a posé un lapin'. What did they do?",
+    "options": [
+      "Gave you a pet",
+      "Didn't turn up to meet you",
+      "Made you jump",
+      "Played a trick on you"
+    ],
+    "answer": "Didn't turn up to meet you",
+    "explanation": "Word for word, it's 'put down a rabbit for you'. It means to stand someone up.",
+    "hint": "You waited, and waited.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-017",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 8,
+    "question": "A new phone 'coûte les yeux de la tête'. What does that mean?",
+    "options": [
+      "It has a great screen",
+      "It's very expensive",
+      "It's a bargain",
+      "It's bad for your eyes"
+    ],
+    "answer": "It's very expensive",
+    "explanation": "Word for word, it 'costs the eyes from your head'. In English, it's an arm and a leg.",
+    "hint": "In English, you'd pay with an arm and a leg.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-018",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "In French novels you often see 'il fut'. What does it mean?",
+    "options": [
+      "He will be",
+      "He ran",
+      "He did",
+      "He was"
+    ],
+    "answer": "He was",
+    "explanation": "It's the past historic of 'être'. It's used in books, but hardly ever when speaking.",
+    "hint": "It's an old-fashioned past tense of 'être'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-019",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 8,
+    "question": "What does 'Je me suis fait couper les cheveux' mean?",
+    "options": [
+      "I had my hair cut",
+      "I need a haircut",
+      "I washed my hair",
+      "I cut someone's hair"
+    ],
+    "answer": "I had my hair cut",
+    "explanation": "'Se faire' with a verb means getting someone else to do something to you.",
+    "hint": "Someone else held the scissors.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-020",
+    "subject": "french",
+    "topic": "reading",
+    "level": 8,
+    "question": "'Faute de neige, la station de ski a fermé.' Why did the ski resort close?",
+    "options": [
+      "The snow was dangerous",
+      "It was the end of the season",
+      "There was too much snow",
+      "There wasn't enough snow"
+    ],
+    "answer": "There wasn't enough snow",
+    "explanation": "'Faute de' means 'for lack of'.",
+    "hint": "'Faute de' tells you something was missing.",
+    "checkBy": null
+  }
+]

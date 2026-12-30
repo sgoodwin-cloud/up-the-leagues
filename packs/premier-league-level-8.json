@@ -1,0 +1,342 @@
+[
+  {
+    "id": "premier-league-l8-001",
+    "subject": "premier-league",
+    "topic": "rules",
+    "level": 8,
+    "question": "Why did four clubs go down in 1994/95 instead of three?",
+    "options": [
+      "A club had gone out of business",
+      "The league was being cut to 20 clubs",
+      "One club had cheated",
+      "Two clubs finished level on points"
+    ],
+    "answer": "The league was being cut to 20 clubs",
+    "explanation": "There had been 22 clubs since 1992. Four went down and only two came up.",
+    "hint": "How many clubs were there before, and how many after?",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-002",
+    "subject": "premier-league",
+    "topic": "milestones",
+    "level": 8,
+    "question": "Which striker scored the Premier League's 10,000th goal, for Tottenham in 2001?",
+    "options": [
+      "Chris Armstrong",
+      "Robbie Keane",
+      "Les Ferdinand",
+      "Teddy Sheringham"
+    ],
+    "answer": "Les Ferdinand",
+    "explanation": "He scored it against Fulham. He had also scored for QPR and Newcastle.",
+    "hint": "His nickname was 'Sir Les'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-003",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 8,
+    "question": "Who is the oldest player to score in the Premier League, aged 40, for West Ham in 2006?",
+    "options": [
+      "Stuart Pearce",
+      "Ryan Giggs",
+      "Paolo Di Canio",
+      "Teddy Sheringham"
+    ],
+    "answer": "Teddy Sheringham",
+    "explanation": "He also holds the record for the oldest hat-trick, which he scored at 37.",
+    "hint": "He won the treble with Manchester United.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-004",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 8,
+    "question": "Who has scored the most Premier League hat-tricks, with 12?",
+    "options": [
+      "Thierry Henry",
+      "Harry Kane",
+      "Alan Shearer",
+      "Sergio Agüero"
+    ],
+    "answer": "Sergio Agüero",
+    "explanation": "He passed Alan Shearer's 11 in January 2020 with three goals at Aston Villa.",
+    "hint": "He scored all of them for one club.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l8-005",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 8,
+    "question": "Which defender has scored the most Premier League goals, with 41?",
+    "options": [
+      "John Terry",
+      "Virgil van Dijk",
+      "David Unsworth",
+      "Leighton Baines"
+    ],
+    "answer": "John Terry",
+    "explanation": "He played his whole Premier League career for one club.",
+    "hint": "He captained Chelsea.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l8-006",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 8,
+    "question": "Which striker scored 24 goals after coming on as a substitute, a Premier League record?",
+    "options": [
+      "Javier Hernández",
+      "Ole Gunnar Solskjær",
+      "Olivier Giroud",
+      "Jermain Defoe"
+    ],
+    "answer": "Jermain Defoe",
+    "explanation": "He played for West Ham, Tottenham, Portsmouth, Sunderland and Bournemouth.",
+    "hint": "He also scored five in one half against Wigan.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l8-007",
+    "subject": "premier-league",
+    "topic": "wonder-goals",
+    "level": 8,
+    "question": "Which club was Tony Yeboah playing for when he hit two famous thunderbolts in 1995?",
+    "options": [
+      "Newcastle United",
+      "Leeds United",
+      "Aston Villa",
+      "Sheffield Wednesday"
+    ],
+    "answer": "Leeds United",
+    "explanation": "One was a volley against Liverpool, and the other was at Wimbledon. The second one won Goal of the Season.",
+    "hint": "They play at Elland Road.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-008",
+    "subject": "premier-league",
+    "topic": "wonder-goals",
+    "level": 8,
+    "question": "Wayne Rooney scored his first league goal at 16, and ended a 30-match unbeaten run. Whose?",
+    "options": [
+      "Liverpool's",
+      "Arsenal's",
+      "Manchester United's",
+      "Chelsea's"
+    ],
+    "answer": "Arsenal's",
+    "explanation": "He curled in a last-minute winner for Everton in October 2002.",
+    "hint": "Their manager called him the best English talent he'd seen.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-009",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 8,
+    "question": "What did Chelsea do for the first time in English football on Boxing Day 1999?",
+    "options": [
+      "Start with no British players",
+      "Use all their substitutes by half-time",
+      "Wear names on their shirts",
+      "Play a league match indoors"
+    ],
+    "answer": "Start with no British players",
+    "explanation": "None of the 11 were from Britain or Ireland. It was away at Southampton, and their manager was Gianluca Vialli.",
+    "hint": "Look at where the players came from.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-010",
+    "subject": "premier-league",
+    "topic": "owners",
+    "level": 8,
+    "question": "Which Brazilian did Manchester City sign on the day new owners took over in 2008?",
+    "options": [
+      "Ronaldinho",
+      "Elano",
+      "Kaká",
+      "Robinho"
+    ],
+    "answer": "Robinho",
+    "explanation": "He cost £32.5 million, a British record, and Chelsea thought they were getting him.",
+    "hint": "He came from Real Madrid.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-011",
+    "subject": "premier-league",
+    "topic": "owners",
+    "level": 8,
+    "question": "Which local steel businessman paid for Blackburn Rovers' title-winning team?",
+    "options": [
+      "Jack Hayward",
+      "Dave Whelan",
+      "Jack Walker",
+      "Steve Gibson"
+    ],
+    "answer": "Jack Walker",
+    "explanation": "He was a lifelong fan and helped them buy Alan Shearer. A stand at Ewood Park is named after him.",
+    "hint": "His first name is the same as Grealish's.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-012",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 8,
+    "question": "Where was Arsène Wenger managing just before he joined Arsenal in 1996?",
+    "options": [
+      "France",
+      "Japan",
+      "Germany",
+      "Switzerland"
+    ],
+    "answer": "Japan",
+    "explanation": "He was at Nagoya Grampus Eight. One newspaper greeted him with 'Arsène Who?'",
+    "hint": "It was outside Europe.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-013",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 8,
+    "question": "Which club did Eddie Howe take from the bottom of League Two to the Premier League?",
+    "options": [
+      "Bournemouth",
+      "Burnley",
+      "Luton Town",
+      "Brentford"
+    ],
+    "answer": "Bournemouth",
+    "explanation": "They began 2008/09 with 17 points taken away, and reached the Premier League in 2015.",
+    "hint": "They play by the sea.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-014",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 8,
+    "question": "Which club shared Crystal Palace's ground for 12 years, because it had no home of its own?",
+    "options": [
+      "Fulham",
+      "Wimbledon",
+      "Charlton Athletic",
+      "Millwall"
+    ],
+    "answer": "Wimbledon",
+    "explanation": "They left Plough Lane in 1991 and stayed at Selhurst Park until 2003.",
+    "hint": "Their nickname was the 'Crazy Gang'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-015",
+    "subject": "premier-league",
+    "topic": "points-deductions",
+    "level": 8,
+    "question": "Which club had points taken away twice in 2023/24 for breaking spending rules, but stayed up?",
+    "options": [
+      "Everton",
+      "Nottingham Forest",
+      "Leicester City",
+      "Chelsea"
+    ],
+    "answer": "Everton",
+    "explanation": "They lost six points, then two more. Forest lost four, but only once.",
+    "hint": "They were about to move to a new ground.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-016",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 8,
+    "question": "West Ham went down in 2002/03 with a record number of points for a relegated team. How many, in 38 games?",
+    "options": [
+      "36",
+      "39",
+      "42",
+      "48"
+    ],
+    "answer": "42",
+    "explanation": "40 is often said to be safe, but it wasn't quite enough that year.",
+    "hint": "It's more than the 40 people think is safe.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-017",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 8,
+    "question": "How many points did Manchester United need to win the 1996/97 title, the lowest winning total?",
+    "options": [
+      "68",
+      "89",
+      "75",
+      "82"
+    ],
+    "answer": "75",
+    "explanation": "They still won it by seven points. Champions often need 85 or more now.",
+    "hint": "It's under two points a game.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-018",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 8,
+    "question": "Who scored more goals from outside the box than any other Premier League player, with 41?",
+    "options": [
+      "Frank Lampard",
+      "Matt Le Tissier",
+      "Steven Gerrard",
+      "David Beckham"
+    ],
+    "answer": "Frank Lampard",
+    "explanation": "He got 177 altogether, more than any other midfielder.",
+    "hint": "He's a midfielder who is a club's record scorer.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l8-019",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 8,
+    "question": "Which very tall striker scored a record 53 Premier League goals with his head?",
+    "options": [
+      "Niall Quinn",
+      "Andy Carroll",
+      "Peter Crouch",
+      "Duncan Ferguson"
+    ],
+    "answer": "Peter Crouch",
+    "explanation": "He's 6 feet 7, and he did 'the robot' when he scored for England.",
+    "hint": "He's famous for a robot dance.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l8-020",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 8,
+    "question": "Which club did Liverpool buy Virgil van Dijk from in January 2018?",
+    "options": [
+      "Norwich City",
+      "Leicester City",
+      "Southampton",
+      "Celtic"
+    ],
+    "answer": "Southampton",
+    "explanation": "He cost £75 million, a record for a defender at the time. Sadio Mané had come from there too.",
+    "hint": "Sadio Mané made the same move.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "premier-league-l7-001",
+    "subject": "premier-league",
+    "topic": "champions",
+    "level": 7,
+    "question": "Arsenal won the 2025/26 title. How long had it been since their last one?",
+    "options": [
+      "30 years",
+      "16 years",
+      "22 years",
+      "12 years"
+    ],
+    "answer": "22 years",
+    "explanation": "Their last title was in 2003/04, when the Invincibles went the whole season unbeaten.",
+    "hint": "Their last one was the Invincibles season.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-002",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 7,
+    "question": "Which Manchester United player set a new record with 21 assists in 2025/26?",
+    "options": [
+      "Casemiro",
+      "Bryan Mbeumo",
+      "Bruno Fernandes",
+      "Amad Diallo"
+    ],
+    "answer": "Bruno Fernandes",
+    "explanation": "He beat the 20 of Thierry Henry and Kevin De Bruyne, which had been the record since 2003.",
+    "hint": "He's Portuguese.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-003",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 7,
+    "question": "Who became the youngest Premier League goalscorer, aged 16 years and 73 days, in March 2026?",
+    "options": [
+      "Lewis Miley",
+      "Ethan Nwaneri",
+      "Max Dowman",
+      "Rio Ngumoha"
+    ],
+    "answer": "Max Dowman",
+    "explanation": "He scored for Arsenal against Everton. James Vaughan had held the record since 2005.",
+    "hint": "He plays for Arsenal.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-004",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 7,
+    "question": "Six clubs have played in every Premier League season up to 2026/27. Which of these is one of them?",
+    "options": [
+      "West Ham United",
+      "Aston Villa",
+      "Everton",
+      "Newcastle United"
+    ],
+    "answer": "Everton",
+    "explanation": "The six are Arsenal, Chelsea, Everton, Liverpool, Manchester United and Tottenham.",
+    "hint": "The other three have all been relegated since 1992.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l7-005",
+    "subject": "premier-league",
+    "topic": "title-races",
+    "level": 7,
+    "question": "How did Manchester City finish above Manchester United in 2011/12, when both had 89 points?",
+    "options": [
+      "More wins against each other",
+      "A play-off match",
+      "Fewer red cards",
+      "Better goal difference"
+    ],
+    "answer": "Better goal difference",
+    "explanation": "City were on +64 and United were on +56. Agüero's goal in stoppage time settled it.",
+    "hint": "What gets checked first when teams are level?",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-006",
+    "subject": "premier-league",
+    "topic": "title-races",
+    "level": 7,
+    "question": "By how many points did Manchester City beat Liverpool to the 2018/19 title?",
+    "options": [
+      "Three",
+      "None",
+      "One",
+      "Seven"
+    ],
+    "answer": "One",
+    "explanation": "City got 98 and Liverpool got 97, which is still the most points for a team finishing second.",
+    "hint": "Liverpool had 97.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-007",
+    "subject": "premier-league",
+    "topic": "famous-goals",
+    "level": 7,
+    "question": "Who passed to Sergio Agüero for his title-winning goal in 2012?",
+    "options": [
+      "David Silva",
+      "Mario Balotelli",
+      "Carlos Tevez",
+      "Yaya Touré"
+    ],
+    "answer": "Mario Balotelli",
+    "explanation": "It was the only assist of his Premier League career.",
+    "hint": "He once wore a T-shirt saying 'Why always me?'",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-008",
+    "subject": "premier-league",
+    "topic": "unbeaten-runs",
+    "level": 7,
+    "question": "Which team ended Arsenal's run of 49 league matches without defeat, in October 2004?",
+    "options": [
+      "Liverpool",
+      "Chelsea",
+      "Bolton Wanderers",
+      "Manchester United"
+    ],
+    "answer": "Manchester United",
+    "explanation": "United won 2-0 at Old Trafford. Pizza was thrown in the tunnel afterwards.",
+    "hint": "It happened at Old Trafford.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-009",
+    "subject": "premier-league",
+    "topic": "title-races",
+    "level": 7,
+    "question": "Liverpool were 3-0 up in May 2014, but drew 3-3 and all but lost the title. Who came back against them?",
+    "options": [
+      "Crystal Palace",
+      "Chelsea",
+      "Sunderland",
+      "Hull City"
+    ],
+    "answer": "Crystal Palace",
+    "explanation": "Palace scored three times in the last 11 minutes. Fans called it 'Crystanbul'.",
+    "hint": "Its nickname was 'Crystanbul'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-010",
+    "subject": "premier-league",
+    "topic": "famous-moments",
+    "level": 7,
+    "question": "Which Liverpool captain slipped against Chelsea in 2014 and let Demba Ba score?",
+    "options": [
+      "Steven Gerrard",
+      "Jordan Henderson",
+      "Jamie Carragher",
+      "Luis Suárez"
+    ],
+    "answer": "Steven Gerrard",
+    "explanation": "Liverpool lost 2-0 and Manchester City won the title. He never won the Premier League.",
+    "hint": "He played for Liverpool for 17 seasons.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-011",
+    "subject": "premier-league",
+    "topic": "partnerships",
+    "level": 7,
+    "question": "Harry Kane set up four goals for the same team-mate at Southampton in September 2020. Who scored them?",
+    "options": [
+      "Gareth Bale",
+      "Son Heung-min",
+      "Dele Alli",
+      "Lucas Moura"
+    ],
+    "answer": "Son Heung-min",
+    "explanation": "Tottenham won 5-2. The pair went on to set the record for goals made for each other.",
+    "hint": "They shared a famous partnership at Tottenham.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-012",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 7,
+    "question": "Who managed Brighton when they qualified for Europe for the first time, in 2022/23?",
+    "options": [
+      "Graham Potter",
+      "Chris Hughton",
+      "Fabian Hürzeler",
+      "Roberto De Zerbi"
+    ],
+    "answer": "Roberto De Zerbi",
+    "explanation": "They finished sixth. Graham Potter had left for Chelsea early that season.",
+    "hint": "He's Italian.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-013",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 7,
+    "question": "Who was Brighton's manager when they won promotion to the Premier League in 2017?",
+    "options": [
+      "Graham Potter",
+      "Gus Poyet",
+      "Sami Hyypiä",
+      "Chris Hughton"
+    ],
+    "answer": "Chris Hughton",
+    "explanation": "He kept them up for the next two seasons as well.",
+    "hint": "He also took Newcastle up, in 2010.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-014",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 7,
+    "question": "Which former Manchester United and Arsenal striker is Brighton's top Premier League scorer?",
+    "options": [
+      "Danny Welbeck",
+      "Evan Ferguson",
+      "Glenn Murray",
+      "Neal Maupay"
+    ],
+    "answer": "Danny Welbeck",
+    "explanation": "He passed Glenn Murray's total in April 2025.",
+    "hint": "He also played for England at the 2014 World Cup.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l7-015",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 7,
+    "question": "Which World Cup winner did Brighton sell to Liverpool in 2023?",
+    "options": [
+      "Moisés Caicedo",
+      "Marc Cucurella",
+      "Alexis Mac Allister",
+      "Leandro Trossard"
+    ],
+    "answer": "Alexis Mac Allister",
+    "explanation": "He started the 2022 final for Argentina, then won the league with Liverpool in 2024/25.",
+    "hint": "He comes from Argentina, although his name sounds Scottish.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-016",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 7,
+    "question": "Which club paid Brighton £100 million, plus extras, for Moisés Caicedo in 2023?",
+    "options": [
+      "Liverpool",
+      "Chelsea",
+      "Arsenal",
+      "Manchester City"
+    ],
+    "answer": "Chelsea",
+    "explanation": "Liverpool also agreed a fee, but he chose this club. He had cost Brighton about £4 million.",
+    "hint": "He turned Liverpool down.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-017",
+    "subject": "premier-league",
+    "topic": "relegation",
+    "level": 7,
+    "question": "Leicester City won the title in 2016. In which year were they relegated?",
+    "options": [
+      "2023",
+      "2021",
+      "2019",
+      "2017"
+    ],
+    "answer": "2023",
+    "explanation": "It was only seven seasons later, and just two years after they'd won the FA Cup.",
+    "hint": "It was seven years after the title.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-018",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 7,
+    "question": "Which team scored 106 goals in a season, more than any other?",
+    "options": [
+      "Liverpool in 2013/14",
+      "Chelsea in 2009/10",
+      "Manchester United in 1999/2000",
+      "Manchester City in 2017/18"
+    ],
+    "answer": "Manchester City in 2017/18",
+    "explanation": "It was the season they got 100 points. Chelsea's 103 had been the record.",
+    "hint": "They got 100 points too.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-019",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Which club's fans sing 'Glad All Over' at Selhurst Park?",
+    "options": [
+      "Millwall",
+      "Fulham",
+      "Crystal Palace",
+      "Charlton Athletic"
+    ],
+    "answer": "Crystal Palace",
+    "explanation": "It was a hit for the Dave Clark Five in 1963, and fans bang the boards in time to it.",
+    "hint": "They're Brighton's big rivals.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-020",
+    "subject": "premier-league",
+    "topic": "awards",
+    "level": 7,
+    "question": "Which goalkeeper won the Golden Glove in 2023/24, 2024/25 and 2025/26?",
+    "options": [
+      "Ederson",
+      "Alisson",
+      "Jordan Pickford",
+      "David Raya"
+    ],
+    "answer": "David Raya",
+    "explanation": "He got it three times in a row for Arsenal, and shared it in 2024/25.",
+    "hint": "He joined from Brentford.",
+    "checkBy": null
+  }
+]

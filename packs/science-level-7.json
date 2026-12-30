@@ -1,0 +1,512 @@
+[
+  {
+    "id": "science-l7-001",
+    "subject": "science",
+    "topic": "cells",
+    "level": 7,
+    "question": "Which of these does a bacterial cell not have?",
+    "options": [
+      "Cytoplasm",
+      "A cell wall",
+      "A nucleus",
+      "A cell membrane"
+    ],
+    "answer": "A nucleus",
+    "explanation": "A bacterium's DNA floats around in the cytoplasm instead.",
+    "hint": "Its DNA isn't kept in one special place.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-002",
+    "subject": "science",
+    "topic": "cells",
+    "level": 7,
+    "question": "One cell divides by meiosis to make sex cells. How many cells does it make?",
+    "options": [
+      "Eight",
+      "Two",
+      "One",
+      "Four"
+    ],
+    "answer": "Four",
+    "explanation": "Each one has half the normal number of chromosomes. Mitosis makes two identical cells instead.",
+    "hint": "It divides twice, not once.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-003",
+    "subject": "science",
+    "topic": "enzymes",
+    "level": 7,
+    "question": "Why do most enzymes stop working if you boil them?",
+    "options": [
+      "They run out of energy to use",
+      "They change shape, so molecules no longer fit",
+      "They get used up in the reaction",
+      "They turn into a gas and escape"
+    ],
+    "answer": "They change shape, so molecules no longer fit",
+    "explanation": "Scientists say the enzyme is 'denatured'. The place where molecules fit is ruined.",
+    "hint": "An enzyme and its molecule fit like a lock and key.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-004",
+    "subject": "science",
+    "topic": "plants",
+    "level": 7,
+    "question": "What do a plant's xylem vessels carry?",
+    "options": [
+      "Oxygen up from the roots",
+      "Pollen from the flowers",
+      "Water and minerals up from the roots",
+      "Sugar down from the leaves"
+    ],
+    "answer": "Water and minerals up from the roots",
+    "explanation": "Xylem is made of hollow dead cells. Sugar travels in the phloem instead.",
+    "hint": "Think about what roots take in.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-005",
+    "subject": "science",
+    "topic": "plants",
+    "level": 7,
+    "question": "When does a plant lose water fastest?",
+    "options": [
+      "On a cold, damp night",
+      "On a warm, windy day",
+      "On a warm, damp day",
+      "On a cold, still day"
+    ],
+    "answer": "On a warm, windy day",
+    "explanation": "Water evaporates faster in warm air, and wind blows the damp air away from the leaves.",
+    "hint": "When does washing dry fastest?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-006",
+    "subject": "science",
+    "topic": "blood",
+    "level": 7,
+    "question": "Which part of the heart pumps blood around the whole body?",
+    "options": [
+      "The right ventricle",
+      "The left atrium",
+      "The left ventricle",
+      "The right atrium"
+    ],
+    "answer": "The left ventricle",
+    "explanation": "It has the thickest wall, as it has to push blood the furthest. The right one only pumps to the lungs.",
+    "hint": "It has the thickest muscle.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-007",
+    "subject": "science",
+    "topic": "nerves",
+    "level": 7,
+    "question": "What is the tiny gap between two nerve cells called?",
+    "options": [
+      "An axon",
+      "A receptor",
+      "A reflex",
+      "A synapse"
+    ],
+    "answer": "A synapse",
+    "explanation": "Chemicals cross the gap and set off a signal in the next cell.",
+    "hint": "Chemicals have to cross it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-008",
+    "subject": "science",
+    "topic": "hormones",
+    "level": 7,
+    "question": "Which hormone makes your heart race when you're frightened?",
+    "options": [
+      "Adrenaline",
+      "Oestrogen",
+      "Insulin",
+      "Growth hormone"
+    ],
+    "answer": "Adrenaline",
+    "explanation": "It comes from glands just above your kidneys and gets your body ready for action.",
+    "hint": "People talk about getting a rush of it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-009",
+    "subject": "science",
+    "topic": "microbes",
+    "level": 7,
+    "question": "What sort of organism causes malaria?",
+    "options": [
+      "A fungus, which spreads by spores",
+      "A protist, a single-celled parasite",
+      "A bacterium, which divides quickly",
+      "A virus, which copies itself in cells"
+    ],
+    "answer": "A protist, a single-celled parasite",
+    "explanation": "Mosquitoes carry it from person to person when they bite.",
+    "hint": "Mosquitoes carry it, but they aren't the cause.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-010",
+    "subject": "science",
+    "topic": "microbes",
+    "level": 7,
+    "question": "How do bacteria become resistant to an antibiotic?",
+    "options": [
+      "People's bodies get used to the antibiotic",
+      "They all grow thicker skins to keep it out",
+      "A few survive because of a chance change, then multiply",
+      "They learn how the antibiotic works"
+    ],
+    "answer": "A few survive because of a chance change, then multiply",
+    "explanation": "This is natural selection. It's one reason doctors don't give antibiotics for colds.",
+    "hint": "It's natural selection at work.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-011",
+    "subject": "science",
+    "topic": "ecosystems",
+    "level": 7,
+    "question": "What would you use a quadrat for?",
+    "options": [
+      "Catching insects as they fly past",
+      "Measuring how fast a plant grows",
+      "Estimating how many plants grow in a field",
+      "Finding out how acidic the soil is"
+    ],
+    "answer": "Estimating how many plants grow in a field",
+    "explanation": "It's a square frame. You count what's inside it in several random spots, then scale up.",
+    "hint": "It's a square frame that you put on the ground.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-012",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 7,
+    "question": "A sodium atom has 11 electrons. How are they arranged in shells?",
+    "options": [
+      "1, 8, 2",
+      "2, 8, 1",
+      "2, 9",
+      "8, 2, 1"
+    ],
+    "answer": "2, 8, 1",
+    "explanation": "The first shell holds 2 and the second holds 8, which leaves 1 on the outside.",
+    "hint": "The first shell only has room for 2.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-013",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 7,
+    "question": "How did Ernest Rutherford's team find out that atoms have a tiny nucleus?",
+    "options": [
+      "They melted gold and watched it split",
+      "Some particles fired at gold foil bounced back",
+      "They saw one through a microscope",
+      "They weighed a single gold atom"
+    ],
+    "answer": "Some particles fired at gold foil bounced back",
+    "explanation": "Most of the particles went straight through, so atoms must be mostly empty space.",
+    "hint": "They fired something at very thin metal.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-014",
+    "subject": "science",
+    "topic": "periodic-table",
+    "level": 7,
+    "question": "Lithium, sodium and potassium are in Group 1. What happens as you go down the group?",
+    "options": [
+      "They get more reactive",
+      "They turn into gases",
+      "They get less reactive",
+      "They stop being metals"
+    ],
+    "answer": "They get more reactive",
+    "explanation": "The outer electron is further from the nucleus, so it's easier to lose.",
+    "hint": "Potassium bursts into flames in water, but lithium only fizzes.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-015",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 7,
+    "question": "How are the atoms held together in a water molecule?",
+    "options": [
+      "One gives electrons to the other",
+      "They share electrons",
+      "They swap protons",
+      "Their nuclei stick together"
+    ],
+    "answer": "They share electrons",
+    "explanation": "This is called covalent bonding, and it's how non-metals usually join up.",
+    "hint": "Hydrogen and oxygen are both non-metals.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-016",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 7,
+    "question": "Why does salt conduct electricity when it's melted, but not when it's solid?",
+    "options": [
+      "Its ions have disappeared",
+      "It has turned into a metal",
+      "It has more electrons",
+      "Its ions are free to move"
+    ],
+    "answer": "Its ions are free to move",
+    "explanation": "Electricity needs charged particles that can move. In solid salt, the ions are locked in place.",
+    "hint": "What can particles do in a liquid that they can't in a solid?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-017",
+    "subject": "science",
+    "topic": "equations",
+    "level": 7,
+    "question": "Which equation for magnesium and hydrochloric acid is balanced?",
+    "options": [
+      "2Mg + HCl → 2MgCl₂ + H₂",
+      "Mg + HCl → MgCl₂ + H₂",
+      "Mg + 2HCl → MgCl₂ + H₂",
+      "Mg + HCl → MgCl + H₂"
+    ],
+    "answer": "Mg + 2HCl → MgCl₂ + H₂",
+    "explanation": "There are 2 hydrogens and 2 chlorines on each side.",
+    "hint": "Count the chlorines on each side.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-018",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 7,
+    "question": "Carbon has a mass of 12 and oxygen has a mass of 16. What is the relative formula mass of CO₂?",
+    "options": [
+      "56",
+      "28",
+      "192",
+      "44"
+    ],
+    "answer": "44",
+    "explanation": "There is one carbon and two oxygens, so it's 12 + 16 + 16 = 44.",
+    "hint": "The little 2 belongs to the O.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-019",
+    "subject": "science",
+    "topic": "electrolysis",
+    "level": 7,
+    "question": "Electricity is passed through melted PbBr₂. What forms at the negative electrode?",
+    "options": [
+      "Bromine",
+      "Hydrogen",
+      "Oxygen",
+      "Lead"
+    ],
+    "answer": "Lead",
+    "explanation": "PbBr₂ is lead bromide. Lead ions are positive, so they are pulled to the negative electrode and become lead metal.",
+    "hint": "Metal ions are positive.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-020",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 7,
+    "question": "Why do most reactions go faster when they're hotter?",
+    "options": [
+      "Particles hit each other harder and more often",
+      "The particles stick to the glass",
+      "The particles get bigger",
+      "There are more particles"
+    ],
+    "answer": "Particles hit each other harder and more often",
+    "explanation": "Hotter particles move faster, so more of the collisions have enough energy to react.",
+    "hint": "Think about how the particles move.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-021",
+    "subject": "science",
+    "topic": "fuels",
+    "level": 7,
+    "question": "How is crude oil separated into petrol, diesel and other fuels?",
+    "options": [
+      "By weight, with a magnet",
+      "By boiling point, in a tall column",
+      "By adding acid to it",
+      "By colour, with a filter"
+    ],
+    "answer": "By boiling point, in a tall column",
+    "explanation": "This is fractional distillation. Small molecules with low boiling points rise to the top.",
+    "hint": "The oil is heated until most of it turns to gas.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-022",
+    "subject": "science",
+    "topic": "chemical-tests",
+    "level": 7,
+    "question": "You put a chemical in a flame and it burns lilac. Which metal is in it?",
+    "options": [
+      "Sodium",
+      "Calcium",
+      "Potassium",
+      "Copper"
+    ],
+    "answer": "Potassium",
+    "explanation": "Copper gives green, sodium gives yellow and calcium gives orange-red.",
+    "hint": "It's in Group 1, but it isn't the yellow one.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-023",
+    "subject": "science",
+    "topic": "forces",
+    "level": 7,
+    "question": "A 1,000 kg car is moving at 15 m/s. What is its momentum?",
+    "options": [
+      "66.7 kg m/s",
+      "985 kg m/s",
+      "1,015 kg m/s",
+      "15,000 kg m/s"
+    ],
+    "answer": "15,000 kg m/s",
+    "explanation": "Momentum is mass times velocity, so 1,000 x 15 = 15,000.",
+    "hint": "The unit is a clue: kg times m/s.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-024",
+    "subject": "science",
+    "topic": "energy",
+    "level": 7,
+    "question": "A 2 kg ball is moving at 4 m/s. How much kinetic energy does it have?",
+    "options": [
+      "64 J",
+      "32 J",
+      "8 J",
+      "16 J"
+    ],
+    "answer": "16 J",
+    "explanation": "Kinetic energy is half of mass x speed squared, so 0.5 x 2 x 16 = 16 J.",
+    "hint": "Square the speed first. Don't forget the half.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-025",
+    "subject": "science",
+    "topic": "energy",
+    "level": 7,
+    "question": "You lift a 5 kg bag onto a shelf 3 m up. Gravity is 10 N/kg. How much energy does it gain?",
+    "options": [
+      "50 J",
+      "18 J",
+      "150 J",
+      "15 J"
+    ],
+    "answer": "150 J",
+    "explanation": "Energy gained is mass x gravity x height, so 5 x 10 x 3 = 150 J.",
+    "hint": "Multiply all three numbers.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-026",
+    "subject": "science",
+    "topic": "forces",
+    "level": 7,
+    "question": "A spring stretches 4 cm when you hang 10 N on it. How far does it stretch with 25 N, if it isn't damaged?",
+    "options": [
+      "19 cm",
+      "14 cm",
+      "6.25 cm",
+      "10 cm"
+    ],
+    "answer": "10 cm",
+    "explanation": "The stretch is proportional to the force. 25 N is 2.5 times bigger, and 2.5 x 4 = 10.",
+    "hint": "How many times bigger is the force?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-027",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 7,
+    "question": "A heater uses 5 A from the 230 V mains. What is its power?",
+    "options": [
+      "1,150 W",
+      "235 W",
+      "225 W",
+      "46 W"
+    ],
+    "answer": "1,150 W",
+    "explanation": "Power is voltage times current, so 230 x 5 = 1,150 W.",
+    "hint": "Multiply the volts by the amps.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-028",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 7,
+    "question": "Why does the National Grid send electricity at very high voltages?",
+    "options": [
+      "It travels faster than normal",
+      "It's safer for birds and people",
+      "It makes the cables lighter",
+      "Less energy is lost as heat"
+    ],
+    "answer": "Less energy is lost as heat",
+    "explanation": "A higher voltage means a smaller current for the same power, so the cables heat up less.",
+    "hint": "Smaller currents are better for long cables.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-029",
+    "subject": "science",
+    "topic": "radioactivity",
+    "level": 7,
+    "question": "Which type of radiation is stopped by a sheet of paper?",
+    "options": [
+      "X-rays",
+      "Gamma",
+      "Beta",
+      "Alpha"
+    ],
+    "answer": "Alpha",
+    "explanation": "Alpha particles are big and heavy, so they lose their energy quickly. Gamma goes through most things.",
+    "hint": "It's the one with the biggest particles.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-030",
+    "subject": "science",
+    "topic": "space",
+    "level": 7,
+    "question": "Where does the Sun's energy come from?",
+    "options": [
+      "Oxygen burning coal and gas",
+      "Hydrogen joining together to make helium",
+      "Lava rising from its centre",
+      "Uranium atoms splitting apart"
+    ],
+    "answer": "Hydrogen joining together to make helium",
+    "explanation": "This is nuclear fusion. It needs huge temperatures and pressures.",
+    "hint": "The Sun is mostly made of the lightest element.",
+    "checkBy": null
+  }
+]
