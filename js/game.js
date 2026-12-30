@@ -16,8 +16,13 @@ import {
 
 const $ = (id) => document.getElementById(id);
 
-// onHome runs each time the player comes back to the club.
-export async function startGame({ store, questions, onHome }) {
+// Tells one match on the home screen from another.
+const nameOf = (wanted) => wanted && (wanted.match?.id
+  ?? [wanted.fixture.season, wanted.fixture.friendly ? 'friendly' : wanted.fixture.fixture].join(':'));
+
+// onHome runs each time the player comes back to the club. catchUp fetches the
+// latest from the player's other devices, and says whether anything changed.
+export async function startGame({ store, questions, onHome, catchUp }) {
   const known = new Set(questions.map(({ id }) => id));
   let status = null;
   let form = null;
@@ -137,16 +142,27 @@ export async function startGame({ store, questions, onHome }) {
     questions,
     async onLeave() {
       await refresh();
-      onHome();
       showMatch(false);
+      onHome();
     },
   });
   startTabs();
 
-  async function play(button, error, wanted) {
+  // current returns the match its button is offering.
+  async function play(button, error, current) {
     button.disabled = true;
     error.textContent = '';
     try {
+      const offered = nameOf(current());
+      if (await catchUp()) await refresh();
+      const wanted = current();
+      if (nameOf(wanted) !== offered) {
+        $('home-news').textContent = "You've played on another device since, so here's what's next now.";
+        $('content').scrollTo(0, 0);
+        button.disabled = false;
+        return;
+      }
+      $('home-news').textContent = '';
       let { match } = wanted;
       if (!match) {
         match = createMatch({ ...wanted, questions, answers: await store.allAnswers() });
@@ -164,13 +180,19 @@ export async function startGame({ store, questions, onHome }) {
     button.disabled = false;
   }
 
-  $('kick-off').addEventListener('click', () => play($('kick-off'), $('kick-off-error'), next));
-  $('play-friendly').addEventListener('click', () => play($('play-friendly'), $('friendly-error'), friendly));
+  $('kick-off').addEventListener('click', () => play($('kick-off'), $('kick-off-error'), () => next));
+  $('play-friendly').addEventListener('click', () => play($('play-friendly'), $('friendly-error'), () => friendly));
 
   $('start-season').addEventListener('click', async () => {
     $('start-season').disabled = true;
     $('season-error').textContent = '';
     try {
+      if (await catchUp()) await refresh();
+      // Already started on another device.
+      if (status && !status.over) {
+        $('start-season').disabled = false;
+        return;
+      }
       const { number, division } = nextSeasonFrom(status);
       await store.addSeason(createSeason({ plan: PLAN, number, division, opponents: opponentsIn(division) }));
       await refresh();
@@ -188,6 +210,7 @@ export async function startGame({ store, questions, onHome }) {
     $('start-training').disabled = true;
     $('training-error').textContent = '';
     try {
+      if (await catchUp()) await refresh();
       const training = createTraining({ questions, answers: await store.allAnswers(), busyIds });
       if (training.questionIds.length) {
         showMatch(true);

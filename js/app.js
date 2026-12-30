@@ -1,9 +1,10 @@
-import { startBackup } from './backup.js';
+import { handOver, startBackup } from './backup.js';
 import { startClub } from './club.js';
 import { openStore } from './engine/store.js';
 import { startGame } from './game.js';
 import { startInstall } from './install.js';
 import { loadQuestions } from './packs.js';
+import { startSync } from './sync.js';
 import { checkForUpdate, startUpdates, useNewVersion } from './update.js';
 import { VERSION } from './version.js';
 
@@ -36,6 +37,19 @@ async function start() {
   let club;
   let game;
   let backup;
+  let sync;
+  // Something arrived from another device while a match was on.
+  let outOfDate = false;
+
+  async function refreshScreens() {
+    outOfDate = !$('match').hidden;
+    if (outOfDate) return;
+    // Leaves the name box alone if the player is part-way through renaming.
+    if ($('naming').hidden || $('cancel-name').hidden) await club.refresh();
+    await game?.refresh();
+    await backup.refresh();
+  }
+
   try {
     store = await openStore();
     club = await startClub(store);
@@ -45,9 +59,11 @@ async function start() {
         await club.refresh();
         await game?.refresh();
       },
+      savedOnline: async () => (await sync?.savedOnline()) ?? false,
     });
     await backup.refresh();
     $('backup').hidden = false;
+    sync = await startSync({ store, onChanged: refreshScreens, saveFile: handOver });
   } catch {
     $('storage-error').hidden = false;
     return;
@@ -55,11 +71,20 @@ async function start() {
   try {
     const questions = await loadQuestions();
     $('question-count').textContent = `${questions.length} questions loaded`;
-    game = await startGame({ store, questions, onHome: backup.refresh });
+    game = await startGame({
+      store,
+      questions,
+      catchUp: sync.catchUp,
+      async onHome() {
+        if (outOfDate) await refreshScreens();
+        else await backup.refresh();
+      },
+    });
   } catch {
     $('question-count').textContent = "The questions didn't load. Check your connection and reopen the app.";
     $('tabs').hidden = true;
   }
+  sync.syncNow();
 }
 
 $('version').textContent = `Version ${VERSION}`;
