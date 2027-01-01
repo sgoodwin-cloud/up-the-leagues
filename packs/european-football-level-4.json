@@ -338,5 +338,345 @@
     "explanation": "One club is on the city's Asian side and the other is on its European side.",
     "hint": "It's the biggest city in Turkey.",
     "checkBy": null
+  },
+  {
+    "id": "european-football-l4-021",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Who is Barcelona's all-time top scorer?",
+    "options": [
+      "Ronaldinho",
+      "Luis Suárez",
+      "Lionel Messi",
+      "Neymar"
+    ],
+    "answer": "Lionel Messi",
+    "explanation": "He scored 672 goals for them in 17 seasons. He first joined the club when he was 13.",
+    "hint": "He joined the club when he was 13.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-022",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club is nicknamed 'Los Blancos', which means 'the Whites'?",
+    "options": [
+      "Sevilla",
+      "Valencia",
+      "Real Madrid",
+      "Atlético Madrid"
+    ],
+    "answer": "Real Madrid",
+    "explanation": "They've played in all white for most of their history.",
+    "hint": "Think about the colour of their kit.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-023",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "What does Barcelona's motto 'Més que un club' mean?",
+    "options": [
+      "A club for all",
+      "The best club",
+      "Never give up",
+      "More than a club"
+    ],
+    "answer": "More than a club",
+    "explanation": "It's in Catalan, the language of the region. You can see it written across the seats at their ground.",
+    "hint": "It says they stand for something bigger than football.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-024",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which city are Napoli from?",
+    "options": [
+      "Venice",
+      "Rome",
+      "Naples",
+      "Milan"
+    ],
+    "answer": "Naples",
+    "explanation": "Their ground is now named after Diego Maradona, who is still a hero there.",
+    "hint": "'Napoli' is the city's name in Italian.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-025",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Bayer Leverkusen were started by workers at a company called Bayer. What does it make?",
+    "options": [
+      "Cars",
+      "Trainers",
+      "Medicines",
+      "Beer"
+    ],
+    "answer": "Medicines",
+    "explanation": "It's famous for aspirin. The club was started in 1904, and its badge still has the company's name on it.",
+    "hint": "You might find its products in a chemist's.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-026",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which Italian club plays in purple?",
+    "options": [
+      "Torino",
+      "Bologna",
+      "Fiorentina",
+      "Parma"
+    ],
+    "answer": "Fiorentina",
+    "explanation": "They're from Florence and are nicknamed 'La Viola', which means the purple one.",
+    "hint": "They're from Florence.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-027",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which Portuguese club plays in green and white hoops?",
+    "options": [
+      "Braga",
+      "Benfica",
+      "Porto",
+      "Sporting CP"
+    ],
+    "answer": "Sporting CP",
+    "explanation": "Cristiano Ronaldo came through their academy before he joined Manchester United.",
+    "hint": "Cristiano Ronaldo started there.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-028",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 4,
+    "question": "What do Ajax's home shirts look like?",
+    "options": [
+      "White with one wide red stripe",
+      "Plain orange",
+      "Blue with a white cross",
+      "Red and white hoops"
+    ],
+    "answer": "White with one wide red stripe",
+    "explanation": "The stripe goes straight down the middle, front and back. They've worn it for over a hundred years.",
+    "hint": "There are two colours on them.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-029",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 4,
+    "question": "Which Spanish club plays at the Metropolitano?",
+    "options": [
+      "Valencia",
+      "Atlético Madrid",
+      "Real Sociedad",
+      "Sevilla"
+    ],
+    "answer": "Atlético Madrid",
+    "explanation": "They moved there in 2017 from the Vicente Calderón. Liverpool won the 2019 Champions League final there.",
+    "hint": "They play in red and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-030",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 4,
+    "question": "Which Glasgow club plays at Ibrox?",
+    "options": [
+      "Queen's Park",
+      "Partick Thistle",
+      "Rangers",
+      "Celtic"
+    ],
+    "answer": "Rangers",
+    "explanation": "They play in blue. Their big rivals play across the city at Celtic Park.",
+    "hint": "They play in blue.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-031",
+    "subject": "european-football",
+    "topic": "countries",
+    "level": 4,
+    "question": "Which country do Olympiacos play in?",
+    "options": [
+      "Turkey",
+      "Italy",
+      "Greece",
+      "Cyprus"
+    ],
+    "answer": "Greece",
+    "explanation": "They won the Conference League in 2024. That was the first European trophy for any club from their country.",
+    "hint": "The Olympics started there.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-032",
+    "subject": "european-football",
+    "topic": "countries",
+    "level": 4,
+    "question": "Which country do Club Brugge play in?",
+    "options": [
+      "Belgium",
+      "France",
+      "Netherlands",
+      "Switzerland"
+    ],
+    "answer": "Belgium",
+    "explanation": "The city is often called Bruges in English, and it's famous for canals and chocolate.",
+    "hint": "It's famous for chocolate and chips.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-033",
+    "subject": "european-football",
+    "topic": "countries",
+    "level": 4,
+    "question": "Which country do Red Bull Salzburg play in?",
+    "options": [
+      "Hungary",
+      "Germany",
+      "Switzerland",
+      "Austria"
+    ],
+    "answer": "Austria",
+    "explanation": "Erling Haaland and Sadio Mané both played there before they were famous.",
+    "hint": "Its capital is Vienna.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-034",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Who has won the Ballon d'Or eight times, more than anyone else?",
+    "options": [
+      "Michel Platini",
+      "Cristiano Ronaldo",
+      "Johan Cruyff",
+      "Lionel Messi"
+    ],
+    "answer": "Lionel Messi",
+    "explanation": "He won his first in 2009 and his eighth in 2023. Ronaldo is next, with five.",
+    "hint": "He's from Argentina.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-035",
+    "subject": "european-football",
+    "topic": "rules",
+    "level": 4,
+    "question": "A knockout match is still level after 90 minutes. How much extra time do they play?",
+    "options": [
+      "45 minutes",
+      "30 minutes",
+      "20 minutes",
+      "15 minutes"
+    ],
+    "answer": "30 minutes",
+    "explanation": "It's split into two halves of 15 minutes. If it's still level after that, there are penalties.",
+    "hint": "It's played in two halves.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-036",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 4,
+    "question": "Which club did Robert Lewandowski leave to join Barcelona in 2022?",
+    "options": [
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "Real Madrid",
+      "Juventus"
+    ],
+    "answer": "Bayern Munich",
+    "explanation": "He scored 344 goals in 375 matches for them.",
+    "hint": "They're the biggest club in Germany.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-037",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 4,
+    "question": "Kylian Mbappé joined Real Madrid in 2024. Which club did he leave?",
+    "options": [
+      "Paris Saint-Germain",
+      "Monaco",
+      "Marseille",
+      "Lyon"
+    ],
+    "answer": "Paris Saint-Germain",
+    "explanation": "He's their record goalscorer. A year after he left, they won their first Champions League.",
+    "hint": "They're from his home city.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-038",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 4,
+    "question": "Which club did Jude Bellingham join in the summer of 2023?",
+    "options": [
+      "Real Madrid",
+      "Liverpool",
+      "Barcelona",
+      "Bayern Munich"
+    ],
+    "answer": "Real Madrid",
+    "explanation": "He scored 23 goals in his first season there, and won the league and the Champions League.",
+    "hint": "He wears the number 5 shirt that Zidane once wore.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-039",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 4,
+    "question": "Which Liverpool captain lifted the Champions League trophy in 2019?",
+    "options": [
+      "Steven Gerrard",
+      "Jordan Henderson",
+      "Virgil van Dijk",
+      "James Milner"
+    ],
+    "answer": "Jordan Henderson",
+    "explanation": "He did a funny little shuffle with his feet before he lifted it.",
+    "hint": "He came from Sunderland.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l4-040",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 4,
+    "question": "Manchester United won the 2008 Champions League final on penalties in Moscow. Who did they beat?",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Liverpool",
+      "Barcelona"
+    ],
+    "answer": "Chelsea",
+    "explanation": "It was the first final between two English clubs. It was played in heavy rain.",
+    "hint": "It was another English club.",
+    "checkBy": null
   }
 ]

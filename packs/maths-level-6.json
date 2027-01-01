@@ -838,5 +838,565 @@
       "explanation": "Try it with £100. It goes up to £150, then a fifth of that comes off, leaving £120."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l6-031",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 6,
+    "question": "Solve x² = 6x.",
+    "options": [
+      "x = 3 or x = -3",
+      "x = 0 or x = -6",
+      "x = 6 only",
+      "x = 0 or x = 6"
+    ],
+    "answer": "x = 0 or x = 6",
+    "explanation": "Write it as x² - 6x = 0, which is x(x - 6) = 0. So x is 0 or 6.",
+    "hint": "Dividing both sides by x would lose one of the answers.",
+    "variant": {
+      "question": "Solve x² = 9x.",
+      "options": [
+        "x = 0 or x = 9",
+        "x = 3 or x = -3",
+        "x = 9 only",
+        "x = 0 or x = -9"
+      ],
+      "answer": "x = 0 or x = 9",
+      "explanation": "Write it as x² - 9x = 0, which is x(x - 9) = 0. So x is 0 or 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-032",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 6,
+    "question": "Expand (x + 2)(x - 2).",
+    "options": [
+      "x² - 4",
+      "x² - 4x - 4",
+      "x² + 4",
+      "x² - 4x + 4"
+    ],
+    "answer": "x² - 4",
+    "explanation": "You get x² - 2x + 2x - 4. The middle two cancel out.",
+    "hint": "Two of the four terms cancel.",
+    "variant": {
+      "question": "Expand (x + 5)(x - 5).",
+      "options": [
+        "x² - 10x + 25",
+        "x² + 25",
+        "x² - 25",
+        "x² - 10x - 25"
+      ],
+      "answer": "x² - 25",
+      "explanation": "You get x² - 5x + 5x - 25. The middle two cancel out."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-033",
+    "subject": "maths",
+    "topic": "simultaneous-equations",
+    "level": 6,
+    "question": "2x + y = 13 and x - y = 2. What is x?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "7.5"
+    ],
+    "answer": "5",
+    "explanation": "Add the two equations and the y disappears: 3x = 15.",
+    "hint": "Try adding the two equations together.",
+    "variant": {
+      "question": "3x + y = 18 and x - y = 6. What is x?",
+      "options": [
+        "6",
+        "0",
+        "3",
+        "4.5"
+      ],
+      "answer": "6",
+      "explanation": "Add the two equations and the y disappears: 4x = 24."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-034",
+    "subject": "maths",
+    "topic": "pythagoras",
+    "level": 6,
+    "question": "How far is it in a straight line from (1, 2) to (4, 6)?",
+    "options": [
+      "25",
+      "7",
+      "5",
+      "4"
+    ],
+    "answer": "5",
+    "explanation": "It's 3 across and 4 up. 3² + 4² = 25, and the square root of 25 is 5.",
+    "hint": "Draw a right-angled triangle between them.",
+    "variant": {
+      "question": "How far is it in a straight line from (2, 1) to (8, 9)?",
+      "options": [
+        "8",
+        "14",
+        "100",
+        "10"
+      ],
+      "answer": "10",
+      "explanation": "It's 6 across and 8 up. 6² + 8² = 100, and the square root of 100 is 10."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-035",
+    "subject": "maths",
+    "topic": "pythagoras",
+    "level": 6,
+    "question": "A 10 m ladder leans on a wall. Its foot is 6 m from the wall. How high up does it reach?",
+    "options": [
+      "16 m",
+      "11.7 m",
+      "8 m",
+      "4 m"
+    ],
+    "answer": "8 m",
+    "explanation": "The ladder is the longest side. 10² - 6² = 64, and the square root of 64 is 8.",
+    "hint": "The ladder is the longest side of a right-angled triangle.",
+    "variant": {
+      "question": "A 13 m ladder leans on a wall. Its foot is 5 m from the wall. How high up does it reach?",
+      "options": [
+        "13.9 m",
+        "8 m",
+        "12 m",
+        "18 m"
+      ],
+      "answer": "12 m",
+      "explanation": "The ladder is the longest side. 13² - 5² = 144, and the square root of 144 is 12."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-036",
+    "subject": "maths",
+    "topic": "standard-form",
+    "level": 6,
+    "question": "What is (5 x 10³) + (2 x 10²)?",
+    "options": [
+      "10 x 10⁵",
+      "7 x 10³",
+      "5.2 x 10³",
+      "7 x 10⁵"
+    ],
+    "answer": "5.2 x 10³",
+    "explanation": "It's 5,000 + 200 = 5,200.",
+    "hint": "Write them out as ordinary numbers.",
+    "variant": {
+      "question": "What is (3 x 10⁵) + (4 x 10⁴)?",
+      "options": [
+        "12 x 10⁹",
+        "3.4 x 10⁵",
+        "7 x 10⁹",
+        "7 x 10⁵"
+      ],
+      "answer": "3.4 x 10⁵",
+      "explanation": "It's 300,000 + 40,000 = 340,000."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-037",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 6,
+    "question": "What is 9 to the power of 1/2?",
+    "options": [
+      "18",
+      "81",
+      "4.5",
+      "3"
+    ],
+    "answer": "3",
+    "explanation": "A power of 1/2 means the square root.",
+    "hint": "Times it by itself and you should get 9.",
+    "variant": {
+      "question": "What is 64 to the power of 1/2?",
+      "options": [
+        "32",
+        "4",
+        "128",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "A power of 1/2 means the square root."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-038",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 6,
+    "question": "A bag has 4 red and 6 blue counters. You take one, put it back, then take another. What is the chance that both are red?",
+    "options": [
+      "2/5",
+      "4/5",
+      "4/25",
+      "2/15"
+    ],
+    "answer": "4/25",
+    "explanation": "The chance is 4/10 both times, because you put the first one back. 2/5 x 2/5 = 4/25.",
+    "hint": "Does the second chance change?",
+    "variant": {
+      "question": "A bag has 3 red and 7 blue counters. You take one, put it back, then take another. What is the chance that both are red?",
+      "options": [
+        "9/100",
+        "6/20",
+        "3/5",
+        "1/15"
+      ],
+      "answer": "9/100",
+      "explanation": "The chance is 3/10 both times, because you put the first one back. 3/10 x 3/10 = 9/100."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-039",
+    "subject": "maths",
+    "topic": "volume",
+    "level": 6,
+    "question": "A cylinder has a volume of 80π cm³ and a radius of 4 cm. How tall is it?",
+    "options": [
+      "10 cm",
+      "16 cm",
+      "5 cm",
+      "20 cm"
+    ],
+    "answer": "5 cm",
+    "explanation": "The circle at the end has an area of 16π cm², and 80 ÷ 16 = 5.",
+    "hint": "Work out the area of the circle first.",
+    "variant": {
+      "question": "A cylinder has a volume of 63π cm³ and a radius of 3 cm. How tall is it?",
+      "options": [
+        "10.5 cm",
+        "21 cm",
+        "9 cm",
+        "7 cm"
+      ],
+      "answer": "7 cm",
+      "explanation": "The circle at the end has an area of 9π cm², and 63 ÷ 9 = 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-040",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 6,
+    "question": "A right-angled triangle has a 60° angle and its longest side is 14 cm. Cos 60° is 0.5. How long is the side next to the 60° angle?",
+    "options": [
+      "12 cm",
+      "7 cm",
+      "28 cm",
+      "14.5 cm"
+    ],
+    "answer": "7 cm",
+    "explanation": "Cos is the side next to the angle divided by the longest side. So it's 14 x 0.5.",
+    "hint": "Cos links the side next to the angle with the longest side.",
+    "variant": {
+      "question": "A right-angled triangle has a 60° angle and its longest side is 18 cm. Cos 60° is 0.5. How long is the side next to the 60° angle?",
+      "options": [
+        "18.5 cm",
+        "9 cm",
+        "36 cm",
+        "15 cm"
+      ],
+      "answer": "9 cm",
+      "explanation": "Cos is the side next to the angle divided by the longest side. So it's 18 x 0.5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-041",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 6,
+    "question": "£500 earns 4% simple interest a year. How much interest do you get in 3 years?",
+    "options": [
+      "£62.43",
+      "£60",
+      "£12",
+      "£20"
+    ],
+    "answer": "£60",
+    "explanation": "Simple interest is the same every year. 4% of £500 is £20, and 3 x £20 = £60.",
+    "hint": "With simple interest, each year's amount is the same.",
+    "variant": {
+      "question": "£800 earns 5% simple interest a year. How much interest do you get in 2 years?",
+      "options": [
+        "£82",
+        "£40",
+        "£80",
+        "£10"
+      ],
+      "answer": "£80",
+      "explanation": "Simple interest is the same every year. 5% of £800 is £40, and 2 x £40 = £80."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-042",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 6,
+    "question": "Which line is parallel to y = 3x + 2?",
+    "options": [
+      "y = x + 2",
+      "y = 3x - 5",
+      "y = 2x + 3",
+      "y = -3x + 2"
+    ],
+    "answer": "y = 3x - 5",
+    "explanation": "Parallel lines have the same gradient. That's the number in front of the x.",
+    "hint": "They have to be equally steep.",
+    "variant": {
+      "question": "Which line is parallel to y = 2x - 1?",
+      "options": [
+        "y = 2x + 4",
+        "y = -x + 2",
+        "y = -2x - 1",
+        "y = x - 1"
+      ],
+      "answer": "y = 2x + 4",
+      "explanation": "Parallel lines have the same gradient. That's the number in front of the x."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-043",
+    "subject": "maths",
+    "topic": "speed",
+    "level": 6,
+    "question": "Two trains are 300 km apart and drive towards each other at 80 km/h and 70 km/h. How long until they meet?",
+    "options": [
+      "1 hour",
+      "30 hours",
+      "4 hours",
+      "2 hours"
+    ],
+    "answer": "2 hours",
+    "explanation": "Together they close the gap by 150 km every hour, and 300 ÷ 150 = 2.",
+    "hint": "How much closer do they get every hour?",
+    "variant": {
+      "question": "Two trains are 390 km apart and drive towards each other at 60 km/h and 70 km/h. How long until they meet?",
+      "options": [
+        "2 hours",
+        "39 hours",
+        "3 hours",
+        "6 hours"
+      ],
+      "answer": "3 hours",
+      "explanation": "Together they close the gap by 130 km every hour, and 390 ÷ 130 = 3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-044",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 6,
+    "question": "The nth term of a sequence is n² + 3. Which term is 103?",
+    "options": [
+      "The 50th",
+      "The 10th",
+      "The 100th",
+      "The 106th"
+    ],
+    "answer": "The 10th",
+    "explanation": "n² + 3 = 103, so n² = 100 and n = 10.",
+    "hint": "Work backwards from 103.",
+    "variant": {
+      "question": "The nth term of a sequence is n² + 5. Which term is 149?",
+      "options": [
+        "The 72nd",
+        "The 12th",
+        "The 144th",
+        "The 154th"
+      ],
+      "answer": "The 12th",
+      "explanation": "n² + 5 = 149, so n² = 144 and n = 12."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-045",
+    "subject": "maths",
+    "topic": "inequalities",
+    "level": 6,
+    "question": "How many whole numbers fit 3 < 2x + 1 < 9?",
+    "options": [
+      "6",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "2",
+    "explanation": "Take 1 from everything and halve it to get 1 < x < 4. Only 2 and 3 fit.",
+    "hint": "Get x on its own in the middle first.",
+    "variant": {
+      "question": "How many whole numbers fit 5 < 3x + 2 < 17?",
+      "options": [
+        "12",
+        "4",
+        "5",
+        "3"
+      ],
+      "answer": "3",
+      "explanation": "Take 2 from everything and divide by 3 to get 1 < x < 5. Only 2, 3 and 4 fit."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-046",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 6,
+    "question": "Factorise x² - 7x + 12.",
+    "options": [
+      "(x + 3)(x - 4)",
+      "(x + 3)(x + 4)",
+      "(x - 2)(x - 6)",
+      "(x - 3)(x - 4)"
+    ],
+    "answer": "(x - 3)(x - 4)",
+    "explanation": "-3 and -4 multiply to make 12 and add up to make -7.",
+    "hint": "Two negative numbers multiply to make a positive one.",
+    "variant": {
+      "question": "Factorise x² - 8x + 15.",
+      "options": [
+        "(x - 3)(x - 5)",
+        "(x - 1)(x - 15)",
+        "(x + 3)(x - 5)",
+        "(x + 3)(x + 5)"
+      ],
+      "answer": "(x - 3)(x - 5)",
+      "explanation": "-3 and -5 multiply to make 15 and add up to make -8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-047",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 6,
+    "question": "In a pie chart, a slice of 45° stands for 15 people. How many people does the whole chart show?",
+    "options": [
+      "675",
+      "120",
+      "60",
+      "360"
+    ],
+    "answer": "120",
+    "explanation": "45° goes into 360° eight times, and 8 x 15 = 120.",
+    "hint": "How many of those slices make a full circle?",
+    "variant": {
+      "question": "In a pie chart, a slice of 60° stands for 12 people. How many people does the whole chart show?",
+      "options": [
+        "720",
+        "360",
+        "72",
+        "48"
+      ],
+      "answer": "72",
+      "explanation": "60° goes into 360° six times, and 6 x 12 = 72."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-048",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 6,
+    "question": "Dad is 4 times as old as Ali. In 20 years, he'll be twice as old as Ali. How old is Ali now?",
+    "options": [
+      "10",
+      "5",
+      "20",
+      "40"
+    ],
+    "answer": "10",
+    "explanation": "Call Ali's age a. Then 4a + 20 = 2(a + 20), so 2a = 20. Dad is 40 now, and they'll be 60 and 30.",
+    "hint": "Try an age and check both facts.",
+    "variant": {
+      "question": "Mum is 3 times as old as Zoe. In 12 years, she'll be twice as old as Zoe. How old is Zoe now?",
+      "options": [
+        "36",
+        "24",
+        "6",
+        "12"
+      ],
+      "answer": "12",
+      "explanation": "Call Zoe's age z. Then 3z + 12 = 2(z + 12), so z = 12. Mum is 36 now, and they'll be 48 and 24."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-049",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 6,
+    "question": "Every angle inside a regular polygon is 150°. How many sides does it have?",
+    "options": [
+      "10",
+      "12",
+      "15",
+      "5"
+    ],
+    "answer": "12",
+    "explanation": "Each outside angle is 180° - 150° = 30°, and 360 ÷ 30 = 12.",
+    "hint": "The outside angles add up to 360°.",
+    "variant": {
+      "question": "Every angle inside a regular polygon is 135°. How many sides does it have?",
+      "options": [
+        "9",
+        "10",
+        "8",
+        "6"
+      ],
+      "answer": "8",
+      "explanation": "Each outside angle is 180° - 135° = 45°, and 360 ÷ 45 = 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l6-050",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 6,
+    "question": "The chance of rain is 0.2 each day. What is the chance that it stays dry two days running?",
+    "options": [
+      "0.04",
+      "1.6",
+      "0.64",
+      "0.8"
+    ],
+    "answer": "0.64",
+    "explanation": "The chance of a dry day is 0.8. For two in a row, 0.8 x 0.8 = 0.64.",
+    "hint": "Start with the chance of one dry day.",
+    "variant": {
+      "question": "The chance of rain is 0.3 each day. What is the chance that it stays dry two days running?",
+      "options": [
+        "1.4",
+        "0.7",
+        "0.09",
+        "0.49"
+      ],
+      "answer": "0.49",
+      "explanation": "The chance of a dry day is 0.7. For two in a row, 0.7 x 0.7 = 0.49."
+    },
+    "checkBy": null
   }
 ]

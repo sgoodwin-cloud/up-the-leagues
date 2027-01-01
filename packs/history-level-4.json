@@ -338,5 +338,345 @@
     "explanation": "He even buried his wine and Parmesan cheese to save them.",
     "hint": "His surname sounds like 'peeps'.",
     "checkBy": null
+  },
+  {
+    "id": "history-l4-021",
+    "subject": "history",
+    "topic": "romans",
+    "level": 4,
+    "question": "Which Roman town was buried by the volcano Vesuvius in AD 79?",
+    "options": [
+      "Carthage",
+      "Pompeii",
+      "Bath",
+      "Rome"
+    ],
+    "answer": "Pompeii",
+    "explanation": "Ash covered it so quickly that bread was still in the ovens when it was dug up.",
+    "hint": "It's near Naples in Italy.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-022",
+    "subject": "history",
+    "topic": "romans",
+    "level": 4,
+    "question": "What was the name for a big Roman arena such as the one in Rome, where gladiators fought?",
+    "options": [
+      "An aqueduct",
+      "A forum",
+      "A villa",
+      "An amphitheatre"
+    ],
+    "answer": "An amphitheatre",
+    "explanation": "The Colosseum is the most famous. An aqueduct carried water, and a forum was the town square.",
+    "hint": "The Colosseum is one.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-023",
+    "subject": "history",
+    "topic": "norman-conquest",
+    "level": 4,
+    "question": "How did King Harold die at the Battle of Hastings, according to the famous story?",
+    "options": [
+      "He fell off a castle wall",
+      "An arrow hit him in the eye",
+      "He was poisoned",
+      "He drowned at sea"
+    ],
+    "answer": "An arrow hit him in the eye",
+    "explanation": "The Bayeux Tapestry seems to show it, but historians still argue about which figure is Harold.",
+    "hint": "Look up at the sky.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-024",
+    "subject": "history",
+    "topic": "medieval-life",
+    "level": 4,
+    "question": "In a medieval village, who were villeins?",
+    "options": [
+      "Peasants who had to work for the lord",
+      "Priests who ran the church",
+      "Knights who guarded the village",
+      "Criminals who were hiding in the woods"
+    ],
+    "answer": "Peasants who had to work for the lord",
+    "explanation": "They couldn't leave the village without the lord's permission. The word 'villain' comes from the same root.",
+    "hint": "They weren't baddies, whatever it sounds like.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-025",
+    "subject": "history",
+    "topic": "medieval-life",
+    "level": 4,
+    "question": "Who copied out most books by hand in the early Middle Ages?",
+    "options": [
+      "Farmers",
+      "Merchants",
+      "Knights",
+      "Monks"
+    ],
+    "answer": "Monks",
+    "explanation": "They decorated some pages with gold and bright colours. One Bible could take more than a year.",
+    "hint": "They lived in monasteries.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-026",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 4,
+    "question": "Why did people go on pilgrimages in the Middle Ages?",
+    "options": [
+      "To sell wool",
+      "To find work",
+      "To visit a holy place",
+      "To fight a war"
+    ],
+    "answer": "To visit a holy place",
+    "explanation": "Many went to Canterbury to see Thomas Becket's tomb. Some hoped to be cured of an illness.",
+    "hint": "Canterbury was a popular place to go.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-027",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 4,
+    "question": "Which of these happened to Anne Boleyn in 1536?",
+    "options": [
+      "She was beheaded",
+      "She became queen",
+      "She ran away to France",
+      "She died having a baby"
+    ],
+    "answer": "She was beheaded",
+    "explanation": "Henry VIII had wanted a son. He married Jane Seymour less than two weeks later.",
+    "hint": "Think of the rhyme about Henry's wives.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-028",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 4,
+    "question": "Which Tudor warship sank in 1545 and was raised from the sea in 1982?",
+    "options": [
+      "The Mayflower",
+      "The Victory",
+      "The Mary Rose",
+      "The Golden Hind"
+    ],
+    "answer": "The Mary Rose",
+    "explanation": "You can see it in Portsmouth, along with things the crew owned, such as shoes, combs and games.",
+    "hint": "Henry VIII watched it go down.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-029",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 4,
+    "question": "What did Londoners use to try to stop the Great Fire of London from spreading?",
+    "options": [
+      "They pulled down houses in its way",
+      "They dug a new river",
+      "They waited for rain",
+      "They built a tall wall"
+    ],
+    "answer": "They pulled down houses in its way",
+    "explanation": "This made gaps called firebreaks. In the end they used gunpowder to do it faster.",
+    "hint": "Fire can't cross an empty space.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-030",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 4,
+    "question": "Who designed the new St Paul's Cathedral after the Great Fire?",
+    "options": [
+      "Inigo Jones",
+      "Christopher Wren",
+      "Samuel Pepys",
+      "Isambard Kingdom Brunel"
+    ],
+    "answer": "Christopher Wren",
+    "explanation": "He also designed about 50 new churches for the City of London. He's buried in the cathedral.",
+    "hint": "He shares his name with a small bird.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-031",
+    "subject": "history",
+    "topic": "civil-war",
+    "level": 4,
+    "question": "What were the king's supporters called in the English Civil War?",
+    "options": [
+      "Roundheads",
+      "Cavaliers",
+      "Jacobites",
+      "Luddites"
+    ],
+    "answer": "Cavaliers",
+    "explanation": "The other side were called Roundheads, because some of them had very short hair.",
+    "hint": "They had a reputation for long hair and fancy clothes.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-032",
+    "subject": "history",
+    "topic": "industrial-revolution",
+    "level": 4,
+    "question": "Which engineer built the Great Western Railway and the ship SS Great Britain?",
+    "options": [
+      "Isambard Kingdom Brunel",
+      "Richard Arkwright",
+      "George Stephenson",
+      "James Watt"
+    ],
+    "answer": "Isambard Kingdom Brunel",
+    "explanation": "He also designed the Clifton Suspension Bridge in Bristol, which opened after his death.",
+    "hint": "He's often pictured in a very tall hat.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-033",
+    "subject": "history",
+    "topic": "industrial-revolution",
+    "level": 4,
+    "question": "Why were small children sent under the machines in cotton mills?",
+    "options": [
+      "To pick up loose cotton and clean",
+      "To play",
+      "To oil the floor",
+      "To hide from the owner"
+    ],
+    "answer": "To pick up loose cotton and clean",
+    "explanation": "They were called scavengers. The machines kept running, so it was very dangerous.",
+    "hint": "They were small enough to fit.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-034",
+    "subject": "history",
+    "topic": "empire",
+    "level": 4,
+    "question": "Which famous ship did Captain James Cook sail on his first voyage to Australia?",
+    "options": [
+      "Titanic",
+      "Beagle",
+      "Victory",
+      "Endeavour"
+    ],
+    "answer": "Endeavour",
+    "explanation": "He mapped New Zealand and reached Australia's east coast in 1770.",
+    "hint": "The name means trying hard to do something.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-035",
+    "subject": "history",
+    "topic": "slavery",
+    "level": 4,
+    "question": "What was the Underground Railroad in the USA?",
+    "options": [
+      "Secret routes that helped enslaved people escape",
+      "A gold mine with trains",
+      "A newspaper for railway workers",
+      "A train tunnel under New York"
+    ],
+    "answer": "Secret routes that helped enslaved people escape",
+    "explanation": "Harriet Tubman made about 13 trips to lead people to freedom.",
+    "hint": "There weren't any trains.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-036",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 4,
+    "question": "What was 'No Man's Land' in the First World War?",
+    "options": [
+      "An island with no people",
+      "The ground between the two sides' trenches",
+      "A country that didn't fight",
+      "A hospital behind the lines"
+    ],
+    "answer": "The ground between the two sides' trenches",
+    "explanation": "It was full of barbed wire and shell holes. In some places it was less than 50 metres wide.",
+    "hint": "Nobody was safe there.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-037",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 4,
+    "question": "Why were many British children sent to the countryside in September 1939?",
+    "options": [
+      "To have a holiday",
+      "To be safe from bombs",
+      "To learn farming",
+      "To fight in the army"
+    ],
+    "answer": "To be safe from bombs",
+    "explanation": "This was called evacuation. About 1.5 million people were moved in the first few days.",
+    "hint": "Cities were the likeliest targets.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-038",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 4,
+    "question": "Which Jewish girl wrote a diary while hiding from the Nazis in Amsterdam?",
+    "options": [
+      "Florence Nightingale",
+      "Emily Davison",
+      "Rosa Parks",
+      "Anne Frank"
+    ],
+    "answer": "Anne Frank",
+    "explanation": "She hid for two years behind a bookcase with her family. Her father had the diary published after the war.",
+    "hint": "Her hiding place is now a museum.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-039",
+    "subject": "history",
+    "topic": "chronology",
+    "level": 4,
+    "question": "Put these in order, earliest first: First World War, Great Fire of London, Norman Conquest.",
+    "options": [
+      "Conquest, First World War, Fire",
+      "Conquest, Fire, First World War",
+      "First World War, Fire, Conquest",
+      "Fire, Conquest, First World War"
+    ],
+    "answer": "Conquest, Fire, First World War",
+    "explanation": "They were in 1066, 1666 and 1914.",
+    "hint": "The fire and the conquest were exactly 600 years apart.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l4-040",
+    "subject": "history",
+    "topic": "sources",
+    "level": 4,
+    "question": "You find a photo from 1940 of smiling people in a bombed street. What should a historian ask first?",
+    "options": [
+      "Is it in colour?",
+      "Is it the right way up?",
+      "Who took it, and why?",
+      "How much is it worth?"
+    ],
+    "answer": "Who took it, and why?",
+    "explanation": "The government wanted pictures that kept spirits up. That doesn't make it useless, but it matters.",
+    "hint": "Somebody chose to take it and print it.",
+    "checkBy": null
   }
 ]

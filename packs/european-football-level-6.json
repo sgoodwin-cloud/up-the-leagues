@@ -338,5 +338,345 @@
     "explanation": "He won the World Cup in 2006 but never won the Champions League.",
     "hint": "He's Italian and won the 2006 World Cup.",
     "checkBy": null
+  },
+  {
+    "id": "european-football-l6-021",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Who scored the only goal when Bayern Munich beat Paris Saint-Germain in the 2020 final?",
+    "options": [
+      "Thomas Müller",
+      "Robert Lewandowski",
+      "Serge Gnabry",
+      "Kingsley Coman"
+    ],
+    "answer": "Kingsley Coman",
+    "explanation": "He's from Paris and had come through PSG's own academy. No fans were there, because of Covid.",
+    "hint": "He was playing against his old club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-022",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Liverpool were 3-0 down in the 2005 final. Whose header started the comeback?",
+    "options": [
+      "Sami Hyypiä's",
+      "Vladimír Šmicer's",
+      "Steven Gerrard's",
+      "Xabi Alonso's"
+    ],
+    "answer": "Steven Gerrard's",
+    "explanation": "Šmicer and Alonso scored the next two. All three goals came within about six minutes.",
+    "hint": "He was the captain.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-023",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Who scored for AC Milan in the first minute of the 2005 final, aged 36?",
+    "options": [
+      "Kaká",
+      "Andriy Shevchenko",
+      "Hernán Crespo",
+      "Paolo Maldini"
+    ],
+    "answer": "Paolo Maldini",
+    "explanation": "It's still one of the fastest goals in any Champions League final. He was Milan's captain.",
+    "hint": "He spent his whole career at Milan, and his father had been captain too.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-024",
+    "subject": "european-football",
+    "topic": "records",
+    "level": 6,
+    "question": "Which Real Madrid striker held the Champions League goals record, with 71, before Messi and Ronaldo passed him?",
+    "options": [
+      "Raúl",
+      "Karim Benzema",
+      "Hugo Sánchez",
+      "Fernando Morientes"
+    ],
+    "answer": "Raúl",
+    "explanation": "He won it three times with Real Madrid, and scored his last goals in it for Schalke.",
+    "hint": "He's known by one name and wore number 7.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-025",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Ukrainian striker won the Ballon d'Or in 2004 with AC Milan?",
+    "options": [
+      "Oleksandr Zinchenko",
+      "Andriy Shevchenko",
+      "Serhiy Rebrov",
+      "Oleh Blokhin"
+    ],
+    "answer": "Andriy Shevchenko",
+    "explanation": "He scored the winning penalty in the 2003 Champions League final. He joined Chelsea in 2006.",
+    "hint": "He later had a hard time at Chelsea.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-026",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Juventus midfielder from the Czech Republic won the Ballon d'Or in 2003?",
+    "options": [
+      "Pavel Nedvěd",
+      "Karel Poborský",
+      "Tomáš Rosický",
+      "Patrik Berger"
+    ],
+    "answer": "Pavel Nedvěd",
+    "explanation": "He missed that year's Champions League final because of a yellow card in the semi-final, and cried on the pitch.",
+    "hint": "He had long blond hair.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-027",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Bulgarian won the Ballon d'Or in 1994 as a Barcelona player?",
+    "options": [
+      "Hristo Stoichkov",
+      "Dimitar Berbatov",
+      "Emil Kostadinov",
+      "Krasimir Balakov"
+    ],
+    "answer": "Hristo Stoichkov",
+    "explanation": "He was also joint top scorer at that summer's World Cup, where Bulgaria came fourth.",
+    "hint": "He was known for his left foot and his temper.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-028",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Italy captain won the Ballon d'Or in 2006, a rare win for a defender?",
+    "options": [
+      "Alessandro Nesta",
+      "Fabio Cannavaro",
+      "Paolo Maldini",
+      "Franco Baresi"
+    ],
+    "answer": "Fabio Cannavaro",
+    "explanation": "He'd just lifted the World Cup. He moved from Juventus to Real Madrid that summer.",
+    "hint": "He'd just lifted the World Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-029",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Liverpool striker won the Ballon d'Or in 2001?",
+    "options": [
+      "Emile Heskey",
+      "Robbie Fowler",
+      "Michael Owen",
+      "Ian Rush"
+    ],
+    "answer": "Michael Owen",
+    "explanation": "Liverpool won three cups that year. He was 22 and had just scored a hat-trick against Germany.",
+    "hint": "He scored a famous hat-trick against Germany that year.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-030",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which club from Cyprus reached the Champions League quarter-finals in 2012?",
+    "options": [
+      "APOEL",
+      "Anorthosis",
+      "Omonia",
+      "AEK Larnaca"
+    ],
+    "answer": "APOEL",
+    "explanation": "They knocked out Lyon on penalties, then lost to Real Madrid. No other Cypriot club has got that far.",
+    "hint": "They're from Nicosia, and they're known by their initials.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-031",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Romanian played for Real Madrid, Barcelona and Galatasaray, and was called the 'Maradona of the Carpathians'?",
+    "options": [
+      "Adrian Mutu",
+      "Gheorghe Hagi",
+      "Florin Răducioiu",
+      "Gheorghe Popescu"
+    ],
+    "answer": "Gheorghe Hagi",
+    "explanation": "The Carpathians are Romania's mountains. He won the UEFA Cup with Galatasaray in 2000.",
+    "hint": "His surname is four letters long.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-032",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Which Scottish club lost the 2008 UEFA Cup final in Manchester, where about 200,000 of their fans had gone?",
+    "options": [
+      "Rangers",
+      "Aberdeen",
+      "Hearts",
+      "Celtic"
+    ],
+    "answer": "Rangers",
+    "explanation": "Zenit St Petersburg beat them 2-0. Most of the fans had no ticket and watched on big screens.",
+    "hint": "They play at Ibrox.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-033",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Chelsea won the 2013 Europa League with a header in stoppage time. Who did they beat?",
+    "options": [
+      "Braga",
+      "Sevilla",
+      "Benfica",
+      "Porto"
+    ],
+    "answer": "Benfica",
+    "explanation": "Branislav Ivanović scored it. The losers were said to be cursed in European finals.",
+    "hint": "They're a Portuguese club with a famous 'curse'.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-034",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Which young Dutch team did Manchester United beat in the 2017 Europa League final?",
+    "options": [
+      "Feyenoord",
+      "Ajax",
+      "PSV Eindhoven",
+      "AZ Alkmaar"
+    ],
+    "answer": "Ajax",
+    "explanation": "Paul Pogba and Henrikh Mkhitaryan scored. It was played just two days after a bomb attack in Manchester.",
+    "hint": "They're from Amsterdam.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-035",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Chelsea won the 2019 Europa League final 4-1 in Baku. Which other English club did they beat?",
+    "options": [
+      "Arsenal",
+      "Tottenham Hotspur",
+      "Manchester United",
+      "Wolves"
+    ],
+    "answer": "Arsenal",
+    "explanation": "It was Eden Hazard's last match for Chelsea, and he scored twice.",
+    "hint": "They play in red and white.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-036",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "The 2021 Europa League final went to 11-10 on penalties. Which goalkeeper missed the last one?",
+    "options": [
+      "David de Gea",
+      "Gerónimo Rulli",
+      "Dean Henderson",
+      "Jordan Pickford"
+    ],
+    "answer": "David de Gea",
+    "explanation": "Every player on both teams took one, and all the others scored. Villarreal beat Manchester United.",
+    "hint": "He's Spanish, and played for Manchester United.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-037",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 6,
+    "question": "Which Italian club won the first Europa Conference League, in 2022, with José Mourinho in charge?",
+    "options": [
+      "Roma",
+      "Lazio",
+      "Fiorentina",
+      "Napoli"
+    ],
+    "answer": "Roma",
+    "explanation": "He became the first manager to win all three of UEFA's current club competitions. They beat Feyenoord 1-0.",
+    "hint": "They share a city with Lazio.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-038",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 6,
+    "question": "Saint-Étienne hit the woodwork twice in the 1976 European Cup final, and lost 1-0. What do their fans blame?",
+    "options": [
+      "The crossbar was too low",
+      "The pitch was frozen",
+      "The ball was flat",
+      "The goalposts were square"
+    ],
+    "answer": "The goalposts were square",
+    "explanation": "They think the shots would have gone in off round posts. The club's museum now has those posts on show.",
+    "hint": "Look at the shape of something.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-039",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Which club from a Basque town of about 27,000 people played in La Liga from 2014 to 2021?",
+    "options": [
+      "Eibar",
+      "Alavés",
+      "Getafe",
+      "Osasuna"
+    ],
+    "answer": "Eibar",
+    "explanation": "Fans from around the world bought shares to help them go up. Their ground held only about 8,000.",
+    "hint": "Their name is five letters long.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l6-040",
+    "subject": "european-football",
+    "topic": "matches",
+    "level": 6,
+    "question": "Celtic beat Barcelona 2-1 in 2012. Which 18-year-old substitute scored the winning goal?",
+    "options": [
+      "Callum McGregor",
+      "Tony Watt",
+      "Kieran Tierney",
+      "James Forrest"
+    ],
+    "answer": "Tony Watt",
+    "explanation": "Barcelona had nearly all of the ball. Singer Rod Stewart, a big Celtic fan, cried in the stands.",
+    "hint": "His surname is the same as a unit of power.",
+    "checkBy": null
   }
 ]

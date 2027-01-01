@@ -338,5 +338,345 @@
     "explanation": "'Malgré' means despite and 'avoir lieu' means to take place.",
     "hint": "'Malgré' means 'despite'.",
     "checkBy": null
+  },
+  {
+    "id": "french-l6-021",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Elle s'est cassé la jambe' mean?",
+    "options": [
+      "She hurt her arm",
+      "She washed her legs",
+      "She broke her leg",
+      "She crossed her legs"
+    ],
+    "answer": "She broke her leg",
+    "explanation": "French says 'she broke to herself the leg', not 'her leg'.",
+    "hint": "'Casser' means to break.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-022",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Les filles sont ___ au stade.' (The girls went to the stadium.)",
+    "options": [
+      "allé",
+      "allée",
+      "allées",
+      "allés"
+    ],
+    "answer": "allées",
+    "explanation": "With 'être', the ending matches who did it. Girls need an 'e', and more than one needs an 's'.",
+    "hint": "It has to be both feminine and plural.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-023",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Il n'a pas encore fini' mean?",
+    "options": [
+      "He has just finished",
+      "He'll never finish",
+      "He hasn't finished yet",
+      "He's finished again"
+    ],
+    "answer": "He hasn't finished yet",
+    "explanation": "'Encore' can mean again, but 'pas encore' means not yet.",
+    "hint": "'Pas encore' is two words with one meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-024",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'J'ai reçu un cadeau' mean?",
+    "options": [
+      "I opened a shop",
+      "I got a present",
+      "I gave a present",
+      "I wanted a present"
+    ],
+    "answer": "I got a present",
+    "explanation": "'Reçu' comes from 'recevoir', to receive.",
+    "hint": "'Reçu' looks a bit like 'received'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-025",
+    "subject": "french",
+    "topic": "future",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Nous ___ le temps demain.' (We'll have time tomorrow.)",
+    "options": [
+      "avions",
+      "serons",
+      "avons",
+      "aurons"
+    ],
+    "answer": "aurons",
+    "explanation": "It's the future of 'avoir'. 'Serons' means 'will be'.",
+    "hint": "It comes from 'avoir', not 'être'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-026",
+    "subject": "french",
+    "topic": "future",
+    "level": 6,
+    "question": "What does 'Je t'appellerai dès que possible' mean?",
+    "options": [
+      "I can't call you",
+      "I called you as soon as I could",
+      "I'll call you as soon as possible",
+      "I'll call you if I can"
+    ],
+    "answer": "I'll call you as soon as possible",
+    "explanation": "'Dès que' means as soon as, and '-erai' shows it's in the future.",
+    "hint": "'Dès que' means as soon as.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-027",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 6,
+    "question": "What does 'On devrait partir maintenant' mean?",
+    "options": [
+      "We could have left",
+      "We should leave now",
+      "We can't leave now",
+      "We have left now"
+    ],
+    "answer": "We should leave now",
+    "explanation": "'Devrait' is a softer form of 'doit'. It's should, not must.",
+    "hint": "'Devrait' comes from 'devoir'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-028",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 6,
+    "question": "What does 'Tu voudrais venir avec nous?' mean?",
+    "options": [
+      "Did you come with us?",
+      "Are you coming back with us?",
+      "Would you like to come with us?",
+      "Can we come with you?"
+    ],
+    "answer": "Would you like to come with us?",
+    "explanation": "'Voudrais' is the polite form of 'vouloir', to want.",
+    "hint": "You say 'je voudrais' when you order food.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-029",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "What does 'Je pense à toi' mean?",
+    "options": [
+      "I think you're right",
+      "I'm talking to you",
+      "I'm waiting for you",
+      "I'm thinking of you"
+    ],
+    "answer": "I'm thinking of you",
+    "explanation": "English uses 'of' or 'about', but French uses 'à' after 'penser'.",
+    "hint": "'Penser' gives us the English word 'pensive'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-030",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Je vais chez ___.' (I'm going to his house.)",
+    "options": [
+      "son",
+      "lui",
+      "il",
+      "le"
+    ],
+    "answer": "lui",
+    "explanation": "After a small word like 'chez' or 'avec', French uses 'lui' for him.",
+    "hint": "After 'chez', you can't use 'il'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-031",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "What does 'Il y en a trois' mean?",
+    "options": [
+      "He has three years",
+      "There's one left",
+      "It's three o'clock",
+      "There are three of them"
+    ],
+    "answer": "There are three of them",
+    "explanation": "'En' stands for the things you're talking about.",
+    "hint": "'En' stands for 'of them'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-032",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 6,
+    "question": "What does 'Je ne suis jamais allé en France' mean?",
+    "options": [
+      "I've never been to France",
+      "I don't live in France",
+      "I'm not going to France",
+      "I've been to France once"
+    ],
+    "answer": "I've never been to France",
+    "explanation": "'Ne ... jamais' goes round the 'suis', and then comes 'allé'.",
+    "hint": "'Jamais' is the key word.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-033",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 6,
+    "question": "What does 'Il ne joue plus au tennis' mean?",
+    "options": [
+      "He has never played tennis",
+      "He plays more tennis",
+      "He doesn't play tennis any more",
+      "He doesn't like tennis"
+    ],
+    "answer": "He doesn't play tennis any more",
+    "explanation": "'Plus' can mean more, but 'ne ... plus' means not any more.",
+    "hint": "He used to, but something has changed.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-034",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 6,
+    "question": "What does 'aussi grand que son père' mean?",
+    "options": [
+      "His father is tall too",
+      "As tall as his father",
+      "Taller than his father",
+      "Less tall than his father"
+    ],
+    "answer": "As tall as his father",
+    "explanation": "'Plus' is more, 'moins' is less and 'aussi ... que' is as ... as.",
+    "hint": "They're the same height.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-035",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 6,
+    "question": "Which word completes the sentence? '___ maison est à toi?' (Which house is yours?)",
+    "options": [
+      "Quel",
+      "Qui",
+      "Quoi",
+      "Quelle"
+    ],
+    "answer": "Quelle",
+    "explanation": "'Maison' is feminine, so 'quel' becomes 'quelle'.",
+    "hint": "'Maison' is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-036",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 6,
+    "question": "What does 'Elle est très gentille' mean?",
+    "options": [
+      "She's very quiet",
+      "She's very kind",
+      "She's very rich",
+      "She's very gentle with her hands"
+    ],
+    "answer": "She's very kind",
+    "explanation": "'Gentil' means kind or nice. Gentle is 'doux'.",
+    "hint": "It looks like 'gentle' but means something slightly different.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-037",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 6,
+    "question": "What does 'J'ai rencontré un chanteur célèbre' mean?",
+    "options": [
+      "I met a famous singer",
+      "I heard a loud singer",
+      "I found a happy song",
+      "I counted the singers"
+    ],
+    "answer": "I met a famous singer",
+    "explanation": "'Rencontrer' is to meet by chance or for the first time. 'Célèbre' means famous.",
+    "hint": "'Célèbre' is like 'celebrity'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-038",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 6,
+    "question": "What does 'Ça m'est égal' mean?",
+    "options": [
+      "It's the same size",
+      "I'm equal to you",
+      "I don't mind",
+      "That's mine"
+    ],
+    "answer": "I don't mind",
+    "explanation": "'Égal' means equal, so all the choices are the same to you.",
+    "hint": "All the choices are equal to you.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-039",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 6,
+    "question": "A French person says 'J'ai un trou de mémoire'. What has happened?",
+    "options": [
+      "They've hurt their head",
+      "They've dug a hole",
+      "They've forgotten something",
+      "They've remembered something"
+    ],
+    "answer": "They've forgotten something",
+    "explanation": "'Un trou' is a hole, so it's a hole in the memory.",
+    "hint": "'Un trou' is a hole.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l6-040",
+    "subject": "french",
+    "topic": "reading",
+    "level": 6,
+    "question": "'Avant de sortir, il a éteint la lumière.' What did he do?",
+    "options": [
+      "Turned on the light and came in",
+      "Went out because it was dark",
+      "Left the light on all night",
+      "Turned off the light before going out"
+    ],
+    "answer": "Turned off the light before going out",
+    "explanation": "'Avant de' means before, and 'éteindre' is to turn off. 'Allumer' is to turn on.",
+    "hint": "'Lumière' means light.",
+    "checkBy": null
   }
 ]

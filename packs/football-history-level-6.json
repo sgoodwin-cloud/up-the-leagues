@@ -338,5 +338,345 @@
     "explanation": "He went from Sunderland to Middlesbrough. People thought it was a shocking amount.",
     "hint": "His surname means 'ordinary'.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l6-021",
+    "subject": "football-history",
+    "topic": "money",
+    "level": 6,
+    "question": "What did Liverpool do in 1979, a first for a top English club?",
+    "options": [
+      "Built a hotel at the ground",
+      "Put a sponsor's name on their shirts",
+      "Signed a player from Brazil",
+      "Sold tickets by phone"
+    ],
+    "answer": "Put a sponsor's name on their shirts",
+    "explanation": "The sponsor was Hitachi, a Japanese company. At first they weren't allowed to wear it on TV.",
+    "hint": "It had the word 'Hitachi' on it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-022",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 6,
+    "question": "Hereford shocked Newcastle in 1972. Who scored the famous long-range goal on a muddy pitch?",
+    "options": [
+      "Ronnie Radford",
+      "Malcolm Macdonald",
+      "Ricky George",
+      "Dixie McNeil"
+    ],
+    "answer": "Ronnie Radford",
+    "explanation": "He was a carpenter as well as a footballer. Hundreds of boys in parkas ran on to the pitch.",
+    "hint": "His first name and surname start with the same letter.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-023",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 6,
+    "question": "Which ground is the oldest in the world still used for professional football matches?",
+    "options": [
+      "Goodison Park",
+      "Stamford Bridge",
+      "Deepdale",
+      "Bramall Lane"
+    ],
+    "answer": "Bramall Lane",
+    "explanation": "It began as a cricket ground in 1855, and football was first played there in 1862.",
+    "hint": "It's in Sheffield.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-024",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 6,
+    "question": "Red and yellow cards came to English league football in 1976. What happened in 1981?",
+    "options": [
+      "They were given to managers too",
+      "They changed to blue and green",
+      "Players could ask for them",
+      "They were scrapped for six years"
+    ],
+    "answer": "They were scrapped for six years",
+    "explanation": "The FA thought referees were waving them about too much. They came back in 1987.",
+    "hint": "Referees had been showing too many.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-025",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 6,
+    "question": "Arsenal led 2-0 with five minutes left in the 1979 FA Cup final, but it was soon 2-2. Who scored their late winner?",
+    "options": [
+      "Frank Stapleton",
+      "Alan Sunderland",
+      "Liam Brady",
+      "Pat Jennings"
+    ],
+    "answer": "Alan Sunderland",
+    "explanation": "It's called the 'five-minute final'. Manchester United had just scored twice in two minutes.",
+    "hint": "His surname is also a football club.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-026",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 6,
+    "question": "Which Sunderland goalkeeper made an amazing double save in the 1973 FA Cup final?",
+    "options": [
+      "Gordon Banks",
+      "Jim Montgomery",
+      "Peter Shilton",
+      "Pat Jennings"
+    ],
+    "answer": "Jim Montgomery",
+    "explanation": "Peter Lorimer thought he'd scored for Leeds from close in, and so did the TV commentator.",
+    "hint": "He shares a surname with a famous British general.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-027",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 6,
+    "question": "What odd thing did Manchester City's Tommy Hutchison do in the 1981 FA Cup final?",
+    "options": [
+      "Got married at half-time",
+      "Wore odd boots",
+      "Played in goal",
+      "Scored for both teams"
+    ],
+    "answer": "Scored for both teams",
+    "explanation": "He headed City in front, then a free kick went in off his shoulder. Tottenham won the replay.",
+    "hint": "Both sides were grateful to him.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-028",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Carlisle needed a goal in the last minute of 1998/99 to stay in the Football League. Who scored it?",
+    "options": [
+      "A defender, with an own goal",
+      "Their goalkeeper, Jimmy Glass",
+      "Their 50-year-old manager",
+      "A fan who ran on"
+    ],
+    "answer": "Their goalkeeper, Jimmy Glass",
+    "explanation": "He was only on loan. It was his third and last match for them, and his boot is now in a museum.",
+    "hint": "He wasn't meant to be in the other team's penalty area.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-029",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 6,
+    "question": "In 1974 Denis Law scored a backheel for Manchester City. Why didn't he celebrate?",
+    "options": [
+      "He'd hurt his foot",
+      "It was against his old club, Manchester United",
+      "It was an own goal",
+      "He thought it was offside"
+    ],
+    "answer": "It was against his old club, Manchester United",
+    "explanation": "United went down that day. They would have gone down anyway, because of other results.",
+    "hint": "He'd been a hero somewhere else.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-030",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 6,
+    "question": "How did Pelé score what he counted as his 1,000th goal, in 1969?",
+    "options": [
+      "With his hand",
+      "With an overhead kick",
+      "From the halfway line",
+      "With a penalty"
+    ],
+    "answer": "With a penalty",
+    "explanation": "It was for Santos at the Maracanã in Rio. Fans ran on and the match stopped for a long time.",
+    "hint": "The ball was still when he kicked it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-031",
+    "subject": "football-history",
+    "topic": "women",
+    "level": 6,
+    "question": "Which club won the first Women's FA Cup final, in 1971?",
+    "options": [
+      "Doncaster Belles",
+      "Arsenal",
+      "Southampton",
+      "Fulham"
+    ],
+    "answer": "Southampton",
+    "explanation": "They beat Stewarton Thistle 4-1, and won it eight times in the first eleven years.",
+    "hint": "They're from the south coast.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-032",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 6,
+    "question": "Which West Brom winger was the first Englishman to be bought by Real Madrid, in 1979?",
+    "options": [
+      "Cyrille Regis",
+      "Trevor Francis",
+      "Laurie Cunningham",
+      "Steve McManaman"
+    ],
+    "answer": "Laurie Cunningham",
+    "explanation": "He was so good at Barcelona's ground that even the home fans clapped him. He died in a car crash aged 33.",
+    "hint": "He was one of West Brom's 'Three Degrees'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-033",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 6,
+    "question": "Cyrille Regis, Laurie Cunningham and Brendon Batson were nicknamed the 'Three Degrees'. Which club were they at?",
+    "options": [
+      "West Bromwich Albion",
+      "Aston Villa",
+      "Birmingham City",
+      "Coventry City"
+    ],
+    "answer": "West Bromwich Albion",
+    "explanation": "At the time it was rare to see three Black players in one team, and they had to face awful racism.",
+    "hint": "They play at the Hawthorns.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-034",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 6,
+    "question": "Why were people so cross when Don Revie stopped being England manager in 1977?",
+    "options": [
+      "He hadn't won a single match",
+      "He went to manage Scotland instead",
+      "He'd walked out during a match",
+      "He left for a highly paid job abroad"
+    ],
+    "answer": "He left for a highly paid job abroad",
+    "explanation": "He told a newspaper before he told the FA. He went to manage the United Arab Emirates.",
+    "hint": "Money had a lot to do with it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-035",
+    "subject": "football-history",
+    "topic": "records",
+    "level": 6,
+    "question": "Nottingham Forest went a whole year without losing a league match, from 1977 to 1978. How many matches was that?",
+    "options": [
+      "42",
+      "21",
+      "30",
+      "55"
+    ],
+    "answer": "42",
+    "explanation": "It was a record for the top division until Arsenal broke it in 2004. Brian Clough was the manager.",
+    "hint": "It's as many as a full season had then.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-036",
+    "subject": "football-history",
+    "topic": "internationals",
+    "level": 6,
+    "question": "England beat the world champions, Italy, 3-2 in 1934 in a very rough match. What is it called?",
+    "options": [
+      "The Italian Job",
+      "The Battle of Highbury",
+      "The Miracle of Rome",
+      "The War of Wembley"
+    ],
+    "answer": "The Battle of Highbury",
+    "explanation": "Seven of the England team were Arsenal players. Italy played most of the match with ten men.",
+    "hint": "It was played at Arsenal's ground.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-037",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 6,
+    "question": "What happened to Alfredo Di Stéfano in Venezuela in 1963?",
+    "options": [
+      "He got lost in the jungle",
+      "He scored ten goals",
+      "He became president",
+      "He was kidnapped"
+    ],
+    "answer": "He was kidnapped",
+    "explanation": "A rebel group did it to get publicity. They let him go unhurt three days later.",
+    "hint": "It was a crime, but he was soon safe.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-038",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Why did Don Revie change Leeds United's kit to all white in the 1960s?",
+    "options": [
+      "Yorkshire's flag is white",
+      "To be like Real Madrid",
+      "The old shirts had been stolen",
+      "White was the cheapest"
+    ],
+    "answer": "To be like Real Madrid",
+    "explanation": "Leeds were in the Second Division when he took over. They went on to win the league twice.",
+    "hint": "He wanted to copy the best team in Europe.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-039",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 6,
+    "question": "Arsenal moved across London to Highbury in 1913. Which club complained, because it was so near them?",
+    "options": [
+      "West Ham United",
+      "Chelsea",
+      "Fulham",
+      "Tottenham Hotspur"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "It was the start of a big rivalry. Arsenal took their place in the top division six years later.",
+    "hint": "They've been rivals ever since.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l6-040",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 6,
+    "question": "What was unusual about the Brazilian dribbling star Garrincha's legs?",
+    "options": [
+      "They were a metre and a half long",
+      "They were very hairy",
+      "They were bent, and one was shorter",
+      "One was made of wood"
+    ],
+    "answer": "They were bent, and one was shorter",
+    "explanation": "Doctors thought he'd never play sport. Brazil never lost when he and Pelé played together.",
+    "hint": "Doctors didn't think he'd be able to play.",
+    "checkBy": null
   }
 ]

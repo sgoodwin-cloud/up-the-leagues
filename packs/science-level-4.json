@@ -519,5 +519,345 @@
     "explanation": "Granite and basalt are both igneous. The name comes from the Latin word for fire.",
     "hint": "Think of a volcano.",
     "checkBy": null
+  },
+  {
+    "id": "science-l4-031",
+    "subject": "science",
+    "topic": "cells",
+    "level": 4,
+    "question": "Which part of a plant cell is full of watery sap and helps to keep the cell firm?",
+    "options": [
+      "The ribosome",
+      "The nucleus",
+      "The cell membrane",
+      "The vacuole"
+    ],
+    "answer": "The vacuole",
+    "explanation": "When a plant runs short of water its vacuoles shrink, and it wilts.",
+    "hint": "It takes up a lot of space in the middle of the cell.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-032",
+    "subject": "science",
+    "topic": "cells",
+    "level": 4,
+    "question": "Why does a sperm cell have a tail?",
+    "options": [
+      "To store food",
+      "To swim to the egg",
+      "To stick to other sperm",
+      "To carry oxygen"
+    ],
+    "answer": "To swim to the egg",
+    "explanation": "It's a specialised cell, which means its shape suits its job.",
+    "hint": "Think about where it has to go.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-033",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 4,
+    "question": "What joins your muscles to your bones?",
+    "options": [
+      "Nerves",
+      "Veins",
+      "Tendons",
+      "Ligaments"
+    ],
+    "answer": "Tendons",
+    "explanation": "Ligaments are different. They join one bone to another.",
+    "hint": "The Achilles is a famous one, at the back of your ankle.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-034",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 4,
+    "question": "When your biceps pulls your forearm up, what does your triceps do?",
+    "options": [
+      "Pulls even harder",
+      "Relaxes",
+      "Pushes the arm up",
+      "Gets shorter"
+    ],
+    "answer": "Relaxes",
+    "explanation": "Muscles can only pull, so they work in pairs. To straighten your arm, they swap jobs.",
+    "hint": "The two muscles work against each other.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-035",
+    "subject": "science",
+    "topic": "diet",
+    "level": 4,
+    "question": "Which food group does your body need most for growth and repair?",
+    "options": [
+      "Fat",
+      "Fibre",
+      "Protein",
+      "Sugar"
+    ],
+    "answer": "Protein",
+    "explanation": "Meat, fish, eggs, beans and nuts are all good sources.",
+    "hint": "You get it from eggs, fish and beans.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-036",
+    "subject": "science",
+    "topic": "plants",
+    "level": 4,
+    "question": "What does a flower's stamen make?",
+    "options": [
+      "Seeds",
+      "Petals",
+      "Pollen",
+      "Nectar"
+    ],
+    "answer": "Pollen",
+    "explanation": "The stamens are the male parts. The female part, which holds the egg cells, is called the carpel.",
+    "hint": "Bees carry it from flower to flower.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-037",
+    "subject": "science",
+    "topic": "plants",
+    "level": 4,
+    "question": "Dandelion seeds have light, fluffy tops. How does this help the plant?",
+    "options": [
+      "Animals can't eat them",
+      "The wind carries the seeds away",
+      "They soak up sunlight",
+      "They keep the seeds warm"
+    ],
+    "answer": "The wind carries the seeds away",
+    "explanation": "Seeds that land far away don't have to compete with the parent plant for light and water.",
+    "hint": "Have you ever blown on one?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-038",
+    "subject": "science",
+    "topic": "food-webs",
+    "level": 4,
+    "question": "What do decomposers, such as fungi and bacteria, do?",
+    "options": [
+      "Hunt other animals",
+      "Break down dead things",
+      "Spread seeds",
+      "Make food from sunlight"
+    ],
+    "answer": "Break down dead things",
+    "explanation": "They put nutrients back into the soil, so plants can use them again.",
+    "hint": "They're nature's recyclers.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-039",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 4,
+    "question": "Which is the lightest element of all?",
+    "options": [
+      "Carbon",
+      "Hydrogen",
+      "Oxygen",
+      "Helium"
+    ],
+    "answer": "Hydrogen",
+    "explanation": "It's also the most common element in the universe. Each of its atoms has just one proton.",
+    "hint": "It's first in the periodic table.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-040",
+    "subject": "science",
+    "topic": "changes",
+    "level": 4,
+    "question": "What is it called when a solid turns straight into a gas, like dry ice does?",
+    "options": [
+      "Evaporation",
+      "Filtration",
+      "Condensation",
+      "Sublimation"
+    ],
+    "answer": "Sublimation",
+    "explanation": "Dry ice is frozen carbon dioxide. It never melts into a puddle, which is why it's called dry.",
+    "hint": "It skips being a liquid.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-041",
+    "subject": "science",
+    "topic": "separating-mixtures",
+    "level": 4,
+    "question": "You add sugar to tea until no more will dissolve. What sort of solution is it?",
+    "options": [
+      "Diluted",
+      "Neutral",
+      "Saturated",
+      "Distilled"
+    ],
+    "answer": "Saturated",
+    "explanation": "If you heated the tea, you could usually dissolve even more sugar in it.",
+    "hint": "The word means 'completely full'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-042",
+    "subject": "science",
+    "topic": "chemical-changes",
+    "level": 4,
+    "question": "What three things does a fire need to keep burning?",
+    "options": [
+      "Wood, paper and matches",
+      "Fuel, smoke and light",
+      "Fuel, heat and oxygen",
+      "Heat, water and air"
+    ],
+    "answer": "Fuel, heat and oxygen",
+    "explanation": "This is called the fire triangle. Take away any one of them and the fire goes out.",
+    "hint": "A fire blanket works by taking one of them away.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-043",
+    "subject": "science",
+    "topic": "acids",
+    "level": 4,
+    "question": "Lemon juice, vinegar and stomach juice have something in common. What is it?",
+    "options": [
+      "They're all neutral",
+      "They're all alkalis",
+      "They're all pure",
+      "They're all acids"
+    ],
+    "answer": "They're all acids",
+    "explanation": "They all have a pH below 7. Lemon juice has citric acid in it.",
+    "hint": "Think about the sour taste of the first two.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-044",
+    "subject": "science",
+    "topic": "rocks",
+    "level": 4,
+    "question": "Limestone is often full of fossils. What sort of rock is it?",
+    "options": [
+      "Volcanic",
+      "Igneous",
+      "Metamorphic",
+      "Sedimentary"
+    ],
+    "answer": "Sedimentary",
+    "explanation": "It formed in layers on the sea bed, often from the shells of sea creatures.",
+    "hint": "It was laid down in layers.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-045",
+    "subject": "science",
+    "topic": "forces",
+    "level": 4,
+    "question": "What is the force called that slows down a boat moving through water?",
+    "options": [
+      "Drag",
+      "Weight",
+      "Upthrust",
+      "Magnetism"
+    ],
+    "answer": "Drag",
+    "explanation": "It's also called water resistance. Smooth, pointed shapes cut it down.",
+    "hint": "Streamlined shapes make it smaller.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-046",
+    "subject": "science",
+    "topic": "forces",
+    "level": 4,
+    "question": "A spring has a 2 N weight on it and stretches by 3 cm. How far will it stretch with 6 N?",
+    "options": [
+      "9 cm",
+      "6 cm",
+      "12 cm",
+      "7 cm"
+    ],
+    "answer": "9 cm",
+    "explanation": "Three times the force gives three times the stretch, as long as the spring isn't damaged.",
+    "hint": "How many times bigger is the force?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-047",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 4,
+    "question": "Which of these happens when you rub a balloon on your jumper?",
+    "options": [
+      "New atoms are made",
+      "Electrons move from one to the other",
+      "Magnets form in the rubber",
+      "The air inside heats up"
+    ],
+    "answer": "Electrons move from one to the other",
+    "explanation": "This leaves the balloon charged, so it can stick to a wall. It's called static electricity.",
+    "hint": "Tiny charged particles get rubbed off.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-048",
+    "subject": "science",
+    "topic": "magnets",
+    "level": 4,
+    "question": "Why does a compass needle point north?",
+    "options": [
+      "The Earth acts like a giant magnet",
+      "The North Pole is cold",
+      "The Sun pulls it",
+      "The needle is heavier at one end"
+    ],
+    "answer": "The Earth acts like a giant magnet",
+    "explanation": "The Earth has a magnetic field, made by moving liquid iron deep inside it.",
+    "hint": "The needle is a small magnet. What is pulling on it?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-049",
+    "subject": "science",
+    "topic": "sound",
+    "level": 4,
+    "question": "Bats find insects in the dark by making very high squeaks. What do they listen for?",
+    "options": [
+      "The wind",
+      "The insects' heartbeats",
+      "The echoes",
+      "Other bats"
+    ],
+    "answer": "The echoes",
+    "explanation": "This is called echolocation. Dolphins do it too.",
+    "hint": "The sound bounces off the insect.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l4-050",
+    "subject": "science",
+    "topic": "space",
+    "level": 4,
+    "question": "What is it called when the Moon passes in front of the Sun and blocks its light?",
+    "options": [
+      "A solar eclipse",
+      "A meteor shower",
+      "A lunar eclipse",
+      "A full Moon"
+    ],
+    "answer": "A solar eclipse",
+    "explanation": "In a lunar eclipse, it's the Earth that gets in the way, and the Moon goes dark.",
+    "hint": "'Solar' is to do with the Sun.",
+    "checkBy": null
   }
 ]

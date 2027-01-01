@@ -338,5 +338,345 @@
     "explanation": "Dracula and Frankenstein are both famous examples.",
     "hint": "Dracula is one.",
     "checkBy": null
+  },
+  {
+    "id": "english-l6-021",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 6,
+    "question": "Which sentence uses a colon to explain something?",
+    "options": [
+      "She had one: aim to win.",
+      "She had: one aim to win.",
+      "She had one aim: to win.",
+      "She: had one aim to win."
+    ],
+    "answer": "She had one aim: to win.",
+    "explanation": "The part before the colon is a full sentence. What follows explains it.",
+    "hint": "What comes before it should be able to stand alone.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-022",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 6,
+    "question": "Which sentence uses inverted commas correctly?",
+    "options": [
+      "\"Where are you?\" she asked.",
+      "\"Where are you\"? she asked.",
+      "\"Where are you? she asked.\"",
+      "Where are you? \"she asked.\""
+    ],
+    "answer": "\"Where are you?\" she asked.",
+    "explanation": "The question mark belongs to the words she says, so it goes inside.",
+    "hint": "Which words does she actually say?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-023",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 6,
+    "question": "Which sentence has a verb that agrees with its subject?",
+    "options": [
+      "The box of chocolates are open.",
+      "The boxes of chocolate is open.",
+      "The chocolates in the box is open.",
+      "The box of chocolates is open."
+    ],
+    "answer": "The box of chocolates is open.",
+    "explanation": "The subject is 'box', which is single. Ignore the words between the subject and the verb.",
+    "hint": "What is open, the box or the chocolates?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-024",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 6,
+    "question": "Which sentence uses 'who's' or 'whose' correctly?",
+    "options": [
+      "Whose coming to the party?",
+      "Who's bag did you take?",
+      "Who's coat is this?",
+      "Whose coat is this?"
+    ],
+    "answer": "Whose coat is this?",
+    "explanation": "'Whose' asks who owns something. 'Who's' is short for 'who is' or 'who has'.",
+    "hint": "Try swapping in 'who is'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-025",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 6,
+    "question": "What does the modal verb show in 'It might snow'?",
+    "options": [
+      "It has already happened",
+      "It's definitely going to happen",
+      "It's possible, but not certain",
+      "It isn't allowed"
+    ],
+    "answer": "It's possible, but not certain",
+    "explanation": "Modal verbs show how likely something is. 'Will' is much stronger than 'might'.",
+    "hint": "How sure is the speaker?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-026",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 6,
+    "question": "Which sentence is in the past continuous tense?",
+    "options": [
+      "They play outside.",
+      "They have played outside.",
+      "They were playing outside.",
+      "They played outside."
+    ],
+    "answer": "They were playing outside.",
+    "explanation": "It uses 'was' or 'were' and an '-ing' verb. It shows that something was still going on.",
+    "hint": "It describes something that was still going on.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-027",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "Which word is closest in meaning to 'melancholy'?",
+    "options": [
+      "Lazy",
+      "Hungry",
+      "Sad",
+      "Excited"
+    ],
+    "answer": "Sad",
+    "explanation": "Doctors long ago blamed it on too much 'black bile' in the body, and that's what the word means in Greek.",
+    "hint": "It's how a gloomy, rainy Sunday might make you feel.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-028",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "A politician's answer is 'vague'. What is wrong with it?",
+    "options": [
+      "It's rude",
+      "It isn't clear or exact",
+      "It's in another language",
+      "It's too long"
+    ],
+    "answer": "It isn't clear or exact",
+    "explanation": "'They said they'd look into it soon' is a vague answer. When is soon?",
+    "hint": "You still don't really know what they mean.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-029",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "Which word means 'having more than enough of something'?",
+    "options": [
+      "Adequate",
+      "Scarce",
+      "Absent",
+      "Abundant"
+    ],
+    "answer": "Abundant",
+    "explanation": "'Scarce' is nearly the opposite, and 'adequate' means just enough.",
+    "hint": "There's plenty of it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-030",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "What does the root 'mal' mean in 'malfunction' and 'malnourished'?",
+    "options": [
+      "Big",
+      "New",
+      "Male",
+      "Bad"
+    ],
+    "answer": "Bad",
+    "explanation": "It comes from Latin. 'Bene', meaning good, is its opposite.",
+    "hint": "It's the opposite of 'bene'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-031",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 6,
+    "question": "'All the world's a stage' goes on to call people 'players' with 'exits' and 'entrances'. What is this?",
+    "options": [
+      "A rhetorical question",
+      "A simile",
+      "Onomatopoeia",
+      "An extended metaphor"
+    ],
+    "answer": "An extended metaphor",
+    "explanation": "The comparison carries on for many lines. It's from Shakespeare's As You Like It.",
+    "hint": "One comparison keeps on going.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-032",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 6,
+    "question": "'The dove brought an end to the war.' What does a dove often stand for?",
+    "options": [
+      "Death",
+      "Anger",
+      "Luck",
+      "Peace"
+    ],
+    "answer": "Peace",
+    "explanation": "This is symbolism. In the Bible story of Noah, a dove brings back an olive leaf.",
+    "hint": "In the Bible, one brings Noah an olive leaf.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-033",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 6,
+    "question": "'The rain in Spain stays mainly in the plain.' Which technique repeats the vowel sound?",
+    "options": [
+      "Bathos",
+      "Irony",
+      "Assonance",
+      "Sibilance"
+    ],
+    "answer": "Assonance",
+    "explanation": "The 'ai' sound comes back again and again. Repeating consonants at the start of words is alliteration.",
+    "hint": "It isn't alliteration, which is about the first letters.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-034",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 6,
+    "question": "What is a 'flashback'?",
+    "options": [
+      "A scene set before the main story",
+      "The last page of a book",
+      "A sudden loud noise",
+      "A scene set in the future"
+    ],
+    "answer": "A scene set before the main story",
+    "explanation": "It often explains why a character acts as they do.",
+    "hint": "Which way in time does it jump?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-035",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 6,
+    "question": "What do we call the main character of a story?",
+    "options": [
+      "The protagonist",
+      "The author",
+      "The antagonist",
+      "The narrator"
+    ],
+    "answer": "The protagonist",
+    "explanation": "The antagonist is the one who works against them, such as a villain.",
+    "hint": "The antagonist is the one they're up against.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-036",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 6,
+    "question": "What is a 'ballad'?",
+    "options": [
+      "A list of rhymes",
+      "A poem or song that tells a story",
+      "A poem about a flower",
+      "A speech in a play"
+    ],
+    "answer": "A poem or song that tells a story",
+    "explanation": "Many were sung for centuries before anyone wrote them down. The Rime of the Ancient Mariner is a famous later one.",
+    "hint": "Sailors and travelling singers used to perform them.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-037",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 6,
+    "question": "In Macbeth, whose ghost appears at the feast?",
+    "options": [
+      "Banquo's",
+      "Macduff's",
+      "Duncan's",
+      "Lady Macbeth's"
+    ],
+    "answer": "Banquo's",
+    "explanation": "Only Macbeth can see it. He had his friend killed because the witches said Banquo's children would be kings.",
+    "hint": "He was Macbeth's friend.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-038",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 6,
+    "question": "What was the name of the open-air theatre in London where many of Shakespeare's plays were first put on?",
+    "options": [
+      "The Palladium",
+      "The Globe",
+      "The Old Vic",
+      "The Rose Bowl"
+    ],
+    "answer": "The Globe",
+    "explanation": "It burned down in 1613 when a stage cannon set fire to the roof. A copy of it stands nearby today.",
+    "hint": "It has the same name as a model of the Earth.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-039",
+    "subject": "english",
+    "topic": "literature",
+    "level": 6,
+    "question": "In A Christmas Carol, what is Scrooge's favourite word for anything he dislikes?",
+    "options": [
+      "Blimey",
+      "Nonsense",
+      "Rubbish",
+      "Humbug"
+    ],
+    "answer": "Humbug",
+    "explanation": "'Bah! Humbug!' is what he says about Christmas. It means a trick or nonsense.",
+    "hint": "It's also a stripy mint sweet.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l6-040",
+    "subject": "english",
+    "topic": "literature",
+    "level": 6,
+    "question": "In Animal Farm, which animals take charge after the farmer is thrown out?",
+    "options": [
+      "The pigs",
+      "The horses",
+      "The dogs",
+      "The sheep"
+    ],
+    "answer": "The pigs",
+    "explanation": "They end up acting just like the humans. 'All animals are equal, but some animals are more equal than others.'",
+    "hint": "Their leader is called Napoleon.",
+    "checkBy": null
   }
 ]

@@ -838,5 +838,565 @@
       "explanation": "15 + 11 counts the 4 twice, so 22 have at least one. 28 - 22 = 6."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l4-031",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 4,
+    "question": "A shirt costs £24 in a sale with 1/4 off. What was the full price?",
+    "options": [
+      "£30",
+      "£32",
+      "£96",
+      "£28"
+    ],
+    "answer": "£32",
+    "explanation": "£24 is 3/4 of the full price. So 1/4 is £8, and the whole price is £32.",
+    "hint": "What fraction of the price is left after 1/4 comes off?",
+    "variant": {
+      "question": "A bag costs £30 in a sale with 1/3 off. What was the full price?",
+      "options": [
+        "£40",
+        "£35",
+        "£45",
+        "£90"
+      ],
+      "answer": "£45",
+      "explanation": "£30 is 2/3 of the full price. So 1/3 is £15, and the whole price is £45."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-032",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 4,
+    "question": "What is 0.35 as a fraction in its simplest form?",
+    "options": [
+      "7/20",
+      "35/10",
+      "7/25",
+      "3/5"
+    ],
+    "answer": "7/20",
+    "explanation": "0.35 is 35/100. Divide the top and bottom by 5.",
+    "hint": "Start with a fraction out of 100.",
+    "variant": {
+      "question": "What is 0.45 as a fraction in its simplest form?",
+      "options": [
+        "45/10",
+        "9/25",
+        "9/20",
+        "4/5"
+      ],
+      "answer": "9/20",
+      "explanation": "0.45 is 45/100. Divide the top and bottom by 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-033",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 4,
+    "question": "Solve x ÷ 4 + 3 = 8.",
+    "options": [
+      "x = 20",
+      "x = 29",
+      "x = 44",
+      "x = 5"
+    ],
+    "answer": "x = 20",
+    "explanation": "Take 3 from both sides to get x ÷ 4 = 5. Then multiply both sides by 4.",
+    "hint": "Undo the + 3 first.",
+    "variant": {
+      "question": "Solve x ÷ 3 - 2 = 5.",
+      "options": [
+        "x = 7",
+        "x = 21",
+        "x = 9",
+        "x = 13"
+      ],
+      "answer": "x = 21",
+      "explanation": "Add 2 to both sides to get x ÷ 3 = 7. Then multiply both sides by 3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-034",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 4,
+    "question": "What is the nth term of 20, 17, 14, 11, ...?",
+    "options": [
+      "3n + 17",
+      "20 - 3n",
+      "17 + 3n",
+      "23 - 3n"
+    ],
+    "answer": "23 - 3n",
+    "explanation": "It goes down by 3 each time, so it has -3n in it. When n = 1, 23 - 3 = 20.",
+    "hint": "It goes down, so what happens to n?",
+    "variant": {
+      "question": "What is the nth term of 30, 26, 22, 18, ...?",
+      "options": [
+        "4n + 26",
+        "34 - 4n",
+        "26 + 4n",
+        "30 - 4n"
+      ],
+      "answer": "34 - 4n",
+      "explanation": "It goes down by 4 each time, so it has -4n in it. When n = 1, 34 - 4 = 30."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-035",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 4,
+    "question": "What's the smaller angle between a clock's hands at 4 o'clock?",
+    "options": [
+      "120°",
+      "140°",
+      "100°",
+      "90°"
+    ],
+    "answer": "120°",
+    "explanation": "There are 360° all the way round and 12 hours, so each hour is 30°. 4 x 30° = 120°.",
+    "hint": "How many degrees is it from one number to the next?",
+    "variant": {
+      "question": "What's the smaller angle between a clock's hands at 5 o'clock?",
+      "options": [
+        "100°",
+        "125°",
+        "130°",
+        "150°"
+      ],
+      "answer": "150°",
+      "explanation": "There are 360° all the way round and 12 hours, so each hour is 30°. 5 x 30° = 150°."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-036",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 4,
+    "question": "One angle in an isosceles triangle is 100°. How big is each of the other two?",
+    "options": [
+      "100°",
+      "80°",
+      "50°",
+      "40°"
+    ],
+    "answer": "40°",
+    "explanation": "There are 80° left to share. There isn't room for a second 100° angle, so the other two are the equal pair.",
+    "hint": "The three angles add up to 180°.",
+    "variant": {
+      "question": "One angle in an isosceles triangle is 120°. How big is each of the other two?",
+      "options": [
+        "120°",
+        "40°",
+        "30°",
+        "60°"
+      ],
+      "answer": "30°",
+      "explanation": "There are 60° left to share. There isn't room for a second 120° angle, so the other two are the equal pair."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-037",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 4,
+    "question": "What is 5/6 - 1/4?",
+    "options": [
+      "5/12",
+      "7/12",
+      "1/3",
+      "4/2"
+    ],
+    "answer": "7/12",
+    "explanation": "Turn both into twelfths: 10/12 - 3/12 = 7/12.",
+    "hint": "Which number do 6 and 4 both go into?",
+    "variant": {
+      "question": "What is 3/4 - 2/5?",
+      "options": [
+        "1/20",
+        "1/9",
+        "7/20",
+        "1/4"
+      ],
+      "answer": "7/20",
+      "explanation": "Turn both into twentieths: 15/20 - 8/20 = 7/20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-038",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 4,
+    "question": "What is 17.5% of 80?",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "17.5"
+    ],
+    "answer": "14",
+    "explanation": "10% is 8, 5% is 4 and 2.5% is 2. Add them up.",
+    "hint": "Split it into 10%, 5% and 2.5%.",
+    "variant": {
+      "question": "What is 12.5% of 64?",
+      "options": [
+        "6.4",
+        "12.5",
+        "10",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "10% is 6.4 and 2.5% is 1.6. Or spot that 12.5% is one eighth."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-039",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 4,
+    "question": "Six numbers have a mean of 8. One of them is 3. You take it away. What's the new mean?",
+    "options": [
+      "5",
+      "7.5",
+      "8",
+      "9"
+    ],
+    "answer": "9",
+    "explanation": "The six numbers add up to 48. Without the 3, five numbers add up to 45, and 45 ÷ 5 = 9.",
+    "hint": "Work out what all six add up to first.",
+    "variant": {
+      "question": "Five numbers have a mean of 7. One of them is 11. You take it away. What's the new mean?",
+      "options": [
+        "6",
+        "8.75",
+        "4",
+        "7"
+      ],
+      "answer": "6",
+      "explanation": "The five numbers add up to 35. Without the 11, four numbers add up to 24, and 24 ÷ 4 = 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-040",
+    "subject": "maths",
+    "topic": "area",
+    "level": 4,
+    "question": "A square has an area of 81 cm². What is its perimeter?",
+    "options": [
+      "36 cm",
+      "18 cm",
+      "324 cm",
+      "9 cm"
+    ],
+    "answer": "36 cm",
+    "explanation": "Each side is 9 cm, because 9 x 9 = 81. Four sides make 36 cm.",
+    "hint": "How long is one side?",
+    "variant": {
+      "question": "A square has an area of 49 cm². What is its perimeter?",
+      "options": [
+        "7 cm",
+        "196 cm",
+        "14 cm",
+        "28 cm"
+      ],
+      "answer": "28 cm",
+      "explanation": "Each side is 7 cm, because 7 x 7 = 49. Four sides make 28 cm."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-041",
+    "subject": "maths",
+    "topic": "proportion",
+    "level": 4,
+    "question": "12 biscuits need 150 g of flour. How much do 20 biscuits need?",
+    "options": [
+      "158 g",
+      "300 g",
+      "225 g",
+      "250 g"
+    ],
+    "answer": "250 g",
+    "explanation": "4 biscuits need 50 g, and 20 biscuits is five lots of 4.",
+    "hint": "How much do 4 biscuits need?",
+    "variant": {
+      "question": "12 biscuits need 180 g of flour. How much do 30 biscuits need?",
+      "options": [
+        "540 g",
+        "198 g",
+        "450 g",
+        "360 g"
+      ],
+      "answer": "450 g",
+      "explanation": "6 biscuits need 90 g, and 30 biscuits is five lots of 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-042",
+    "subject": "maths",
+    "topic": "money",
+    "level": 4,
+    "question": "£1 is worth $1.25. How many dollars do you get for £60?",
+    "options": [
+      "$75",
+      "$48",
+      "$72",
+      "$61.25"
+    ],
+    "answer": "$75",
+    "explanation": "60 x 1.25 = 75. That's 60 plus a quarter of 60.",
+    "hint": "You should end up with more dollars than pounds.",
+    "variant": {
+      "question": "£1 is worth $1.25. How many dollars do you get for £80?",
+      "options": [
+        "$95",
+        "$81.25",
+        "$64",
+        "$100"
+      ],
+      "answer": "$100",
+      "explanation": "80 x 1.25 = 100. That's 80 plus a quarter of 80."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-043",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 4,
+    "question": "Tom eats 3/8 of a pizza and Ana eats 1/4 of it. How much is left?",
+    "options": [
+      "5/8",
+      "4/12",
+      "3/8",
+      "1/2"
+    ],
+    "answer": "3/8",
+    "explanation": "1/4 is the same as 2/8. They eat 5/8 altogether, which leaves 3/8.",
+    "hint": "Turn the quarter into eighths.",
+    "variant": {
+      "question": "Tom eats 5/12 of a cake and Ana eats 1/3 of it. How much is left?",
+      "options": [
+        "6/15",
+        "1/4",
+        "1/3",
+        "3/4"
+      ],
+      "answer": "1/4",
+      "explanation": "1/3 is the same as 4/12. They eat 9/12 altogether, which leaves 3/12, or 1/4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-044",
+    "subject": "maths",
+    "topic": "substitution",
+    "level": 4,
+    "question": "If a = 3 and b = 5, what is 2ab?",
+    "options": [
+      "16",
+      "235",
+      "30",
+      "10"
+    ],
+    "answer": "30",
+    "explanation": "2ab means 2 x a x b, so it's 2 x 3 x 5.",
+    "hint": "Letters side by side are multiplied.",
+    "variant": {
+      "question": "If a = 4 and b = 3, what is 2ab?",
+      "options": [
+        "243",
+        "9",
+        "24",
+        "14"
+      ],
+      "answer": "24",
+      "explanation": "2ab means 2 x a x b, so it's 2 x 4 x 3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-045",
+    "subject": "maths",
+    "topic": "area",
+    "level": 4,
+    "question": "A right-angled triangle has sides of 5 cm, 12 cm and 13 cm. What is its area?",
+    "options": [
+      "60 cm²",
+      "30 cm²",
+      "32.5 cm²",
+      "78 cm²"
+    ],
+    "answer": "30 cm²",
+    "explanation": "The two shorter sides meet at the right angle, so they're the base and height. 5 x 12 ÷ 2 = 30.",
+    "hint": "The longest side is never next to the right angle.",
+    "variant": {
+      "question": "A right-angled triangle has sides of 8 cm, 15 cm and 17 cm. What is its area?",
+      "options": [
+        "40 cm²",
+        "120 cm²",
+        "60 cm²",
+        "68 cm²"
+      ],
+      "answer": "60 cm²",
+      "explanation": "The two shorter sides meet at the right angle, so they're the base and height. 8 x 15 ÷ 2 = 60."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-046",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 4,
+    "question": "A spinner has 8 equal parts and 3 of them are red. You spin it 200 times. About how many reds would you expect?",
+    "options": [
+      "75",
+      "24",
+      "67",
+      "60"
+    ],
+    "answer": "75",
+    "explanation": "The chance of red is 3/8, and 3/8 of 200 is 75.",
+    "hint": "What fraction of spins should be red?",
+    "variant": {
+      "question": "A spinner has 5 equal parts and 2 of them are red. You spin it 150 times. About how many reds would you expect?",
+      "options": [
+        "30",
+        "60",
+        "75",
+        "50"
+      ],
+      "answer": "60",
+      "explanation": "The chance of red is 2/5, and 2/5 of 150 is 60."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-047",
+    "subject": "maths",
+    "topic": "time",
+    "level": 4,
+    "question": "A train leaves at 14:38 and arrives at 17:15. How long does it take?",
+    "options": [
+      "3 hours 37 minutes",
+      "2 hours 77 minutes",
+      "2 hours 37 minutes",
+      "2 hours 23 minutes"
+    ],
+    "answer": "2 hours 37 minutes",
+    "explanation": "14:38 to 15:00 is 22 minutes, to 17:00 is 2 more hours, and then 15 minutes more.",
+    "hint": "Count on to 15:00 first.",
+    "variant": {
+      "question": "A train leaves at 09:47 and arrives at 13:20. How long does it take?",
+      "options": [
+        "4 hours 33 minutes",
+        "3 hours 27 minutes",
+        "3 hours 73 minutes",
+        "3 hours 33 minutes"
+      ],
+      "answer": "3 hours 33 minutes",
+      "explanation": "09:47 to 10:00 is 13 minutes, to 13:00 is 3 more hours, and then 20 minutes more."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-048",
+    "subject": "maths",
+    "topic": "decimals",
+    "level": 4,
+    "question": "What is 4.2 ÷ 0.07?",
+    "options": [
+      "60",
+      "0.6",
+      "6",
+      "600"
+    ],
+    "answer": "60",
+    "explanation": "Multiply both numbers by 100 and it becomes 420 ÷ 7.",
+    "hint": "Make 0.07 into a whole number first.",
+    "variant": {
+      "question": "What is 3.6 ÷ 0.09?",
+      "options": [
+        "40",
+        "400",
+        "0.4",
+        "4"
+      ],
+      "answer": "40",
+      "explanation": "Multiply both numbers by 100 and it becomes 360 ÷ 9."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-049",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 4,
+    "question": "Which of these is the smallest?",
+    "options": [
+      "2/5",
+      "0.38",
+      "3/8",
+      "42%"
+    ],
+    "answer": "3/8",
+    "explanation": "As decimals, they're 0.375, 0.38, 0.4 and 0.42.",
+    "hint": "Turn them all into decimals.",
+    "variant": {
+      "question": "Which of these is the largest?",
+      "options": [
+        "0.65",
+        "2/3",
+        "66%",
+        "5/8"
+      ],
+      "answer": "2/3",
+      "explanation": "As decimals, they're 0.666..., 0.65, 0.625 and 0.66."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l4-050",
+    "subject": "maths",
+    "topic": "volume",
+    "level": 4,
+    "question": "A cube has a volume of 125 cm³. How long is each edge?",
+    "options": [
+      "41.7 cm",
+      "5 cm",
+      "11.2 cm",
+      "25 cm"
+    ],
+    "answer": "5 cm",
+    "explanation": "5 x 5 x 5 = 125. This is called finding the cube root.",
+    "hint": "Which number times itself, then times itself again, makes 125?",
+    "variant": {
+      "question": "A cube has a volume of 64 cm³. How long is each edge?",
+      "options": [
+        "16 cm",
+        "21.3 cm",
+        "4 cm",
+        "8 cm"
+      ],
+      "answer": "4 cm",
+      "explanation": "4 x 4 x 4 = 64. This is called finding the cube root."
+    },
+    "checkBy": null
   }
 ]

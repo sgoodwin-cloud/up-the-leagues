@@ -338,5 +338,345 @@
     "explanation": "It lies between Israel, the West Bank and Jordan. Its shore is the lowest land on Earth.",
     "hint": "Almost nothing can live in it.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l6-021",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 6,
+    "question": "On a 1:25,000 map, a lake is 2 cm by 2 cm. How big is it in real life?",
+    "options": [
+      "0.25 km²",
+      "4 km²",
+      "1 km²",
+      "0.5 km²"
+    ],
+    "answer": "0.25 km²",
+    "explanation": "Each 2 cm is 500 m, or 0.5 km. And 0.5 x 0.5 = 0.25.",
+    "hint": "Work out the real length of one side first.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-022",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 6,
+    "question": "What does GIS let you do?",
+    "options": [
+      "Talk to people by satellite",
+      "Put layers of data on a digital map",
+      "Measure the height of clouds",
+      "Print paper maps faster"
+    ],
+    "answer": "Put layers of data on a digital map",
+    "explanation": "A planner could put flood risk, roads and schools on one map to choose where to build.",
+    "hint": "The letters stand for geographic information system.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-023",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 6,
+    "question": "Which country has the most islands in the world, according to most counts?",
+    "options": [
+      "Greece",
+      "Sweden",
+      "Indonesia",
+      "Japan"
+    ],
+    "answer": "Sweden",
+    "explanation": "It has more than 200,000, though hardly any have people on them.",
+    "hint": "It's in Scandinavia.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-024",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 6,
+    "question": "Which lake is the largest in Africa?",
+    "options": [
+      "Lake Chad",
+      "Lake Como",
+      "Lake Victoria",
+      "Lake Superior"
+    ],
+    "answer": "Lake Victoria",
+    "explanation": "Uganda, Kenya and Tanzania share it. It was named after a British queen.",
+    "hint": "It has a British queen's name.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-025",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 6,
+    "question": "Which strait separates Asia from North America?",
+    "options": [
+      "The Bering Strait",
+      "The Strait of Dover",
+      "The Strait of Gibraltar",
+      "The Bass Strait"
+    ],
+    "answer": "The Bering Strait",
+    "explanation": "It's only about 85 km wide. In the last Ice Age it was dry land, and people walked across.",
+    "hint": "It lies between Russia and Alaska.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-026",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 6,
+    "question": "Which river flows through the Grand Canyon?",
+    "options": [
+      "The Amazon",
+      "The Nile",
+      "The Mississippi",
+      "The Colorado"
+    ],
+    "answer": "The Colorado",
+    "explanation": "It took millions of years to cut down through the rock. The canyon is over 1,800 metres deep in places.",
+    "hint": "It shares its name with a US state.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-027",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 6,
+    "question": "What is 'attrition' in a river?",
+    "options": [
+      "Stones knock together and get smaller",
+      "Mud settles on the river bed",
+      "Water dissolves the rock",
+      "The river dries up in summer"
+    ],
+    "answer": "Stones knock together and get smaller",
+    "explanation": "That's why pebbles near the sea are smaller and rounder than rocks in the hills.",
+    "hint": "Why are pebbles round?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-028",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 6,
+    "question": "Why might a city build 'permeable' car parks?",
+    "options": [
+      "Cars grip them better",
+      "They warm up the air",
+      "They're cheaper to paint",
+      "Rain can soak through them"
+    ],
+    "answer": "Rain can soak through them",
+    "explanation": "This slows the water down on its way to the river, so floods are less likely.",
+    "hint": "'Permeable' means letting something through.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-029",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 6,
+    "question": "What is the difference between a stack and a stump?",
+    "options": [
+      "A stump is a stack that has worn down",
+      "A stump is made of wood",
+      "A stack is under the water",
+      "A stump is always older rock"
+    ],
+    "answer": "A stump is a stack that has worn down",
+    "explanation": "Waves cut into the bottom of the stack until it falls. Old Harry Rocks in Dorset has both.",
+    "hint": "One turns into the other.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-030",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 6,
+    "question": "What is 'hard engineering' at the coast?",
+    "options": [
+      "Building things such as sea walls",
+      "Adding sand to a beach",
+      "Planting grass on dunes",
+      "Moving people inland"
+    ],
+    "answer": "Building things such as sea walls",
+    "explanation": "Adding sand and planting grass are 'soft' engineering. They work with nature and often cost less.",
+    "hint": "Think of concrete.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-031",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 6,
+    "question": "What is a moraine?",
+    "options": [
+      "A crack in the ice",
+      "Rock and soil dropped by a glacier",
+      "A frozen waterfall",
+      "A lake under a glacier"
+    ],
+    "answer": "Rock and soil dropped by a glacier",
+    "explanation": "The glacier works like a conveyor belt. At the end, it leaves a ridge that shows how far it reached.",
+    "hint": "A glacier carries more than ice.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-032",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 6,
+    "question": "What are the long, narrow inlets on Norway's coast that were carved by ice called?",
+    "options": [
+      "Lagoons",
+      "Deltas",
+      "Canyons",
+      "Fjords"
+    ],
+    "answer": "Fjords",
+    "explanation": "Glaciers cut deep valleys, and the sea flooded them when the ice melted.",
+    "hint": "The word is Norwegian.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-033",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 6,
+    "question": "Why do scientists think that South America and Africa were once joined?",
+    "options": [
+      "Their coasts and fossils match",
+      "They have the same flag colours",
+      "The sea between them is shallow",
+      "They speak the same languages"
+    ],
+    "answer": "Their coasts and fossils match",
+    "explanation": "The same fossil reptile, Mesosaurus, is found on both sides of the Atlantic.",
+    "hint": "Look at their shapes on a map.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-034",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 6,
+    "question": "What is the thin, solid outer layer of the Earth called?",
+    "options": [
+      "The core",
+      "The crust",
+      "The mantle",
+      "The magma"
+    ],
+    "answer": "The crust",
+    "explanation": "It's only about 5 to 70 km thick. The Earth is about 12,700 km across.",
+    "hint": "It's like the outside of a loaf.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-035",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 6,
+    "question": "Japan, New Zealand and California build to survive earthquakes. Which idea helps a tall building most?",
+    "options": [
+      "Rubber pads underneath it",
+      "Walls of plain brick",
+      "A frame that can't bend",
+      "A very heavy roof"
+    ],
+    "answer": "Rubber pads underneath it",
+    "explanation": "They let the ground move without shaking the building as much. Some also have a giant swinging weight inside.",
+    "hint": "Think of a car's suspension.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-036",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 6,
+    "question": "What is a 'monsoon'?",
+    "options": [
+      "A wind that is always dry",
+      "A very large wave",
+      "A storm of dust",
+      "A seasonal wind that brings heavy rain"
+    ],
+    "answer": "A seasonal wind that brings heavy rain",
+    "explanation": "Summer winds blow wet air from the sea over India and its neighbours. Farmers depend on it.",
+    "hint": "Farmers in India wait for it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-037",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 6,
+    "question": "Carbon dioxide, methane and water vapour have something in common. What?",
+    "options": [
+      "They're all poisonous",
+      "They're all made only by people",
+      "They're all greenhouse gases",
+      "They're all lighter than hydrogen"
+    ],
+    "answer": "They're all greenhouse gases",
+    "explanation": "Without them the Earth would be freezing, at about -18°C. The problem is adding too much.",
+    "hint": "They all trap heat.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-038",
+    "subject": "geography",
+    "topic": "development",
+    "level": 6,
+    "question": "What do 'NICs', such as India and Brazil, have in common?",
+    "options": [
+      "They're all very small",
+      "Their industry has grown quickly",
+      "They have no farms",
+      "They're all islands"
+    ],
+    "answer": "Their industry has grown quickly",
+    "explanation": "The letters stand for newly industrialised country.",
+    "hint": "The I is for 'industrialised'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-039",
+    "subject": "geography",
+    "topic": "population",
+    "level": 6,
+    "question": "In which continent is the population growing fastest?",
+    "options": [
+      "Africa",
+      "Europe",
+      "Asia",
+      "South America"
+    ],
+    "answer": "Africa",
+    "explanation": "Its birth rates are high and many people there are young. Europe's population has hardly changed.",
+    "hint": "It also has the youngest population.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l6-040",
+    "subject": "geography",
+    "topic": "cities",
+    "level": 6,
+    "question": "What is 'urban sprawl'?",
+    "options": [
+      "A city spreading out over the countryside",
+      "Tall buildings in the centre",
+      "A traffic jam",
+      "Litter on the streets"
+    ],
+    "answer": "A city spreading out over the countryside",
+    "explanation": "Britain has 'green belts' around some cities, where building is limited, to hold it back.",
+    "hint": "A green belt tries to stop it.",
+    "checkBy": null
   }
 ]

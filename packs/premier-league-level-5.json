@@ -338,5 +338,345 @@
     "explanation": "The Nigerian was there from 2002 to 2006, under Sam Allardyce.",
     "hint": "They're nicknamed the Trotters.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-021",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Arsenal and Netherlands striker refused to fly, so he missed some away matches in Europe?",
+    "options": [
+      "Patrick Kluivert",
+      "Dennis Bergkamp",
+      "Marc Overmars",
+      "Robin van Persie"
+    ],
+    "answer": "Dennis Bergkamp",
+    "explanation": "He was nicknamed the 'Non-Flying Dutchman'. He travelled by car or train when he could.",
+    "hint": "His nickname was the 'Non-Flying Dutchman'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-022",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 5,
+    "question": "Which France midfielder captained Arsenal's Invincibles in 2003/04?",
+    "options": [
+      "Claude Makélélé",
+      "Emmanuel Petit",
+      "Robert Pires",
+      "Patrick Vieira"
+    ],
+    "answer": "Patrick Vieira",
+    "explanation": "His battles with Manchester United's Roy Keane are famous. He later managed Crystal Palace.",
+    "hint": "He later managed Crystal Palace.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-023",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Manchester United captain from Ireland was famous for his fierce tackling?",
+    "options": [
+      "John O'Shea",
+      "Denis Irwin",
+      "Roy Keane",
+      "Steve Bruce"
+    ],
+    "answer": "Roy Keane",
+    "explanation": "He won seven Premier League titles and is now a famously grumpy pundit on TV.",
+    "hint": "He's a famously grumpy TV pundit.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-024",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Italian scored with the back of his heel for Chelsea against Norwich in 2002?",
+    "options": [
+      "Roberto Di Matteo",
+      "Gianfranco Zola",
+      "Gianluca Vialli",
+      "Paolo Di Canio"
+    ],
+    "answer": "Gianfranco Zola",
+    "explanation": "He jumped and flicked in a corner behind his standing leg. He was voted Chelsea's greatest player ever.",
+    "hint": "He was small, and brilliant at free kicks.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-025",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 5,
+    "question": "Which midfielder won 11 league titles with Manchester United and was praised by Zidane and Xavi?",
+    "options": [
+      "Nicky Butt",
+      "Darren Fletcher",
+      "Paul Scholes",
+      "Michael Carrick"
+    ],
+    "answer": "Paul Scholes",
+    "explanation": "He retired in 2011, then came back six months later and won one more title.",
+    "hint": "He's known for his passing and his ginger hair.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-026",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Wales winger played in each of the first 22 Premier League seasons, all for Manchester United?",
+    "options": [
+      "Ryan Giggs",
+      "Craig Bellamy",
+      "Gary Speed",
+      "Mark Hughes"
+    ],
+    "answer": "Ryan Giggs",
+    "explanation": "He won the league 13 times, more than any other player.",
+    "hint": "He's won more titles than any other player.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-027",
+    "subject": "premier-league",
+    "topic": "hat-tricks",
+    "level": 5,
+    "question": "Who scored a hat-trick when Liverpool won 5-0 at Old Trafford in October 2021?",
+    "options": [
+      "Mohamed Salah",
+      "Roberto Firmino",
+      "Diogo Jota",
+      "Sadio Mané"
+    ],
+    "answer": "Mohamed Salah",
+    "explanation": "It was 4-0 at half-time. Manchester United's manager, Ole Gunnar Solskjær, lost his job a month later.",
+    "hint": "He's Liverpool's 'Egyptian King'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-028",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 5,
+    "question": "Which manager won the 2004/05 and 2005/06 titles with Chelsea?",
+    "options": [
+      "Claudio Ranieri",
+      "Carlo Ancelotti",
+      "Guus Hiddink",
+      "José Mourinho"
+    ],
+    "answer": "José Mourinho",
+    "explanation": "He came back and won it again in 2014/15. He also won the Champions League with Porto and Inter.",
+    "hint": "He'd just won the Champions League with Porto.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-029",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 5,
+    "question": "Who managed both Everton and Manchester United, and then led West Ham to a European trophy?",
+    "options": [
+      "Sam Allardyce",
+      "Roberto Martínez",
+      "David Moyes",
+      "Harry Redknapp"
+    ],
+    "answer": "David Moyes",
+    "explanation": "He won the 2023 Europa Conference League with West Ham, then went back to Everton in 2025.",
+    "hint": "He's Scottish.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-030",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 5,
+    "question": "Who managed nine Premier League clubs, and was known for saving teams from relegation?",
+    "options": [
+      "Sam Allardyce",
+      "Arsène Wenger",
+      "Kenny Dalglish",
+      "Gérard Houllier"
+    ],
+    "answer": "Sam Allardyce",
+    "explanation": "They include Bolton, Blackburn, West Ham, Sunderland and Everton. His nickname is 'Big Sam'.",
+    "hint": "His nickname is 'Big' something.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-031",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 5,
+    "question": "Who managed Bournemouth, then took Newcastle United to their first big trophy in 56 years?",
+    "options": [
+      "Eddie Howe",
+      "Graham Potter",
+      "Scott Parker",
+      "Steve Bruce"
+    ],
+    "answer": "Eddie Howe",
+    "explanation": "Newcastle beat Liverpool in the 2025 League Cup final. Their last big trophy had been in 1969.",
+    "hint": "He's English and used to play for Bournemouth too.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-032",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 5,
+    "question": "Chelsea bought Fernando Torres for £50 million in January 2011. From which club?",
+    "options": [
+      "Atlético Madrid",
+      "Manchester City",
+      "Valencia",
+      "Liverpool"
+    ],
+    "answer": "Liverpool",
+    "explanation": "He'd scored 65 league goals for them, but got only 20 for Chelsea. They replaced him with Andy Carroll.",
+    "hint": "He'd worn their number 9 shirt.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-033",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 5,
+    "question": "Which striker moved from Manchester United to Manchester City in 2009, and appeared on a 'Welcome to Manchester' poster?",
+    "options": [
+      "Emmanuel Adebayor",
+      "Robinho",
+      "Carlos Tevez",
+      "Edin Džeko"
+    ],
+    "answer": "Carlos Tevez",
+    "explanation": "The poster was a joke aimed at United, whose ground is just outside the city itself.",
+    "hint": "He's from Argentina.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-034",
+    "subject": "premier-league",
+    "topic": "golden-boot",
+    "level": 5,
+    "question": "Which Arsenal striker won the Golden Boot four times between 2002 and 2006?",
+    "options": [
+      "Ian Wright",
+      "Thierry Henry",
+      "Nicolas Anelka",
+      "Dennis Bergkamp"
+    ],
+    "answer": "Thierry Henry",
+    "explanation": "He started as a winger. He won it in 2002, 2004, 2005 and 2006.",
+    "hint": "He's French.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-035",
+    "subject": "premier-league",
+    "topic": "goalkeepers",
+    "level": 5,
+    "question": "Which Manchester United goalkeeper made his league debut in 1991 and could throw the ball past halfway?",
+    "options": [
+      "Peter Schmeichel",
+      "David James",
+      "Neville Southall",
+      "David Seaman"
+    ],
+    "answer": "Peter Schmeichel",
+    "explanation": "His son Kasper also won the Premier League as a goalkeeper, with Leicester City in 2016.",
+    "hint": "His son won the league with Leicester City.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-036",
+    "subject": "premier-league",
+    "topic": "goalkeepers",
+    "level": 5,
+    "question": "Which Brazilian goalkeeper, known for his long passes, did Manchester City sign from Benfica in 2017?",
+    "options": [
+      "Júlio César",
+      "Alisson",
+      "Ederson",
+      "Claudio Bravo"
+    ],
+    "answer": "Ederson",
+    "explanation": "He won six Premier League titles with City, then left for Fenerbahçe in 2025.",
+    "hint": "Alisson plays for a different club.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-037",
+    "subject": "premier-league",
+    "topic": "seasons",
+    "level": 5,
+    "question": "Which club finished second in both 2023/24 and 2024/25, before winning the title in 2025/26?",
+    "options": [
+      "Manchester City",
+      "Aston Villa",
+      "Arsenal",
+      "Liverpool"
+    ],
+    "answer": "Arsenal",
+    "explanation": "They had also been second in 2022/23. That's three near misses in a row.",
+    "hint": "Mikel Arteta was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-038",
+    "subject": "premier-league",
+    "topic": "seasons",
+    "level": 5,
+    "question": "Who won the league in 1997/98, beating Manchester United to it after being far behind in the spring?",
+    "options": [
+      "Liverpool",
+      "Arsenal",
+      "Blackburn Rovers",
+      "Chelsea"
+    ],
+    "answer": "Arsenal",
+    "explanation": "It was Arsène Wenger's first full season. They won the FA Cup as well.",
+    "hint": "Their manager was new to England.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-039",
+    "subject": "premier-league",
+    "topic": "matches",
+    "level": 5,
+    "question": "Chelsea and Tottenham drew 2-2 in May 2016, in the 'Battle of the Bridge'. What did it decide?",
+    "options": [
+      "Arsenal were champions",
+      "Tottenham had won the cup",
+      "Chelsea were relegated",
+      "Leicester were champions"
+    ],
+    "answer": "Leicester were champions",
+    "explanation": "Tottenham had to win to stay in the race. Nine of their players were booked, a league record.",
+    "hint": "Another team were watching on TV at Jamie Vardy's house.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l5-040",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 5,
+    "question": "Which club's home end is called the Kop?",
+    "options": [
+      "Chelsea's",
+      "Arsenal's",
+      "Everton's",
+      "Liverpool's"
+    ],
+    "answer": "Liverpool's",
+    "explanation": "It's named after Spion Kop, a hill in South Africa where many local men died in a battle in 1900.",
+    "hint": "They sing You'll Never Walk Alone there.",
+    "checkBy": null
   }
 ]
