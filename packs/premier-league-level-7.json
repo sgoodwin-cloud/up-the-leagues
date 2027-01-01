@@ -338,5 +338,345 @@
     "explanation": "He got it three times in a row for Arsenal, and shared it in 2024/25.",
     "hint": "He joined from Brentford.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-021",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 7,
+    "question": "Who scored four goals in the first half against Brighton in September 2024, a Premier League first?",
+    "options": [
+      "Alexander Isak",
+      "Nicolas Jackson",
+      "Erling Haaland",
+      "Cole Palmer"
+    ],
+    "answer": "Cole Palmer",
+    "explanation": "Chelsea won 4-2. They'd signed him from Manchester City a year earlier.",
+    "hint": "He celebrates by rubbing his arms as if he's cold.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-022",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Which club came back to the Premier League in 2022 after 23 years away?",
+    "options": [
+      "Aston Villa",
+      "Sheffield United",
+      "Leeds United",
+      "Nottingham Forest"
+    ],
+    "answer": "Nottingham Forest",
+    "explanation": "They then signed more than 20 players in one summer.",
+    "hint": "They've won the European Cup twice.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-023",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 7,
+    "question": "Which club's away fans walk in past people's back gardens at Kenilworth Road?",
+    "options": [
+      "Brentford's",
+      "Watford's",
+      "Luton Town's",
+      "Burnley's"
+    ],
+    "answer": "Luton Town's",
+    "explanation": "The entrance goes through a row of houses. The club's only Premier League season was 2023/24.",
+    "hint": "They're nicknamed the Hatters.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-024",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 7,
+    "question": "Which Argentinian manager took Leeds United back to the Premier League in 2020?",
+    "options": [
+      "Marcelo Bielsa",
+      "Diego Simeone",
+      "Mauricio Pochettino",
+      "Claudio Ranieri"
+    ],
+    "answer": "Marcelo Bielsa",
+    "explanation": "He watched matches sitting on an upturned bucket. He once made his players pick up litter for three hours.",
+    "hint": "His nickname is 'El Loco'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-025",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 7,
+    "question": "Who scored 32 goals in 2017/18, which was a record for a 38-match season at the time?",
+    "options": [
+      "Sergio Agüero",
+      "Harry Kane",
+      "Mohamed Salah",
+      "Jamie Vardy"
+    ],
+    "answer": "Mohamed Salah",
+    "explanation": "It was his first season with Liverpool. Erling Haaland broke the record with 36 in 2022/23.",
+    "hint": "He's Egyptian.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-026",
+    "subject": "premier-league",
+    "topic": "big-scores",
+    "level": 7,
+    "question": "Liverpool beat a famous rival 7-0 in March 2023. Who?",
+    "options": [
+      "Chelsea",
+      "Everton",
+      "Arsenal",
+      "Manchester United"
+    ],
+    "answer": "Manchester United",
+    "explanation": "Salah, Núñez and Gakpo all scored twice. It was United's heaviest defeat since 1931.",
+    "hint": "They play at Old Trafford.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-027",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 7,
+    "question": "Which World Cup winner did Chelsea buy from Benfica for about £107 million in January 2023?",
+    "options": [
+      "Alexis Mac Allister",
+      "Moisés Caicedo",
+      "Enzo Fernández",
+      "Julián Álvarez"
+    ],
+    "answer": "Enzo Fernández",
+    "explanation": "He'd been named the best young player at the World Cup in Qatar only weeks before.",
+    "hint": "He's an Argentina midfielder.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-028",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 7,
+    "question": "Which striker broke the British transfer record when he joined Liverpool in September 2025?",
+    "options": [
+      "Alexander Isak",
+      "Darwin Núñez",
+      "Viktor Gyökeres",
+      "Hugo Ekitike"
+    ],
+    "answer": "Alexander Isak",
+    "explanation": "He cost £125 million from Newcastle United, after refusing to play for them that summer.",
+    "hint": "He's a Swede who had been at Newcastle.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-029",
+    "subject": "premier-league",
+    "topic": "golden-boot",
+    "level": 7,
+    "question": "Which 33-year-old became the oldest player to win the Golden Boot, in 2019/20?",
+    "options": [
+      "Sergio Agüero",
+      "Jamie Vardy",
+      "Danny Ings",
+      "Olivier Giroud"
+    ],
+    "answer": "Jamie Vardy",
+    "explanation": "He scored 23 goals for Leicester City.",
+    "hint": "He won the title with Leicester.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-030",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 7,
+    "question": "Which manager won the Europa League in 2025 and was sacked 16 days later?",
+    "options": [
+      "Ange Postecoglou",
+      "Erik ten Hag",
+      "Ruben Amorim",
+      "Thomas Frank"
+    ],
+    "answer": "Ange Postecoglou",
+    "explanation": "Tottenham had finished 17th in the league, one place above the relegation zone.",
+    "hint": "He's Australian, and used to manage Celtic.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-031",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 7,
+    "question": "Which former Manchester United hero took over as their manager in December 2018?",
+    "options": [
+      "Roy Keane",
+      "Paul Scholes",
+      "Ole Gunnar Solskjær",
+      "Ryan Giggs"
+    ],
+    "answer": "Ole Gunnar Solskjær",
+    "explanation": "They won his first eight matches in charge. He'd scored their most famous goal in 1999.",
+    "hint": "He's Norwegian and was called the 'Baby-faced Assassin'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-032",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 7,
+    "question": "Which Manchester United midfielder ran so much that he was nicknamed 'Three-Lungs'?",
+    "options": [
+      "Park Ji-sung",
+      "Michael Carrick",
+      "Nani",
+      "Darren Fletcher"
+    ],
+    "answer": "Park Ji-sung",
+    "explanation": "He came from South Korea, and was the first Asian to play in a Champions League final.",
+    "hint": "He came from South Korea.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-033",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 7,
+    "question": "Which Manchester City midfielder scored 20 league goals as they won the 2013/14 title?",
+    "options": [
+      "Samir Nasri",
+      "Fernandinho",
+      "Yaya Touré",
+      "David Silva"
+    ],
+    "answer": "Yaya Touré",
+    "explanation": "Only Frank Lampard had done that as a midfielder before. His brother Kolo played for City too.",
+    "hint": "He's from the Ivory Coast, like his brother Kolo.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-034",
+    "subject": "premier-league",
+    "topic": "wonder-goals",
+    "level": 7,
+    "question": "Whose volley against Aston Villa helped Manchester United to win the 2012/13 title?",
+    "options": [
+      "Robin van Persie's",
+      "Danny Welbeck's",
+      "Javier Hernández's",
+      "Wayne Rooney's"
+    ],
+    "answer": "Robin van Persie's",
+    "explanation": "Rooney hit a long pass over his shoulder, and he scored without letting it bounce. He got a hat-trick.",
+    "hint": "He'd just joined from Arsenal.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-035",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 7,
+    "question": "Which French midfielder scored brilliant free kicks for West Ham in 2015/16?",
+    "options": [
+      "Manuel Lanzini",
+      "Michail Antonio",
+      "Mark Noble",
+      "Dimitri Payet"
+    ],
+    "answer": "Dimitri Payet",
+    "explanation": "A year later he refused to play for the club and went back to Marseille.",
+    "hint": "He later went back to Marseille.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-036",
+    "subject": "premier-league",
+    "topic": "wonder-goals",
+    "level": 7,
+    "question": "Which Newcastle United striker scored two amazing goals at Chelsea in May 2012?",
+    "options": [
+      "Demba Ba",
+      "Papiss Cissé",
+      "Loïc Rémy",
+      "Shola Ameobi"
+    ],
+    "answer": "Papiss Cissé",
+    "explanation": "The second curled in from far out on the left. He scored 13 goals in his first 14 league matches.",
+    "hint": "He's from Senegal, and so was his strike partner.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-037",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 7,
+    "question": "Which striker, nearly 36, scored 13 Premier League goals for Brighton in 2018/19?",
+    "options": [
+      "Neal Maupay",
+      "Glenn Murray",
+      "Florin Andone",
+      "Jürgen Locadia"
+    ],
+    "answer": "Glenn Murray",
+    "explanation": "He scored over 100 goals for Brighton in two spells. In between, he played for Crystal Palace.",
+    "hint": "He also played for Crystal Palace.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-038",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 7,
+    "question": "Which Brazilian striker did Brighton sell to Chelsea in the summer of 2025?",
+    "options": [
+      "Julio Enciso",
+      "João Pedro",
+      "Evan Ferguson",
+      "Simon Adingra"
+    ],
+    "answer": "João Pedro",
+    "explanation": "Days later he scored twice in the Club World Cup semi-final, and again in the final.",
+    "hint": "He'd joined Brighton from Watford.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-039",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 7,
+    "question": "Which 18-year-old scored a hat-trick for Brighton against Newcastle in September 2023?",
+    "options": [
+      "Facundo Buonanotte",
+      "Evan Ferguson",
+      "Carlos Baleba",
+      "Jack Hinshelwood"
+    ],
+    "answer": "Evan Ferguson",
+    "explanation": "He was already playing for the Republic of Ireland.",
+    "hint": "He's Irish.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l7-040",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 7,
+    "question": "Which Crystal Palace winger first played for England but then chose the Ivory Coast?",
+    "options": [
+      "Yannick Bolasie",
+      "Andros Townsend",
+      "Eberechi Eze",
+      "Wilfried Zaha"
+    ],
+    "answer": "Wilfried Zaha",
+    "explanation": "He was Sir Alex Ferguson's last signing at Manchester United, but went back to Palace.",
+    "hint": "He spent most of his career at Palace, in three spells.",
+    "checkBy": null
   }
 ]

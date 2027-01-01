@@ -338,5 +338,345 @@
     "explanation": "He was 18. That team also reached the Champions League semi-finals, before he left for PSG.",
     "hint": "It isn't technically in France.",
     "checkBy": null
+  },
+  {
+    "id": "european-football-l7-021",
+    "subject": "european-football",
+    "topic": "matches",
+    "level": 7,
+    "question": "Cristiano Ronaldo scored an overhead kick for Real Madrid at Juventus in 2018. What did the home fans do?",
+    "options": [
+      "Threw seats on to the pitch",
+      "Stood up and clapped",
+      "Left the ground early",
+      "Sang the national anthem"
+    ],
+    "answer": "Stood up and clapped",
+    "explanation": "He put his hand on his heart to thank them. Three months later, he joined Juventus.",
+    "hint": "They were surprisingly kind.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-022",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 7,
+    "question": "Lionel Messi ran past half of Getafe's team to score in 2007. Whose famous goal did it look like?",
+    "options": [
+      "Johan Cruyff's",
+      "Diego Maradona's",
+      "George Best's",
+      "Pelé's"
+    ],
+    "answer": "Diego Maradona's",
+    "explanation": "Maradona had scored his against England in 1986. Messi was only 19.",
+    "hint": "That goal was against England.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-023",
+    "subject": "european-football",
+    "topic": "semi-finals",
+    "level": 7,
+    "question": "Who scored in stoppage time at Chelsea to send Barcelona to the 2009 Champions League final?",
+    "options": [
+      "Xavi",
+      "Andrés Iniesta",
+      "Samuel Eto'o",
+      "Thierry Henry"
+    ],
+    "answer": "Andrés Iniesta",
+    "explanation": "It was Barcelona's only shot on target. Chelsea were furious about penalties they thought they should have had.",
+    "hint": "He scored the winner in a World Cup final a year later.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-024",
+    "subject": "european-football",
+    "topic": "semi-finals",
+    "level": 7,
+    "question": "Tottenham were 3-0 down on aggregate at half-time at Ajax in 2019. Who scored a hat-trick to save them?",
+    "options": [
+      "Dele Alli",
+      "Lucas Moura",
+      "Son Heung-min",
+      "Harry Kane"
+    ],
+    "answer": "Lucas Moura",
+    "explanation": "The third goal came in the 96th minute, and sent Spurs to their first Champions League final.",
+    "hint": "He's a Brazilian.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-025",
+    "subject": "european-football",
+    "topic": "semi-finals",
+    "level": 7,
+    "question": "Who scored twice in two minutes to save Real Madrid against Manchester City in the 2022 semi-final?",
+    "options": [
+      "Rodrygo",
+      "Marco Asensio",
+      "Luka Modrić",
+      "Federico Valverde"
+    ],
+    "answer": "Rodrygo",
+    "explanation": "Madrid were losing by two until the 90th minute. Karim Benzema won it with a penalty in extra time.",
+    "hint": "He's a Brazilian who came on as a substitute.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-026",
+    "subject": "european-football",
+    "topic": "awards",
+    "level": 7,
+    "question": "Which Real Madrid striker won the 2022 Ballon d'Or, aged 34?",
+    "options": [
+      "Robert Lewandowski",
+      "Sadio Mané",
+      "Kylian Mbappé",
+      "Karim Benzema"
+    ],
+    "answer": "Karim Benzema",
+    "explanation": "He'd scored 15 Champions League goals that season, with hat-tricks against PSG and Chelsea.",
+    "hint": "He's French, and played a lot with a bandaged hand.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-027",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 7,
+    "question": "Which Roma captain played his whole career, 25 seasons, for his home-town club?",
+    "options": [
+      "Paolo Maldini",
+      "Daniele De Rossi",
+      "Francesco Totti",
+      "Alessandro Del Piero"
+    ],
+    "answer": "Francesco Totti",
+    "explanation": "He scored 307 goals for them and turned down Real Madrid. Fans wept at his last match in 2017.",
+    "hint": "He's an Italian World Cup winner from 2006.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-028",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 7,
+    "question": "Which masked Nigerian striker was top scorer as Napoli won Italy's league in 2023?",
+    "options": [
+      "Ademola Lookman",
+      "Khvicha Kvaratskhelia",
+      "Victor Osimhen",
+      "Kelechi Iheanacho"
+    ],
+    "answer": "Victor Osimhen",
+    "explanation": "It was Napoli's first title for 33 years. He wore the mask after breaking bones in his face.",
+    "hint": "He later moved to Galatasaray.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-029",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 7,
+    "question": "Which club plays at the Signal Iduna Park?",
+    "options": [
+      "Schalke",
+      "Borussia Dortmund",
+      "Hamburg",
+      "Bayer Leverkusen"
+    ],
+    "answer": "Borussia Dortmund",
+    "explanation": "An insurance company paid for the name. Most fans still call it the Westfalenstadion.",
+    "hint": "Its huge standing terrace is yellow.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-030",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 7,
+    "question": "Which Dutch club plays at De Kuip, which means 'the Tub'?",
+    "options": [
+      "Ajax",
+      "FC Twente",
+      "Feyenoord",
+      "PSV Eindhoven"
+    ],
+    "answer": "Feyenoord",
+    "explanation": "The ground is famous for its noise. People say it doesn't shake, it beats like a heart.",
+    "hint": "They're from Rotterdam.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-031",
+    "subject": "european-football",
+    "topic": "trophies",
+    "level": 7,
+    "question": "In 2025 Chelsea became the first club to win every UEFA trophy open to men's teams. Which one completed the set?",
+    "options": [
+      "The Conference League",
+      "The Europa League",
+      "The Super Cup",
+      "The Champions League"
+    ],
+    "answer": "The Conference League",
+    "explanation": "They beat Real Betis 4-1 in the final in Poland, after being 1-0 down.",
+    "hint": "It's the newest of the three main competitions.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-032",
+    "subject": "european-football",
+    "topic": "firsts",
+    "level": 7,
+    "question": "Which club won the 2024 Conference League, the first European trophy for a Greek team?",
+    "options": [
+      "Panathinaikos",
+      "Olympiacos",
+      "PAOK",
+      "AEK Athens"
+    ],
+    "answer": "Olympiacos",
+    "explanation": "They beat Fiorentina with a goal near the end of extra time. The final was in Athens.",
+    "hint": "They play in red and white, in the port of Piraeus.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-033",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 7,
+    "question": "Which German club beat Rangers on penalties to win the 2022 Europa League?",
+    "options": [
+      "Bayer Leverkusen",
+      "Eintracht Frankfurt",
+      "RB Leipzig",
+      "Borussia Dortmund"
+    ],
+    "answer": "Eintracht Frankfurt",
+    "explanation": "Aaron Ramsey's penalty was saved. About 30,000 of the winners' fans had taken over the Camp Nou on the way.",
+    "hint": "They lost 7-3 to Real Madrid in the 1960 European Cup final.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-034",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 7,
+    "question": "Erling Haaland joined Borussia Dortmund in January 2020. Which club did he leave?",
+    "options": [
+      "Red Bull Salzburg",
+      "Molde",
+      "Ajax",
+      "RB Leipzig"
+    ],
+    "answer": "Red Bull Salzburg",
+    "explanation": "He'd scored a hat-trick on his Champions League debut for them. He also got one on his Dortmund debut.",
+    "hint": "They're from Austria.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-035",
+    "subject": "european-football",
+    "topic": "records",
+    "level": 7,
+    "question": "Erling Haaland scored five goals in a Champions League match for Manchester City in March 2023. Who were they playing?",
+    "options": [
+      "RB Leipzig",
+      "FC Copenhagen",
+      "Bayern Munich",
+      "Borussia Dortmund"
+    ],
+    "answer": "RB Leipzig",
+    "explanation": "It took him only 57 minutes. He was taken off soon after, so he didn't get the chance of a sixth.",
+    "hint": "It was a German club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-036",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 7,
+    "question": "Which Bayern Munich player called himself a 'Raumdeuter', or 'space interpreter'?",
+    "options": [
+      "Arjen Robben",
+      "Manuel Neuer",
+      "Thomas Müller",
+      "Philipp Lahm"
+    ],
+    "answer": "Thomas Müller",
+    "explanation": "He meant that he's good at finding gaps. He won 13 German league titles, more than anyone else.",
+    "hint": "He's a tall, joking German forward.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-037",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 7,
+    "question": "What is unusual about the outside of Bayern Munich's Allianz Arena?",
+    "options": [
+      "It's covered in grass",
+      "It can change colour",
+      "It's shaped like a boot",
+      "It's made of old railway trains"
+    ],
+    "answer": "It can change colour",
+    "explanation": "The walls are made of air-filled plastic panels with lights inside. They glow red for Bayern.",
+    "hint": "It looks best after dark.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-038",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 7,
+    "question": "Which German midfielder won the Champions League six times and retired in 2024?",
+    "options": [
+      "Thomas Müller",
+      "Bastian Schweinsteiger",
+      "İlkay Gündoğan",
+      "Toni Kroos"
+    ],
+    "answer": "Toni Kroos",
+    "explanation": "He won one with Bayern Munich and five with Real Madrid. He hardly ever gave the ball away.",
+    "hint": "He played for Real Madrid next to Luka Modrić.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-039",
+    "subject": "european-football",
+    "topic": "womens-football",
+    "level": 7,
+    "question": "Which Barcelona midfielder won the women's Ballon d'Or in 2021 and 2022?",
+    "options": [
+      "Aitana Bonmatí",
+      "Ada Hegerberg",
+      "Caroline Graham Hansen",
+      "Alexia Putellas"
+    ],
+    "answer": "Alexia Putellas",
+    "explanation": "She was the first Spanish woman to win it. A bad knee injury kept her out of Euro 2022.",
+    "hint": "Her team-mate Bonmatí won it after her.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l7-040",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 7,
+    "question": "Which English club won the Conference League in 2026, in its first ever European final?",
+    "options": [
+      "Brighton & Hove Albion",
+      "Bournemouth",
+      "Crystal Palace",
+      "Nottingham Forest"
+    ],
+    "answer": "Crystal Palace",
+    "explanation": "They beat Rayo Vallecano 1-0 in Leipzig. A year earlier, they'd won the FA Cup.",
+    "hint": "They play in south London.",
+    "checkBy": null
   }
 ]

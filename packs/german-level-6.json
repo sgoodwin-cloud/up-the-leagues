@@ -338,5 +338,345 @@
     "explanation": "'Obwohl' means although, and 'weiter' shows that he carried on.",
     "hint": "'Obwohl' means 'although'.",
     "checkBy": null
+  },
+  {
+    "id": "german-l6-021",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Ich habe meine Oma ___.' (I visited my gran.)",
+    "options": [
+      "gebesucht",
+      "besucht",
+      "besuchen",
+      "gesucht"
+    ],
+    "answer": "besucht",
+    "explanation": "Verbs that start with 'be-' don't get a 'ge-'. 'Gesucht' means looked for.",
+    "hint": "Verbs that start with 'be-' don't get a 'ge-'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-022",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Der Zug ist schon abgefahren' mean?",
+    "options": [
+      "The train is leaving soon",
+      "The train has already left",
+      "The train has just arrived",
+      "The train is late"
+    ],
+    "answer": "The train has already left",
+    "explanation": "'Abfahren' is to leave. The 'ge' goes in the middle: 'ab-ge-fahren'.",
+    "hint": "'Schon' means already.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-023",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Sie musste zu Hause bleiben' mean?",
+    "options": [
+      "She was allowed to go home",
+      "She must go home",
+      "She wanted to stay at home",
+      "She had to stay at home"
+    ],
+    "answer": "She had to stay at home",
+    "explanation": "'Musste' is the past of 'müssen', to have to.",
+    "hint": "She had no choice.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-024",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 6,
+    "question": "What does 'Wir durften nicht spielen' mean?",
+    "options": [
+      "We weren't allowed to play",
+      "We don't need to play",
+      "We didn't want to play",
+      "We couldn't be bothered to play"
+    ],
+    "answer": "We weren't allowed to play",
+    "explanation": "'Durften' is the past of 'dürfen', to be allowed to.",
+    "hint": "Somebody said no.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-025",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 6,
+    "question": "Which sentence means 'When I have time, I read'?",
+    "options": [
+      "Wenn habe ich Zeit, lese ich",
+      "Wenn ich habe Zeit, ich lese",
+      "Wenn ich Zeit habe, ich lese",
+      "Wenn ich Zeit habe, lese ich"
+    ],
+    "answer": "Wenn ich Zeit habe, lese ich",
+    "explanation": "'Wenn' sends its verb to the end, and the next part starts with its verb. So you get 'habe, lese'.",
+    "hint": "The two verbs meet at the comma.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-026",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 6,
+    "question": "Which word can't start this sentence? '___ ich müde bin, gehe ich ins Bett.'",
+    "options": [
+      "Weil",
+      "Denn",
+      "Da",
+      "Wenn"
+    ],
+    "answer": "Denn",
+    "explanation": "'Denn' means because too, but it doesn't send the verb to the end.",
+    "hint": "Which one doesn't send the verb to the end?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-027",
+    "subject": "german",
+    "topic": "cases",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Das Bild hängt an ___ Wand.' (The picture is hanging on the wall.)",
+    "options": [
+      "die",
+      "das",
+      "der",
+      "den"
+    ],
+    "answer": "der",
+    "explanation": "It's 'die Wand'. It's already there and not moving, so 'an' needs the dative, 'der'.",
+    "hint": "It's 'die Wand', and the picture isn't moving.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-028",
+    "subject": "german",
+    "topic": "cases",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Er fährt ohne ___ Helm.' (without a helmet)",
+    "options": [
+      "eines",
+      "ein",
+      "einen",
+      "einem"
+    ],
+    "answer": "einen",
+    "explanation": "'Ohne' always needs the accusative, and 'Helm' is a 'der' word.",
+    "hint": "'Helm' is a 'der' word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-029",
+    "subject": "german",
+    "topic": "cases",
+    "level": 6,
+    "question": "What does 'während des Spiels' mean?",
+    "options": [
+      "After the match",
+      "Before the match",
+      "During the match",
+      "Without the match"
+    ],
+    "answer": "During the match",
+    "explanation": "'Während' takes the genitive, which adds an '-s' to 'Spiel'.",
+    "hint": "It isn't before or after.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-030",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 6,
+    "question": "What does 'Ich würde gern nach Japan fahren' mean?",
+    "options": [
+      "I'd like to go to Japan",
+      "I'm going to Japan soon",
+      "I like living in Japan",
+      "I went to Japan"
+    ],
+    "answer": "I'd like to go to Japan",
+    "explanation": "'Würde' is would, and 'gern' shows you'd enjoy it.",
+    "hint": "It's only a dream so far.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-031",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 6,
+    "question": "What does 'Wenn ich du wäre' mean?",
+    "options": [
+      "If you were me",
+      "If I were you",
+      "When I was with you",
+      "When you were here"
+    ],
+    "answer": "If I were you",
+    "explanation": "'Wäre' is used for things that aren't real. You might go on to give some advice.",
+    "hint": "You'd say it before giving advice.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-032",
+    "subject": "german",
+    "topic": "separable-verbs",
+    "level": 6,
+    "question": "What does 'Ich rufe dich heute Abend an' mean?",
+    "options": [
+      "I'll meet you this evening",
+      "I'll see you in the morning",
+      "I called you last night",
+      "I'll call you this evening"
+    ],
+    "answer": "I'll call you this evening",
+    "explanation": "'Anrufen' is to phone someone. It splits, and the 'an' goes to the end.",
+    "hint": "'Anrufen' needs a phone.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-033",
+    "subject": "german",
+    "topic": "separable-verbs",
+    "level": 6,
+    "question": "Which word completes the sentence? 'Er sieht sehr müde ___.' (He looks very tired.)",
+    "options": [
+      "an",
+      "aus",
+      "ein",
+      "auf"
+    ],
+    "answer": "aus",
+    "explanation": "'Aussehen' means to look or to seem. 'Ansehen' means to look at something.",
+    "hint": "The verb is 'to look like', not 'to look at'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-034",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "What does 'Gib mir das Buch!' mean?",
+    "options": [
+      "I gave him the book!",
+      "Give him the book!",
+      "Give me the book!",
+      "Here is my book!"
+    ],
+    "answer": "Give me the book!",
+    "explanation": "'Mir' means to me and 'ihm' means to him.",
+    "hint": "'Mir' is to me.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-035",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 6,
+    "question": "'Ist das dein Hund?' Which answer means 'No, it's ours'?",
+    "options": [
+      "Nein, das ist meiner.",
+      "Nein, das ist unserer.",
+      "Nein, das ist ihrer.",
+      "Nein, das ist eurer."
+    ],
+    "answer": "Nein, das ist unserer.",
+    "explanation": "'Unser' is our. 'Euer' is your, when you talk to several people.",
+    "hint": "'Unser' sounds a bit like 'our'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-036",
+    "subject": "german",
+    "topic": "reading",
+    "level": 6,
+    "question": "'Ich war so müde, dass ich im Bus eingeschlafen bin.' What happened?",
+    "options": [
+      "They missed the bus",
+      "They fell asleep on the bus",
+      "They woke up early",
+      "They were too tired to get the bus"
+    ],
+    "answer": "They fell asleep on the bus",
+    "explanation": "'Einschlafen' is to fall asleep and 'aufwachen' is to wake up.",
+    "hint": "'Schlafen' is to sleep.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-037",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 6,
+    "question": "What does 'Ich spare' mean?",
+    "options": [
+      "I'm going bowling",
+      "I'm feeling sorry",
+      "I have some left over",
+      "I'm saving up"
+    ],
+    "answer": "I'm saving up",
+    "explanation": "A 'Sparschwein' is a piggy bank. 'Schwein' means pig.",
+    "hint": "You might do it with a piggy bank.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-038",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 6,
+    "question": "What is a 'Schildkröte', made from the words for 'shield' and 'toad'?",
+    "options": [
+      "A frog",
+      "A crab",
+      "A knight",
+      "A tortoise"
+    ],
+    "answer": "A tortoise",
+    "explanation": "The shell looks like a shield. German makes lots of new words by joining old ones.",
+    "hint": "Which animal carries its own shield?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-039",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 6,
+    "question": "A German says 'Ich habe einen Bärenhunger.' What do they mean?",
+    "options": [
+      "They feel ill",
+      "They're very hungry",
+      "They're scared of bears",
+      "They've eaten too much"
+    ],
+    "answer": "They're very hungry",
+    "explanation": "It says 'I have a bear's hunger'. In English you might say you could eat a horse.",
+    "hint": "Bears eat a lot.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l6-040",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 6,
+    "question": "What does 'Hals- und Beinbruch!' wish someone?",
+    "options": [
+      "Good luck",
+      "Get well soon",
+      "Sleep well",
+      "Happy birthday"
+    ],
+    "answer": "Good luck",
+    "explanation": "It really says 'break your neck and leg'! English actors say 'break a leg' in the same way.",
+    "hint": "English actors say something like it before a show.",
+    "checkBy": null
   }
 ]

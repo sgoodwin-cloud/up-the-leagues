@@ -338,5 +338,345 @@
     "explanation": "'Je peux' is I can, 'je veux' is I want to and 'je dois' is I have to.",
     "hint": "It comes from 'pouvoir'.",
     "checkBy": null
+  },
+  {
+    "id": "french-l5-021",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Il a ___ le bus.' (He took the bus.)",
+    "options": [
+      "prend",
+      "prendre",
+      "prendu",
+      "pris"
+    ],
+    "answer": "pris",
+    "explanation": "'Prendre' doesn't follow the usual pattern. 'Apprendre' and 'comprendre' work the same way: 'appris' and 'compris'.",
+    "hint": "It doesn't follow the usual pattern.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-022",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "What does 'Nous sommes arrivés en retard' mean?",
+    "options": [
+      "We arrived late",
+      "We're going to be late",
+      "We arrived early",
+      "We're leaving late"
+    ],
+    "answer": "We arrived late",
+    "explanation": "'Arriver' uses 'être' in the past, so it's 'nous sommes arrivés'.",
+    "hint": "'En retard' is how you are if you miss the start.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-023",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "What does 'Elle a mis son manteau' mean?",
+    "options": [
+      "She washed her coat",
+      "She lost her coat",
+      "She put on her coat",
+      "She bought a coat"
+    ],
+    "answer": "She put on her coat",
+    "explanation": "'Mis' comes from 'mettre', which means to put or to put on.",
+    "hint": "You'd do it before going out in the cold.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-024",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "Which sentence means 'They went out'?",
+    "options": [
+      "Ils ont sorti",
+      "Ils vont sortir",
+      "Ils sortent",
+      "Ils sont sortis"
+    ],
+    "answer": "Ils sont sortis",
+    "explanation": "'Sortir' uses 'être' here, and 'sorti' gets an 's' as there's more than one of them.",
+    "hint": "'Sortir' is one of the verbs that use 'être'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-025",
+    "subject": "french",
+    "topic": "imperfect",
+    "level": 5,
+    "question": "What does 'Il y avait beaucoup de monde' mean?",
+    "options": [
+      "There is a big map",
+      "The world was beautiful",
+      "There were a lot of people",
+      "He had a lot of money"
+    ],
+    "answer": "There were a lot of people",
+    "explanation": "'Il y avait' is the past of 'il y a'. 'Beaucoup de monde' means lots of people, not lots of world.",
+    "hint": "'Monde' means world, but not in this phrase.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-026",
+    "subject": "french",
+    "topic": "imperfect",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Quand il ___ jeune, il habitait à Lyon.' (When he was young)",
+    "options": [
+      "était",
+      "est",
+      "sera",
+      "a"
+    ],
+    "answer": "était",
+    "explanation": "The imperfect describes how things used to be.",
+    "hint": "It should match the tense of 'habitait'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-027",
+    "subject": "french",
+    "topic": "future",
+    "level": 5,
+    "question": "What does 'Il fera froid demain' mean?",
+    "options": [
+      "It will be cold tomorrow",
+      "It's always cold here",
+      "It was cold yesterday",
+      "It's cold today"
+    ],
+    "answer": "It will be cold tomorrow",
+    "explanation": "'Fera' is the future of 'faire', which French uses for the weather.",
+    "hint": "'Demain' means tomorrow.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-028",
+    "subject": "french",
+    "topic": "future",
+    "level": 5,
+    "question": "Which word completes the sentence? 'L'été prochain, je ___ en Espagne.' (Next summer, I'll travel to Spain.)",
+    "options": [
+      "voyagerai",
+      "voyageais",
+      "ai voyagé",
+      "voyage"
+    ],
+    "answer": "voyagerai",
+    "explanation": "For the future, you add '-ai' to the whole verb 'voyager'.",
+    "hint": "Look for the whole verb with an ending added.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-029",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 5,
+    "question": "What does 'Tu pourrais m'aider?' mean?",
+    "options": [
+      "Can I help you?",
+      "You never help me",
+      "Could you help me?",
+      "Did you help me?"
+    ],
+    "answer": "Could you help me?",
+    "explanation": "'Pourrais' is a polite form of 'pouvoir', to be able to.",
+    "hint": "It's a polite way to ask for something.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-030",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 5,
+    "question": "'Tu vois souvent tes cousins?' Which answer means 'Yes, I see them every week'?",
+    "options": [
+      "Oui, je vois les chaque semaine.",
+      "Oui, je leur vois chaque semaine.",
+      "Oui, je la vois chaque semaine.",
+      "Oui, je les vois chaque semaine."
+    ],
+    "answer": "Oui, je les vois chaque semaine.",
+    "explanation": "'Les' means them here, and it goes before the verb.",
+    "hint": "The word for 'them' goes before the verb.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-031",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 5,
+    "question": "What does 'Il me téléphone tous les jours' mean?",
+    "options": [
+      "I phone him every day",
+      "He phones me every day",
+      "He phones her all day",
+      "He has lots of phones"
+    ],
+    "answer": "He phones me every day",
+    "explanation": "'Me' goes before the verb in French, so it looks like 'he me phones'.",
+    "hint": "Who does 'me' stand for?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-032",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 5,
+    "question": "What does 'C'est le meilleur joueur de l'équipe' mean?",
+    "options": [
+      "He's the best player in the team",
+      "He's the oldest player in the team",
+      "He's the team's new player",
+      "He's the worst player in the team"
+    ],
+    "answer": "He's the best player in the team",
+    "explanation": "'Meilleur' is better, and 'le meilleur' is the best.",
+    "hint": "You'd give him the trophy.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-033",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 5,
+    "question": "Which is correct for 'a good idea'?",
+    "options": [
+      "une bonne idée",
+      "une bon idée",
+      "une idée bon",
+      "un bon idée"
+    ],
+    "answer": "une bonne idée",
+    "explanation": "'Idée' is feminine, so you need 'une' and 'bonne'.",
+    "hint": "'Idée' is feminine.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-034",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 5,
+    "question": "What does 'Je ne vois personne' mean?",
+    "options": [
+      "I never see him",
+      "I can't see anyone",
+      "I don't see it",
+      "I can see a person"
+    ],
+    "answer": "I can't see anyone",
+    "explanation": "'Une personne' is a person, but with 'ne' it means nobody.",
+    "hint": "With 'ne', the word 'personne' changes its meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-035",
+    "subject": "french",
+    "topic": "time",
+    "level": 5,
+    "question": "What does 'pendant les vacances' mean?",
+    "options": [
+      "Before the holidays",
+      "During the holidays",
+      "Without any holidays",
+      "After the holidays"
+    ],
+    "answer": "During the holidays",
+    "explanation": "'Avant' is before, 'après' is after and 'pendant' is during.",
+    "hint": "It isn't before or after.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-036",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 5,
+    "question": "In France, what would you find in 'une cave'?",
+    "options": [
+      "Bats and stone-age paintings",
+      "Bottles of wine, perhaps",
+      "Books to borrow",
+      "Lots of cars"
+    ],
+    "answer": "Bottles of wine, perhaps",
+    "explanation": "'Une cave' is a cellar. The English word 'cave' is 'une grotte'.",
+    "hint": "It's under a house, not in a cliff.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-037",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 5,
+    "question": "What does 'Je suis en colère' mean?",
+    "options": [
+      "I'm colourful",
+      "I'm in hospital",
+      "I'm angry",
+      "I'm cold"
+    ],
+    "answer": "I'm angry",
+    "explanation": "'Coller' is to stick and 'couleur' is colour, but 'colère' is anger.",
+    "hint": "You might feel this if someone broke your phone.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-038",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 5,
+    "question": "What does 'Je dois finir ce livre' mean?",
+    "options": [
+      "I've finished this book",
+      "I want to finish this book",
+      "I have to finish this book",
+      "I can't finish this book"
+    ],
+    "answer": "I have to finish this book",
+    "explanation": "'Devoir' means to have to. It's also where 'les devoirs', homework, comes from.",
+    "hint": "'Devoirs' are things you have to do.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-039",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 5,
+    "question": "What does 'Bon appétit!' wish someone?",
+    "options": [
+      "Good luck",
+      "A good meal",
+      "A good night",
+      "A good journey"
+    ],
+    "answer": "A good meal",
+    "explanation": "People say it before eating. 'Bon voyage' is for a journey and 'bonne chance' is for luck.",
+    "hint": "You say it at the table.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l5-040",
+    "subject": "french",
+    "topic": "opinions",
+    "level": 5,
+    "question": "What does 'Je suis d'accord avec toi' mean?",
+    "options": [
+      "I'm angry with you",
+      "I'm going with you",
+      "I agree with you",
+      "I'm bored with you"
+    ],
+    "answer": "I agree with you",
+    "explanation": "'D'accord' on its own means OK.",
+    "hint": "'D'accord' also means OK.",
+    "checkBy": null
   }
 ]

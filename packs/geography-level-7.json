@@ -338,5 +338,345 @@
     "explanation": "The line shows the temperature. You read the two of them from different scales.",
     "hint": "The line is for temperature.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l7-021",
+    "subject": "geography",
+    "topic": "map-skills",
+    "level": 7,
+    "question": "North of which line does the Sun never set on at least one day a year?",
+    "options": [
+      "The Arctic Circle",
+      "The Tropic of Capricorn",
+      "The Tropic of Cancer",
+      "The Equator"
+    ],
+    "answer": "The Arctic Circle",
+    "explanation": "It's at about 66.5° north. In midwinter there's at least one day when the Sun never rises there.",
+    "hint": "It goes through Norway and Alaska.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-022",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 7,
+    "question": "What is a river's 'confluence'?",
+    "options": [
+      "The deepest part of its bed",
+      "The place where two rivers join",
+      "The place where it starts",
+      "The place where it splits up"
+    ],
+    "answer": "The place where two rivers join",
+    "explanation": "In Germany, the Rhine meets the Moselle at a city called Koblenz. Its name comes from the Latin for this word.",
+    "hint": "'Con' often means 'together'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-023",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 7,
+    "question": "What is 'abrasion' at the coast?",
+    "options": [
+      "Sand being blown inland",
+      "Cliffs sliding down after rain",
+      "Waves grinding rocks against the cliff",
+      "Salt water dissolving the chalk"
+    ],
+    "answer": "Waves grinding rocks against the cliff",
+    "explanation": "The stones work like sandpaper. Hydraulic action is different, as it's the force of the water itself.",
+    "hint": "Think of sandpaper.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-024",
+    "subject": "geography",
+    "topic": "rocks",
+    "level": 7,
+    "question": "How do stalactites form on the roof of a cave?",
+    "options": [
+      "Lava cools as it runs down",
+      "Bats build them out of mud",
+      "Ice freezes around old roots",
+      "Dripping water leaves minerals behind"
+    ],
+    "answer": "Dripping water leaves minerals behind",
+    "explanation": "They only grow about 10 cm in a thousand years. Stalagmites grow up from the floor.",
+    "hint": "Water drips through limestone.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-025",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 7,
+    "question": "Windermere in the Lake District is a 'ribbon lake'. What does that mean?",
+    "options": [
+      "It only fills up after a flood",
+      "It's shallow, round and made by people",
+      "It's long, thin and made by a glacier",
+      "It was once part of the sea"
+    ],
+    "answer": "It's long, thin and made by a glacier",
+    "explanation": "The glacier scooped out a deep part of the valley floor, which filled with water when the ice melted.",
+    "hint": "Ribbons are long and thin.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-026",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 7,
+    "question": "In which US state does the San Andreas Fault run past San Francisco?",
+    "options": [
+      "California",
+      "New York",
+      "Texas",
+      "Florida"
+    ],
+    "answer": "California",
+    "explanation": "Two plates slide past each other there. A quake in 1906 destroyed most of San Francisco.",
+    "hint": "Los Angeles is in the same state.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-027",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 7,
+    "question": "Which type of volcano is tall, steep and made of layers of ash and lava?",
+    "options": [
+      "A hot spring",
+      "A dormant crater",
+      "A composite volcano",
+      "A shield volcano"
+    ],
+    "answer": "A composite volcano",
+    "explanation": "Its lava is thick and sticky, so it piles up. Mount Fuji and Vesuvius are examples.",
+    "hint": "The name means 'made of several parts'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-028",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 7,
+    "question": "What does the Mercalli scale measure?",
+    "options": [
+      "How hot the lava is",
+      "How long the earthquake lasted",
+      "How deep the earthquake was",
+      "How much shaking and damage people notice"
+    ],
+    "answer": "How much shaking and damage people notice",
+    "explanation": "It goes from 1, when nobody feels it, to 12, when everything is destroyed. It changes from place to place.",
+    "hint": "It's based on what people see and feel.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-029",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 7,
+    "question": "Which steady winds did sailing ships use to cross the Atlantic from Africa to the Caribbean?",
+    "options": [
+      "The polar winds",
+      "The trade winds",
+      "The monsoon winds",
+      "The Gulf Stream"
+    ],
+    "answer": "The trade winds",
+    "explanation": "They blow towards the Equator from the north-east and south-east. Columbus used them in 1492.",
+    "hint": "Merchants depended on them.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-030",
+    "subject": "geography",
+    "topic": "climate-change",
+    "level": 7,
+    "question": "What is happening when a coral reef goes white?",
+    "options": [
+      "Salt is building up on top of it",
+      "The coral is growing much faster than usual",
+      "The sea is too warm, and the coral is stressed",
+      "Fish have cleaned all of the plants off it"
+    ],
+    "answer": "The sea is too warm, and the coral is stressed",
+    "explanation": "It's called bleaching. The coral pushes out the tiny algae that feed it, and it can die if the heat lasts.",
+    "hint": "It's called bleaching, and heat causes it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-031",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 7,
+    "question": "Why are mangrove trees so useful on tropical coasts?",
+    "options": [
+      "They scare away sharks",
+      "Their wood floats out to sea",
+      "Their leaves make sea water safe to drink",
+      "Their roots protect the land from storms"
+    ],
+    "answer": "Their roots protect the land from storms",
+    "explanation": "The roots also trap mud and give young fish a place to hide. Many have been cut down for shrimp farms.",
+    "hint": "They grow in the sea's edge, with tangled roots.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-032",
+    "subject": "geography",
+    "topic": "rocks",
+    "level": 7,
+    "question": "How does freeze-thaw weathering break rocks?",
+    "options": [
+      "Ice melts the rock from inside",
+      "Water in cracks freezes and gets bigger",
+      "Cold wind rubs the rock smooth",
+      "Snow makes the rock too heavy"
+    ],
+    "answer": "Water in cracks freezes and gets bigger",
+    "explanation": "It happens again and again, when the temperature keeps going above and below 0°C.",
+    "hint": "What does water do when it turns to ice?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-033",
+    "subject": "geography",
+    "topic": "settlement",
+    "level": 7,
+    "question": "What is a 'brownfield' site?",
+    "options": [
+      "Land that has been built on before",
+      "A field that has just been ploughed",
+      "A park in the middle of a city",
+      "Land that floods every winter"
+    ],
+    "answer": "Land that has been built on before",
+    "explanation": "An old factory is an example. Reusing it saves the countryside, but it may need cleaning up first.",
+    "hint": "The opposite is a 'greenfield' site.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-034",
+    "subject": "geography",
+    "topic": "settlement",
+    "level": 7,
+    "question": "What is a 'green belt' for?",
+    "options": [
+      "To keep a city's air warm",
+      "To mark the edge of a county",
+      "To grow food for a city",
+      "To stop cities spreading outwards"
+    ],
+    "answer": "To stop cities spreading outwards",
+    "explanation": "It's land around a city where new building is strictly limited. London has a huge one.",
+    "hint": "It goes around a city.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-035",
+    "subject": "geography",
+    "topic": "tourism",
+    "level": 7,
+    "question": "What does 'ecotourism' try to do?",
+    "options": [
+      "Build the biggest hotels",
+      "Help nature and local people",
+      "Get more people to fly",
+      "Make holidays as cheap as possible"
+    ],
+    "answer": "Help nature and local people",
+    "explanation": "Groups are usually small, and some of the money goes to protecting wildlife. Costa Rica is well known for it.",
+    "hint": "'Eco' is short for ecological.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-036",
+    "subject": "geography",
+    "topic": "capitals",
+    "level": 7,
+    "question": "What is the capital of Canada?",
+    "options": [
+      "Vancouver",
+      "Ottawa",
+      "Toronto",
+      "Montreal"
+    ],
+    "answer": "Ottawa",
+    "explanation": "Toronto is the biggest city, but Queen Victoria chose this smaller one in 1857.",
+    "hint": "It isn't the biggest city.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-037",
+    "subject": "geography",
+    "topic": "places",
+    "level": 7,
+    "question": "Which is the largest island in the world?",
+    "options": [
+      "Madagascar",
+      "Greenland",
+      "Iceland",
+      "Great Britain"
+    ],
+    "answer": "Greenland",
+    "explanation": "About four-fifths of it is covered in ice. Australia is bigger, but it counts as a continent.",
+    "hint": "It's part of the Kingdom of Denmark.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-038",
+    "subject": "geography",
+    "topic": "deserts",
+    "level": 7,
+    "question": "Which cold desert is in Mongolia and northern China?",
+    "options": [
+      "The Kalahari",
+      "The Gobi",
+      "The Sahara",
+      "The Atacama"
+    ],
+    "answer": "The Gobi",
+    "explanation": "It can drop to -40°C in winter. Fossil hunters found the first nest of dinosaur eggs there in the 1920s.",
+    "hint": "Its name has four letters.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-039",
+    "subject": "geography",
+    "topic": "places",
+    "level": 7,
+    "question": "What is the world's longest mountain range on land?",
+    "options": [
+      "The Himalayas",
+      "The Rockies",
+      "The Alps",
+      "The Andes"
+    ],
+    "answer": "The Andes",
+    "explanation": "It runs for about 7,000 km down the west side of South America.",
+    "hint": "It's in South America.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l7-040",
+    "subject": "geography",
+    "topic": "places",
+    "level": 7,
+    "question": "Which canal links the Atlantic and Pacific Oceans?",
+    "options": [
+      "The Corinth Canal",
+      "The Panama Canal",
+      "The Suez Canal",
+      "The Kiel Canal"
+    ],
+    "answer": "The Panama Canal",
+    "explanation": "It saves ships from going round the bottom of South America. Locks lift them 26 metres up and down again.",
+    "hint": "It's in Central America.",
+    "checkBy": null
   }
 ]

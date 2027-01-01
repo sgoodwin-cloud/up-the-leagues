@@ -508,5 +508,345 @@
     "explanation": "The further away a galaxy is, the more its light is stretched. This is called red shift.",
     "hint": "What happens to waves from something moving away?",
     "checkBy": null
+  },
+  {
+    "id": "science-l8-031",
+    "subject": "science",
+    "topic": "classification",
+    "level": 8,
+    "question": "Plant cell walls are made of cellulose. What are fungus cell walls mostly made of?",
+    "options": [
+      "Chitin",
+      "Bone",
+      "Starch",
+      "Wax"
+    ],
+    "answer": "Chitin",
+    "explanation": "It's also in the hard shells of insects and crabs. Fungi are closer relatives of animals than of plants.",
+    "hint": "A beetle's shell is made of it too.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-032",
+    "subject": "science",
+    "topic": "respiration",
+    "level": 8,
+    "question": "After a sprint, why do you keep breathing hard for a few minutes?",
+    "options": [
+      "To deal with the lactic acid",
+      "To fill the blood with nitrogen",
+      "To cool down the lungs",
+      "To get rid of extra oxygen"
+    ],
+    "answer": "To deal with the lactic acid",
+    "explanation": "You need extra oxygen to clear it. This is called the oxygen debt.",
+    "hint": "Your muscles worked for a while without enough oxygen.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-033",
+    "subject": "science",
+    "topic": "nerves",
+    "level": 8,
+    "question": "In a reflex, sensory and motor nerve cells are linked in the spinal cord. What does the linking cell get called?",
+    "options": [
+      "A red neurone",
+      "A relay neurone",
+      "A hormone",
+      "A tendon"
+    ],
+    "answer": "A relay neurone",
+    "explanation": "The signal doesn't have to wait for your brain, so you pull your hand away faster.",
+    "hint": "It passes the message on, like a runner in a team race.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-034",
+    "subject": "science",
+    "topic": "nerves",
+    "level": 8,
+    "question": "You walk out of a dark cinema into bright sunshine. What does the iris in each eye do?",
+    "options": [
+      "Makes the pupil smaller",
+      "Shuts off the back of the eye",
+      "Changes the lens shape",
+      "Makes the pupil larger"
+    ],
+    "answer": "Makes the pupil smaller",
+    "explanation": "It's the coloured ring. It protects the back of the eye by letting in less light.",
+    "hint": "Your eye wants to let in less light.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-035",
+    "subject": "science",
+    "topic": "medicine",
+    "level": 8,
+    "question": "In a medicine trial, some people get a fake pill with no medicine in it. What is the pill called?",
+    "options": [
+      "A placebo",
+      "A vaccine",
+      "An antibody",
+      "A catalyst"
+    ],
+    "answer": "A placebo",
+    "explanation": "Some people feel better just because they think they've been treated. A real medicine has to beat that.",
+    "hint": "It comes from the Latin for 'I shall please'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-036",
+    "subject": "science",
+    "topic": "immunity",
+    "level": 8,
+    "question": "If nearly everyone is vaccinated, even people who aren't get some protection. Why?",
+    "options": [
+      "The vaccine floats in the air",
+      "Their blood gets mixed together",
+      "The disease can't spread easily",
+      "The germs turn into vaccine"
+    ],
+    "answer": "The disease can't spread easily",
+    "explanation": "This is called herd immunity. It helps to protect babies and people who are too ill for vaccines.",
+    "hint": "Each germ has to find its next person.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-037",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 8,
+    "question": "How do we make most of the insulin that people with diabetes inject?",
+    "options": [
+      "Volunteers give their own",
+      "It's squeezed out of plants",
+      "Microbes with a human gene make it",
+      "It's taken from sheep's blood"
+    ],
+    "answer": "Microbes with a human gene make it",
+    "explanation": "Scientists put the human insulin gene into bacteria or yeast. It used to come from pigs and cows.",
+    "hint": "Genetic engineering makes this possible.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-038",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 8,
+    "question": "You have two copies of a gene, and both are the same version. Which word describes this?",
+    "options": [
+      "Heterozygous",
+      "Dominant",
+      "Recessive",
+      "Homozygous"
+    ],
+    "answer": "Homozygous",
+    "explanation": "'Homo' means same, and 'hetero' means different. So Bb is heterozygous, and BB is homozygous.",
+    "hint": "The start of the word means 'same'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-039",
+    "subject": "science",
+    "topic": "ecosystems",
+    "level": 8,
+    "question": "Why is digging up peat bogs bad for the climate?",
+    "options": [
+      "Peat reflects the Sun's light",
+      "Stored carbon escapes into the air",
+      "It makes the sea saltier",
+      "Bogs make all of our oxygen"
+    ],
+    "answer": "Stored carbon escapes into the air",
+    "explanation": "Peat is half-rotted plants that have built up for thousands of years. Some compost now leaves it out.",
+    "hint": "Peat is made of old plants.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-040",
+    "subject": "science",
+    "topic": "evolution",
+    "level": 8,
+    "question": "How do many bones turn into fossils?",
+    "options": [
+      "Minerals slowly replace them",
+      "They dry out in the sun",
+      "They freeze into ice",
+      "Lava turns them into metal"
+    ],
+    "answer": "Minerals slowly replace them",
+    "explanation": "It usually happens when an animal is quickly buried in mud or sand, before it can rot away.",
+    "hint": "The bone ends up as rock.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-041",
+    "subject": "science",
+    "topic": "fuels",
+    "level": 8,
+    "question": "Oil companies 'crack' big molecules from crude oil. Why?",
+    "options": [
+      "To take out all the carbon",
+      "To make smaller, more useful ones",
+      "To turn it back into coal",
+      "To make the oil thicker"
+    ],
+    "answer": "To make smaller, more useful ones",
+    "explanation": "Petrol is made of smaller molecules, and we need more of it than crude oil gives us.",
+    "hint": "There's more demand for petrol than for thick, heavy oils.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-042",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 8,
+    "question": "Aluminium makes Al³⁺ ions and oxygen makes O²⁻ ions. What is the formula of aluminium oxide?",
+    "options": [
+      "AlO₆",
+      "Al₃O₂",
+      "AlO",
+      "Al₂O₃"
+    ],
+    "answer": "Al₂O₃",
+    "explanation": "Two aluminium ions have a charge of +6, and three oxygen ions have -6, so they cancel out.",
+    "hint": "The plus and minus charges must balance.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-043",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 8,
+    "question": "Why does sand, which is silicon dioxide, only melt at around 1,700°C?",
+    "options": [
+      "It's made of tiny metal balls",
+      "Strong bonds join all of its atoms",
+      "It has water trapped inside it",
+      "Its molecules are far apart"
+    ],
+    "answer": "Strong bonds join all of its atoms",
+    "explanation": "It's one giant structure, like diamond. You'd have to break huge numbers of strong bonds.",
+    "hint": "Think about what has to be broken to melt it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-044",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 8,
+    "question": "You plot the gas made in a reaction against time. The line gets less steep and then goes flat. What does 'flat' mean?",
+    "options": [
+      "The reaction has finished",
+      "The reaction is at its fastest",
+      "The gas is being used up",
+      "The beaker has got colder"
+    ],
+    "answer": "The reaction has finished",
+    "explanation": "One of the starting chemicals has run out, so no more gas is made.",
+    "hint": "The amount of gas isn't changing any more.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-045",
+    "subject": "science",
+    "topic": "periodic-table",
+    "level": 8,
+    "question": "Which halogen is a red-brown liquid at room temperature?",
+    "options": [
+      "Fluorine",
+      "Iodine",
+      "Bromine",
+      "Chlorine"
+    ],
+    "answer": "Bromine",
+    "explanation": "Mercury is the only other element that's liquid at room temperature. Chlorine is a gas, and iodine is a solid.",
+    "hint": "Chlorine is above it in the table, and iodine is below it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-046",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 8,
+    "question": "2 litres of gas has a pressure of 100 kPa. You squash it into 0.5 litres, at the same temperature. What is its pressure now?",
+    "options": [
+      "200 kPa",
+      "400 kPa",
+      "50 kPa",
+      "25 kPa"
+    ],
+    "answer": "400 kPa",
+    "explanation": "The space is 4 times smaller, so the particles hit the walls 4 times as often.",
+    "hint": "How many times smaller is the space?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-047",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 8,
+    "question": "A current of 3 A flows through a 10 Ω heater. What is its power? (P = I²R)",
+    "options": [
+      "30 W",
+      "900 W",
+      "90 W",
+      "300 W"
+    ],
+    "answer": "90 W",
+    "explanation": "3² is 9, and 9 x 10 is 90.",
+    "hint": "Square the current first.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-048",
+    "subject": "science",
+    "topic": "radioactivity",
+    "level": 8,
+    "question": "What is a beta particle, given out by some radioactive atoms?",
+    "options": [
+      "A helium nucleus",
+      "A wave of light",
+      "A fast electron",
+      "A slow neutron"
+    ],
+    "answer": "A fast electron",
+    "explanation": "It's made when a neutron in the nucleus turns into a proton. A thin sheet of aluminium stops it.",
+    "hint": "It has a negative charge.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-049",
+    "subject": "science",
+    "topic": "magnets",
+    "level": 8,
+    "question": "What makes an electric motor spin?",
+    "options": [
+      "A current in a magnetic field gets pushed",
+      "Hot air rising past its blades",
+      "Static electricity on its case",
+      "Water pushing on a wheel"
+    ],
+    "answer": "A current in a magnetic field gets pushed",
+    "explanation": "One side of the coil is pushed up and the other is pushed down, so it turns.",
+    "hint": "It has a coil of wire and magnets inside.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l8-050",
+    "subject": "science",
+    "topic": "space",
+    "level": 8,
+    "question": "How does a star much bigger than our Sun end its life?",
+    "options": [
+      "It explodes as a supernova",
+      "It turns into a comet",
+      "It breaks up into moons",
+      "It fades into a planet"
+    ],
+    "answer": "It explodes as a supernova",
+    "explanation": "The explosion makes heavy elements and scatters them into space. It can leave a black hole behind.",
+    "hint": "For a few weeks it can outshine a whole galaxy.",
+    "checkBy": null
   }
 ]

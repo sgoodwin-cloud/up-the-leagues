@@ -338,5 +338,345 @@
     "explanation": "'Ausfallen' means to be cancelled. The 'aus' splits off and goes to the end.",
     "hint": "You'd be disappointed if you had tickets.",
     "checkBy": null
+  },
+  {
+    "id": "german-l7-021",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'Sie kam zu spät' mean?",
+    "options": [
+      "She comes too late",
+      "She can't come",
+      "She came too late",
+      "She came too soon"
+    ],
+    "answer": "She came too late",
+    "explanation": "'Kam' is the simple past of 'kommen'.",
+    "hint": "'Spät' means late.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-022",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'Ich dachte, du wärst krank' mean?",
+    "options": [
+      "I thought you were ill",
+      "I know you were ill",
+      "I thought I was ill",
+      "I think you're ill"
+    ],
+    "answer": "I thought you were ill",
+    "explanation": "'Dachte' is the past of 'denken', to think.",
+    "hint": "'Dachte' sounds a little like 'thought'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-023",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Wir haben im Hotel ___.' (We slept in the hotel.)",
+    "options": [
+      "schliefen",
+      "geschlaft",
+      "schlafen",
+      "geschlafen"
+    ],
+    "answer": "geschlafen",
+    "explanation": "'Schlafen' is a strong verb, so the participle ends in '-en'.",
+    "hint": "It starts with 'ge-' and ends like 'gesehen'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-024",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'Ich musste lange warten' mean?",
+    "options": [
+      "I had to wait a long time",
+      "I must wait a long time",
+      "I wanted to wait longer",
+      "I didn't wait long"
+    ],
+    "answer": "I had to wait a long time",
+    "explanation": "'Musste' is the past of 'müssen'.",
+    "hint": "It's over now.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-025",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 7,
+    "question": "Which sentence is correct for 'He says that he has no money'?",
+    "options": [
+      "Er sagt, hat er kein Geld dass.",
+      "Er sagt, dass er kein Geld hat.",
+      "Er sagt, dass er hat kein Geld.",
+      "Er sagt, dass hat er kein Geld."
+    ],
+    "answer": "Er sagt, dass er kein Geld hat.",
+    "explanation": "After 'dass', the verb goes to the end.",
+    "hint": "Look for the verb 'hat'. Where should it go?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-026",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 7,
+    "question": "Which sentence means 'After school I do my homework'?",
+    "options": [
+      "Nach der Schule ich mache Hausaufgaben.",
+      "Ich nach der Schule mache Hausaufgaben.",
+      "Nach der Schule mache ich Hausaufgaben.",
+      "Nach der Schule Hausaufgaben ich mache."
+    ],
+    "answer": "Nach der Schule mache ich Hausaufgaben.",
+    "explanation": "The verb has to be the second idea in the sentence.",
+    "hint": "The verb comes second, before 'ich'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-027",
+    "subject": "german",
+    "topic": "cases",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Ich gebe ___ Hund Wasser.' (I give the dog water.)",
+    "options": [
+      "dem",
+      "den",
+      "des",
+      "der"
+    ],
+    "answer": "dem",
+    "explanation": "The dog is getting something, so it's in the dative: 'der' becomes 'dem'.",
+    "hint": "The dog is the one getting something.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-028",
+    "subject": "german",
+    "topic": "cases",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Wir gehen durch ___ Park.' (through the park)",
+    "options": [
+      "das",
+      "dem",
+      "der",
+      "den"
+    ],
+    "answer": "den",
+    "explanation": "'Durch' always takes the accusative, like 'für' and 'ohne'.",
+    "hint": "'Durch' works like 'für'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-029",
+    "subject": "german",
+    "topic": "cases",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Das Haus ist neben ___ Kirche.' (next to the church)",
+    "options": [
+      "die",
+      "den",
+      "der",
+      "dem"
+    ],
+    "answer": "der",
+    "explanation": "'Kirche' is feminine, and nothing is moving, so 'die' becomes 'der'.",
+    "hint": "'Kirche' is a 'die' word, but it has to change here.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-030",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Kannst du ___ helfen?' (Can you help us?)",
+    "options": [
+      "unser",
+      "euch",
+      "uns",
+      "wir"
+    ],
+    "answer": "uns",
+    "explanation": "'Uns' means 'us' or 'to us'. 'Euch' is 'you', for more than one person.",
+    "hint": "It looks a bit like the English word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-031",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "What does 'Sie hat es ihr gesagt' mean?",
+    "options": [
+      "She told her",
+      "He told her",
+      "She told him",
+      "She said it to them"
+    ],
+    "answer": "She told her",
+    "explanation": "'Ihr' is 'to her' here. 'Ihm' would be 'to him'.",
+    "hint": "There are two girls or women in the sentence.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-032",
+    "subject": "german",
+    "topic": "reflexive-verbs",
+    "level": 7,
+    "question": "What does 'Ich interessiere mich für Musik' mean?",
+    "options": [
+      "Music is boring to me",
+      "I'm interested in music",
+      "I'm learning music",
+      "I make interesting music"
+    ],
+    "answer": "I'm interested in music",
+    "explanation": "In German, you 'interest yourself for' something.",
+    "hint": "'Mich' means 'myself' here.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-033",
+    "subject": "german",
+    "topic": "reflexive-verbs",
+    "level": 7,
+    "question": "What does 'Ich erinnere mich an dich' mean?",
+    "options": [
+      "I'm angry with you",
+      "I remember you",
+      "I miss you",
+      "I remind you"
+    ],
+    "answer": "I remember you",
+    "explanation": "'Sich erinnern an' is to remember.",
+    "hint": "You'd say it to someone you met years ago.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-034",
+    "subject": "german",
+    "topic": "conjunctions",
+    "level": 7,
+    "question": "What does 'Ich esse, bevor ich gehe' mean?",
+    "options": [
+      "I eat because I'm going",
+      "I eat while I walk",
+      "I eat after I go",
+      "I eat before I go"
+    ],
+    "answer": "I eat before I go",
+    "explanation": "'Bevor' sends the verb to the end, just like 'weil'.",
+    "hint": "'Bevor' looks like its English meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-035",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 7,
+    "question": "A German asks for 'das Rezept' for your cake. What do they want?",
+    "options": [
+      "The plate",
+      "A slice",
+      "The receipt",
+      "The recipe"
+    ],
+    "answer": "The recipe",
+    "explanation": "A shop receipt is 'die Quittung' or 'der Kassenbon'. 'Rezept' is also a doctor's prescription.",
+    "hint": "They want to make the cake too.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-036",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 7,
+    "question": "What does 'Ich will ein Eis' mean?",
+    "options": [
+      "I want an ice cream",
+      "I'll get an ice cream",
+      "I like ice cream",
+      "I will be ice cold"
+    ],
+    "answer": "I want an ice cream",
+    "explanation": "'Will' comes from 'wollen', to want. The future uses 'werden'.",
+    "hint": "'Will' is a false friend.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-037",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 7,
+    "question": "A German says 'Du gehst mir auf den Keks!' What do they mean?",
+    "options": [
+      "You can have my biscuit",
+      "You've stepped on my biscuit",
+      "You're annoying me",
+      "You're very sweet"
+    ],
+    "answer": "You're annoying me",
+    "explanation": "Literally it's 'You're going on my biscuit'.",
+    "hint": "The person isn't happy.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-038",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 7,
+    "question": "What does 'Da steppt der Bär' say about a party?",
+    "options": [
+      "It's dangerous",
+      "It's at the zoo",
+      "It's really lively",
+      "It's nearly over"
+    ],
+    "answer": "It's really lively",
+    "explanation": "Literally it's 'The bear dances there'.",
+    "hint": "Picture a dancing bear.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-039",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "A 'Staubsauger' is made from 'dust' and 'sucker'. What is it?",
+    "options": [
+      "A mosquito",
+      "A broom",
+      "A drinking straw",
+      "A vacuum cleaner"
+    ],
+    "answer": "A vacuum cleaner",
+    "explanation": "'Staub' is dust, and 'saugen' means to suck.",
+    "hint": "You use it on the carpet.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l7-040",
+    "subject": "german",
+    "topic": "reading",
+    "level": 7,
+    "question": "'Das Schwimmbad ist wegen Reparaturen bis Freitag geschlossen.' When can you swim again?",
+    "options": [
+      "After Friday",
+      "Only on Fridays",
+      "Before Friday",
+      "Never"
+    ],
+    "answer": "After Friday",
+    "explanation": "'Wegen' is 'because of', 'bis' is 'until' and 'geschlossen' is 'closed'.",
+    "hint": "'Bis' means 'until'.",
+    "checkBy": null
   }
 ]

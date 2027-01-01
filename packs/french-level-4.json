@@ -338,5 +338,345 @@
     "explanation": "'Quand' means when and 'dehors' means outside.",
     "hint": "'Beau' means beautiful.",
     "checkBy": null
+  },
+  {
+    "id": "french-l4-021",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 4,
+    "question": "What does 'J'ai perdu mes clés' mean?",
+    "options": [
+      "I've found my keys",
+      "I need my keys",
+      "I'm losing my keys",
+      "I've lost my keys"
+    ],
+    "answer": "I've lost my keys",
+    "explanation": "'Perdu' comes from 'perdre', to lose.",
+    "hint": "You might say it if you were stuck outside your front door.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-022",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 4,
+    "question": "How do you say 'We watched TV' in French?",
+    "options": [
+      "Nous avons regardé la télé",
+      "Nous avons regarder la télé",
+      "Nous regardons la télé",
+      "Nous allons regarder la télé"
+    ],
+    "answer": "Nous avons regardé la télé",
+    "explanation": "The past needs 'avons' and then 'regardé', with an accent.",
+    "hint": "You need part of 'avoir' and a word ending in é.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-023",
+    "subject": "french",
+    "topic": "future",
+    "level": 4,
+    "question": "What does 'Je vais faire mes devoirs ce soir' mean?",
+    "options": [
+      "I do my homework every night",
+      "I did my homework last night",
+      "I'm going home tonight",
+      "I'm going to do my homework tonight"
+    ],
+    "answer": "I'm going to do my homework tonight",
+    "explanation": "'Je vais' plus a verb says what you're going to do.",
+    "hint": "'Ce soir' means this evening.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-024",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 4,
+    "question": "Which is correct for 'my new shoes'?",
+    "options": [
+      "ma nouvelle chaussures",
+      "mes nouvelles chaussures",
+      "mes nouveau chaussures",
+      "mon nouvelles chaussures"
+    ],
+    "answer": "mes nouvelles chaussures",
+    "explanation": "'Chaussures' is feminine and plural, so 'mes' and 'nouvelles' have to match it.",
+    "hint": "All three words should look plural.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-025",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 4,
+    "question": "What does 'Ma sœur est moins sportive que moi' mean?",
+    "options": [
+      "My sister is as sporty as me",
+      "My sister is sportier than me",
+      "My sister isn't sporty",
+      "My sister is less sporty than me"
+    ],
+    "answer": "My sister is less sporty than me",
+    "explanation": "'Plus ... que' is more than, and 'moins ... que' is less than.",
+    "hint": "'Moins' is also the French word for minus.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-026",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Nous ___ du sport le mardi.' (We do sport on Tuesdays.)",
+    "options": [
+      "faites",
+      "fais",
+      "faisons",
+      "font"
+    ],
+    "answer": "faisons",
+    "explanation": "It's the 'nous' form of 'faire'. Most 'nous' forms end in '-ons'.",
+    "hint": "Most 'nous' forms share the same ending.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-027",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Ils ___ douze ans.' (They are twelve.)",
+    "options": [
+      "as",
+      "avons",
+      "sont",
+      "ont"
+    ],
+    "answer": "ont",
+    "explanation": "French people 'have' their age, so you need 'avoir', not 'être'.",
+    "hint": "In French, you 'have' twelve years.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-028",
+    "subject": "french",
+    "topic": "reading",
+    "level": 4,
+    "question": "Marc dit : 'Je me lève tôt, sauf le dimanche.' When does Marc not get up early?",
+    "options": [
+      "On Saturdays",
+      "Every day",
+      "On Sundays",
+      "On school days"
+    ],
+    "answer": "On Sundays",
+    "explanation": "'Sauf' means 'except'.",
+    "hint": "'Sauf' means 'except'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-029",
+    "subject": "french",
+    "topic": "reading",
+    "level": 4,
+    "question": "A sign on a shop says 'Fermé le lundi'. What does it tell you?",
+    "options": [
+      "It's open on Mondays",
+      "It's closed on Mondays",
+      "It's for sale on Monday",
+      "It opens at one"
+    ],
+    "answer": "It's closed on Mondays",
+    "explanation": "'Fermé' is closed and 'ouvert' is open.",
+    "hint": "'Fermer' means to shut.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-030",
+    "subject": "french",
+    "topic": "places",
+    "level": 4,
+    "question": "Your friend says, 'Le musée est en face de la poste.' Where is the museum?",
+    "options": [
+      "Opposite the post office",
+      "Next to the post office",
+      "Behind the post office",
+      "Inside the post office"
+    ],
+    "answer": "Opposite the post office",
+    "explanation": "'En face de' means facing something. 'À côté de' means next to it.",
+    "hint": "The two buildings are facing each other.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-031",
+    "subject": "french",
+    "topic": "food",
+    "level": 4,
+    "question": "In a French café, what is 'un jus d'orange'?",
+    "options": [
+      "An orange cake",
+      "An orange",
+      "An orange ice cream",
+      "An orange juice"
+    ],
+    "answer": "An orange juice",
+    "explanation": "'Jus' is juice. 'Un jus de pomme' is an apple juice.",
+    "hint": "It's a drink.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-032",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 4,
+    "question": "Which number is 'quatre-vingt-un'?",
+    "options": [
+      "81",
+      "91",
+      "41",
+      "24"
+    ],
+    "answer": "81",
+    "explanation": "'Quatre-vingts' is four twenties, which makes 80. Then you add one.",
+    "hint": "Four twenties, and then one more.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-033",
+    "subject": "french",
+    "topic": "numbers",
+    "level": 4,
+    "question": "Which number is 'deux cent cinquante'?",
+    "options": [
+      "250",
+      "2,050",
+      "205",
+      "215"
+    ],
+    "answer": "250",
+    "explanation": "'Deux cents' is 200 and 'cinquante' is 50.",
+    "hint": "'Cent' means a hundred.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-034",
+    "subject": "french",
+    "topic": "questions",
+    "level": 4,
+    "question": "What does 'Où est-ce que tu habites?' mean?",
+    "options": [
+      "What do you like?",
+      "How old are you?",
+      "When do you leave?",
+      "Where do you live?"
+    ],
+    "answer": "Where do you live?",
+    "explanation": "'Où' is where, and 'est-ce que' just turns it into a question.",
+    "hint": "'Habiter' means to live somewhere.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-035",
+    "subject": "french",
+    "topic": "questions",
+    "level": 4,
+    "question": "What does 'Pourquoi es-tu en retard?' mean?",
+    "options": [
+      "Who is late?",
+      "When are you leaving?",
+      "Why are you late?",
+      "Where are you going?"
+    ],
+    "answer": "Why are you late?",
+    "explanation": "'Pourquoi' means why. The answer often starts with 'parce que'.",
+    "hint": "You'd answer with 'parce que...'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-036",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 4,
+    "question": "What does 'Je ne mange pas de viande' mean?",
+    "options": [
+      "I'm eating meat",
+      "I never cook meat",
+      "I don't eat meat",
+      "I don't like meat"
+    ],
+    "answer": "I don't eat meat",
+    "explanation": "'Ne ... pas' goes round the verb to say 'not'. 'Viande' is meat.",
+    "hint": "A vegetarian would say this.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-037",
+    "subject": "french",
+    "topic": "articles",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Je mange ___ fromage.' (I'm eating some cheese.)",
+    "options": [
+      "de la",
+      "un",
+      "du",
+      "des"
+    ],
+    "answer": "du",
+    "explanation": "'Fromage' is masculine, and 'de' plus 'le' always becomes 'du'.",
+    "hint": "'Fromage' is masculine.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-038",
+    "subject": "french",
+    "topic": "health",
+    "level": 4,
+    "question": "What does 'J'ai soif' mean?",
+    "options": [
+      "I'm cold",
+      "I'm thirsty",
+      "I'm tired",
+      "I'm scared"
+    ],
+    "answer": "I'm thirsty",
+    "explanation": "French people 'have' thirst. They 'have' hunger, heat and cold too.",
+    "hint": "You'd say it if you wanted a glass of water.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-039",
+    "subject": "french",
+    "topic": "weather",
+    "level": 4,
+    "question": "What does 'Il y a du vent' mean?",
+    "options": [
+      "It's foggy",
+      "It's windy",
+      "It's snowing",
+      "It's sunny"
+    ],
+    "answer": "It's windy",
+    "explanation": "'Il y a' means 'there is', so it's really 'there is some wind'.",
+    "hint": "'Vent' sounds a bit like 'ventilation'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l4-040",
+    "subject": "french",
+    "topic": "opinions",
+    "level": 4,
+    "question": "What does 'Je trouve les maths ennuyeuses' mean?",
+    "options": [
+      "I find maths exciting",
+      "I find maths difficult",
+      "I find maths useful",
+      "I find maths boring"
+    ],
+    "answer": "I find maths boring",
+    "explanation": "'Ennuyeux' is boring. English borrowed the word 'ennui' for being bored.",
+    "hint": "English uses 'ennui' for the feeling of being bored.",
+    "checkBy": null
   }
 ]

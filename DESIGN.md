@@ -191,7 +191,7 @@ This allows a second version with a different theme later, without rewriting the
 
 Packs are JSON files, one per subject and level, such as `packs/maths-level-1.json`. Each file is a list of questions. `packs/index.json` lists every pack, with its subject, group (school or football), level and question count.
 
-There are 2,430 questions so far, covering all ten levels. At each level, maths and science have 30 and the other nine subjects and categories have 20, except that Premier League has 30 at Levels 1 to 3.
+There are 3,530 questions so far, covering all ten levels. At Levels 4 to 8, maths and science have 50 each and the other nine subjects and categories have 40. At the other levels, maths and science have 30 and the rest have 20, except that Premier League has 30 at Levels 1 to 3.
 
 ```json
 {
@@ -388,6 +388,8 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 30 Dec 2026 | Settle clashes in the database, not on each device | Two devices can then never disagree about the outcome |
 | 30 Dec 2026 | Add 480 questions, the first at Levels 7 and 8 | League Two needs Level 7 for its hard matches, and League One needs Levels 7 and 8. Levels 9 and 10 can wait until they are needed |
 | 1 Jan 2027 | Add 480 questions, the first at Levels 9 and 10 | Every division now has its own easy, medium and hard questions, all the way to the Premier Division |
+| 1 Jan 2027 | Add 660 more questions at Levels 4 to 6 | In a simulation, a second season in the same division repeated about one question in six. Twenty more of each keeps questions fresh for about five seasons |
+| 1 Jan 2027 | Add 440 more questions at Levels 7 and 8 | Same reason as Levels 4 to 6: League Two and League One use these levels, so more seasons pass before questions repeat |
 
 - Lesson: Prefix every database, cache and saved setting with the app's name, and only clear your own, because apps on the same web address share storage.
 - Lesson: When a rule changes, mark new records with it and let anything already under way finish under the old one.

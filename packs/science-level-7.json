@@ -508,5 +508,345 @@
     "explanation": "This is nuclear fusion. It needs huge temperatures and pressures.",
     "hint": "The Sun is mostly made of the lightest element.",
     "checkBy": null
+  },
+  {
+    "id": "science-l7-031",
+    "subject": "science",
+    "topic": "blood",
+    "level": 7,
+    "question": "Which part of your blood carries dissolved food and carbon dioxide around?",
+    "options": [
+      "Red blood cells",
+      "Platelets",
+      "White blood cells",
+      "Plasma"
+    ],
+    "answer": "Plasma",
+    "explanation": "It's a pale yellow liquid, and it makes up more than half of your blood.",
+    "hint": "It's the liquid part.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-032",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 7,
+    "question": "What do the tiny hairs called cilia do in your airways?",
+    "options": [
+      "Sweep out mucus and trapped germs",
+      "Stop you from swallowing air",
+      "Take in oxygen for the blood",
+      "Warm up your heart and lungs"
+    ],
+    "answer": "Sweep out mucus and trapped germs",
+    "explanation": "Smoking damages them, which is one reason why smokers cough.",
+    "hint": "They keep your lungs clean.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-033",
+    "subject": "science",
+    "topic": "digestion",
+    "level": 7,
+    "question": "Which food does amylase, an enzyme in your spit, start to break down?",
+    "options": [
+      "Fat",
+      "Protein",
+      "Fibre",
+      "Starch"
+    ],
+    "answer": "Starch",
+    "explanation": "It turns starch into sugar. That's why bread tastes sweeter if you chew it for a long time.",
+    "hint": "Think of bread, pasta and potatoes.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-034",
+    "subject": "science",
+    "topic": "chemical-tests",
+    "level": 7,
+    "question": "You heat a food with blue Benedict's solution and it turns brick red. What does the food contain?",
+    "options": [
+      "Fat",
+      "Protein",
+      "Sugar",
+      "Salt"
+    ],
+    "answer": "Sugar",
+    "explanation": "It can go green or yellow first, if there's only a little sugar. Table sugar doesn't work, but glucose does.",
+    "hint": "A glass of fruit juice would do this.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-035",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 7,
+    "question": "What sets the natural rhythm of your heartbeat?",
+    "options": [
+      "Blood hitting the brain",
+      "The lungs filling with air",
+      "A group of cells in the heart",
+      "The stomach muscles"
+    ],
+    "answer": "A group of cells in the heart",
+    "explanation": "They're called the pacemaker. If they go wrong, doctors can fit an electronic one.",
+    "hint": "It has the same name as a runner who sets the speed.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-036",
+    "subject": "science",
+    "topic": "body-systems",
+    "level": 7,
+    "question": "What do the coronary arteries do?",
+    "options": [
+      "Carry blood to the brain",
+      "Bring blood to the heart muscle",
+      "Carry waste to the kidneys",
+      "Take blood to the lungs"
+    ],
+    "answer": "Bring blood to the heart muscle",
+    "explanation": "If one gets blocked, part of the heart runs out of oxygen. That's a heart attack.",
+    "hint": "The heart is a muscle, so it needs its own supply.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-037",
+    "subject": "science",
+    "topic": "diet",
+    "level": 7,
+    "question": "Which vitamin does your skin make when sunlight hits it?",
+    "options": [
+      "Vitamin C",
+      "Vitamin B12",
+      "Vitamin D",
+      "Vitamin A"
+    ],
+    "answer": "Vitamin D",
+    "explanation": "You need it to take in calcium for strong bones. In the UK you can't make enough in winter.",
+    "hint": "You need it for strong bones.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-038",
+    "subject": "science",
+    "topic": "evolution",
+    "level": 7,
+    "question": "Dark peppered moths became common in sooty cities in the 1800s. Why?",
+    "options": [
+      "They liked eating the soot",
+      "Birds found them harder to see",
+      "The soot dyed their wings",
+      "Dark wings fly much faster"
+    ],
+    "answer": "Birds found them harder to see",
+    "explanation": "Pale moths stood out on blackened trees. When the air got cleaner, pale ones became common again.",
+    "hint": "Something was eating the moths.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-039",
+    "subject": "science",
+    "topic": "materials",
+    "level": 7,
+    "question": "Why is steel harder than pure iron?",
+    "options": [
+      "It has a shiny plastic coating",
+      "It's made of much lighter atoms",
+      "Its atoms are all the same size",
+      "Carbon atoms stop its layers sliding"
+    ],
+    "answer": "Carbon atoms stop its layers sliding",
+    "explanation": "The layers of atoms in pure iron slide over each other easily. Carbon atoms get in the way.",
+    "hint": "A mixture has atoms of different sizes.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-040",
+    "subject": "science",
+    "topic": "atmosphere",
+    "level": 7,
+    "question": "Nitrogen and oxygen make up most of dry air. Which gas comes third?",
+    "options": [
+      "Carbon dioxide",
+      "Argon",
+      "Hydrogen",
+      "Helium"
+    ],
+    "answer": "Argon",
+    "explanation": "It makes up nearly 1% of the air. Carbon dioxide is only about 0.04%.",
+    "hint": "It's one of the gases that hardly react.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-041",
+    "subject": "science",
+    "topic": "chemical-changes",
+    "level": 7,
+    "question": "Which gas from burning coal is a main cause of acid rain?",
+    "options": [
+      "Hydrogen",
+      "Helium",
+      "Sulfur dioxide",
+      "Oxygen"
+    ],
+    "answer": "Sulfur dioxide",
+    "explanation": "It dissolves in the water in clouds. Acid rain can kill fish and wear away stone buildings.",
+    "hint": "It contains a yellow element that smells when it burns.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-042",
+    "subject": "science",
+    "topic": "chemical-tests",
+    "level": 7,
+    "question": "How can you test whether a gas is oxygen?",
+    "options": [
+      "It turns limewater cloudy",
+      "A lit splint makes a squeaky pop",
+      "A glowing splint catches fire again",
+      "It makes damp paper go white"
+    ],
+    "answer": "A glowing splint catches fire again",
+    "explanation": "Things burn much better in oxygen than they do in ordinary air.",
+    "hint": "What does oxygen help things to do?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-043",
+    "subject": "science",
+    "topic": "chemical-tests",
+    "level": 7,
+    "question": "You hold a burning splint near a test tube of gas and hear a squeaky pop. What is the gas?",
+    "options": [
+      "Carbon dioxide",
+      "Oxygen",
+      "Hydrogen",
+      "Nitrogen"
+    ],
+    "answer": "Hydrogen",
+    "explanation": "The pop is a tiny explosion, as the gas reacts with oxygen to make water.",
+    "hint": "It's the lightest gas.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-044",
+    "subject": "science",
+    "topic": "microbes",
+    "level": 7,
+    "question": "Why is a little chlorine added to tap water?",
+    "options": [
+      "To make it taste nicer",
+      "To add vitamins",
+      "To kill germs",
+      "To clean the pipes of rust"
+    ],
+    "answer": "To kill germs",
+    "explanation": "It has stopped diseases such as cholera and typhoid from spreading in water.",
+    "hint": "It does a similar job in swimming pools.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-045",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 7,
+    "question": "In a UK plug, which wire has brown plastic around it?",
+    "options": [
+      "The fuse",
+      "The earth wire",
+      "The live wire",
+      "The neutral wire"
+    ],
+    "answer": "The live wire",
+    "explanation": "Neutral is blue, and earth is green and yellow. The live wire is the dangerous one.",
+    "hint": "It's the most dangerous one.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-046",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 7,
+    "question": "What does a diode do in a circuit?",
+    "options": [
+      "Makes the current bigger",
+      "Stores up electric charge",
+      "Lets current through one way only",
+      "Measures the voltage"
+    ],
+    "answer": "Lets current through one way only",
+    "explanation": "An LED is a type of diode that gives out light. If you put it in backwards, it won't work.",
+    "hint": "Think of a one-way street.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-047",
+    "subject": "science",
+    "topic": "motion",
+    "level": 7,
+    "question": "A car's stopping distance is its thinking distance added to what?",
+    "options": [
+      "Its braking distance",
+      "Its length",
+      "Its parking distance",
+      "Its top speed"
+    ],
+    "answer": "Its braking distance",
+    "explanation": "The thinking distance is how far you go before your foot hits the pedal. Being tired makes it longer.",
+    "hint": "What happens after the driver has reacted?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-048",
+    "subject": "science",
+    "topic": "light",
+    "level": 7,
+    "question": "What does a convex lens, like a magnifying glass, do to rays of sunlight?",
+    "options": [
+      "Brings them together at a point",
+      "Spreads them out",
+      "Turns them into sound",
+      "Bounces them back"
+    ],
+    "answer": "Brings them together at a point",
+    "explanation": "That point is called the focus. It can get hot enough to set paper on fire.",
+    "hint": "A magnifying glass can burn a hole in paper.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-049",
+    "subject": "science",
+    "topic": "waves",
+    "level": 7,
+    "question": "Which waves from the Sun can burn your skin and damage its DNA?",
+    "options": [
+      "Infrared",
+      "Radio waves",
+      "Microwaves",
+      "Ultraviolet"
+    ],
+    "answer": "Ultraviolet",
+    "explanation": "Sun cream blocks most of them. They carry more energy than the light we can see.",
+    "hint": "They're just beyond violet in the rainbow.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l7-050",
+    "subject": "science",
+    "topic": "space",
+    "level": 7,
+    "question": "What lies between the orbits of Mars and Jupiter?",
+    "options": [
+      "The Moon",
+      "The Milky Way",
+      "Saturn's rings",
+      "The asteroid belt"
+    ],
+    "answer": "The asteroid belt",
+    "explanation": "It's full of rocks, but they're so spread out that spacecraft fly straight through.",
+    "hint": "It's made of lots of lumps of rock.",
+    "checkBy": null
   }
 ]

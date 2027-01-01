@@ -338,5 +338,345 @@
     "explanation": "On the same day, Dundee Harp won 35-0. Arbroath's keeper is said to have sheltered under an umbrella.",
     "hint": "It was on average a goal every two and a half minutes.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l8-021",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 8,
+    "question": "FC Barcelona was started in 1899 by Joan Gamper. Which country did he come from?",
+    "options": [
+      "Germany",
+      "Switzerland",
+      "Scotland",
+      "Portugal"
+    ],
+    "answer": "Switzerland",
+    "explanation": "He put an advert in a sports magazine asking for players. Swiss, English and Spanish men replied.",
+    "hint": "It's known for mountains and watches.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-022",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 8,
+    "question": "What does the 'Real' in Real Madrid mean?",
+    "options": [
+      "White",
+      "First",
+      "Royal",
+      "Genuine"
+    ],
+    "answer": "Royal",
+    "explanation": "King Alfonso XIII gave them the title in 1920. That's why there's a crown on the badge.",
+    "hint": "Look at the top of the club's badge.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-023",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 8,
+    "question": "The Brazilian club Corinthians was started in 1910. Who was it named after?",
+    "options": [
+      "The ship that brought the first ball",
+      "An English team that had just visited",
+      "A church in the centre of São Paulo",
+      "A Greek island with a famous beach"
+    ],
+    "answer": "An English team that had just visited",
+    "explanation": "Corinthian FC were gentlemen amateurs from London, who toured Brazil that year.",
+    "hint": "The visitors were London amateurs.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-024",
+    "subject": "football-history",
+    "topic": "firsts",
+    "level": 8,
+    "question": "Keith Peacock of Charlton did something first in the Football League in August 1965. What?",
+    "options": [
+      "Wore white boots",
+      "Came on as a substitute",
+      "Scored with an overhead kick",
+      "Was booked by a woman"
+    ],
+    "answer": "Came on as a substitute",
+    "explanation": "Eleven minutes into the match, the goalkeeper got hurt. At first, substitutes were only for injuries.",
+    "hint": "He started the match on the bench.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-025",
+    "subject": "football-history",
+    "topic": "referees",
+    "level": 8,
+    "question": "What were linesmen renamed in 1996?",
+    "options": [
+      "Touchline judges",
+      "Side umpires",
+      "Assistant referees",
+      "Flag officials"
+    ],
+    "answer": "Assistant referees",
+    "explanation": "More women were doing the job, so 'linesmen' didn't fit any more.",
+    "hint": "They help the person in charge.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-026",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 8,
+    "question": "What was Scottish engineer Archibald Leitch known for designing?",
+    "options": [
+      "Scoreboards",
+      "Football boots",
+      "Football stands",
+      "Trophies"
+    ],
+    "answer": "Football stands",
+    "explanation": "He worked on Ibrox, Anfield, Old Trafford, Highbury and more. His criss-cross steel balconies can still be seen.",
+    "hint": "Thousands of fans sat or stood in his work.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-027",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 8,
+    "question": "The 1970 FA Cup final replay is famous for being brutal. Which club beat Leeds United in it?",
+    "options": [
+      "Chelsea",
+      "Arsenal",
+      "Manchester United",
+      "Everton"
+    ],
+    "answer": "Chelsea",
+    "explanation": "A modern referee watched it again and said he'd have given six red cards. About 28 million saw it on TV.",
+    "hint": "It was their first FA Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-028",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 8,
+    "question": "Roger Osborne scored Ipswich Town's winner in the 1978 FA Cup final. What happened next?",
+    "options": [
+      "He was carried round the pitch",
+      "He scored an own goal",
+      "He was booked for celebrating",
+      "He felt faint and had to go off"
+    ],
+    "answer": "He felt faint and had to go off",
+    "explanation": "It was hot, and it was all too much for him. Ipswich beat Arsenal 1-0.",
+    "hint": "He couldn't carry on playing.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-029",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 8,
+    "question": "What did Wimbledon's Dave Beasant do first in an FA Cup final, in 1988?",
+    "options": [
+      "Score from a goal kick",
+      "Play in short sleeves",
+      "Get sent off",
+      "Save a penalty"
+    ],
+    "answer": "Save a penalty",
+    "explanation": "He dived to stop John Aldridge's shot for Liverpool. He was also the first goalkeeper to lift the cup as captain.",
+    "hint": "He was a goalkeeper.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-030",
+    "subject": "football-history",
+    "topic": "finals",
+    "level": 8,
+    "question": "Arsenal lost the 1995 Cup Winners' Cup final to a goal in the last seconds of extra time. Where was Nayim when he shot?",
+    "options": [
+      "On the penalty spot",
+      "Near the halfway line",
+      "On the goal line",
+      "Behind the goal"
+    ],
+    "answer": "Near the halfway line",
+    "explanation": "He lobbed David Seaman for Real Zaragoza. Tottenham fans loved it, as he used to play for them.",
+    "hint": "David Seaman was a long way from his line.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-031",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 8,
+    "question": "What did Sunderland manager Bob Stokoe do when the 1973 FA Cup final ended?",
+    "options": [
+      "Drove straight home to see his family",
+      "Gave his medal to a Leeds fan",
+      "Fainted on the bench and missed the cup",
+      "Ran on in his hat and hugged his goalkeeper"
+    ],
+    "answer": "Ran on in his hat and hugged his goalkeeper",
+    "explanation": "He was wearing a raincoat over a red tracksuit. There's a statue of the moment outside Sunderland's ground.",
+    "hint": "There's a statue of him running.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-032",
+    "subject": "football-history",
+    "topic": "records",
+    "level": 8,
+    "question": "How many goals did Arsenal's Ted Drake score at Aston Villa in December 1935?",
+    "options": [
+      "Five",
+      "Four",
+      "Ten",
+      "Seven"
+    ],
+    "answer": "Seven",
+    "explanation": "It's still a record for one top-division match in England. He had a bandaged knee.",
+    "hint": "It was one for every day of the week.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-033",
+    "subject": "football-history",
+    "topic": "records",
+    "level": 8,
+    "question": "Joe Payne was usually a midfielder, but Luton tried him up front in April 1936. What did he do?",
+    "options": [
+      "Broke his leg",
+      "Broke the crossbar",
+      "Scored ten goals",
+      "Scored three own goals"
+    ],
+    "answer": "Scored ten goals",
+    "explanation": "Luton beat Bristol Rovers 12-0. Nobody has scored more in one Football League match.",
+    "hint": "It's still a Football League record.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-034",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 8,
+    "question": "Bolton striker Nat Lofthouse was called the 'Lion of Vienna'. Why?",
+    "options": [
+      "He shouted at the Austrian king",
+      "He was born in the city's zoo",
+      "He was hurt scoring England's winner there",
+      "He wore a lion badge"
+    ],
+    "answer": "He was hurt scoring England's winner there",
+    "explanation": "He was elbowed, kicked and knocked out, but still scored to beat Austria 3-2 in 1952.",
+    "hint": "He was very brave in a match in Austria.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-035",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 8,
+    "question": "Which Newcastle United striker, known as 'Wor Jackie', won the FA Cup three times in the 1950s?",
+    "options": [
+      "Jackie Milburn",
+      "Jackie Charlton",
+      "Hughie Gallacher",
+      "Malcolm Macdonald"
+    ],
+    "answer": "Jackie Milburn",
+    "explanation": "He'd worked in a coal mine. He was a cousin of Bobby and Jack Charlton's mother.",
+    "hint": "A stand at St James' Park has his surname.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-036",
+    "subject": "football-history",
+    "topic": "goalkeepers",
+    "level": 8,
+    "question": "Why did Gordon Banks stop playing in the English league after 1972?",
+    "options": [
+      "He broke both hands",
+      "He lost the sight in one eye",
+      "He moved to Italy",
+      "He became a politician"
+    ],
+    "answer": "He lost the sight in one eye",
+    "explanation": "It happened in a car crash. He still went to play in America, and was voted the best goalkeeper in the league there.",
+    "hint": "He'd been in a car crash.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-037",
+    "subject": "football-history",
+    "topic": "disasters",
+    "level": 8,
+    "question": "66 people died in a crush on a stairway at the end of a match in January 1971. At which ground?",
+    "options": [
+      "Anfield",
+      "Ibrox",
+      "Hampden Park",
+      "Celtic Park"
+    ],
+    "answer": "Ibrox",
+    "explanation": "Rangers and Celtic had just drawn 1-1. The ground was later rebuilt with mostly seats.",
+    "hint": "It's the home of Rangers.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-038",
+    "subject": "football-history",
+    "topic": "trophies",
+    "level": 8,
+    "question": "How did an Italian official hide the World Cup trophy from the Nazis in the Second World War?",
+    "options": [
+      "In a shoebox under his bed",
+      "At the bottom of a lake",
+      "Inside a statue in Rome",
+      "In a tin of paint"
+    ],
+    "answer": "In a shoebox under his bed",
+    "explanation": "Ottorino Barassi had taken it out of a bank in Rome. It survived the war but was stolen for good in 1983.",
+    "hint": "He kept it at home.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-039",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 8,
+    "question": "Austria's Matthias Sindelar was the star of the 1930s 'Wonder Team'. Why was he called the 'Paper Man'?",
+    "options": [
+      "He sold newspapers outside the ground",
+      "He tore up a contract in public",
+      "He was thin and slipped past defenders",
+      "He wrote match reports for a living"
+    ],
+    "answer": "He was thin and slipped past defenders",
+    "explanation": "He scored in a match against Germany in 1938 and is said to have danced in front of Nazi officials.",
+    "hint": "Think about how light paper is.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l8-040",
+    "subject": "football-history",
+    "topic": "brighton",
+    "level": 8,
+    "question": "What is the only national trophy Brighton have ever won, in 1910?",
+    "options": [
+      "The League Cup",
+      "The First Division",
+      "The FA Cup",
+      "The Charity Shield"
+    ],
+    "answer": "The Charity Shield",
+    "explanation": "They beat the league champions, Aston Villa, 1-0 at Stamford Bridge. It's now called the Community Shield.",
+    "hint": "It's now played for every August, with a new name.",
+    "checkBy": null
   }
 ]

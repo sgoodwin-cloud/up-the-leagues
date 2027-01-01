@@ -349,5 +349,345 @@
     "explanation": "It covers most of North Africa. Antarctica is a bigger desert, but a cold one.",
     "hint": "It's in Africa.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l4-021",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 4,
+    "question": "You're on top of a hill on an Ordnance Survey map. What do the contour lines look like there?",
+    "options": [
+      "Rings, one inside another",
+      "Straight lines, side by side",
+      "A row of small dots",
+      "One line with a cross on it"
+    ],
+    "answer": "Rings, one inside another",
+    "explanation": "The smallest ring is the highest. Each line joins places at the same height.",
+    "hint": "Think of looking straight down on it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-022",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 4,
+    "question": "What is the latitude of the Equator?",
+    "options": [
+      "0°",
+      "180°",
+      "90°",
+      "45°"
+    ],
+    "answer": "0°",
+    "explanation": "Latitude tells you how far north or south you are. The poles are at 90° north and south.",
+    "hint": "Latitude is counted from there.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-023",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 4,
+    "question": "Which is the largest country in South America?",
+    "options": [
+      "Peru",
+      "Chile",
+      "Brazil",
+      "Argentina"
+    ],
+    "answer": "Brazil",
+    "explanation": "It covers nearly half of the continent. People there speak Portuguese, not Spanish.",
+    "hint": "People there speak Portuguese.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-024",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 4,
+    "question": "What is the capital of Australia?",
+    "options": [
+      "Canberra",
+      "Melbourne",
+      "Perth",
+      "Sydney"
+    ],
+    "answer": "Canberra",
+    "explanation": "Sydney and Melbourne both wanted to be the capital, so a new city was built between them.",
+    "hint": "It isn't the biggest city.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-025",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 4,
+    "question": "Which country is shaped like a boot?",
+    "options": [
+      "Italy",
+      "Croatia",
+      "Greece",
+      "Spain"
+    ],
+    "answer": "Italy",
+    "explanation": "The island of Sicily looks like a ball by its toe.",
+    "hint": "It looks as if it's kicking Sicily.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-026",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 4,
+    "question": "Which of these countries is in Africa?",
+    "options": [
+      "Nepal",
+      "Kenya",
+      "Jordan",
+      "Peru"
+    ],
+    "answer": "Kenya",
+    "explanation": "It lies on the Equator in the east of Africa and is famous for its wildlife and its distance runners.",
+    "hint": "Many of the world's best distance runners come from there.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-027",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 4,
+    "question": "What is a river's 'estuary'?",
+    "options": [
+      "The wide part where it meets the sea",
+      "A bend in the river",
+      "A wall to stop floods",
+      "The place where it begins"
+    ],
+    "answer": "The wide part where it meets the sea",
+    "explanation": "Fresh water and salt water mix there, and the tide goes in and out. The Thames has a big one.",
+    "hint": "The water there is a bit salty.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-028",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 4,
+    "question": "How is a waterfall formed?",
+    "options": [
+      "Animals dig a deep hole in the river bed",
+      "Water wears away soft rock under hard rock",
+      "Mud piles up in the middle of the river",
+      "The river freezes every winter"
+    ],
+    "answer": "Water wears away soft rock under hard rock",
+    "explanation": "The hard rock on top is left sticking out, and in the end it breaks off.",
+    "hint": "Some rocks wear away faster than others.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-029",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 4,
+    "question": "What do we call land with sea on three sides, such as Cornwall or Italy?",
+    "options": [
+      "A bay",
+      "A valley",
+      "A peninsula",
+      "An island"
+    ],
+    "answer": "A peninsula",
+    "explanation": "The word comes from the Latin for 'almost an island'.",
+    "hint": "It's almost an island.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-030",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 4,
+    "question": "What does an anemometer measure?",
+    "options": [
+      "Rainfall",
+      "Wind speed",
+      "Sunshine",
+      "Air pressure"
+    ],
+    "answer": "Wind speed",
+    "explanation": "Many have little cups that spin round. A barometer measures air pressure.",
+    "hint": "It has cups that spin round.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-031",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 4,
+    "question": "What are clouds made of?",
+    "options": [
+      "Tiny drops of water or ice",
+      "Steam from factories",
+      "Smoke",
+      "Cotton"
+    ],
+    "answer": "Tiny drops of water or ice",
+    "explanation": "The drops are so small that they float. When they join up and get heavy, they fall as rain.",
+    "hint": "What falls out of them?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-032",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 4,
+    "question": "What is fog?",
+    "options": [
+      "Cloud at ground level",
+      "Smoke from cars",
+      "Very light rain",
+      "Dust in the wind"
+    ],
+    "answer": "Cloud at ground level",
+    "explanation": "It forms when damp air cools near the ground. If you can see further than 1 km, it's called mist.",
+    "hint": "You find the same thing high in the sky.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-033",
+    "subject": "geography",
+    "topic": "ecosystems",
+    "level": 4,
+    "question": "Where are the world's largest hot rainforests found?",
+    "options": [
+      "In the middle of deserts",
+      "Near the North Pole",
+      "High in the mountains",
+      "Near the Equator"
+    ],
+    "answer": "Near the Equator",
+    "explanation": "It's hot and wet there all year, which plants love. The Amazon is the largest.",
+    "hint": "The Amazon is one.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-034",
+    "subject": "geography",
+    "topic": "ecosystems",
+    "level": 4,
+    "question": "Which hot grassland in Africa is home to lions, zebras and giraffes?",
+    "options": [
+      "The savanna",
+      "The tundra",
+      "The prairie",
+      "The taiga"
+    ],
+    "answer": "The savanna",
+    "explanation": "It has a wet season and a dry season, and only a few scattered trees.",
+    "hint": "The Serengeti is part of it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-035",
+    "subject": "geography",
+    "topic": "deserts",
+    "level": 4,
+    "question": "What is a place in a desert where water reaches the surface called?",
+    "options": [
+      "A dune",
+      "An oasis",
+      "A mirage",
+      "A glacier"
+    ],
+    "answer": "An oasis",
+    "explanation": "Palm trees and crops can grow there, and travellers have stopped at them for thousands of years.",
+    "hint": "Palm trees often grow there.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-036",
+    "subject": "geography",
+    "topic": "settlement",
+    "level": 4,
+    "question": "Why did many old towns grow up next to rivers?",
+    "options": [
+      "For water, food and transport",
+      "To keep warm",
+      "To be near the beach",
+      "To get away from farms"
+    ],
+    "answer": "For water, food and transport",
+    "explanation": "A place where you could cross the river was even better. Oxford and Cambridge are both named after crossings.",
+    "hint": "What could a river give you?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-037",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 4,
+    "question": "Which scale was first used in the 1930s to say how big an earthquake is?",
+    "options": [
+      "The Beaufort scale",
+      "The Richter scale",
+      "The Celsius scale",
+      "The pH scale"
+    ],
+    "answer": "The Richter scale",
+    "explanation": "Scientists mostly use a newer scale now, but people still say the old name. The Beaufort scale is for wind.",
+    "hint": "It's named after an American scientist, Charles.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-038",
+    "subject": "geography",
+    "topic": "resources",
+    "level": 4,
+    "question": "Which of these is a non-renewable resource?",
+    "options": [
+      "Tides",
+      "Wind",
+      "Coal",
+      "Sunlight"
+    ],
+    "answer": "Coal",
+    "explanation": "It took millions of years to form from dead plants, so once it's burned it's gone.",
+    "hint": "It was made from plants millions of years ago.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-039",
+    "subject": "geography",
+    "topic": "population",
+    "level": 4,
+    "question": "What is a census?",
+    "options": [
+      "A map of all the roads",
+      "A vote for a new leader",
+      "A count of everyone in a country",
+      "A tax on houses"
+    ],
+    "answer": "A count of everyone in a country",
+    "explanation": "The UK usually has one every ten years. It helps to plan schools, homes and hospitals.",
+    "hint": "The UK has one every ten years.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l4-040",
+    "subject": "geography",
+    "topic": "development",
+    "level": 4,
+    "question": "What does 'fair trade' try to do?",
+    "options": [
+      "Pay farmers in poorer countries a better price",
+      "Stop countries selling food to each other",
+      "Make all food cost the same in every shop",
+      "Sell only food that was grown in Britain"
+    ],
+    "answer": "Pay farmers in poorer countries a better price",
+    "explanation": "Look for the logo on bananas, chocolate and coffee.",
+    "hint": "You might see its logo on chocolate or bananas.",
+    "checkBy": null
   }
 ]

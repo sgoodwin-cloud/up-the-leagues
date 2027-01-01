@@ -338,5 +338,345 @@
     "explanation": "'Nie' is never, 'immer' is always and 'manchmal' is sometimes.",
     "hint": "It rhymes with 'knee'.",
     "checkBy": null
+  },
+  {
+    "id": "german-l4-021",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 4,
+    "question": "What does 'Ich habe einen Kuchen gekauft' mean?",
+    "options": [
+      "I baked a cake",
+      "I ate a cake",
+      "I bought a cake",
+      "I'm buying a cake"
+    ],
+    "answer": "I bought a cake",
+    "explanation": "'Gekauft' comes from 'kaufen', to buy. 'Gebacken' is baked.",
+    "hint": "'Kaufen' is what you do in a shop.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-022",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Wir haben einen Film ___.' (We watched a film.)",
+    "options": [
+      "gesehen",
+      "geseht",
+      "sehen",
+      "sah"
+    ],
+    "answer": "gesehen",
+    "explanation": "It's the past form of 'sehen', to see. It goes right at the end.",
+    "hint": "It starts with 'ge-' and ends in '-en'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-023",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 4,
+    "question": "Which sentence is correct for 'On Monday I have maths'?",
+    "options": [
+      "Am Montag ich habe Mathe",
+      "Am Montag Mathe ich habe",
+      "Ich am Montag habe Mathe",
+      "Am Montag habe ich Mathe"
+    ],
+    "answer": "Am Montag habe ich Mathe",
+    "explanation": "The verb has to come second. 'Am Montag' counts as the first thing.",
+    "hint": "What has to be in second place?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-024",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 4,
+    "question": "Which sentence is correct for 'I want to play football'?",
+    "options": [
+      "Ich Fußball will spielen",
+      "Ich will Fußball spielen",
+      "Ich spielen will Fußball",
+      "Ich will spielen Fußball"
+    ],
+    "answer": "Ich will Fußball spielen",
+    "explanation": "After a word like 'will' or 'kann', the other verb goes to the end.",
+    "hint": "The second verb goes to the end.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-025",
+    "subject": "german",
+    "topic": "cases",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Ich trinke ___ Kaffee.' (I'm drinking a coffee.)",
+    "options": [
+      "einer",
+      "eine",
+      "einen",
+      "ein"
+    ],
+    "answer": "einen",
+    "explanation": "'Kaffee' is a 'der' word. When something is done to it, 'ein' gets an '-en'.",
+    "hint": "'Kaffee' is a 'der' word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-026",
+    "subject": "german",
+    "topic": "cases",
+    "level": 4,
+    "question": "Which word completes the sentence? 'Hast du ___ Buch?' (Do you have the book?)",
+    "options": [
+      "den",
+      "dem",
+      "die",
+      "das"
+    ],
+    "answer": "das",
+    "explanation": "'Buch' is a 'das' word, and those don't change here. Only 'der' words change, to 'den'.",
+    "hint": "Only 'der' words change after 'haben'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-027",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 4,
+    "question": "What does 'Wir wollen ins Kino gehen' mean?",
+    "options": [
+      "We will go to the cinema",
+      "We want to go to the cinema",
+      "We must go to the cinema",
+      "We went to the cinema"
+    ],
+    "answer": "We want to go to the cinema",
+    "explanation": "'Wollen' means to want. It looks like 'will' but doesn't mean that.",
+    "hint": "It looks like the English 'will', but be careful.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-028",
+    "subject": "german",
+    "topic": "modal-verbs",
+    "level": 4,
+    "question": "What does 'Kannst du mir helfen?' mean?",
+    "options": [
+      "Do you have to help me?",
+      "Did you help me?",
+      "Can I help you?",
+      "Can you help me?"
+    ],
+    "answer": "Can you help me?",
+    "explanation": "'Kannst du' is can you, and 'mir' means to me.",
+    "hint": "'Helfen' sounds a lot like the English verb.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-029",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 4,
+    "question": "Which number is 'neunundneunzig'?",
+    "options": [
+      "909",
+      "19",
+      "90",
+      "99"
+    ],
+    "answer": "99",
+    "explanation": "German says the units first: nine-and-ninety.",
+    "hint": "The same number comes twice.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-030",
+    "subject": "german",
+    "topic": "numbers",
+    "level": 4,
+    "question": "Which number is 'dreihundertfünf'?",
+    "options": [
+      "350",
+      "305",
+      "530",
+      "315"
+    ],
+    "answer": "305",
+    "explanation": "'Dreihundert' is 300 and 'fünf' is 5. 'Fünfzig' would be 50.",
+    "hint": "'Hundert' sounds like hundred.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-031",
+    "subject": "german",
+    "topic": "time",
+    "level": 4,
+    "question": "What time is 'zehn nach sechs'?",
+    "options": [
+      "6:50",
+      "10:06",
+      "6:10",
+      "5:50"
+    ],
+    "answer": "6:10",
+    "explanation": "'Nach' means past and 'vor' means to.",
+    "hint": "'Nach' means after.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-032",
+    "subject": "german",
+    "topic": "reading",
+    "level": 4,
+    "question": "A sign says 'Montags geschlossen'. What does it tell you?",
+    "options": [
+      "Sale on Monday",
+      "Open on Mondays",
+      "Closed on Mondays",
+      "Mornings only"
+    ],
+    "answer": "Closed on Mondays",
+    "explanation": "'Geschlossen' is closed and 'geöffnet' or 'offen' is open.",
+    "hint": "You'd be annoyed if you went there on a Monday.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-033",
+    "subject": "german",
+    "topic": "reading",
+    "level": 4,
+    "question": "Mia sagt: 'Ich esse kein Fleisch, aber ich esse Fisch.' What does Mia not eat?",
+    "options": [
+      "Meat",
+      "Vegetables",
+      "Eggs",
+      "Fish"
+    ],
+    "answer": "Meat",
+    "explanation": "'Kein Fleisch' means no meat.",
+    "hint": "'Fleisch' is like the English word 'flesh'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-034",
+    "subject": "german",
+    "topic": "negatives",
+    "level": 4,
+    "question": "What does 'Das ist nicht mein Rucksack' mean?",
+    "options": [
+      "I have no rucksack",
+      "That's my rucksack",
+      "That's not my rucksack",
+      "That's not your rucksack"
+    ],
+    "answer": "That's not my rucksack",
+    "explanation": "'Nicht' means not. German gave English the word 'rucksack'.",
+    "hint": "'Nicht' is the important little word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-035",
+    "subject": "german",
+    "topic": "comparatives",
+    "level": 4,
+    "question": "What does 'Mein Hund ist schneller als deine Katze' mean?",
+    "options": [
+      "My dog is as fast as your cat",
+      "My dog is the fastest",
+      "Your cat is faster than my dog",
+      "My dog is faster than your cat"
+    ],
+    "answer": "My dog is faster than your cat",
+    "explanation": "You add '-er' to the word and then use 'als', which means than.",
+    "hint": "'Schnell' means fast.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-036",
+    "subject": "german",
+    "topic": "food",
+    "level": 4,
+    "question": "What would you get if you ordered 'Pommes' in Germany?",
+    "options": [
+      "Apples",
+      "Soup",
+      "Chips",
+      "Tomatoes"
+    ],
+    "answer": "Chips",
+    "explanation": "It's short for 'Pommes frites', which German borrowed from French.",
+    "hint": "It has nothing to do with the French word for apple here.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-037",
+    "subject": "german",
+    "topic": "food",
+    "level": 4,
+    "question": "What is 'das Frühstück'?",
+    "options": [
+      "Breakfast",
+      "Dinner",
+      "A pudding",
+      "Lunch"
+    ],
+    "answer": "Breakfast",
+    "explanation": "'Früh' means early and 'Stück' means piece, so it's an early bite to eat.",
+    "hint": "'Früh' means early.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-038",
+    "subject": "german",
+    "topic": "questions",
+    "level": 4,
+    "question": "What does 'Wie viel kostet das?' mean?",
+    "options": [
+      "How much does that cost?",
+      "How many are there?",
+      "What does that taste like?",
+      "Where is the till?"
+    ],
+    "answer": "How much does that cost?",
+    "explanation": "'Wie viel' is how much. 'Wie viele' is how many.",
+    "hint": "You'd ask it in a shop.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-039",
+    "subject": "german",
+    "topic": "questions",
+    "level": 4,
+    "question": "What does 'Wann fängt das Spiel an?' mean?",
+    "options": [
+      "When does the match start?",
+      "Where is the match?",
+      "Who won the match?",
+      "Why did the match stop?"
+    ],
+    "answer": "When does the match start?",
+    "explanation": "'Wann' is when, and 'anfangen' is to start. It splits in two here.",
+    "hint": "'Wann' isn't where. That's 'wo'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l4-040",
+    "subject": "german",
+    "topic": "weather",
+    "level": 4,
+    "question": "What does 'Es schneit' mean?",
+    "options": [
+      "It's sunny",
+      "It's getting dark",
+      "It's windy",
+      "It's snowing"
+    ],
+    "answer": "It's snowing",
+    "explanation": "'Der Schnee' is the snow, and 'der Schneemann' is a snowman.",
+    "hint": "You might build 'einen Schneemann'.",
+    "checkBy": null
   }
 ]

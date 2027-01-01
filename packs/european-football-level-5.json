@@ -338,5 +338,345 @@
     "explanation": "Away goals used to count as the tie-breaker if a two-legged match finished level.",
     "hint": "It helped the team that scored on their travels.",
     "checkBy": null
+  },
+  {
+    "id": "european-football-l5-021",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 5,
+    "question": "The Champions League anthem is based on music by which composer, who died in 1759?",
+    "options": [
+      "Handel",
+      "Mozart",
+      "Beethoven",
+      "Vivaldi"
+    ],
+    "answer": "Handel",
+    "explanation": "It's based on Zadok the Priest, which has been sung at every British coronation since 1727.",
+    "hint": "He also wrote the 'Hallelujah' chorus.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-022",
+    "subject": "european-football",
+    "topic": "champions-league",
+    "level": 5,
+    "question": "What do the top eight teams in the Champions League's league phase win?",
+    "options": [
+      "Home matches all season",
+      "An extra trophy",
+      "A place straight in the final",
+      "A place straight in the last 16"
+    ],
+    "answer": "A place straight in the last 16",
+    "explanation": "Teams from 9th to 24th have to play an extra round to join them. The rest go out.",
+    "hint": "They get to skip a round.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-023",
+    "subject": "european-football",
+    "topic": "tactics",
+    "level": 5,
+    "question": "What is 'tiki-taka', the style Barcelona were famous for under Pep Guardiola?",
+    "options": [
+      "Lots of quick, short passes",
+      "Long balls to a tall striker",
+      "Everybody defending",
+      "Shooting from far out"
+    ],
+    "answer": "Lots of quick, short passes",
+    "explanation": "Xavi and Iniesta were brilliant at it. Spain used it to win the World Cup too.",
+    "hint": "Say it out loud. It sounds like the ball moving.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-024",
+    "subject": "european-football",
+    "topic": "tactics",
+    "level": 5,
+    "question": "Jürgen Klopp's Dortmund were known for 'gegenpressing'. What does it mean?",
+    "options": [
+      "Changing wings in every attack",
+      "Winning the ball back right after losing it",
+      "Passing back to the goalkeeper",
+      "Defending with ten players"
+    ],
+    "answer": "Winning the ball back right after losing it",
+    "explanation": "It's German for 'counter-pressing'. Teams are easiest to catch out just after they win the ball.",
+    "hint": "It happens the moment you lose the ball.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-025",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Brazilian striker played for Barcelona, Inter, Real Madrid and AC Milan?",
+    "options": [
+      "Adriano",
+      "Rivaldo",
+      "Kaká",
+      "Ronaldo"
+    ],
+    "answer": "Ronaldo",
+    "explanation": "He won the Ballon d'Or twice, in 1997 and 2002. He also played for PSV, where he started out in Europe.",
+    "hint": "He shares his name with a Portuguese star.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-026",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 5,
+    "question": "Real Madrid fans stood up to clap a Barcelona player in 2005. Who was he?",
+    "options": [
+      "Lionel Messi",
+      "Samuel Eto'o",
+      "Ronaldinho",
+      "Andrés Iniesta"
+    ],
+    "answer": "Ronaldinho",
+    "explanation": "He scored twice at the Bernabéu in a 3-0 win. Hardly any Barcelona player had been clapped there before.",
+    "hint": "He's Brazilian and nearly always smiling.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-027",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Who scored Bayern Munich's winner in the 89th minute of the 2013 Champions League final?",
+    "options": [
+      "Mario Mandžukić",
+      "Thomas Müller",
+      "Franck Ribéry",
+      "Arjen Robben"
+    ],
+    "answer": "Arjen Robben",
+    "explanation": "A year earlier he'd missed a penalty in the final against Chelsea, so this made up for it.",
+    "hint": "He loved to cut inside from the right wing.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-028",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Who scored the only goal when Chelsea beat Manchester City in the 2021 Champions League final?",
+    "options": [
+      "Christian Pulisic",
+      "Timo Werner",
+      "Mason Mount",
+      "Kai Havertz"
+    ],
+    "answer": "Kai Havertz",
+    "explanation": "He went round the goalkeeper to score. He joined Arsenal two years later.",
+    "hint": "He's German, and he later joined Arsenal.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-029",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Who scored the only goal when Real Madrid beat Liverpool in the 2022 Champions League final?",
+    "options": [
+      "Luka Modrić",
+      "Rodrygo",
+      "Vinícius Júnior",
+      "Karim Benzema"
+    ],
+    "answer": "Vinícius Júnior",
+    "explanation": "Goalkeeper Thibaut Courtois was the hero as well, with nine saves.",
+    "hint": "He's a Brazilian winger.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-030",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Who did Real Madrid beat 2-0 at Wembley in the 2024 Champions League final?",
+    "options": [
+      "Borussia Dortmund",
+      "Bayern Munich",
+      "Paris Saint-Germain",
+      "Manchester City"
+    ],
+    "answer": "Borussia Dortmund",
+    "explanation": "Dani Carvajal and Vinícius Júnior scored late on. It was Jadon Sancho's last match for the losing side.",
+    "hint": "They play in yellow and black.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-031",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Which Liverpool substitute scored in the 2019 Champions League final, after two goals against Barcelona in the semi-final?",
+    "options": [
+      "Divock Origi",
+      "Roberto Firmino",
+      "Daniel Sturridge",
+      "Xherdan Shaqiri"
+    ],
+    "answer": "Divock Origi",
+    "explanation": "He wasn't often in the starting team, but he had a habit of scoring huge goals.",
+    "hint": "He's Belgian.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-032",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Which Liverpool goalkeeper made two awful mistakes in the 2018 Champions League final?",
+    "options": [
+      "Loris Karius",
+      "Simon Mignolet",
+      "Adrián",
+      "Alisson"
+    ],
+    "answer": "Loris Karius",
+    "explanation": "He threw the ball against Karim Benzema for the first goal. Doctors later found he'd had concussion.",
+    "hint": "He's German.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-033",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 5,
+    "question": "Which Chelsea captain slipped and hit the post with a penalty that would have won the 2008 final?",
+    "options": [
+      "Ashley Cole",
+      "Didier Drogba",
+      "Frank Lampard",
+      "John Terry"
+    ],
+    "answer": "John Terry",
+    "explanation": "It was pouring with rain in Moscow. Chelsea had to wait until 2012 to win the trophy.",
+    "hint": "He was a centre-back.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-034",
+    "subject": "european-football",
+    "topic": "countries",
+    "level": 5,
+    "question": "Which country do Ferencváros play in?",
+    "options": [
+      "Hungary",
+      "Poland",
+      "Croatia",
+      "Romania"
+    ],
+    "answer": "Hungary",
+    "explanation": "They're from Budapest, and have won their league more times than anyone else there.",
+    "hint": "Their capital is Budapest.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-035",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which city are Anderlecht from?",
+    "options": [
+      "Brussels",
+      "Amsterdam",
+      "Antwerp",
+      "Vienna"
+    ],
+    "answer": "Brussels",
+    "explanation": "Anderlecht is one area of the city. They've won more Belgian titles than any other club.",
+    "hint": "It's the capital of Belgium.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-036",
+    "subject": "european-football",
+    "topic": "derbies",
+    "level": 5,
+    "question": "The 'Eternal Derby' in Belgrade is between Red Star and which other club?",
+    "options": [
+      "Dinamo",
+      "Sparta",
+      "Galatasaray",
+      "Partizan"
+    ],
+    "answer": "Partizan",
+    "explanation": "Their stadiums are less than a mile apart. The noise, flags and flares are famous.",
+    "hint": "The name means a fighter in a secret army.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-037",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which Istanbul club plays in black and white and has an eagle as its symbol?",
+    "options": [
+      "Trabzonspor",
+      "Beşiktaş",
+      "Galatasaray",
+      "Fenerbahçe"
+    ],
+    "answer": "Beşiktaş",
+    "explanation": "The other two big clubs in the city have a canary and a lion.",
+    "hint": "The other two Istanbul giants have a lion and a canary.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-038",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which German club was started in 2009 with money from an energy drink company?",
+    "options": [
+      "Union Berlin",
+      "Wolfsburg",
+      "RB Leipzig",
+      "Hoffenheim"
+    ],
+    "answer": "RB Leipzig",
+    "explanation": "They went from the fifth division to the Champions League in eight years. Many German fans dislike them.",
+    "hint": "They have two red bulls on their badge.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-039",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 5,
+    "question": "Who was Real Madrid's manager when they won three Champions Leagues in a row from 2016 to 2018?",
+    "options": [
+      "Zinedine Zidane",
+      "José Mourinho",
+      "Rafael Benítez",
+      "Carlo Ancelotti"
+    ],
+    "answer": "Zinedine Zidane",
+    "explanation": "He'd already won it as a player, with that volley in 2002. He left days after the third one.",
+    "hint": "He won it with them as a player too.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l5-040",
+    "subject": "european-football",
+    "topic": "fans",
+    "level": 5,
+    "question": "What is an 'ultra'?",
+    "options": [
+      "A member of a very loud, organised fan group",
+      "A very rich club owner",
+      "A player who never gets tired",
+      "A top referee"
+    ],
+    "answer": "A member of a very loud, organised fan group",
+    "explanation": "They make huge flags and banners and sing all match. Sometimes they've caused trouble too.",
+    "hint": "You'd hear them behind the goal.",
+    "checkBy": null
   }
 ]

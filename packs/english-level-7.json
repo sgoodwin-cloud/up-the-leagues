@@ -338,5 +338,345 @@
     "explanation": "Marley was Scrooge's business partner. He drags the chains he made by being greedy.",
     "hint": "He was Scrooge's old business partner.",
     "checkBy": null
+  },
+  {
+    "id": "english-l7-021",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 7,
+    "question": "Which sentence uses a pair of dashes correctly?",
+    "options": [
+      "My - brother the tall one plays - in goal.",
+      "My brother - the tall one plays in goal.",
+      "My brother - the tall one - plays in goal.",
+      "My brother the - tall one - plays in goal."
+    ],
+    "answer": "My brother - the tall one - plays in goal.",
+    "explanation": "The dashes work like brackets. Take out what's between them and the sentence still makes sense.",
+    "hint": "Take out the words between the dashes and see what is left.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-022",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 7,
+    "question": "Which sentence uses 'lend' or 'borrow' correctly?",
+    "options": [
+      "She borrowed me a pen.",
+      "Can you borrow me a pen?",
+      "Can I lend your pen?",
+      "Can you lend me a pen?"
+    ],
+    "answer": "Can you lend me a pen?",
+    "explanation": "You lend something to someone, and you borrow something from someone.",
+    "hint": "The owner lends.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-023",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 7,
+    "question": "Which sentence is about something that can't be changed now?",
+    "options": [
+      "If I trained, I'd win.",
+      "If I'd trained, I'd have won.",
+      "If I train, I'll win.",
+      "If I train, I win."
+    ],
+    "answer": "If I'd trained, I'd have won.",
+    "explanation": "'If I had trained' looks back at the past. I didn't train, and it's too late now.",
+    "hint": "Which one is about the past?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-024",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "Which sentence uses 'advice' or 'advise' correctly?",
+    "options": [
+      "He likes giving advises.",
+      "I advice you to rest.",
+      "She gave me good advice.",
+      "She gave me good advise."
+    ],
+    "answer": "She gave me good advice.",
+    "explanation": "'Advice' is the noun, and 'advise' is the verb. 'Practice' and 'practise' work in the same way.",
+    "hint": "The one with a 'c' is the noun, like 'ice'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-025",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "A witness is 'reticent'. What does that mean?",
+    "options": [
+      "They saw everything clearly",
+      "They talk very loudly",
+      "They've changed their story",
+      "They don't want to say much"
+    ],
+    "answer": "They don't want to say much",
+    "explanation": "It comes from the Latin for 'keep silent'.",
+    "hint": "It would be hard to get answers out of them.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-026",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "A 'tenacious' defender is what?",
+    "options": [
+      "Someone who keeps falling over",
+      "Someone who never gives up",
+      "Someone who is very tall",
+      "Someone who is new to the team"
+    ],
+    "answer": "Someone who never gives up",
+    "explanation": "It comes from a Latin word for 'holding fast'. Think of a dog with a bone.",
+    "hint": "They'd be annoying to play against.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-027",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "Your gran feels 'nostalgic' when she hears an old song. What is she feeling?",
+    "options": [
+      "Boredom with old music",
+      "Anger at the noise",
+      "A fond longing for the past",
+      "Worry about the future"
+    ],
+    "answer": "A fond longing for the past",
+    "explanation": "It comes from Greek words for 'return home' and 'pain'.",
+    "hint": "The song reminds her of when she was young.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-028",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "A 'frugal' person does what?",
+    "options": [
+      "Spends very little",
+      "Laughs at everything",
+      "Eats a lot of fruit",
+      "Travels all the time"
+    ],
+    "answer": "Spends very little",
+    "explanation": "A frugal meal is a simple, cheap one. The opposite is 'extravagant'.",
+    "hint": "Think about money.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-029",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "A referee 'scrutinises' the replay. What does the referee do?",
+    "options": [
+      "Shows it to the fans",
+      "Speeds it up",
+      "Ignores it completely",
+      "Looks at it very closely"
+    ],
+    "answer": "Looks at it very closely",
+    "explanation": "The noun is 'scrutiny', as in 'his decision came under scrutiny'.",
+    "hint": "The referee wants to miss nothing.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-030",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "'It was futile to argue.' What does 'futile' mean?",
+    "options": [
+      "Pointless",
+      "Dangerous",
+      "Rude",
+      "Brave"
+    ],
+    "answer": "Pointless",
+    "explanation": "It means that it won't make any difference, however hard you try.",
+    "hint": "There's no chance of it working.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-031",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 7,
+    "question": "What does the prefix 'sub' mean in 'submarine' and 'subway'?",
+    "options": [
+      "Fast",
+      "Through",
+      "Under",
+      "Again"
+    ],
+    "answer": "Under",
+    "explanation": "A submarine goes under the sea, and a subway goes under the ground. 'Subheading' works the same way.",
+    "hint": "Where does a submarine go?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-032",
+    "subject": "english",
+    "topic": "language",
+    "level": 7,
+    "question": "Which sentence uses colloquial, or chatty, language?",
+    "options": [
+      "His maths is excellent.",
+      "He has a gift for numbers.",
+      "He excels at mathematics.",
+      "He's dead good at maths."
+    ],
+    "answer": "He's dead good at maths.",
+    "explanation": "'Dead' means 'very' here. It's fine when you're talking to friends, but not in a formal letter.",
+    "hint": "Which one would you say to a friend?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-033",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 7,
+    "question": "In a story, a flower wilts as a marriage fails. What is this use of an object to stand for an idea called?",
+    "options": [
+      "Sibilance",
+      "Symbolism",
+      "Hyperbole",
+      "Onomatopoeia"
+    ],
+    "answer": "Symbolism",
+    "explanation": "Other common symbols are a dove for peace and a red rose for love.",
+    "hint": "The flower is a symbol.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-034",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 7,
+    "question": "Plosives are hard sounds such as 'b', 'p', 'd' and 't'. Which line has the most of them?",
+    "options": [
+      "Battered boats, broken and beaten",
+      "Warm wind on a hazy hill",
+      "Silver seas and sleepy sand",
+      "Low hills rolling away"
+    ],
+    "answer": "Battered boats, broken and beaten",
+    "explanation": "Writers often use plosives to make something sound violent or sudden.",
+    "hint": "Say each one out loud and listen for little explosions of air.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-035",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 7,
+    "question": "What is the 'tone' of a piece of writing?",
+    "options": [
+      "How many words it has",
+      "The attitude or feeling it gives",
+      "The size of the letters",
+      "The order of its paragraphs"
+    ],
+    "answer": "The attitude or feeling it gives",
+    "explanation": "It could be angry, playful, sad or serious. The writer's choice of words creates it.",
+    "hint": "Think of someone's tone of voice.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-036",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 7,
+    "question": "What is a verse of four lines called?",
+    "options": [
+      "A haiku",
+      "A sonnet",
+      "A couplet",
+      "A quatrain"
+    ],
+    "answer": "A quatrain",
+    "explanation": "'Quatre' is French for four. Most ballads are written in them.",
+    "hint": "It starts like the French word for four.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-037",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 7,
+    "question": "Who kills Macbeth at the end of the play?",
+    "options": [
+      "Malcolm",
+      "Banquo",
+      "Macduff",
+      "Duncan"
+    ],
+    "answer": "Macduff",
+    "explanation": "Macbeth had been told that no man 'born of woman' could hurt him. Macduff was cut from his mother early.",
+    "hint": "Macbeth had murdered his wife and children.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-038",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 7,
+    "question": "Who marries Romeo and Juliet in secret?",
+    "options": [
+      "The Nurse",
+      "Mercutio",
+      "Friar Laurence",
+      "Prince Escalus"
+    ],
+    "answer": "Friar Laurence",
+    "explanation": "He hopes that the marriage will end the families' feud. He also gives Juliet the sleeping potion.",
+    "hint": "He's a holy man.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-039",
+    "subject": "english",
+    "topic": "literature",
+    "level": 7,
+    "question": "In Of Mice and Men, what do George and Lennie dream of having?",
+    "options": [
+      "A gold mine in Alaska",
+      "A ranch full of horses",
+      "A big house in the city",
+      "A small farm of their own"
+    ],
+    "answer": "A small farm of their own",
+    "explanation": "Lennie wants to look after the rabbits. The story is set during the Great Depression.",
+    "hint": "Lennie wants to keep rabbits there.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l7-040",
+    "subject": "english",
+    "topic": "literature",
+    "level": 7,
+    "question": "In An Inspector Calls, what is the name of the young woman whose death the Inspector asks about?",
+    "options": [
+      "Sheila Birling",
+      "Eva Smith",
+      "Edna",
+      "Sybil Birling"
+    ],
+    "answer": "Eva Smith",
+    "explanation": "She also used the name Daisy Renton. Each of the Birlings had treated her badly.",
+    "hint": "Her surname is a very common one, which is part of the point.",
+    "checkBy": null
   }
 ]

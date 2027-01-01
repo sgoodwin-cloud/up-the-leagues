@@ -338,5 +338,345 @@
     "explanation": "Aston Villa had won it and let the shop put it on show. It was never found.",
     "hint": "Aston Villa had lent it to a shop.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l5-021",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 5,
+    "question": "What did FA Cup winners have to do 39 times at the old Wembley to get the trophy?",
+    "options": [
+      "Touch the pitch",
+      "Shake a hand",
+      "Wave to the crowd",
+      "Climb a step"
+    ],
+    "answer": "Climb a step",
+    "explanation": "The steps led to the Royal Box. The new stadium has 107.",
+    "hint": "It was hard work after 90 minutes.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-022",
+    "subject": "football-history",
+    "topic": "fans",
+    "level": 5,
+    "question": "Which inflatable fruit did Manchester City fans wave in the late 1980s?",
+    "options": [
+      "Pineapples",
+      "Strawberries",
+      "Watermelons",
+      "Bananas"
+    ],
+    "answer": "Bananas",
+    "explanation": "It began as a joke about player Imre Varadi. Soon other clubs joined in with fish, hammers and more.",
+    "hint": "It's yellow.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-023",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Which club's tough, joke-playing team of the 1980s and 1990s was called the 'Crazy Gang'?",
+    "options": [
+      "Leeds United",
+      "Millwall",
+      "Chelsea",
+      "Wimbledon"
+    ],
+    "answer": "Wimbledon",
+    "explanation": "Vinnie Jones, later a film star, was one of them. They shocked Liverpool in the 1988 FA Cup final.",
+    "hint": "They won the 1988 FA Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-024",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 5,
+    "question": "What is the centre circle for?",
+    "options": [
+      "Giving injured players a place to sit",
+      "Keeping the other team back at kick-off",
+      "Marking where the ball must bounce",
+      "Showing where the captain stands"
+    ],
+    "answer": "Keeping the other team back at kick-off",
+    "explanation": "It's 10 yards from the middle to the edge. The same distance is used for free kicks.",
+    "hint": "It matters right at the start of the match.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-025",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Which great Hungarian was known as the 'Galloping Major'?",
+    "options": [
+      "Nándor Hidegkuti",
+      "László Kubala",
+      "Ferenc Puskás",
+      "Sándor Kocsis"
+    ],
+    "answer": "Ferenc Puskás",
+    "explanation": "His club, Honvéd, was the army's team, so he was given the rank. He scored 84 goals for Hungary.",
+    "hint": "FIFA's goal of the year award is named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-026",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Three Manchester United stars have a statue together outside Old Trafford. Who are they?",
+    "options": [
+      "Cantona, Keane and Ince",
+      "Giggs, Scholes and Beckham",
+      "Best, Law and Charlton",
+      "Edwards, Taylor and Byrne"
+    ],
+    "answer": "Best, Law and Charlton",
+    "explanation": "It's called the United Trinity. All three won the Ballon d'Or in the 1960s.",
+    "hint": "They played together in the 1960s.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-027",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "What nickname was given to Celtic's team that won the European Cup in Portugal in 1967?",
+    "options": [
+      "The Green Machine",
+      "The Glasgow Giants",
+      "The Portugal Eleven",
+      "The Lisbon Lions"
+    ],
+    "answer": "The Lisbon Lions",
+    "explanation": "All of them were from in or near Glasgow. A stand at Celtic Park is named after them.",
+    "hint": "It includes the city where they won.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-028",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 5,
+    "question": "Arsenal needed to win by two goals at Liverpool in the last match of 1988/89. What happened?",
+    "options": [
+      "The match was called off",
+      "They won by one goal and missed out",
+      "They lost 2-0 and came second",
+      "They scored in stoppage time to win the title"
+    ],
+    "answer": "They scored in stoppage time to win the title",
+    "explanation": "Michael Thomas scored it. Brian Moore's commentary, 'It's up for grabs now!', is famous.",
+    "hint": "'It's up for grabs now!'",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-029",
+    "subject": "football-history",
+    "topic": "fans",
+    "level": 5,
+    "question": "Roy Race was a footballer in a comic for about 40 years. Which made-up team did he play for?",
+    "options": [
+      "Melchester Rovers",
+      "Harchester United",
+      "Walford Town",
+      "Earls Park"
+    ],
+    "answer": "Melchester Rovers",
+    "explanation": "People still say 'Roy of the Rovers stuff' when something amazing happens in a match.",
+    "hint": "The comic was called Roy of the Rovers.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-030",
+    "subject": "football-history",
+    "topic": "fans",
+    "level": 5,
+    "question": "Pelé and Bobby Moore were in the 1981 film Escape to Victory. What was it about?",
+    "options": [
+      "Prisoners of war playing the Germans",
+      "A dog that plays in goal",
+      "A team lost in the jungle",
+      "A World Cup on the Moon"
+    ],
+    "answer": "Prisoners of war playing the Germans",
+    "explanation": "Sylvester Stallone, who played Rocky, was the goalkeeper. Several Ipswich players were in it too.",
+    "hint": "It's set in the Second World War.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-031",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 5,
+    "question": "Ricky Villa ran past half a team to win the 1981 FA Cup final replay. Who was he playing for?",
+    "options": [
+      "Tottenham Hotspur",
+      "Manchester City",
+      "Aston Villa",
+      "Arsenal"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "He'd been taken off in the first match and had walked away upset. He's from Argentina, like team-mate Ossie Ardiles.",
+    "hint": "It's not the club you'd guess from his name.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-032",
+    "subject": "football-history",
+    "topic": "england",
+    "level": 5,
+    "question": "Who was the first Black player to captain the England men's team, in 1993?",
+    "options": [
+      "John Barnes",
+      "Paul Ince",
+      "Sol Campbell",
+      "Ian Wright"
+    ],
+    "answer": "Paul Ince",
+    "explanation": "He was a tough Manchester United midfielder, nicknamed 'the Guv'nor'.",
+    "hint": "He was a Manchester United midfielder.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-033",
+    "subject": "football-history",
+    "topic": "women",
+    "level": 5,
+    "question": "Rebecca Welch made history in a Premier League match in December 2023. How?",
+    "options": [
+      "She was the first woman to score",
+      "She was the first woman to referee one",
+      "She was the first woman to play in one",
+      "She was the first woman to manage a team"
+    ],
+    "answer": "She was the first woman to referee one",
+    "explanation": "It was Fulham against Burnley. She'd worked for the NHS before.",
+    "hint": "She had a whistle.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-034",
+    "subject": "football-history",
+    "topic": "women",
+    "level": 5,
+    "question": "Which country won the first official Women's World Cup, in 1991?",
+    "options": [
+      "China",
+      "Norway",
+      "Germany",
+      "USA"
+    ],
+    "answer": "USA",
+    "explanation": "Michelle Akers scored both goals in the final, with the winner coming two minutes from the end.",
+    "hint": "They've won it more than anyone else.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-035",
+    "subject": "football-history",
+    "topic": "internationals",
+    "level": 5,
+    "question": "England, Scotland, Wales and Ireland played each other every year until 1984. What was it called?",
+    "options": [
+      "The Island League",
+      "The King's Shield",
+      "The British Home Championship",
+      "The Four Flags Cup"
+    ],
+    "answer": "The British Home Championship",
+    "explanation": "Northern Ireland won the last one. It was the oldest international tournament in the world.",
+    "hint": "All four teams were at 'home'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-036",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 5,
+    "question": "What did Queens Park Rangers put in their ground in 1981, a first for an English league club?",
+    "options": [
+      "A roof that closed",
+      "A plastic pitch",
+      "Heated seats",
+      "A swimming pool"
+    ],
+    "answer": "A plastic pitch",
+    "explanation": "The ball bounced very high on it and players got nasty burns. They went back to grass in 1988.",
+    "hint": "You wouldn't need to mow it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-037",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Which German, nicknamed 'Der Kaiser', won the World Cup as captain in 1974 and as manager in 1990?",
+    "options": [
+      "Lothar Matthäus",
+      "Gerd Müller",
+      "Franz Beckenbauer",
+      "Karl-Heinz Rummenigge"
+    ],
+    "answer": "Franz Beckenbauer",
+    "explanation": "'Der Kaiser' means the emperor. He played as a sweeper, a defender who started attacks.",
+    "hint": "He spent most of his career at Bayern Munich.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-038",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 5,
+    "question": "Which Dutch star is linked with the number 14 shirt?",
+    "options": [
+      "Johan Neeskens",
+      "Johan Cruyff",
+      "Marco van Basten",
+      "Ruud Gullit"
+    ],
+    "answer": "Johan Cruyff",
+    "explanation": "Most players then wore 1 to 11. Ajax have stopped giving the number 14 to anyone else.",
+    "hint": "He has a turn named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-039",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "The first World Cup mascot was made for 1966. What sort of animal was Willie?",
+    "options": [
+      "A bulldog",
+      "A bear",
+      "A lion",
+      "A fox"
+    ],
+    "answer": "A lion",
+    "explanation": "He wore a Union Jack shirt with 'World Cup' on it. Every World Cup since has had a mascot.",
+    "hint": "Look at the England badge.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l5-040",
+    "subject": "football-history",
+    "topic": "fans",
+    "level": 5,
+    "question": "Which club's fans sing 'Blue Moon'?",
+    "options": [
+      "Chelsea",
+      "Leicester City",
+      "Everton",
+      "Manchester City"
+    ],
+    "answer": "Manchester City",
+    "explanation": "The song is from 1934. City fans took it up around 1989, when the team was having a hard time.",
+    "hint": "Think about the colour of their shirts.",
+    "checkBy": null
   }
 ]

@@ -838,5 +838,565 @@
       "explanation": "A circle centred on (0, 0) has the equation x² + y² = r², and 10² is 100."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l8-031",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 8,
+    "question": "Which of these is the same as x² - 8x + 3?",
+    "options": [
+      "(x - 4)² + 3",
+      "(x - 4)² - 19",
+      "(x - 8)² + 3",
+      "(x - 4)² - 13"
+    ],
+    "answer": "(x - 4)² - 13",
+    "explanation": "(x - 4)² is x² - 8x + 16, which is 13 too many.",
+    "hint": "Halve the 8, then fix the number on the end.",
+    "variant": {
+      "question": "Which of these is the same as x² + 10x + 4?",
+      "options": [
+        "(x + 5)² + 4",
+        "(x + 5)² - 29",
+        "(x + 10)² + 4",
+        "(x + 5)² - 21"
+      ],
+      "answer": "(x + 5)² - 21",
+      "explanation": "(x + 5)² is x² + 10x + 25, which is 21 too many."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-032",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 8,
+    "question": "Solve 3x² - 10x + 3 = 0.",
+    "options": [
+      "x = -3 or x = -1/3",
+      "x = 3 or x = 1/3",
+      "x = 3 or x = 1",
+      "x = 9 or x = 1/3"
+    ],
+    "answer": "x = 3 or x = 1/3",
+    "explanation": "It factorises to (3x - 1)(x - 3) = 0.",
+    "hint": "One of the brackets starts with 3x.",
+    "variant": {
+      "question": "Solve 2x² - 9x + 4 = 0.",
+      "options": [
+        "x = 4 or x = 1",
+        "x = 8 or x = 1/2",
+        "x = 4 or x = 1/2",
+        "x = -4 or x = -1/2"
+      ],
+      "answer": "x = 4 or x = 1/2",
+      "explanation": "It factorises to (2x - 1)(x - 4) = 0."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-033",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 8,
+    "question": "Which of these is the same as 10 ÷ √5?",
+    "options": [
+      "√2",
+      "5√2",
+      "2√5",
+      "10√5"
+    ],
+    "answer": "2√5",
+    "explanation": "Multiply top and bottom by √5 to get 10√5 ÷ 5.",
+    "hint": "Multiply the top and the bottom by √5.",
+    "variant": {
+      "question": "Which of these is the same as 14 ÷ √7?",
+      "options": [
+        "14√7",
+        "√2",
+        "2√7",
+        "7√2"
+      ],
+      "answer": "2√7",
+      "explanation": "Multiply top and bottom by √7 to get 14√7 ÷ 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-034",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 8,
+    "question": "What is (2 + √3)²?",
+    "options": [
+      "7 + 2√3",
+      "4 + 3√3",
+      "7 + 4√3",
+      "7"
+    ],
+    "answer": "7 + 4√3",
+    "explanation": "It's 4 + 2√3 + 2√3 + 3.",
+    "hint": "Write it as two brackets and multiply out.",
+    "variant": {
+      "question": "What is (1 + √5)²?",
+      "options": [
+        "6",
+        "6 + √5",
+        "1 + 5√5",
+        "6 + 2√5"
+      ],
+      "answer": "6 + 2√5",
+      "explanation": "It's 1 + √5 + √5 + 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-035",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 8,
+    "question": "What is 9 to the power of 3/2?",
+    "options": [
+      "13.5",
+      "6",
+      "27",
+      "81"
+    ],
+    "answer": "27",
+    "explanation": "The 2 means square root, which gives 3. Then 3³ is 27.",
+    "hint": "Take the square root first.",
+    "variant": {
+      "question": "What is 4 to the power of 5/2?",
+      "options": [
+        "20",
+        "32",
+        "16",
+        "10"
+      ],
+      "answer": "32",
+      "explanation": "The 2 means square root, which gives 2. Then 2⁵ is 32."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-036",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 8,
+    "question": "Simplify (x² - x - 6) ÷ (x - 3).",
+    "options": [
+      "x² - 2",
+      "x - 2",
+      "x + 3",
+      "x + 2"
+    ],
+    "answer": "x + 2",
+    "explanation": "The top factorises to (x - 3)(x + 2), and the x - 3 cancels.",
+    "hint": "Factorise the top first.",
+    "variant": {
+      "question": "Simplify (x² + 3x - 10) ÷ (x - 2).",
+      "options": [
+        "x - 5",
+        "x + 5",
+        "x + 2",
+        "x² + 5"
+      ],
+      "answer": "x + 5",
+      "explanation": "The top factorises to (x - 2)(x + 5), and the x - 2 cancels."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-037",
+    "subject": "maths",
+    "topic": "fractions",
+    "level": 8,
+    "question": "What is 0.2777... (the 7s go on for ever) as a fraction?",
+    "options": [
+      "27/100",
+      "5/16",
+      "5/18",
+      "3/11"
+    ],
+    "answer": "5/18",
+    "explanation": "100x - 10x is 27.77... - 2.77... = 25, so x is 25/90.",
+    "hint": "Take 10 times the number away from 100 times the number.",
+    "variant": {
+      "question": "What is 0.4333... (the 3s go on for ever) as a fraction?",
+      "options": [
+        "13/30",
+        "43/100",
+        "4/9",
+        "13/33"
+      ],
+      "answer": "13/30",
+      "explanation": "100x - 10x is 43.33... - 4.33... = 39, so x is 39/90."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-038",
+    "subject": "maths",
+    "topic": "functions",
+    "level": 8,
+    "question": "f(x) = x² - 3 and g(x) = 2x. What is f(g(3))?",
+    "options": [
+      "36",
+      "12",
+      "15",
+      "33"
+    ],
+    "answer": "33",
+    "explanation": "g(3) is 6, and f(6) is 36 - 3.",
+    "hint": "Work out the inside one, g(3), first.",
+    "variant": {
+      "question": "f(x) = x² + 1 and g(x) = 3x. What is f(g(2))?",
+      "options": [
+        "36",
+        "15",
+        "13",
+        "37"
+      ],
+      "answer": "37",
+      "explanation": "g(2) is 6, and f(6) is 36 + 1."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-039",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 8,
+    "question": "Two sides of a triangle are 3 cm and 8 cm, with 60° between them. Cos 60° is 0.5. How long is the third side?",
+    "options": [
+      "11 cm",
+      "9 cm",
+      "5 cm",
+      "7 cm"
+    ],
+    "answer": "7 cm",
+    "explanation": "a² = b² + c² - 2bc cos A, so it's 9 + 64 - 24 = 49.",
+    "hint": "Use the cosine rule, then take the square root.",
+    "variant": {
+      "question": "Two sides of a triangle are 7 cm and 15 cm, with 60° between them. Cos 60° is 0.5. How long is the third side?",
+      "options": [
+        "8 cm",
+        "17 cm",
+        "13 cm",
+        "22 cm"
+      ],
+      "answer": "13 cm",
+      "explanation": "a² = b² + c² - 2bc cos A, so it's 49 + 225 - 105 = 169."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-040",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 8,
+    "question": "A triangle's area is 24 cm². Two sides are 8 cm and 12 cm. What is the sine of the angle between them?",
+    "options": [
+      "0.25",
+      "2",
+      "0.75",
+      "0.5"
+    ],
+    "answer": "0.5",
+    "explanation": "Area is half of 8 x 12 x sin, so 24 = 48 x sin.",
+    "hint": "Area is half of one side x the other side x sine.",
+    "variant": {
+      "question": "A triangle's area is 18 cm². Two sides are 6 cm and 10 cm. What is the sine of the angle between them?",
+      "options": [
+        "1.67",
+        "0.6",
+        "0.3",
+        "0.9"
+      ],
+      "answer": "0.6",
+      "explanation": "Area is half of 6 x 10 x sin, so 18 = 30 x sin."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-041",
+    "subject": "maths",
+    "topic": "vectors",
+    "level": 8,
+    "question": "How long is the vector (6, -8)?",
+    "options": [
+      "48",
+      "14",
+      "10",
+      "-2"
+    ],
+    "answer": "10",
+    "explanation": "Use Pythagoras: 36 + 64 is 100, and the square root is 10.",
+    "hint": "Think of it as the longest side of a right-angled triangle.",
+    "variant": {
+      "question": "How long is the vector (-5, 12)?",
+      "options": [
+        "17",
+        "60",
+        "7",
+        "13"
+      ],
+      "answer": "13",
+      "explanation": "Use Pythagoras: 25 + 144 is 169, and the square root is 13."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-042",
+    "subject": "maths",
+    "topic": "bounds",
+    "level": 8,
+    "question": "A plank is 80 cm, to the nearest 10 cm. You cut off 20 cm, to the nearest cm. What is left must be shorter than what?",
+    "options": [
+      "65 cm",
+      "60 cm",
+      "64.5 cm",
+      "65.5 cm"
+    ],
+    "answer": "65.5 cm",
+    "explanation": "The plank could be nearly 85 cm, and the piece as little as 19.5 cm.",
+    "hint": "Use the biggest plank and the smallest cut.",
+    "variant": {
+      "question": "A plank is 50 cm, to the nearest 10 cm. You cut off 12 cm, to the nearest cm. What is left must be shorter than what?",
+      "options": [
+        "42.5 cm",
+        "38 cm",
+        "43 cm",
+        "43.5 cm"
+      ],
+      "answer": "43.5 cm",
+      "explanation": "The plank could be nearly 55 cm, and the piece as little as 11.5 cm."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-043",
+    "subject": "maths",
+    "topic": "proportion",
+    "level": 8,
+    "question": "y is proportional to √x. When x = 9, y = 12. What is y when x = 25?",
+    "options": [
+      "33",
+      "28",
+      "20",
+      "100"
+    ],
+    "answer": "20",
+    "explanation": "y is always 4 times √x, and √25 is 5.",
+    "hint": "Take the square root of 9 before you find the multiplier.",
+    "variant": {
+      "question": "y is proportional to √x. When x = 4, y = 10. What is y when x = 49?",
+      "options": [
+        "122.5",
+        "70",
+        "35",
+        "55"
+      ],
+      "answer": "35",
+      "explanation": "y is always 5 times √x, and √49 is 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-044",
+    "subject": "maths",
+    "topic": "similar-shapes",
+    "level": 8,
+    "question": "Two solids are the same shape. Their volumes are in the ratio 27:64. What is the ratio of their surface areas?",
+    "options": [
+      "9:16",
+      "3:4",
+      "9:64",
+      "27:64"
+    ],
+    "answer": "9:16",
+    "explanation": "Cube roots give lengths of 3:4. Squaring gives areas of 9:16.",
+    "hint": "Find the ratio of their lengths first.",
+    "variant": {
+      "question": "Two solids are the same shape. Their volumes are in the ratio 8:125. What is the ratio of their surface areas?",
+      "options": [
+        "8:125",
+        "4:25",
+        "2:5",
+        "4:125"
+      ],
+      "answer": "4:25",
+      "explanation": "Cube roots give lengths of 2:5. Squaring gives areas of 4:25."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-045",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 8,
+    "question": "A bag has 6 red and 4 green counters. You take two without putting any back. What is the chance that they match?",
+    "options": [
+      "1/2",
+      "7/15",
+      "13/25",
+      "8/15"
+    ],
+    "answer": "7/15",
+    "explanation": "Two reds is 30/90 and two greens is 12/90. Together that's 42/90.",
+    "hint": "Work out both reds and both greens, then add.",
+    "variant": {
+      "question": "A bag has 5 red and 2 blue counters. You take two without putting any back. What is the chance that they match?",
+      "options": [
+        "29/49",
+        "1/2",
+        "11/21",
+        "10/21"
+      ],
+      "answer": "11/21",
+      "explanation": "Two reds is 20/42 and two blues is 2/42. Together that's 22/42."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-046",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 8,
+    "question": "A train slows down steadily from 30 m/s to a stop in 12 seconds. How far does it go in that time?",
+    "options": [
+      "180 m",
+      "360 m",
+      "2.5 m",
+      "90 m"
+    ],
+    "answer": "180 m",
+    "explanation": "Its average speed is 15 m/s, and 15 x 12 is 180.",
+    "hint": "It's the area of a triangle on a speed-time graph.",
+    "variant": {
+      "question": "A train slows down steadily from 24 m/s to a stop in 10 seconds. How far does it go in that time?",
+      "options": [
+        "240 m",
+        "120 m",
+        "2.4 m",
+        "60 m"
+      ],
+      "answer": "120 m",
+      "explanation": "Its average speed is 12 m/s, and 12 x 10 is 120."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-047",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 8,
+    "question": "The line y = 2x + 3 crosses the curve y = x² at (-1, 1). Where else does it cross?",
+    "options": [
+      "(3, 9)",
+      "(3, 6)",
+      "(2, 7)",
+      "(1, 5)"
+    ],
+    "answer": "(3, 9)",
+    "explanation": "x² - 2x - 3 = 0 factorises to (x - 3)(x + 1) = 0.",
+    "hint": "The point has to work in both equations.",
+    "variant": {
+      "question": "The line y = x + 12 crosses the curve y = x² at (-3, 9). Where else does it cross?",
+      "options": [
+        "(3, 15)",
+        "(2, 14)",
+        "(4, 16)",
+        "(4, 8)"
+      ],
+      "answer": "(4, 16)",
+      "explanation": "x² - x - 12 = 0 factorises to (x - 4)(x + 3) = 0."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-048",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 8,
+    "question": "What is the nth term of 4, 9, 18, 31, ...?",
+    "options": [
+      "2n² + 2",
+      "2n² - n + 3",
+      "n² + 2n + 1",
+      "5n - 1"
+    ],
+    "answer": "2n² - n + 3",
+    "explanation": "The gaps go up by 4 each time, so it starts with 2n².",
+    "hint": "Try n = 1, 2 and 3 in each one.",
+    "variant": {
+      "question": "What is the nth term of 2, 7, 16, 29, ...?",
+      "options": [
+        "2n² - 1",
+        "5n - 3",
+        "n² + 2n - 1",
+        "2n² - n + 1"
+      ],
+      "answer": "2n² - n + 1",
+      "explanation": "The gaps go up by 4 each time, so it starts with 2n²."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-049",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 8,
+    "question": "Write 3/x - 1/(2x) as a single fraction.",
+    "options": [
+      "5/(2x)",
+      "2/x",
+      "5/x",
+      "2/(2x)"
+    ],
+    "answer": "5/(2x)",
+    "explanation": "3/x is the same as 6/(2x), and 6 - 1 is 5.",
+    "hint": "Make the bottoms match first.",
+    "variant": {
+      "question": "Write 2/x + 1/(3x) as a single fraction.",
+      "options": [
+        "7/(3x)",
+        "3/(4x)",
+        "3/(3x)",
+        "7/x"
+      ],
+      "answer": "7/(3x)",
+      "explanation": "2/x is the same as 6/(3x), and 6 + 1 is 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l8-050",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 8,
+    "question": "A price falls by 20%. What rise would take it back to where it started?",
+    "options": [
+      "20%",
+      "25%",
+      "22%",
+      "40%"
+    ],
+    "answer": "25%",
+    "explanation": "£100 falls to £80. Getting back needs £20, which is a quarter of £80.",
+    "hint": "Try it with £100.",
+    "variant": {
+      "question": "A price falls by 50%. What rise would take it back to where it started?",
+      "options": [
+        "100%",
+        "50%",
+        "150%",
+        "75%"
+      ],
+      "answer": "100%",
+      "explanation": "£100 falls to £50. Getting back needs £50, which is all of £50 again."
+    },
+    "checkBy": null
   }
 ]

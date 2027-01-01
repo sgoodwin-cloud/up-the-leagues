@@ -508,5 +508,345 @@
     "explanation": "Black holes have a huge amount of mass squashed into a tiny space.",
     "hint": "What pulls things towards a star?",
     "checkBy": null
+  },
+  {
+    "id": "science-l6-031",
+    "subject": "science",
+    "topic": "cells",
+    "level": 6,
+    "question": "How does oxygen get from your lungs into your blood?",
+    "options": [
+      "By filtration",
+      "By digestion",
+      "By osmosis",
+      "By diffusion"
+    ],
+    "answer": "By diffusion",
+    "explanation": "There's more oxygen in the air sacs than in the blood arriving there, so it spreads across the thin walls.",
+    "hint": "It spreads from where there's more to where there's less.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-032",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 6,
+    "question": "What is a mutation?",
+    "options": [
+      "A type of cell",
+      "A disease caused by germs",
+      "A new species",
+      "A change in DNA"
+    ],
+    "answer": "A change in DNA",
+    "explanation": "Most make no difference. Now and then one helps, and that's how new features appear.",
+    "hint": "It's a bit like a spelling mistake.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-033",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 6,
+    "question": "Dolly the sheep, born in 1996, was famous for being the first mammal of her kind. What was she?",
+    "options": [
+      "A cross between a sheep and a goat",
+      "The first sheep in space",
+      "A sheep born without DNA",
+      "A clone of an adult sheep"
+    ],
+    "answer": "A clone of an adult sheep",
+    "explanation": "She was made in Scotland using a cell from another sheep's udder.",
+    "hint": "She had the same genes as another sheep.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-034",
+    "subject": "science",
+    "topic": "plants",
+    "level": 6,
+    "question": "What do a plant's phloem tubes carry?",
+    "options": [
+      "Oxygen from the air",
+      "Pollen from the flowers",
+      "Sugars made in the leaves",
+      "Water from the roots"
+    ],
+    "answer": "Sugars made in the leaves",
+    "explanation": "Every part of the plant needs them for energy, including the roots, which can't make their own.",
+    "hint": "The leaves make it, and the rest of the plant needs it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-035",
+    "subject": "science",
+    "topic": "hormones",
+    "level": 6,
+    "question": "In type 1 diabetes, which organ stops making enough insulin?",
+    "options": [
+      "The pancreas",
+      "The liver",
+      "The kidney",
+      "The heart"
+    ],
+    "answer": "The pancreas",
+    "explanation": "People with type 1 diabetes need to take insulin, as their blood sugar can go too high without it.",
+    "hint": "It's near your stomach.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-036",
+    "subject": "science",
+    "topic": "nerves",
+    "level": 6,
+    "question": "Which part of the brain keeps you balanced and coordinates your movements?",
+    "options": [
+      "The skull",
+      "The spinal cord",
+      "The retina",
+      "The cerebellum"
+    ],
+    "answer": "The cerebellum",
+    "explanation": "It's at the back of the brain, near the bottom. Its name means 'little brain'.",
+    "hint": "Its name is Latin for 'little brain'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-037",
+    "subject": "science",
+    "topic": "ecosystems",
+    "level": 6,
+    "question": "What is an adaptation?",
+    "options": [
+      "A place where animals live",
+      "A list of what eats what",
+      "A feature that helps a living thing survive",
+      "A disease that spreads quickly"
+    ],
+    "answer": "A feature that helps a living thing survive",
+    "explanation": "A polar bear's thick fur and a cactus's spines are both examples.",
+    "hint": "A camel's hump is one.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-038",
+    "subject": "science",
+    "topic": "microbes",
+    "level": 6,
+    "question": "Which of these diseases is caused by a virus?",
+    "options": [
+      "Athlete's foot",
+      "Measles",
+      "Tuberculosis",
+      "Cholera"
+    ],
+    "answer": "Measles",
+    "explanation": "Bacteria cause cholera and tuberculosis, and a fungus causes athlete's foot.",
+    "hint": "The MMR jab protects you from it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-039",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 6,
+    "question": "What does an element's atomic number tell you?",
+    "options": [
+      "How heavy it is",
+      "How many protons it has",
+      "When it was found",
+      "How many atoms are in it"
+    ],
+    "answer": "How many protons it has",
+    "explanation": "It's what puts elements in order in the periodic table. Carbon is 6 and oxygen is 8.",
+    "hint": "It counts one sort of particle.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-040",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 6,
+    "question": "What is special about a metal's electrons that lets it conduct electricity?",
+    "options": [
+      "There are none",
+      "They have no charge",
+      "They're bigger than usual",
+      "Some can move freely"
+    ],
+    "answer": "Some can move freely",
+    "explanation": "They drift through the metal and carry the charge with them.",
+    "hint": "Something has to flow through the wire.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-041",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 6,
+    "question": "Which method uses a tall, cooled tube to separate liquids that boil at different temperatures?",
+    "options": [
+      "Crystallisation",
+      "Distillation",
+      "Filtration",
+      "Chromatography"
+    ],
+    "answer": "Distillation",
+    "explanation": "The liquid with the lower boiling point turns into gas first. Then it cools back into a liquid.",
+    "hint": "Whisky is made this way.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-042",
+    "subject": "science",
+    "topic": "acids",
+    "level": 6,
+    "question": "What is the chemical formula of hydrochloric acid, the acid in your stomach?",
+    "options": [
+      "HCl",
+      "NaCl",
+      "H₂O",
+      "NaOH"
+    ],
+    "answer": "HCl",
+    "explanation": "It's made of hydrogen and chlorine. NaCl is ordinary salt.",
+    "hint": "It's made of hydrogen and chlorine.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-043",
+    "subject": "science",
+    "topic": "atmosphere",
+    "level": 6,
+    "question": "Which gas high in the air protects us from the Sun's ultraviolet rays?",
+    "options": [
+      "Ozone",
+      "Argon",
+      "Helium",
+      "Methane"
+    ],
+    "answer": "Ozone",
+    "explanation": "Gases from old fridges and spray cans made a hole in it. They were banned, and it's slowly recovering.",
+    "hint": "There was once a famous hole in the layer of it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-044",
+    "subject": "science",
+    "topic": "metals",
+    "level": 6,
+    "question": "Bronze is made by mixing copper with another metal. Which one?",
+    "options": [
+      "Zinc",
+      "Gold",
+      "Iron",
+      "Tin"
+    ],
+    "answer": "Tin",
+    "explanation": "Mixtures of metals are called alloys. Copper and zinc make brass instead.",
+    "hint": "Old food cans were coated with it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-045",
+    "subject": "science",
+    "topic": "motion",
+    "level": 6,
+    "question": "A ball falls from rest, speeding up by about 10 m/s every second. How fast is it going after 3 seconds?",
+    "options": [
+      "3 m/s",
+      "10 m/s",
+      "30 m/s",
+      "13 m/s"
+    ],
+    "answer": "30 m/s",
+    "explanation": "It gains 10 m/s in each of the three seconds. This ignores air resistance.",
+    "hint": "It gains the same amount each second.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-046",
+    "subject": "science",
+    "topic": "forces",
+    "level": 6,
+    "question": "On which graph does the slope tell you the acceleration?",
+    "options": [
+      "A distance-time graph",
+      "A force-mass graph",
+      "A temperature-time graph",
+      "A speed-time graph"
+    ],
+    "answer": "A speed-time graph",
+    "explanation": "A steep line means the speed is changing quickly. The area under the line tells you the distance.",
+    "hint": "Acceleration is how quickly your speed changes.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-047",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 6,
+    "question": "Two resistors of 3 Ω and 5 Ω are in series. What is their total resistance?",
+    "options": [
+      "2 Ω",
+      "8 Ω",
+      "4 Ω",
+      "15 Ω"
+    ],
+    "answer": "8 Ω",
+    "explanation": "In series, the current has to go through both, so you add them up.",
+    "hint": "The current goes through one, then the other.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-048",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 6,
+    "question": "What does a fuse do if too much current flows?",
+    "options": [
+      "Melts and breaks the circuit",
+      "Rings an alarm",
+      "Stores the extra current",
+      "Makes the current flow backwards"
+    ],
+    "answer": "Melts and breaks the circuit",
+    "explanation": "It has a thin wire inside. This stops the cable from getting hot enough to start a fire.",
+    "hint": "It has a very thin wire inside it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-049",
+    "subject": "science",
+    "topic": "waves",
+    "level": 6,
+    "question": "Light waves wobble at right angles to the way they're travelling. What sort of waves are they?",
+    "options": [
+      "Transverse waves",
+      "Sound waves",
+      "Longitudinal waves",
+      "Shock waves"
+    ],
+    "answer": "Transverse waves",
+    "explanation": "In a longitudinal wave, such as sound, the wobble goes forwards and backwards instead.",
+    "hint": "'Trans' means 'across'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l6-050",
+    "subject": "science",
+    "topic": "space",
+    "level": 6,
+    "question": "Why does Venus have a hotter surface than Mercury, though it's further from the Sun?",
+    "options": [
+      "Its thick air traps heat",
+      "It has more volcanoes on its dark side",
+      "It's much smaller",
+      "It spins faster"
+    ],
+    "answer": "Its thick air traps heat",
+    "explanation": "Its air is nearly all carbon dioxide. It's about 465°C, hot enough to melt lead.",
+    "hint": "Think about the greenhouse effect.",
+    "checkBy": null
   }
 ]

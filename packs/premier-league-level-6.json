@@ -338,5 +338,345 @@
     "explanation": "He first came in 1995, and went down with them in 1997. In his last spell he helped them win the 2004 League Cup.",
     "hint": "He was nicknamed 'the Little Fella'.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-021",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 6,
+    "question": "Which Ghana midfielder joined Chelsea from Lyon in 2005 and was nicknamed 'the Bison'?",
+    "options": [
+      "Michael Essien",
+      "Claude Makélélé",
+      "John Obi Mikel",
+      "Sulley Muntari"
+    ],
+    "answer": "Michael Essien",
+    "explanation": "He cost about £24 million, and won Chelsea's Goal of the Season twice with long-range shots.",
+    "hint": "The nickname shows how strong he was.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-022",
+    "subject": "premier-league",
+    "topic": "hat-tricks",
+    "level": 6,
+    "question": "Arsenal were 2-0 down at Chelsea in October 1999. Whose late hat-trick won it 3-2?",
+    "options": [
+      "Thierry Henry",
+      "Dennis Bergkamp",
+      "Marc Overmars",
+      "Nwankwo Kanu"
+    ],
+    "answer": "Nwankwo Kanu",
+    "explanation": "He scored all three in the last 15 minutes or so. The winner was curled in from a tiny angle by the goal line.",
+    "hint": "He's from Nigeria and was very tall.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-023",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 6,
+    "question": "Jamie Vardy was playing in non-League football until 2012. Which club sold him to Leicester for £1 million?",
+    "options": [
+      "Stocksbridge Park Steels",
+      "Halifax Town",
+      "Accrington Stanley",
+      "Fleetwood Town"
+    ],
+    "answer": "Fleetwood Town",
+    "explanation": "Four years later he was a Premier League champion and an England player.",
+    "hint": "It's a seaside town in Lancashire.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-024",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Leicester City winger was the PFA Player of the Year in 2015/16?",
+    "options": [
+      "Riyad Mahrez",
+      "Marc Albrighton",
+      "Shinji Okazaki",
+      "Jamie Vardy"
+    ],
+    "answer": "Riyad Mahrez",
+    "explanation": "He's from Algeria, and cost Leicester only about £450,000. He later joined Manchester City.",
+    "hint": "He plays for Algeria.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-025",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 6,
+    "question": "Which Tottenham captain made their fans furious by joining Arsenal for free in 2001?",
+    "options": [
+      "Teddy Sheringham",
+      "Ledley King",
+      "William Gallas",
+      "Sol Campbell"
+    ],
+    "answer": "Sol Campbell",
+    "explanation": "He won the title with Arsenal in his first season, and was part of the Invincibles.",
+    "hint": "He was a big England centre-back.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-026",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 6,
+    "question": "Which German midfielder did Arsenal buy from Real Madrid in 2013 for about £42 million?",
+    "options": [
+      "Mesut Özil",
+      "Lukas Podolski",
+      "Sami Khedira",
+      "Toni Kroos"
+    ],
+    "answer": "Mesut Özil",
+    "explanation": "It was Arsenal's record signing at the time. A year later he won the World Cup.",
+    "hint": "He was famous for his assists.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-027",
+    "subject": "premier-league",
+    "topic": "survival",
+    "level": 6,
+    "question": "Bradford City stayed up on the last day of 1999/2000 by beating Liverpool 1-0. Who went down instead?",
+    "options": [
+      "Wimbledon",
+      "Coventry City",
+      "Southampton",
+      "Derby County"
+    ],
+    "answer": "Wimbledon",
+    "explanation": "They'd been in the top division for 14 years. Bradford went down themselves a year later.",
+    "hint": "They were once called the 'Crazy Gang'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-028",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 6,
+    "question": "Which American is Fulham's top Premier League goalscorer?",
+    "options": [
+      "Landon Donovan",
+      "Clint Dempsey",
+      "Brian McBride",
+      "Christian Pulisic"
+    ],
+    "answer": "Clint Dempsey",
+    "explanation": "He scored 50 Premier League goals for them. He also scored a famous chip against Juventus in Europe.",
+    "hint": "He shares his first name with the actor Eastwood.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-029",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Everton player celebrated his goals by boxing the corner flag?",
+    "options": [
+      "Duncan Ferguson",
+      "Mikel Arteta",
+      "Tim Cahill",
+      "Marouane Fellaini"
+    ],
+    "answer": "Tim Cahill",
+    "explanation": "He's from Australia. He wasn't tall, but he was brilliant in the air.",
+    "hint": "He's Australia's record goalscorer.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-030",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 6,
+    "question": "Which Newcastle striker from Colombia celebrated goals with cartwheels in the 1990s?",
+    "options": [
+      "Les Ferdinand",
+      "Faustino Asprilla",
+      "Peter Beardsley",
+      "Carlos Valderrama"
+    ],
+    "answer": "Faustino Asprilla",
+    "explanation": "He scored a hat-trick against Barcelona in the Champions League in 1997.",
+    "hint": "His nickname was 'Tino'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-031",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 6,
+    "question": "Which Dutch star became Chelsea's player-manager in 1996, and won the FA Cup a year later?",
+    "options": [
+      "Marco van Basten",
+      "Ruud Gullit",
+      "Johan Cruyff",
+      "Frank Rijkaard"
+    ],
+    "answer": "Ruud Gullit",
+    "explanation": "He was the first manager from outside Britain and Ireland to win the FA Cup.",
+    "hint": "He was famous for his dreadlocks.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-032",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 6,
+    "question": "Manchester City's stadium was first built for which event in 2002?",
+    "options": [
+      "The Rugby World Cup",
+      "The Commonwealth Games",
+      "The Olympic Games",
+      "The World Cup"
+    ],
+    "answer": "The Commonwealth Games",
+    "explanation": "City moved in the next year. Workers dug down and added a lower tier of seats where the running track had been.",
+    "hint": "It was mainly used for athletics.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-033",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 6,
+    "question": "Which stylish French winger was Player of the Year in 1999, though Tottenham finished only 11th?",
+    "options": [
+      "Robert Pires",
+      "David Ginola",
+      "Eric Cantona",
+      "Emmanuel Petit"
+    ],
+    "answer": "David Ginola",
+    "explanation": "He'd been at Newcastle when they nearly won the league. He was also in adverts for shampoo.",
+    "hint": "He advertised shampoo.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-034",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 6,
+    "question": "Which Spanish striker cost Swansea City only about £2 million, then scored 18 league goals in 2012/13?",
+    "options": [
+      "Fernando Llorente",
+      "Juan Mata",
+      "Roberto Soldado",
+      "Michu"
+    ],
+    "answer": "Michu",
+    "explanation": "He celebrated by twisting his hand next to his ear. Injuries soon ended his career.",
+    "hint": "He's known by one short name.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-035",
+    "subject": "premier-league",
+    "topic": "moments",
+    "level": 6,
+    "question": "Who scored an overhead kick for Manchester United to beat Manchester City in February 2011?",
+    "options": [
+      "Dimitar Berbatov",
+      "Wayne Rooney",
+      "Robin van Persie",
+      "Nani"
+    ],
+    "answer": "Wayne Rooney",
+    "explanation": "Fans later voted it the best goal of the Premier League's first 20 years.",
+    "hint": "He became the club's record goalscorer.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-036",
+    "subject": "premier-league",
+    "topic": "matches",
+    "level": 6,
+    "question": "Arsenal led 4-0 at Newcastle in 2011. Whose late volley made it 4-4?",
+    "options": [
+      "Joey Barton's",
+      "Alan Shearer's",
+      "Cheick Tioté's",
+      "Andy Carroll's"
+    ],
+    "answer": "Cheick Tioté's",
+    "explanation": "It was his only goal for Newcastle. He died in 2017 when he was just 30, and fans still talk about that shot.",
+    "hint": "He was a midfielder from Ivory Coast.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-037",
+    "subject": "premier-league",
+    "topic": "moments",
+    "level": 6,
+    "question": "Liverpool won 5-4 at Norwich in January 2016 with a last-minute goal. What got broken in the celebrations?",
+    "options": [
+      "The corner flag",
+      "The goal net",
+      "Jürgen Klopp's glasses",
+      "A TV camera"
+    ],
+    "answer": "Jürgen Klopp's glasses",
+    "explanation": "His players all jumped on him. He joked that he had a second pair but couldn't find them without his glasses.",
+    "hint": "It belonged to the manager.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-038",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 6,
+    "question": "Which manager left Brighton for Chelsea in September 2022?",
+    "options": [
+      "Roberto De Zerbi",
+      "Gus Poyet",
+      "Graham Potter",
+      "Chris Hughton"
+    ],
+    "answer": "Graham Potter",
+    "explanation": "Brighton were fourth in the table at the time. He lasted less than seven months at Chelsea.",
+    "hint": "He shares his surname with a famous wizard.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-039",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 6,
+    "question": "Which Belgian scored a hat-trick for Brighton at Liverpool in 2022, then joined Arsenal?",
+    "options": [
+      "Leandro Trossard",
+      "Neal Maupay",
+      "Pascal Groß",
+      "Yves Bissouma"
+    ],
+    "answer": "Leandro Trossard",
+    "explanation": "The match finished 3-3. It was Roberto De Zerbi's first as Brighton's manager.",
+    "hint": "He plays on the left wing.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l6-040",
+    "subject": "premier-league",
+    "topic": "moments",
+    "level": 6,
+    "question": "Olivier Giroud scored a 'scorpion kick' for Arsenal on New Year's Day 2017. Who was it against?",
+    "options": [
+      "Burnley",
+      "Crystal Palace",
+      "Stoke City",
+      "West Ham United"
+    ],
+    "answer": "Crystal Palace",
+    "explanation": "He flicked the ball in with his heel from behind his own head. It won FIFA's goal of the year award.",
+    "hint": "They're Brighton's rivals.",
+    "checkBy": null
   }
 ]
