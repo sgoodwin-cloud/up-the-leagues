@@ -22,6 +22,7 @@ async function skipMatches(page, scores) {
 
 test('a season runs from the first match to promotion and on to the next', async ({ page, site }) => {
   await startSeason(page, site);
+  await expect(page.locator('#ground')).toHaveAttribute('src', 'grounds/division-1.webp');
   // Six wins, three draws and two defeats: 21 points with one to play.
   await skipMatches(page, [7, 8, 9, 10, 7, 7, 5, 6, 5, 4, 0]);
   await expect(page.locator('#season-points')).toHaveText('21 points from 11 of 12 matches');
@@ -37,6 +38,7 @@ test('a season runs from the first match to promotion and on to the next', async
   await page.reload();
   await page.getByRole('button', { name: 'Start Season 2' }).click();
   await expect(page.locator('#season-name')).toHaveText('Season 2, Regional League');
+  await expect(page.locator('#ground')).toHaveAttribute('src', 'grounds/division-2.webp');
   await expect(page.locator('#season-target')).toHaveText(
     "22 more points and you're sure to go up. 13 more points and you're sure to stay up.");
   await expect(page.locator('#next-title')).toHaveText('Match 1 of 12');
