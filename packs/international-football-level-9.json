@@ -1,0 +1,342 @@
+[
+  {
+    "id": "international-football-l9-001",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Who scored after about 11 seconds in the 2002 World Cup, the fastest goal in its history?",
+    "options": [
+      "Park Ji-sung",
+      "Hakan Şükür",
+      "Clint Dempsey",
+      "Bryan Robson"
+    ],
+    "answer": "Hakan Şükür",
+    "explanation": "He scored for Turkey against South Korea in the match for third place.",
+    "hint": "He played for Turkey.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l9-002",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Oleg Salenko set a World Cup record in 1994 against Cameroon. What did he do?",
+    "options": [
+      "Saved three penalties",
+      "Played in two positions at once",
+      "Got sent off after ten seconds",
+      "Scored five goals in one match"
+    ],
+    "answer": "Scored five goals in one match",
+    "explanation": "Russia won 6-1 but still went home after the group stage. He shared the Golden Boot.",
+    "hint": "No one else has scored this many in one match.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-003",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Who won the Golden Boot at the 1990 World Cup after starting it on Italy's bench?",
+    "options": [
+      "Gianluca Vialli",
+      "Roberto Baggio",
+      "Paolo Maldini",
+      "Salvatore Schillaci"
+    ],
+    "answer": "Salvatore Schillaci",
+    "explanation": "Known as 'Totò', he scored six. He had only ever played once for Italy before the tournament.",
+    "hint": "Everyone called him 'Totò'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-004",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Who was Argentina's top scorer when they won their first World Cup, at home in 1978?",
+    "options": [
+      "Mario Kempes",
+      "Daniel Passarella",
+      "Osvaldo Ardiles",
+      "Diego Maradona"
+    ],
+    "answer": "Mario Kempes",
+    "explanation": "He scored six, with two in the final. Diego Maradona, aged 17, had been left out.",
+    "hint": "He was nicknamed 'El Matador'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-005",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Whose late winner against West Germany won the 1986 World Cup final for Argentina?",
+    "options": [
+      "Jorge Burruchaga",
+      "Jorge Valdano",
+      "Diego Maradona",
+      "Gabriel Batistuta"
+    ],
+    "answer": "Jorge Burruchaga",
+    "explanation": "West Germany had come back from 2-0 down. Diego Maradona's pass set him up with six minutes to go.",
+    "hint": "It wasn't Maradona, but he made the pass.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-006",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "What did Archie Gemmill do for Scotland against the Netherlands in 1978?",
+    "options": [
+      "Scored from his own half",
+      "Got lost on the way to the match",
+      "Saved a penalty with his foot",
+      "Scored a brilliant solo goal"
+    ],
+    "answer": "Scored a brilliant solo goal",
+    "explanation": "Scotland won 3-2 but still went out. The goal even appears in the film Trainspotting.",
+    "hint": "He went past three defenders.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-007",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Who scored the only goal when East Germany met West Germany at the 1974 World Cup?",
+    "options": [
+      "Gerd Müller",
+      "Karl-Heinz Rummenigge",
+      "Jürgen Sparwasser",
+      "Matthias Sammer"
+    ],
+    "answer": "Jürgen Sparwasser",
+    "explanation": "It was the only full international between the two. West Germany still won the tournament.",
+    "hint": "He played for the East, and later escaped to the West.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-008",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "The Dutch went 1-0 up in the 1974 final before West Germany had even touched the ball. How?",
+    "options": [
+      "They scored from the kick-off itself",
+      "Johan Cruyff won a penalty",
+      "A dog ran on and distracted everyone",
+      "The goalkeeper threw it into his own net"
+    ],
+    "answer": "Johan Cruyff won a penalty",
+    "explanation": "Johan Neeskens scored it in the second minute. West Germany came back to win 2-1.",
+    "hint": "The Dutch captain ran from the centre circle and was fouled.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-009",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Which goalkeeper knocked out France's Patrick Battiston in 1982 and wasn't even given a card?",
+    "options": [
+      "Sepp Maier",
+      "Oliver Kahn",
+      "Harald Schumacher",
+      "Dino Zoff"
+    ],
+    "answer": "Harald Schumacher",
+    "explanation": "Battiston lost teeth and was carried off. West Germany won the semi-final on penalties.",
+    "hint": "He has the same surname as a famous racing driver.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-010",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Which team knocked the holders, Germany, out of the 1994 World Cup?",
+    "options": [
+      "Romania",
+      "Bulgaria",
+      "Nigeria",
+      "Sweden"
+    ],
+    "answer": "Bulgaria",
+    "explanation": "Hristo Stoichkov and Yordan Letchkov scored. Bulgaria had never won a World Cup match before that summer.",
+    "hint": "Hristo Stoichkov was their star.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-011",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Who did Zinedine Zidane headbutt in the 2006 World Cup final?",
+    "options": [
+      "Fabio Cannavaro",
+      "Andrea Pirlo",
+      "Gennaro Gattuso",
+      "Marco Materazzi"
+    ],
+    "answer": "Marco Materazzi",
+    "explanation": "He'd also scored Italy's goal, and he scored in the shoot-out as well.",
+    "hint": "He was a tall defender who played for Inter.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-012",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 9,
+    "question": "Which Costa Rica goalkeeper helped to knock England and Italy out of the 2014 World Cup group?",
+    "options": [
+      "Keylor Navas",
+      "Guillermo Ochoa",
+      "Claudio Bravo",
+      "Tim Howard"
+    ],
+    "answer": "Keylor Navas",
+    "explanation": "Costa Rica won a group with three former champions in it and reached the quarter-finals. Real Madrid then signed him.",
+    "hint": "Real Madrid bought him that summer.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-013",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 9,
+    "question": "Which Manchester United and England midfielder scored after 27 seconds against France at the 1982 World Cup?",
+    "options": [
+      "Bryan Robson",
+      "Trevor Brooking",
+      "Steve Coppell",
+      "Ray Wilkins"
+    ],
+    "answer": "Bryan Robson",
+    "explanation": "England won 3-1. He was known as 'Captain Marvel', but injuries spoiled his next two World Cups.",
+    "hint": "His nickname was 'Captain Marvel'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-014",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 9,
+    "question": "Who scored a brilliant goal against Scotland at Euro 96, flicking the ball over Colin Hendry?",
+    "options": [
+      "Teddy Sheringham",
+      "Paul Gascoigne",
+      "Alan Shearer",
+      "Steve McManaman"
+    ],
+    "answer": "Paul Gascoigne",
+    "explanation": "David Seaman had saved a penalty moments before. He celebrated with the 'dentist's chair'.",
+    "hint": "He's known as 'Gazza'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-015",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 9,
+    "question": "Who scored the last penalty when England beat Colombia in the 2018 World Cup shoot-out?",
+    "options": [
+      "Kieran Trippier",
+      "Marcus Rashford",
+      "Jamie Vardy",
+      "Eric Dier"
+    ],
+    "answer": "Eric Dier",
+    "explanation": "Jordan Pickford had saved from Carlos Bacca. It was England's first World Cup shoot-out win.",
+    "hint": "He was playing for Tottenham.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-016",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 9,
+    "question": "Who scored a golden goal to win Euro 2000 for France?",
+    "options": [
+      "Thierry Henry",
+      "David Trezeguet",
+      "Zinedine Zidane",
+      "Sylvain Wiltord"
+    ],
+    "answer": "David Trezeguet",
+    "explanation": "Italy had been seconds from winning when Sylvain Wiltord equalised.",
+    "hint": "He grew up in Argentina and played for Monaco.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-017",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 9,
+    "question": "Who scored Greece's winner in the Euro 2004 final, with a header from a corner?",
+    "options": [
+      "Theodoros Zagorakis",
+      "Giorgos Karagounis",
+      "Angelos Charisteas",
+      "Traianos Dellas"
+    ],
+    "answer": "Angelos Charisteas",
+    "explanation": "Greece beat the hosts, Portugal, twice. They'd never won a match at a tournament before.",
+    "hint": "He was playing for Werder Bremen at the time.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-018",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 9,
+    "question": "Who scored Spain's winner in the Euro 2008 final against Germany?",
+    "options": [
+      "David Villa",
+      "Cesc Fàbregas",
+      "Fernando Torres",
+      "Xavi"
+    ],
+    "answer": "Fernando Torres",
+    "explanation": "It was Spain's first trophy since 1964. They went on to win the next two tournaments as well.",
+    "hint": "He was playing for Liverpool.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-019",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 9,
+    "question": "England lost the 2015 Women's World Cup semi-final to an own goal in stoppage time. Who was the unlucky defender?",
+    "options": [
+      "Steph Houghton",
+      "Laura Bassett",
+      "Lucy Bronze",
+      "Alex Scott"
+    ],
+    "answer": "Laura Bassett",
+    "explanation": "Japan won 2-1. England beat Germany for the first time ever a few days later, to finish third.",
+    "hint": "She has the same surname as a maker of liquorice allsorts.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l9-020",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 9,
+    "question": "About 110,000 people watched an unofficial Women's World Cup final in 1971. Where was it?",
+    "options": [
+      "Los Angeles",
+      "Turin",
+      "Mexico City",
+      "London"
+    ],
+    "answer": "Mexico City",
+    "explanation": "Denmark beat Mexico 3-0. England took a team of teenagers, and the FA was furious with them.",
+    "hint": "The men had played there the year before.",
+    "checkBy": null
+  }
+]

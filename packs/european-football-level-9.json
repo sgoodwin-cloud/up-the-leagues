@@ -1,0 +1,342 @@
+[
+  {
+    "id": "european-football-l9-001",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 9,
+    "question": "Which famous bald referee, known for his stare, took charge of the 1999 Champions League final?",
+    "options": [
+      "Howard Webb",
+      "Pierluigi Collina",
+      "Kim Milton Nielsen",
+      "Anders Frisk"
+    ],
+    "answer": "Pierluigi Collina",
+    "explanation": "The Italian also refereed the 2002 World Cup final. He was named the world's best referee six years in a row.",
+    "hint": "He's Italian.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-002",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 9,
+    "question": "Bayern Munich led the 1999 final from the sixth minute. Who scored their goal?",
+    "options": [
+      "Mario Basler",
+      "Stefan Effenberg",
+      "Oliver Kahn",
+      "Lothar Matthäus"
+    ],
+    "answer": "Mario Basler",
+    "explanation": "It was a low free kick. Bayern also hit the post and the bar, before United scored twice at the end.",
+    "hint": "He was known for his free kicks.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-003",
+    "subject": "european-football",
+    "topic": "comebacks",
+    "level": 9,
+    "question": "Who scored Barcelona's sixth goal in the 95th minute to beat Paris Saint-Germain 6-1 in 2017?",
+    "options": [
+      "Sergi Roberto",
+      "Neymar",
+      "Lionel Messi",
+      "Luis Suárez"
+    ],
+    "answer": "Sergi Roberto",
+    "explanation": "Barcelona needed three goals after the 87th minute. Fans call it 'La Remontada', or 'the comeback'.",
+    "hint": "He came through Barcelona's own academy.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-004",
+    "subject": "european-football",
+    "topic": "comebacks",
+    "level": 9,
+    "question": "Roma lost 4-1 at Barcelona in 2018, then won the second leg 3-0. Which Greek defender headed the winner?",
+    "options": [
+      "Kostas Manolas",
+      "Giorgos Karagounis",
+      "Sokratis",
+      "Kostas Tsimikas"
+    ],
+    "answer": "Kostas Manolas",
+    "explanation": "'Roma have risen from their ruins!' shouted commentator Peter Drury.",
+    "hint": "He shares a first name with Liverpool's Tsimikas.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-005",
+    "subject": "european-football",
+    "topic": "comebacks",
+    "level": 9,
+    "question": "AC Milan won 4-1 in the first leg in 2004 but went out to which Spanish club, who won the second 4-0?",
+    "options": [
+      "Deportivo La Coruña",
+      "Real Sociedad",
+      "Celta Vigo",
+      "Valencia"
+    ],
+    "answer": "Deportivo La Coruña",
+    "explanation": "The champions of Europe were knocked out in the quarter-finals.",
+    "hint": "They're from Galicia, in the north-west of Spain.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-006",
+    "subject": "european-football",
+    "topic": "shocks",
+    "level": 9,
+    "question": "Which team from Moldova won 2-1 at Real Madrid in the 2021/22 Champions League?",
+    "options": [
+      "Dinamo Chișinău",
+      "Ludogorets",
+      "Qarabağ",
+      "Sheriff Tiraspol"
+    ],
+    "answer": "Sheriff Tiraspol",
+    "explanation": "Sébastien Thill scored a brilliant late winner in their first season in the group stage.",
+    "hint": "Their name is also the title of a cowboy lawman.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-007",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 9,
+    "question": "Which French club won seven league titles in a row from 2002 to 2008?",
+    "options": [
+      "Lyon",
+      "Bordeaux",
+      "Marseille",
+      "Paris Saint-Germain"
+    ],
+    "answer": "Lyon",
+    "explanation": "They had never won it before 2002. Juninho's free kicks were a big part of it.",
+    "hint": "Their women's team has won the Champions League the most times.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-008",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 9,
+    "question": "What was special about Kaiserslautern winning the Bundesliga in 1998?",
+    "options": [
+      "They had only just been promoted",
+      "They won it on penalties",
+      "They had no German players",
+      "They didn't lose a match"
+    ],
+    "answer": "They had only just been promoted",
+    "explanation": "Their manager was Otto Rehhagel, who later won Euro 2004 with Greece.",
+    "hint": "Where had they been the season before?",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-009",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 9,
+    "question": "Which club from the city of Romeo and Juliet were surprise champions of Italy in 1985?",
+    "options": [
+      "Padova",
+      "Sampdoria",
+      "Hellas Verona",
+      "Venezia"
+    ],
+    "answer": "Hellas Verona",
+    "explanation": "It's still their only title. They finished above Torino, Inter and Juventus.",
+    "hint": "Shakespeare's play is set there.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-010",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 9,
+    "question": "Gianluca Vialli and Roberto Mancini starred for which club when it won its only Italian title, in 1991?",
+    "options": [
+      "Parma",
+      "Fiorentina",
+      "Sampdoria",
+      "Genoa"
+    ],
+    "answer": "Sampdoria",
+    "explanation": "They lost the European Cup final to Barcelona a year later. The friends went on to run Italy's team together.",
+    "hint": "They share a stadium with Genoa.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-011",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 9,
+    "question": "Who is the first and only African to win the men's Ballon d'Or, in 1995?",
+    "options": [
+      "Mohamed Salah",
+      "Samuel Eto'o",
+      "Didier Drogba",
+      "George Weah"
+    ],
+    "answer": "George Weah",
+    "explanation": "He played for Paris Saint-Germain and AC Milan, and became president of Liberia in 2018.",
+    "hint": "He later became president of his country.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "european-football-l9-012",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 9,
+    "question": "Who scored in all of the first five European Cup finals for Real Madrid, from 1956 to 1960?",
+    "options": [
+      "Héctor Rial",
+      "Francisco Gento",
+      "Alfredo Di Stéfano",
+      "Raymond Kopa"
+    ],
+    "answer": "Alfredo Di Stéfano",
+    "explanation": "He was born in Argentina and played for three different countries. He got a hat-trick in the last one.",
+    "hint": "The stadium at Real Madrid's training ground is named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-013",
+    "subject": "european-football",
+    "topic": "english-clubs",
+    "level": 9,
+    "question": "Middlesbrough reached the UEFA Cup final in 2006. Who beat them 4-0?",
+    "options": [
+      "Villarreal",
+      "Porto",
+      "Sevilla",
+      "Valencia"
+    ],
+    "answer": "Sevilla",
+    "explanation": "Middlesbrough had come back from three goals down in both the quarter-final and the semi-final.",
+    "hint": "They went on to win this trophy more than anyone else.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-014",
+    "subject": "european-football",
+    "topic": "english-clubs",
+    "level": 9,
+    "question": "Fulham lost the 2010 Europa League final in extra time. Who scored both goals for Atlético Madrid?",
+    "options": [
+      "Diego Forlán",
+      "Fernando Torres",
+      "Sergio Agüero",
+      "Radamel Falcao"
+    ],
+    "answer": "Diego Forlán",
+    "explanation": "The winner came in the 116th minute. He also won the Golden Ball at that summer's World Cup.",
+    "hint": "He's from Uruguay and once played for Manchester United.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-015",
+    "subject": "european-football",
+    "topic": "english-clubs",
+    "level": 9,
+    "question": "Arsenal lost the 2000 UEFA Cup final on penalties. To which club?",
+    "options": [
+      "Olympiacos",
+      "Besiktas",
+      "Galatasaray",
+      "Fenerbahçe"
+    ],
+    "answer": "Galatasaray",
+    "explanation": "It was the first major European trophy for a Turkish club. Gheorghe Hagi was sent off in extra time.",
+    "hint": "They come from Istanbul.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-016",
+    "subject": "european-football",
+    "topic": "stadiums",
+    "level": 9,
+    "question": "What does a real bird called Vitória do before Benfica's home matches?",
+    "options": [
+      "Chooses which team kicks off",
+      "Brings the match ball to the referee",
+      "Flies around the stadium and lands on the badge",
+      "Sits on the crossbar during the warm-up"
+    ],
+    "answer": "Flies around the stadium and lands on the badge",
+    "explanation": "She's an eagle, like the one on Benfica's badge.",
+    "hint": "She's an eagle.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-017",
+    "subject": "european-football",
+    "topic": "mascots",
+    "level": 9,
+    "question": "What is special about Cologne's mascot, Hennes?",
+    "options": [
+      "He's a real goat",
+      "He's a robot",
+      "He's the oldest fan",
+      "He's a talking parrot"
+    ],
+    "answer": "He's a real goat",
+    "explanation": "The first one was a present from a circus in 1950. There's been a new Hennes each time one retires.",
+    "hint": "The club's nickname is 'the Billy Goats'.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-018",
+    "subject": "european-football",
+    "topic": "fans",
+    "level": 9,
+    "question": "Which club from Hamburg is known for its skull and crossbones flag?",
+    "options": [
+      "Hansa Rostock",
+      "St. Pauli",
+      "Hertha Berlin",
+      "Werder Bremen"
+    ],
+    "answer": "St. Pauli",
+    "explanation": "Its ground is near the docks, and fans all over the world like its stand against racism.",
+    "hint": "It's named after a part of the city, which is named after a saint.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-019",
+    "subject": "european-football",
+    "topic": "curses",
+    "level": 9,
+    "question": "A manager is said to have cursed Benfica when he left in 1962. What did Béla Guttmann say?",
+    "options": [
+      "Their stadium would fall down",
+      "They wouldn't win in Europe for 100 years",
+      "They would be relegated every ten years",
+      "They would never beat Porto again"
+    ],
+    "answer": "They wouldn't win in Europe for 100 years",
+    "explanation": "He'd won two European Cups and been refused a pay rise. They've lost every European final since.",
+    "hint": "They've lost eight European finals since then.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l9-020",
+    "subject": "european-football",
+    "topic": "trophies",
+    "level": 9,
+    "question": "Which club was the only one from East Germany to win a European trophy, in 1974?",
+    "options": [
+      "Dynamo Dresden",
+      "Carl Zeiss Jena",
+      "Hansa Rostock",
+      "Magdeburg"
+    ],
+    "answer": "Magdeburg",
+    "explanation": "They beat AC Milan 2-0 in the Cup Winners' Cup final.",
+    "hint": "Its name ends in the German word for castle.",
+    "checkBy": null
+  }
+]

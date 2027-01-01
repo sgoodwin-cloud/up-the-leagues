@@ -1,0 +1,342 @@
+[
+  {
+    "id": "history-l10-001",
+    "subject": "history",
+    "topic": "anglo-saxons",
+    "level": 10,
+    "question": "What did the Synod of Whitby decide in 664?",
+    "options": [
+      "To send an army against the Vikings",
+      "To follow Rome's way of doing things, not the Irish way",
+      "To let women become bishops",
+      "To make York the capital city"
+    ],
+    "answer": "To follow Rome's way of doing things, not the Irish way",
+    "explanation": "The two sides even celebrated Easter on different days. King Oswiu of Northumbria chose Rome.",
+    "hint": "The two sides couldn't agree on the date of Easter.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-002",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 10,
+    "question": "The Fourth Crusade set out for the Holy Land in 1202. Which Christian city did it attack and rob instead?",
+    "options": [
+      "Venice",
+      "Rome",
+      "Constantinople",
+      "Paris"
+    ],
+    "answer": "Constantinople",
+    "explanation": "The crusaders owed Venice a fortune and got tangled up in a fight over who should rule the city.",
+    "hint": "Today it's called Istanbul.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-003",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 10,
+    "question": "Ibn Battuta left Morocco in 1325. What is he famous for?",
+    "options": [
+      "Building a great library",
+      "Inventing a new number system",
+      "Travelling about 117,000 km",
+      "Conquering southern Spain"
+    ],
+    "answer": "Travelling about 117,000 km",
+    "explanation": "He went to Mecca, India, China and Mali, and told his story in a book. That's further than Marco Polo.",
+    "hint": "He was away from home for most of the next 30 years.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-004",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 10,
+    "question": "How did the Ottomans get through the huge walls of Constantinople in 1453?",
+    "options": [
+      "With giant cannons",
+      "With a wooden horse",
+      "By waiting 20 years",
+      "By digging a canal"
+    ],
+    "answer": "With giant cannons",
+    "explanation": "The fall of the city ended the Byzantine Empire, the last part of the Roman Empire.",
+    "hint": "Gunpowder had changed warfare.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-005",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 10,
+    "question": "Who did Perkin Warbeck claim to be when he challenged Henry VII in the 1490s?",
+    "options": [
+      "The brother of Columbus",
+      "One of the Princes in the Tower",
+      "The true Pope",
+      "The son of Joan of Arc"
+    ],
+    "answer": "One of the Princes in the Tower",
+    "explanation": "He said he was Richard, Duke of York, who had vanished in 1483. He was hanged in 1499.",
+    "hint": "Two boys had vanished in 1483.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-006",
+    "subject": "history",
+    "topic": "exploration",
+    "level": 10,
+    "question": "In the Treaty of Tordesillas of 1494, which two countries split the new lands outside Europe between them?",
+    "options": [
+      "Spain and England",
+      "Spain and Portugal",
+      "Italy and Portugal",
+      "England and France"
+    ],
+    "answer": "Spain and Portugal",
+    "explanation": "They drew a line down the Atlantic. Portugal's side included Brazil, where people still speak Portuguese.",
+    "hint": "Think about the languages of South America.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-007",
+    "subject": "history",
+    "topic": "europe",
+    "level": 10,
+    "question": "Which war ended with the Peace of Westphalia in 1648, after killing millions in central Europe?",
+    "options": [
+      "The Thirty Years' War",
+      "The Seven Years' War",
+      "The Crimean War",
+      "The Wars of the Roses"
+    ],
+    "answer": "The Thirty Years' War",
+    "explanation": "It began as a fight between Catholics and Protestants in Prague, where officials were thrown out of a window.",
+    "hint": "It began in 1618.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-008",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 10,
+    "question": "Why did George I become king in 1714, when over 50 people were more closely related to Queen Anne?",
+    "options": [
+      "The others were too young",
+      "He'd paid Parliament",
+      "He had won a battle against them",
+      "The others were Catholic"
+    ],
+    "answer": "The others were Catholic",
+    "explanation": "The 1701 Act of Settlement said that only a Protestant could rule. George came from Hanover in Germany.",
+    "hint": "It was because of a law about religion.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-009",
+    "subject": "history",
+    "topic": "europe",
+    "level": 10,
+    "question": "Napoleon's enemies met in Vienna in 1814 and 1815. What did they most want?",
+    "options": [
+      "A single ruler for all of Europe",
+      "To share out Africa",
+      "A balance, so no country got too strong",
+      "A vote for every adult"
+    ],
+    "answer": "A balance, so no country got too strong",
+    "explanation": "They redrew Europe's borders and put kings back on thrones. There was no war between all the great powers for 99 years.",
+    "hint": "They didn't want another Napoleon.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-010",
+    "subject": "history",
+    "topic": "industry",
+    "level": 10,
+    "question": "Farm workers in 1830 sent threatening letters signed 'Captain Swing'. What did they smash?",
+    "options": [
+      "Steam trains",
+      "Threshing machines",
+      "Church windows",
+      "Printing presses"
+    ],
+    "answer": "Threshing machines",
+    "explanation": "The machines took away their winter work. 'Captain Swing' was made up, so nobody could arrest him.",
+    "hint": "The machines separated grain from straw.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-011",
+    "subject": "history",
+    "topic": "empire",
+    "level": 10,
+    "question": "Why did Britain go to war with China in 1839?",
+    "options": [
+      "China had stopped drinking tea",
+      "China was trying to stop the opium trade",
+      "China had attacked India",
+      "China had sunk the Mayflower"
+    ],
+    "answer": "China was trying to stop the opium trade",
+    "explanation": "British merchants were selling the drug there. After losing, China had to hand over Hong Kong Island.",
+    "hint": "It's named after a drug.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-012",
+    "subject": "history",
+    "topic": "japan",
+    "level": 10,
+    "question": "What did Japan's new rulers do after the Meiji Restoration of 1868?",
+    "options": [
+      "Closed the country to all foreigners",
+      "Gave power back to the samurai",
+      "Built modern factories, railways and an army",
+      "Moved everyone out of the cities"
+    ],
+    "answer": "Built modern factories, railways and an army",
+    "explanation": "Japan had been shut off for over 200 years. By 1905 it had beaten Russia in a war.",
+    "hint": "They wanted to catch up with Europe and America.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-013",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 10,
+    "question": "What did Britain and France secretly plan in the Sykes-Picot Agreement of 1916?",
+    "options": [
+      "How to end the war early",
+      "How to replace the Tsar",
+      "How to dig under the Alps",
+      "How to divide up the Middle East"
+    ],
+    "answer": "How to divide up the Middle East",
+    "explanation": "They had also promised Arab leaders their own country. The borders still cause arguments today.",
+    "hint": "The Ottoman Empire was about to collapse.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-014",
+    "subject": "history",
+    "topic": "nazi-germany",
+    "level": 10,
+    "question": "What happened on the Night of the Long Knives in 1934?",
+    "options": [
+      "The Nazis burned thousands of books",
+      "The German army crossed the Rhine",
+      "Hitler had rivals in his own party killed",
+      "Hitler survived an attempt on his life"
+    ],
+    "answer": "Hitler had rivals in his own party killed",
+    "explanation": "He had leaders of the SA, or brownshirts, murdered, including Ernst Röhm. That won him the army's support.",
+    "hint": "The victims included some old friends.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-015",
+    "subject": "history",
+    "topic": "modern-britain",
+    "level": 10,
+    "question": "The Beveridge Report of 1942 named five 'giants' to beat. Want, Disease, Ignorance and Squalor were four. What was the fifth?",
+    "options": [
+      "Fear",
+      "Greed",
+      "War",
+      "Idleness"
+    ],
+    "answer": "Idleness",
+    "explanation": "It meant unemployment. The report led to the welfare state, including the NHS.",
+    "hint": "It meant people having no job.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-016",
+    "subject": "history",
+    "topic": "cold-war",
+    "level": 10,
+    "question": "Why did the USA give Western Europe billions of dollars from 1948, in the Marshall Plan?",
+    "options": [
+      "To rebuild it and keep communism out",
+      "To buy land for army bases",
+      "To pay it back for winning the war",
+      "To make everyone learn English"
+    ],
+    "answer": "To rebuild it and keep communism out",
+    "explanation": "US leaders thought that poor, hungry countries were more likely to turn communist.",
+    "hint": "The USA was worried about the Soviet Union.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-017",
+    "subject": "history",
+    "topic": "cold-war",
+    "level": 10,
+    "question": "What ended the 'Prague Spring' of 1968?",
+    "options": [
+      "A peace deal with Germany",
+      "The worst floods in 100 years",
+      "A fire in the parliament",
+      "Soviet tanks rolled into Czechoslovakia"
+    ],
+    "answer": "Soviet tanks rolled into Czechoslovakia",
+    "explanation": "The country's leader, Alexander Dubček, had been giving people more freedom.",
+    "hint": "Moscow didn't like the new freedoms.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-018",
+    "subject": "history",
+    "topic": "cold-war",
+    "level": 10,
+    "question": "What did Mikhail Gorbachev mean by 'glasnost' in the 1980s?",
+    "options": [
+      "Closing the borders",
+      "Building more nuclear weapons",
+      "Sending people to the Moon",
+      "Letting people speak more openly"
+    ],
+    "answer": "Letting people speak more openly",
+    "explanation": "It means 'openness'. People used it to criticise the government, and the Soviet Union broke up in 1991.",
+    "hint": "It's Russian for 'openness'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-019",
+    "subject": "history",
+    "topic": "africa",
+    "level": 10,
+    "question": "What were people protesting against at Sharpeville, South Africa, in 1960, when police killed at least 69 of them?",
+    "options": [
+      "The building of a dam",
+      "A new football stadium",
+      "The price of bread",
+      "Having to carry passes"
+    ],
+    "answer": "Having to carry passes",
+    "explanation": "Under apartheid, Black people needed a pass to be in white areas. 21 March is now Human Rights Day there.",
+    "hint": "Black people had to show these papers to the police.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l10-020",
+    "subject": "history",
+    "topic": "evidence",
+    "level": 10,
+    "question": "Historians used to call 500 to 1000 'the Dark Ages'. Why do most avoid the name now?",
+    "options": [
+      "The Sun was just as bright back then",
+      "It was only ever used for China",
+      "They've found out the dates were wrong",
+      "It makes the time sound more backward than it was"
+    ],
+    "answer": "It makes the time sound more backward than it was",
+    "explanation": "Finds such as Sutton Hoo show skilled crafts and long-distance trade. It's a judgement, not a fact.",
+    "hint": "Is 'dark' a fact or an opinion?",
+    "checkBy": null
+  }
+]

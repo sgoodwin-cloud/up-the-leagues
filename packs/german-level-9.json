@@ -1,0 +1,342 @@
+[
+  {
+    "id": "german-l9-001",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 9,
+    "question": "What does 'Das muss heute gemacht werden' mean?",
+    "options": [
+      "That will make my day",
+      "I have to do nothing today",
+      "That was done today",
+      "That has to be done today"
+    ],
+    "answer": "That has to be done today",
+    "explanation": "It's a passive with a modal verb. 'Gemacht werden' means 'to be done'.",
+    "hint": "'Gemacht werden' means 'to be done'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-002",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 9,
+    "question": "What does 'Er sagt, er habe keine Zeit' mean?",
+    "options": [
+      "He says he has no time",
+      "He says he had a good time",
+      "He had no time to say it",
+      "He says there's plenty of time"
+    ],
+    "answer": "He says he has no time",
+    "explanation": "'Habe' instead of 'hat' shows you're reporting someone's words. Newspapers use it a lot.",
+    "hint": "'Habe' shows that these are someone else's words.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-003",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 9,
+    "question": "What does 'Ich habe vor, Ärztin zu werden' mean?",
+    "options": [
+      "I used to be a doctor",
+      "I plan to become a doctor",
+      "I've seen a doctor before",
+      "I'm afraid of doctors"
+    ],
+    "answer": "I plan to become a doctor",
+    "explanation": "'Vorhaben' means to plan or intend. It splits up, and 'vor' goes later.",
+    "hint": "'Vorhaben' is about the future.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-004",
+    "subject": "german",
+    "topic": "conjunctions",
+    "level": 9,
+    "question": "What does 'Er lernt, indem er Filme schaut' mean?",
+    "options": [
+      "He learns instead of watching films",
+      "He learns to make films",
+      "He learns by watching films",
+      "He learns before watching films"
+    ],
+    "answer": "He learns by watching films",
+    "explanation": "'Indem' tells you how something is done.",
+    "hint": "It tells you how he does it.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-005",
+    "subject": "german",
+    "topic": "conjunctions",
+    "level": 9,
+    "question": "What does 'Sobald er kommt, essen wir' mean?",
+    "options": [
+      "If he comes, we won't eat",
+      "As soon as he comes, we'll eat",
+      "We ate until he came",
+      "We'll eat although he's coming"
+    ],
+    "answer": "As soon as he comes, we'll eat",
+    "explanation": "The verb goes to the end after 'sobald', and the next part starts with its verb.",
+    "hint": "'Bald' on its own means 'soon'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-006",
+    "subject": "german",
+    "topic": "conjunctions",
+    "level": 9,
+    "question": "Which word completes the sentence? 'Ich spreche langsam, ___ du mich verstehst.' (so that you understand me)",
+    "options": [
+      "ob",
+      "damit",
+      "weil",
+      "obwohl"
+    ],
+    "answer": "damit",
+    "explanation": "'Damit' gives the purpose. 'Weil' means because, 'obwohl' although and 'ob' whether.",
+    "hint": "It looks like 'da' and 'mit' stuck together.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-007",
+    "subject": "german",
+    "topic": "conjunctions",
+    "level": 9,
+    "question": "What does 'Entweder du gehst oder ich gehe' mean?",
+    "options": [
+      "You and I both go",
+      "You go and then I go",
+      "Neither you nor I will go",
+      "Either you go or I go"
+    ],
+    "answer": "Either you go or I go",
+    "explanation": "'Entweder ... oder' is a pair. 'Weder ... noch' means 'neither ... nor'.",
+    "hint": "'Oder' gives half of it away.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-008",
+    "subject": "german",
+    "topic": "cases",
+    "level": 9,
+    "question": "Which word completes the sentence? 'Wegen ___ Regens bleiben wir hier.' (because of the rain)",
+    "options": [
+      "der",
+      "des",
+      "dem",
+      "den"
+    ],
+    "answer": "des",
+    "explanation": "'Wegen' usually takes the genitive. 'Der Regen' becomes 'des Regens'.",
+    "hint": "The extra '-s' on 'Regens' is a clue.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-009",
+    "subject": "german",
+    "topic": "cases",
+    "level": 9,
+    "question": "Which word completes the sentence? 'Ich wasche mich mit ___ Wasser.' (with cold water)",
+    "options": [
+      "kalten",
+      "kaltes",
+      "kaltem",
+      "kalter"
+    ],
+    "answer": "kaltem",
+    "explanation": "'Mit' takes the dative. With no 'dem' in front, the adjective shows it with '-em'.",
+    "hint": "With no 'dem', the adjective has to do its job.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-010",
+    "subject": "german",
+    "topic": "cases",
+    "level": 9,
+    "question": "Which word completes the sentence? 'Ich kenne den ___.' (I know the boy.)",
+    "options": [
+      "Jungen",
+      "Junge",
+      "Junges",
+      "Junger"
+    ],
+    "answer": "Jungen",
+    "explanation": "A few masculine nouns, such as 'Junge', 'Mensch' and 'Herr', add '-n' or '-en' except when they're the subject.",
+    "hint": "This is one of a few nouns that change.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-011",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 9,
+    "question": "'Hast du keinen Hunger?' Lena is hungry. What should she say?",
+    "options": [
+      "Bitte!",
+      "Ja!",
+      "Doch!",
+      "Nein!"
+    ],
+    "answer": "Doch!",
+    "explanation": "'Doch' means 'Yes, I do!' when someone has asked a question with a 'not' in it.",
+    "hint": "'Ja' would be confusing after a negative question.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-012",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 9,
+    "question": "Which sentence means 'I know Berlin well'?",
+    "options": [
+      "Ich wisse Berlin gut.",
+      "Ich weiß Berlin gut.",
+      "Ich kenne Berlin gut.",
+      "Ich kann Berlin gut."
+    ],
+    "answer": "Ich kenne Berlin gut.",
+    "explanation": "Use 'kennen' for people and places, and 'wissen' for facts.",
+    "hint": "German has two verbs for 'to know'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-013",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 9,
+    "question": "'Glüh' means 'glow' and 'Birne' means 'pear'. What is a 'Glühbirne'?",
+    "options": [
+      "A firework",
+      "A hot dessert",
+      "A light bulb",
+      "A ripe fruit"
+    ],
+    "answer": "A light bulb",
+    "explanation": "It's shaped a bit like a pear, and it glows.",
+    "hint": "It's shaped like a pear, but you wouldn't eat it.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-014",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 9,
+    "question": "A German friend gives you 'einen Rat'. What have you got?",
+    "options": [
+      "A piece of advice",
+      "A wheel",
+      "A bill to pay",
+      "A pet rodent"
+    ],
+    "answer": "A piece of advice",
+    "explanation": "It's a false friend. The animal is 'die Ratte', and a wheel is 'das Rad'.",
+    "hint": "You might ask for it when you have a problem.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-015",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 9,
+    "question": "Jan is 13 and goes to 'das Gymnasium' every day. What is it?",
+    "options": [
+      "A sports hall",
+      "A swimming pool",
+      "A school",
+      "A doctor's surgery"
+    ],
+    "answer": "A school",
+    "explanation": "It's the type of school that leads to university. A sports hall is 'die Turnhalle'.",
+    "hint": "He takes his books with him.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-016",
+    "subject": "german",
+    "topic": "phrases",
+    "level": 9,
+    "question": "What does 'Es kommt darauf an' mean?",
+    "options": [
+      "It depends",
+      "It's coming later",
+      "It has arrived",
+      "It's on top of that"
+    ],
+    "answer": "It depends",
+    "explanation": "You often hear it as an answer to a tricky question.",
+    "hint": "It's a handy answer when you can't say yes or no.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-017",
+    "subject": "german",
+    "topic": "phrases",
+    "level": 9,
+    "question": "What does 'Das lohnt sich' mean?",
+    "options": [
+      "It's very lonely",
+      "It's worth it",
+      "It's been lent",
+      "It's too loud"
+    ],
+    "answer": "It's worth it",
+    "explanation": "'Der Lohn' means wages or reward, so there's a reward for doing it.",
+    "hint": "'Der Lohn' is a reward or wages.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-018",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 9,
+    "question": "A German says 'Ich habe die Nase voll.' What do they mean?",
+    "options": [
+      "I'm fed up",
+      "I've eaten too much",
+      "I'm very nosy",
+      "I have a cold"
+    ],
+    "answer": "I'm fed up",
+    "explanation": "Word for word, it's 'I have the nose full'.",
+    "hint": "They've had enough of something.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-019",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 9,
+    "question": "A German says 'Ich verstehe nur Bahnhof.' What do they mean?",
+    "options": [
+      "I don't understand a thing",
+      "I only know the way to the station",
+      "I've missed my train",
+      "I work on the railway"
+    ],
+    "answer": "I don't understand a thing",
+    "explanation": "Word for word, it's 'I only understand train station'.",
+    "hint": "In English, you might say 'It's all Greek to me'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l9-020",
+    "subject": "german",
+    "topic": "reading",
+    "level": 9,
+    "question": "'Seitdem ich jogge, schlafe ich besser.' What has helped this person to sleep?",
+    "options": [
+      "Going running",
+      "Buying a new bed",
+      "Giving up coffee",
+      "Going to bed early"
+    ],
+    "answer": "Going running",
+    "explanation": "'Seitdem' means 'since'. They've slept better ever since they started jogging.",
+    "hint": "One of the verbs is nearly the same in English.",
+    "checkBy": null
+  }
+]

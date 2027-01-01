@@ -1,0 +1,342 @@
+[
+  {
+    "id": "english-l10-001",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 10,
+    "question": "'The horse raced past the barn fell.' This is a real sentence. Which word is the main verb?",
+    "options": [
+      "barn",
+      "raced",
+      "fell",
+      "past"
+    ],
+    "answer": "fell",
+    "explanation": "It means 'the horse that was raced past the barn fell'. Sentences that trick you like this are called garden path sentences.",
+    "hint": "Try adding 'that was' after 'horse'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-002",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 10,
+    "question": "Which sentence uses 'neither ... nor' correctly?",
+    "options": [
+      "Neither the coach or the players were ready.",
+      "Neither the players nor the coach were ready.",
+      "Neither the coach nor the players was ready.",
+      "Neither the coach nor the players were ready."
+    ],
+    "answer": "Neither the coach nor the players were ready.",
+    "explanation": "With 'neither ... nor', the verb usually matches the nearer noun, and 'players' is plural.",
+    "hint": "Look at the noun closest to the verb.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-003",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 10,
+    "question": "Which sentence uses 'lie' or 'lay' correctly?",
+    "options": [
+      "Yesterday I lay on the sofa all day.",
+      "I was laying on the sofa all day.",
+      "Yesterday I laid on the sofa all day.",
+      "I want to lay on the sofa all day."
+    ],
+    "answer": "Yesterday I lay on the sofa all day.",
+    "explanation": "The past tense of 'lie' is 'lay'. 'Laid' is the past of 'lay', which needs an object, as in 'I laid the table'.",
+    "hint": "The past tense of 'lie' looks like a different verb.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-004",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 10,
+    "question": "'I love my parents, Batman and Wonder Woman.' What would a comma after 'Batman' make clear?",
+    "options": [
+      "That Batman is the favourite",
+      "That it's a question",
+      "That the speaker is joking",
+      "That the parents aren't superheroes"
+    ],
+    "answer": "That the parents aren't superheroes",
+    "explanation": "Without it, Batman and Wonder Woman could be the parents' names. It's called the Oxford comma.",
+    "hint": "Who might the speaker's mum and dad be?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-005",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 10,
+    "question": "A courtier bows, flatters and agrees with everything the king says. Which word fits best?",
+    "options": [
+      "Belligerent",
+      "Inquisitive",
+      "Eloquent",
+      "Obsequious"
+    ],
+    "answer": "Obsequious",
+    "explanation": "'Belligerent' means keen to fight, 'inquisitive' means curious and 'eloquent' means good with words.",
+    "hint": "It means being much too eager to please.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-006",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 10,
+    "question": "The coach is 'sanguine' about the final. How does the coach feel?",
+    "options": [
+      "Hopeful",
+      "Furious",
+      "Terrified",
+      "Bored"
+    ],
+    "answer": "Hopeful",
+    "explanation": "It comes from the Latin for 'blood'. People once thought that having plenty of blood made you cheerful.",
+    "hint": "People with plenty of blood were once thought to be cheerful.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-007",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 10,
+    "question": "A 'soporific' film is likely to make you do what?",
+    "options": [
+      "Burst into tears",
+      "Jump with fear",
+      "Fall asleep",
+      "Laugh out loud"
+    ],
+    "answer": "Fall asleep",
+    "explanation": "Beatrix Potter wrote that eating too much lettuce is soporific for rabbits.",
+    "hint": "In Beatrix Potter, lettuce has this effect on the Flopsy Bunnies.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-008",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 10,
+    "question": "Someone takes bad news with 'equanimity'. How do they react?",
+    "options": [
+      "Loudly",
+      "Angrily",
+      "Calmly",
+      "Tearfully"
+    ],
+    "answer": "Calmly",
+    "explanation": "It's built from the Latin for 'even' and 'mind'.",
+    "hint": "'Equ-' is the same as in 'equal'. The mind stays level.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-009",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 10,
+    "question": "'He lost his home, his family and his favourite sock.' What is the sudden drop from serious to silly called?",
+    "options": [
+      "Bathos",
+      "Sibilance",
+      "Hubris",
+      "Pathos"
+    ],
+    "answer": "Bathos",
+    "explanation": "It's often used to make people laugh. 'Pathos' is when writing makes you feel pity.",
+    "hint": "It's one letter away from a word for pity.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-010",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 10,
+    "question": "'We have ships and men and money and stores.' What is using lots of 'ands' like this called?",
+    "options": [
+      "Polysyndeton",
+      "Zeugma",
+      "Onomatopoeia",
+      "Oxymoron"
+    ],
+    "answer": "Polysyndeton",
+    "explanation": "It can make a list feel long or overwhelming. Leaving out all the 'ands' is called asyndeton.",
+    "hint": "'Poly' means 'many'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-011",
+    "subject": "english",
+    "topic": "argument",
+    "level": 10,
+    "question": "'Don't listen to her views on school dinners. She can't even cook!' What's wrong with this argument?",
+    "options": [
+      "It repeats the same point twice",
+      "It attacks the person, not the idea",
+      "It asks the audience a question",
+      "It uses too many facts"
+    ],
+    "answer": "It attacks the person, not the idea",
+    "explanation": "This is called an ad hominem argument, which is Latin for 'to the person'.",
+    "hint": "Does it say anything about school dinners?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-012",
+    "subject": "english",
+    "topic": "argument",
+    "level": 10,
+    "question": "'You want less homework? So you think children should learn nothing!' What is this unfair trick called?",
+    "options": [
+      "A red herring",
+      "A straw man",
+      "A cliffhanger",
+      "A white lie"
+    ],
+    "answer": "A straw man",
+    "explanation": "It swaps what someone said for a sillier version that's easier to knock down.",
+    "hint": "It's easier to knock over than a real one.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-013",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 10,
+    "question": "A novel pours out a character's thoughts just as they come, jumbled and without order. What is this style called?",
+    "options": [
+      "Dramatic irony",
+      "Pathetic fallacy",
+      "Stream of consciousness",
+      "Third-person narration"
+    ],
+    "answer": "Stream of consciousness",
+    "explanation": "James Joyce and Virginia Woolf are famous for it.",
+    "hint": "The thoughts flow like water.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-014",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 10,
+    "question": "'Tiger, tiger, burning bright' starts each pair of syllables with the strong one. What is this pattern called?",
+    "options": [
+      "Trochaic",
+      "Iambic",
+      "Free verse",
+      "Blank verse"
+    ],
+    "answer": "Trochaic",
+    "explanation": "DUM-da DUM-da is trochaic. Shakespeare's usual da-DUM da-DUM is iambic.",
+    "hint": "It's the opposite of iambic.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-015",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 10,
+    "question": "Beowulf is one of the oldest long poems in English. Who does its hero fight first?",
+    "options": [
+      "A monster called Grendel",
+      "A giant called Goliath",
+      "A sea god called Neptune",
+      "A wizard called Merlin"
+    ],
+    "answer": "A monster called Grendel",
+    "explanation": "He then fights the monster's mother and, as an old king, a dragon.",
+    "hint": "The monster's mother comes looking for revenge.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-016",
+    "subject": "english",
+    "topic": "literature",
+    "level": 10,
+    "question": "In The Canterbury Tales, why are the travellers telling each other stories?",
+    "options": [
+      "To win a husband",
+      "To stay awake in prison",
+      "To pass the time on a pilgrimage",
+      "To entertain a king"
+    ],
+    "answer": "To pass the time on a pilgrimage",
+    "explanation": "They're riding to Thomas Becket's shrine. Geoffrey Chaucer wrote it in the late 1300s.",
+    "hint": "They're on their way to a holy place.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-017",
+    "subject": "english",
+    "topic": "literature",
+    "level": 10,
+    "question": "Pride and Prejudice says it's 'universally acknowledged' that a rich single man must want a wife. Why is this ironic?",
+    "options": [
+      "Jane Austen thought money was useless",
+      "Everyone in the book is already married",
+      "Rich men were banned from marrying",
+      "It's really mothers hunting for rich husbands"
+    ],
+    "answer": "It's really mothers hunting for rich husbands",
+    "explanation": "Mrs Bennet has five daughters to marry off, and she's very excited when Mr Bingley moves in.",
+    "hint": "Who cares most about it: the man, or Mrs Bennet?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-018",
+    "subject": "english",
+    "topic": "literature",
+    "level": 10,
+    "question": "Who tells the story of The Great Gatsby?",
+    "options": [
+      "Jay Gatsby",
+      "Tom Buchanan",
+      "Daisy Buchanan",
+      "Nick Carraway"
+    ],
+    "answer": "Nick Carraway",
+    "explanation": "He's Gatsby's neighbour. He claims to be honest and fair, but readers often wonder how far to trust him.",
+    "hint": "This person rents the little house next door.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-019",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 10,
+    "question": "In Othello, which object does Iago use to make Othello jealous?",
+    "options": [
+      "A handkerchief",
+      "A gold ring",
+      "A dagger",
+      "A love letter"
+    ],
+    "answer": "A handkerchief",
+    "explanation": "It was Othello's first gift to Desdemona. Iago makes sure it turns up in Cassio's room.",
+    "hint": "It's small, made of cloth and decorated with strawberries.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l10-020",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 10,
+    "question": "How does King Lear decide to share out his kingdom?",
+    "options": [
+      "By which daughter says she loves him most",
+      "By asking his people to vote",
+      "By a sword fight between his sons",
+      "By which daughter is the oldest"
+    ],
+    "answer": "By which daughter says she loves him most",
+    "explanation": "Cordelia won't flatter him, so she gets nothing. She's the only one who truly loves him.",
+    "hint": "He asks his three daughters a question.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,842 @@
+[
+  {
+    "id": "maths-l10-001",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 10,
+    "question": "k is positive, and x² + kx + 9 = 0 has exactly one solution. What is k?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "36"
+    ],
+    "answer": "6",
+    "explanation": "It must be a perfect square. (x + 3)² = x² + 6x + 9, so k = 6.",
+    "hint": "It must be something like (x + a)².",
+    "variant": {
+      "question": "k is positive, and x² + kx + 16 = 0 has exactly one solution. What is k?",
+      "options": [
+        "64",
+        "4",
+        "8",
+        "16"
+      ],
+      "answer": "8",
+      "explanation": "It must be a perfect square. (x + 4)² = x² + 8x + 16, so k = 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-002",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 10,
+    "question": "What do the two solutions of x² - 7x + 3 = 0 add up to?",
+    "options": [
+      "10",
+      "7",
+      "3",
+      "-7"
+    ],
+    "answer": "7",
+    "explanation": "If they are p and q, it's (x - p)(x - q) = x² - (p + q)x + pq. So p + q = 7.",
+    "hint": "You don't need to solve it. Expand (x - p)(x - q).",
+    "variant": {
+      "question": "What do the two solutions of x² - 5x + 2 = 0 add up to?",
+      "options": [
+        "5",
+        "-5",
+        "2",
+        "3"
+      ],
+      "answer": "5",
+      "explanation": "If they are p and q, it's (x - p)(x - q) = x² - (p + q)x + pq. So p + q = 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-003",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 10,
+    "question": "Which of these is a factor of x³ - 7x + 6?",
+    "options": [
+      "x - 1",
+      "x - 3",
+      "x + 2",
+      "x + 1"
+    ],
+    "answer": "x - 1",
+    "explanation": "Put x = 1 in and you get 1 - 7 + 6 = 0. If a number makes it 0, x minus that number is a factor.",
+    "hint": "Which value of x makes it zero?",
+    "variant": {
+      "question": "Which of these is a factor of x³ - 13x + 12?",
+      "options": [
+        "x - 4",
+        "x + 1",
+        "x + 3",
+        "x - 3"
+      ],
+      "answer": "x - 3",
+      "explanation": "Put x = 3 in and you get 27 - 39 + 12 = 0. If a number makes it 0, x minus that number is a factor."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-004",
+    "subject": "maths",
+    "topic": "logarithms",
+    "level": 10,
+    "question": "log₂ 8 = 3, because 2³ = 8. What is log₂ 64?",
+    "options": [
+      "32",
+      "24",
+      "8",
+      "6"
+    ],
+    "answer": "6",
+    "explanation": "2⁶ = 64, so the answer is 6. A logarithm tells you which power you need.",
+    "hint": "How many 2s do you multiply together to get 64?",
+    "variant": {
+      "question": "log₃ 9 = 2, because 3² = 9. What is log₃ 81?",
+      "options": [
+        "18",
+        "9",
+        "4",
+        "27"
+      ],
+      "answer": "4",
+      "explanation": "3⁴ = 81, so the answer is 4. A logarithm tells you which power you need."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-005",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 10,
+    "question": "2ˣ = 3 and 2ʸ = 5. What is 2 to the power of (x + y)?",
+    "options": [
+      "10",
+      "15",
+      "30",
+      "8"
+    ],
+    "answer": "15",
+    "explanation": "When you add powers, you multiply the numbers. 2ˣ x 2ʸ = 3 x 5.",
+    "hint": "What do you do to two powers when you multiply? Go backwards.",
+    "variant": {
+      "question": "3ˣ = 2 and 3ʸ = 7. What is 3 to the power of (x + y)?",
+      "options": [
+        "14",
+        "42",
+        "27",
+        "9"
+      ],
+      "answer": "14",
+      "explanation": "When you add powers, you multiply the numbers. 3ˣ x 3ʸ = 2 x 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-006",
+    "subject": "maths",
+    "topic": "calculus",
+    "level": 10,
+    "question": "The gradient of y = x² is 2x, and of y = x³ it's 3x². What is the gradient of y = x³ + 4x?",
+    "options": [
+      "3x² + 4",
+      "3x³ + 4",
+      "3x² + 4x",
+      "x² + 4"
+    ],
+    "answer": "3x² + 4",
+    "explanation": "Do each part separately. The line y = 4x always has a gradient of 4.",
+    "hint": "Do the two parts separately. How steep is y = 4x?",
+    "variant": {
+      "question": "The gradient of y = x³ is 3x², and of y = x⁴ it's 4x³. What is the gradient of y = x⁴ - 3x?",
+      "options": [
+        "4x⁴ - 3",
+        "4x³ - 3x",
+        "4x³ - 3",
+        "x³ - 3"
+      ],
+      "answer": "4x³ - 3",
+      "explanation": "Do each part separately. The line y = -3x always has a gradient of -3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-007",
+    "subject": "maths",
+    "topic": "calculus",
+    "level": 10,
+    "question": "The gradient of a curve is 3x² - 3. Where is the curve flat?",
+    "options": [
+      "x = 3 and x = -3",
+      "x = 1 only",
+      "x = 1 and x = -1",
+      "x = 0 only"
+    ],
+    "answer": "x = 1 and x = -1",
+    "explanation": "Flat means the gradient is 0. 3x² - 3 = 0 gives x² = 1, so x is 1 or -1.",
+    "hint": "How steep is something flat?",
+    "variant": {
+      "question": "The gradient of a curve is 3x² - 12. Where is the curve flat?",
+      "options": [
+        "x = 2 and x = -2",
+        "x = 4 and x = -4",
+        "x = 0 only",
+        "x = 2 only"
+      ],
+      "answer": "x = 2 and x = -2",
+      "explanation": "Flat means the gradient is 0. 3x² - 12 = 0 gives x² = 4, so x is 2 or -2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-008",
+    "subject": "maths",
+    "topic": "series",
+    "level": 10,
+    "question": "1 + 1/3 + 1/9 + 1/27 + ... goes on for ever. What does it get closer and closer to?",
+    "options": [
+      "3/2",
+      "2",
+      "4/3",
+      "It has no limit"
+    ],
+    "answer": "3/2",
+    "explanation": "Call it S. A third of S is everything but the 1, so S - S/3 = 1 and S = 3/2.",
+    "hint": "Take a third of the whole list. What's missing?",
+    "variant": {
+      "question": "1 + 1/4 + 1/16 + 1/64 + ... goes on for ever. What does it get closer and closer to?",
+      "options": [
+        "It has no limit",
+        "3/2",
+        "4/3",
+        "5/4"
+      ],
+      "answer": "4/3",
+      "explanation": "Call it S. A quarter of S is everything but the 1, so S - S/4 = 1 and S = 4/3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-009",
+    "subject": "maths",
+    "topic": "series",
+    "level": 10,
+    "question": "What do all the whole numbers from 1 to 100 add up to?",
+    "options": [
+      "5,000",
+      "5,500",
+      "5,050",
+      "10,100"
+    ],
+    "answer": "5,050",
+    "explanation": "Pair them up: 1 + 100, 2 + 99 and so on. That's 50 pairs of 101.",
+    "hint": "Pair the first with the last, the second with the second last...",
+    "variant": {
+      "question": "What do all the whole numbers from 1 to 50 add up to?",
+      "options": [
+        "1,275",
+        "1,300",
+        "2,550",
+        "1,250"
+      ],
+      "answer": "1,275",
+      "explanation": "Pair them up: 1 + 50, 2 + 49 and so on. That's 25 pairs of 51."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-010",
+    "subject": "maths",
+    "topic": "number-theory",
+    "level": 10,
+    "question": "What is the last digit of 7 to the power of 100?",
+    "options": [
+      "3",
+      "9",
+      "1",
+      "7"
+    ],
+    "answer": "1",
+    "explanation": "The last digits go 7, 9, 3, 1 and repeat. 100 is a multiple of 4, so it's the fourth one.",
+    "hint": "Work out the last digits of 7, 7², 7³... and look for a pattern.",
+    "variant": {
+      "question": "What is the last digit of 3 to the power of 21?",
+      "options": [
+        "7",
+        "9",
+        "1",
+        "3"
+      ],
+      "answer": "3",
+      "explanation": "The last digits go 3, 9, 7, 1 and repeat. 21 is one more than a multiple of 4, so it's the first one."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-011",
+    "subject": "maths",
+    "topic": "number-theory",
+    "level": 10,
+    "question": "You work out 1 x 2 x 3 x ... x 20. How many zeros are at the end of the answer?",
+    "options": [
+      "3",
+      "20",
+      "2",
+      "4"
+    ],
+    "answer": "4",
+    "explanation": "Each zero needs a 2 and a 5. There are plenty of 2s, but 5s only come from 5, 10, 15 and 20.",
+    "hint": "Each zero comes from a 2 and a 5. Which are harder to find?",
+    "variant": {
+      "question": "You work out 1 x 2 x 3 x ... x 30. How many zeros are at the end of the answer?",
+      "options": [
+        "6",
+        "3",
+        "30",
+        "7"
+      ],
+      "answer": "7",
+      "explanation": "Each zero needs a 2 and a 5. There's one 5 in each of 5, 10, 15, 20 and 30, and two in 25."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-012",
+    "subject": "maths",
+    "topic": "counting",
+    "level": 10,
+    "question": "A coach picks 3 captains from 8 players. The order doesn't matter. How many choices are there?",
+    "options": [
+      "56",
+      "24",
+      "512",
+      "336"
+    ],
+    "answer": "56",
+    "explanation": "8 x 7 x 6 = 336, but that counts each group of three 6 times. 336 ÷ 6 = 56.",
+    "hint": "How many ways can you put the same three people in order?",
+    "variant": {
+      "question": "A coach picks 3 captains from 6 players. The order doesn't matter. How many choices are there?",
+      "options": [
+        "216",
+        "18",
+        "20",
+        "120"
+      ],
+      "answer": "20",
+      "explanation": "6 x 5 x 4 = 120, but that counts each group of three 6 times. 120 ÷ 6 = 20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-013",
+    "subject": "maths",
+    "topic": "counting",
+    "level": 10,
+    "question": "How many different ways can you arrange the letters of LEVEL?",
+    "options": [
+      "120",
+      "30",
+      "60",
+      "25"
+    ],
+    "answer": "30",
+    "explanation": "Five different letters give 120. Halve it because the Ls look the same, and again for the Es.",
+    "hint": "Two pairs of letters look the same.",
+    "variant": {
+      "question": "How many different ways can you arrange the letters of PEPPER?",
+      "options": [
+        "720",
+        "120",
+        "60",
+        "36"
+      ],
+      "answer": "60",
+      "explanation": "Six different letters give 720. Divide by 6 for the three Ps and by 2 for the two Es."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-014",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 10,
+    "question": "1% of people have an illness. A test spots all of them, but is also wrong for 10% of healthy people. You test positive. How likely is it that you're ill?",
+    "options": [
+      "About 9%",
+      "About 90%",
+      "About 99%",
+      "About 50%"
+    ],
+    "answer": "About 9%",
+    "explanation": "Out of 1,000 people, 10 are ill and test positive, but so do 99 healthy ones. That's 10 out of 109.",
+    "hint": "Imagine 1,000 people. How many test positive?",
+    "variant": {
+      "question": "5% of people have an illness. A test spots all of them, but is also wrong for 10% of healthy people. You test positive. How likely is it that you're ill?",
+      "options": [
+        "About 90%",
+        "About 95%",
+        "About 34%",
+        "About 50%"
+      ],
+      "answer": "About 34%",
+      "explanation": "Out of 1,000 people, 50 are ill and test positive, but so do 95 healthy ones. That's 50 out of 145."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-015",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 10,
+    "question": "It costs £2 to roll a fair dice, and you win £9 for a six. What happens on average?",
+    "options": [
+      "You break even",
+      "You win 50p a go",
+      "You lose £1 a go",
+      "You lose 50p a go"
+    ],
+    "answer": "You lose 50p a go",
+    "explanation": "You win £9 one time in six, which is worth £1.50 a go. That's 50p less than you pay.",
+    "hint": "Imagine six goes, with one six.",
+    "variant": {
+      "question": "It costs £3 to roll a fair dice, and you win £12 for a six. What happens on average?",
+      "options": [
+        "You break even",
+        "You lose £1 a go",
+        "You win £1 a go",
+        "You lose 50p a go"
+      ],
+      "answer": "You lose £1 a go",
+      "explanation": "You win £12 one time in six, which is worth £2 a go. That's £1 less than you pay."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-016",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 10,
+    "question": "Angles can be measured in radians, where 180° is π radians. What is 60°?",
+    "options": [
+      "π/2",
+      "π/6",
+      "π/3",
+      "3π"
+    ],
+    "answer": "π/3",
+    "explanation": "60° is a third of 180°, so it's a third of π.",
+    "hint": "What fraction of 180° is it?",
+    "variant": {
+      "question": "Angles can be measured in radians, where 180° is π radians. What is 45°?",
+      "options": [
+        "4π",
+        "π/8",
+        "π/4",
+        "π/2"
+      ],
+      "answer": "π/4",
+      "explanation": "45° is a quarter of 180°, so it's a quarter of π."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-017",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 10,
+    "question": "An angle in a right-angled triangle has a sine of 3/5. What is its cosine?",
+    "options": [
+      "4/5",
+      "2/5",
+      "5/3",
+      "3/4"
+    ],
+    "answer": "4/5",
+    "explanation": "It's a 3-4-5 triangle. The side next to the angle is 4 and the longest side is 5.",
+    "hint": "Sketch the triangle and find the third side.",
+    "variant": {
+      "question": "An angle in a right-angled triangle has a sine of 5/13. What is its cosine?",
+      "options": [
+        "13/5",
+        "12/13",
+        "5/12",
+        "8/13"
+      ],
+      "answer": "12/13",
+      "explanation": "It's a 5-12-13 triangle. The side next to the angle is 12 and the longest side is 13."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-018",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 10,
+    "question": "sin 30° is 0.5. Which other angle between 0° and 180° has a sine of 0.5?",
+    "options": [
+      "90°",
+      "150°",
+      "120°",
+      "60°"
+    ],
+    "answer": "150°",
+    "explanation": "The sine curve is symmetrical about 90°, so the sine of x and of 180° - x are the same.",
+    "hint": "The sine curve has a peak at 90°, and both sides match.",
+    "variant": {
+      "question": "cos 60° is 0.5. Which other angle between 0° and 360° has a cosine of 0.5?",
+      "options": [
+        "240°",
+        "120°",
+        "300°",
+        "150°"
+      ],
+      "answer": "300°",
+      "explanation": "The cosine curve is symmetrical about 180°, so the cosine of x and of 360° - x are the same."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-019",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 10,
+    "question": "A right-angled triangle has sides of 3, 4 and 5 cm. What is the radius of the biggest circle that fits inside?",
+    "options": [
+      "1.25 cm",
+      "2 cm",
+      "1 cm",
+      "1.5 cm"
+    ],
+    "answer": "1 cm",
+    "explanation": "Lines from the circle's centre make three triangles of height r. So ½ x r x 12 = 6 and r = 1.",
+    "hint": "Join the circle's centre to the corners and add up the three areas.",
+    "variant": {
+      "question": "A right-angled triangle has sides of 5, 12 and 13 cm. What is the radius of the biggest circle that fits inside?",
+      "options": [
+        "3 cm",
+        "2 cm",
+        "2.5 cm",
+        "1.5 cm"
+      ],
+      "answer": "2 cm",
+      "explanation": "Lines from the circle's centre make three triangles of height r. So ½ x r x 30 = 30 and r = 2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-020",
+    "subject": "maths",
+    "topic": "area",
+    "level": 10,
+    "question": "All three sides of a triangle are 4 cm long. What is its area?",
+    "options": [
+      "16 cm²",
+      "8 cm²",
+      "4√3 cm²",
+      "8√3 cm²"
+    ],
+    "answer": "4√3 cm²",
+    "explanation": "Cut it in half. The height is √(16 - 4) = 2√3, and half of 4 x 2√3 is 4√3.",
+    "hint": "Cut it in half and use Pythagoras to find the height.",
+    "variant": {
+      "question": "All three sides of a triangle are 6 cm long. What is its area?",
+      "options": [
+        "9√3 cm²",
+        "18 cm²",
+        "36 cm²",
+        "18√3 cm²"
+      ],
+      "answer": "9√3 cm²",
+      "explanation": "Cut it in half. The height is √(36 - 9) = 3√3, and half of 6 x 3√3 is 9√3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-021",
+    "subject": "maths",
+    "topic": "area",
+    "level": 10,
+    "question": "A circle just fits inside a square. A smaller square just fits inside the circle. What fraction of the big square is the small one?",
+    "options": [
+      "1/2",
+      "1/4",
+      "2/3",
+      "3/4"
+    ],
+    "answer": "1/2",
+    "explanation": "Turn the small square by 45°. Its corners now touch the middles of the big square's sides.",
+    "hint": "Turn the small square by 45°.",
+    "variant": {
+      "question": "You join the middles of a square's sides to make a smaller square, then do the same again. What fraction of the first square is the last one?",
+      "options": [
+        "1/4",
+        "1/2",
+        "1/8",
+        "1/3"
+      ],
+      "answer": "1/4",
+      "explanation": "Each new square has half the area of the one before, and half of a half is a quarter."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-022",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 10,
+    "question": "x + y = 10 and xy = 21. What is x² + y²?",
+    "options": [
+      "100",
+      "42",
+      "58",
+      "79"
+    ],
+    "answer": "58",
+    "explanation": "(x + y)² is x² + 2xy + y². So x² + y² is 100 - 42 = 58.",
+    "hint": "Expand (x + y)² and see what you don't want.",
+    "variant": {
+      "question": "x + y = 9 and xy = 14. What is x² + y²?",
+      "options": [
+        "53",
+        "67",
+        "28",
+        "81"
+      ],
+      "answer": "53",
+      "explanation": "(x + y)² is x² + 2xy + y². So x² + y² is 81 - 28 = 53."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-023",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 10,
+    "question": "x + 1/x = 3. What is x² + 1/x²?",
+    "options": [
+      "11",
+      "9",
+      "6",
+      "7"
+    ],
+    "answer": "7",
+    "explanation": "Square both sides and you get x² + 2 + 1/x² = 9. Take away the 2.",
+    "hint": "Square both sides. There's an extra bit in the middle.",
+    "variant": {
+      "question": "x + 1/x = 5. What is x² + 1/x²?",
+      "options": [
+        "25",
+        "10",
+        "23",
+        "27"
+      ],
+      "answer": "23",
+      "explanation": "Square both sides and you get x² + 2 + 1/x² = 25. Take away the 2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-024",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 10,
+    "question": "√(6 + √(6 + √(6 + ...))) goes on for ever. What is its value?",
+    "options": [
+      "√6",
+      "√12",
+      "6",
+      "3"
+    ],
+    "answer": "3",
+    "explanation": "Call it x. The part inside the first root is 6 + x, so x² = 6 + x, and x = 3.",
+    "hint": "Call the whole thing x. Can you find another x inside it?",
+    "variant": {
+      "question": "√(12 + √(12 + √(12 + ...))) goes on for ever. What is its value?",
+      "options": [
+        "√24",
+        "4",
+        "√12",
+        "12"
+      ],
+      "answer": "4",
+      "explanation": "Call it x. The part inside the first root is 12 + x, so x² = 12 + x, and x = 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-025",
+    "subject": "maths",
+    "topic": "number-theory",
+    "level": 10,
+    "question": "Today is Monday. What day will it be in 100 days?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Thursday",
+      "Tuesday"
+    ],
+    "answer": "Wednesday",
+    "explanation": "98 is a multiple of 7, so day 98 is a Monday too. Two days later is Wednesday.",
+    "hint": "Find the remainder when you divide by 7.",
+    "variant": {
+      "question": "Today is Friday. What day will it be in 200 days?",
+      "options": [
+        "Monday",
+        "Friday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "answer": "Tuesday",
+      "explanation": "196 is a multiple of 7, so day 196 is a Friday too. Four days later is Tuesday."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-026",
+    "subject": "maths",
+    "topic": "number-theory",
+    "level": 10,
+    "question": "360 = 2³ x 3² x 5. How many factors does 360 have?",
+    "options": [
+      "24",
+      "18",
+      "12",
+      "6"
+    ],
+    "answer": "24",
+    "explanation": "A factor can have zero to three 2s, zero to two 3s and zero or one 5. That's 4 x 3 x 2.",
+    "hint": "How many choices do you have for the number of 2s? Zero is one of them.",
+    "variant": {
+      "question": "200 = 2³ x 5². How many factors does 200 have?",
+      "options": [
+        "12",
+        "10",
+        "6",
+        "5"
+      ],
+      "answer": "12",
+      "explanation": "A factor can have zero to three 2s and zero to two 5s. That's 4 x 3."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-027",
+    "subject": "maths",
+    "topic": "complex-numbers",
+    "level": 10,
+    "question": "Mathematicians invented a number called i, where i² = -1. What is (2 + i)(2 - i)?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "4 - 2i"
+    ],
+    "answer": "5",
+    "explanation": "Expanding gives 4 - 2i + 2i - i². The middle parts cancel, and -i² is +1.",
+    "hint": "Expand the brackets as usual, then swap i² for -1.",
+    "variant": {
+      "question": "Mathematicians invented a number called i, where i² = -1. What is (3 + 2i)(3 - 2i)?",
+      "options": [
+        "9",
+        "13",
+        "9 - 4i",
+        "5"
+      ],
+      "answer": "13",
+      "explanation": "Expanding gives 9 - 6i + 6i - 4i². The middle parts cancel, and -4i² is +4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-028",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 10,
+    "question": "Solve √(x + 5) = x - 1.",
+    "options": [
+      "x = -1 only",
+      "x = 4 only",
+      "x = 4 or x = -1",
+      "x = 2 only"
+    ],
+    "answer": "x = 4 only",
+    "explanation": "Squaring gives x² - 3x - 4 = 0, so x is 4 or -1. But √4 isn't -2, so -1 doesn't work.",
+    "hint": "Square both sides, then check your answers in the first equation.",
+    "variant": {
+      "question": "Solve √(x + 7) = x - 5.",
+      "options": [
+        "x = 2 only",
+        "x = 9 or x = 2",
+        "x = 5 only",
+        "x = 9 only"
+      ],
+      "answer": "x = 9 only",
+      "explanation": "Squaring gives x² - 11x + 18 = 0, so x is 9 or 2. But √9 isn't -3, so 2 doesn't work."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-029",
+    "subject": "maths",
+    "topic": "series",
+    "level": 10,
+    "question": "What do all the odd numbers from 1 to 99 add up to?",
+    "options": [
+      "2,450",
+      "2,500",
+      "5,000",
+      "4,950"
+    ],
+    "answer": "2,500",
+    "explanation": "There are 50 of them, and the first n odd numbers always add up to n². So it's 50².",
+    "hint": "Try 1, then 1 + 3, then 1 + 3 + 5. What sort of numbers do you get?",
+    "variant": {
+      "question": "What do all the odd numbers from 1 to 39 add up to?",
+      "options": [
+        "400",
+        "380",
+        "780",
+        "800"
+      ],
+      "answer": "400",
+      "explanation": "There are 20 of them, and the first n odd numbers always add up to n². So it's 20²."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l10-030",
+    "subject": "maths",
+    "topic": "counting",
+    "level": 10,
+    "question": "How many squares of any size can you find in a 4 by 4 grid?",
+    "options": [
+      "20",
+      "16",
+      "17",
+      "30"
+    ],
+    "answer": "30",
+    "explanation": "There are 16 small ones, 9 that are 2 by 2, 4 that are 3 by 3 and 1 big one.",
+    "hint": "Don't forget the 2 by 2 and 3 by 3 ones.",
+    "variant": {
+      "question": "How many squares of any size can you find in a 3 by 3 grid?",
+      "options": [
+        "13",
+        "14",
+        "10",
+        "9"
+      ],
+      "answer": "14",
+      "explanation": "There are 9 small ones, 4 that are 2 by 2 and 1 big one."
+    },
+    "checkBy": null
+  }
+]

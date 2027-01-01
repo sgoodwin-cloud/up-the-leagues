@@ -1,0 +1,342 @@
+[
+  {
+    "id": "history-l9-001",
+    "subject": "history",
+    "topic": "anglo-saxons",
+    "level": 9,
+    "question": "What was found under a mound at Sutton Hoo, Suffolk, in 1939?",
+    "options": [
+      "The lost crown of King John",
+      "The grave of a rich Anglo-Saxon, in a ship",
+      "A Roman bath with a mosaic floor",
+      "A Viking village under the sand"
+    ],
+    "answer": "The grave of a rich Anglo-Saxon, in a ship",
+    "explanation": "It may have belonged to King Rædwald of East Anglia. Its famous helmet is now in the British Museum.",
+    "hint": "The person was buried in a 27-metre vessel.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-002",
+    "subject": "history",
+    "topic": "vikings",
+    "level": 9,
+    "question": "What was the Danelaw?",
+    "options": [
+      "A tax paid by farmers in Denmark",
+      "A Viking book of ship designs",
+      "A law that banned Danish traders",
+      "The part of England under Viking rule"
+    ],
+    "answer": "The part of England under Viking rule",
+    "explanation": "It covered much of the north and east. Place names ending in '-by', such as Derby, come from Viking settlers.",
+    "hint": "Places there often have names ending in '-by'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-003",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 9,
+    "question": "What did Pope Urban II call for in 1095?",
+    "options": [
+      "The building of Notre-Dame",
+      "A crusade to capture Jerusalem",
+      "A new Church of England",
+      "An end to all wars"
+    ],
+    "answer": "A crusade to capture Jerusalem",
+    "explanation": "This was the First Crusade. The crusaders took the city in 1099 and killed many of the people living there.",
+    "hint": "Armies set off for the Middle East the next year.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-004",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 9,
+    "question": "Which Muslim leader won back Jerusalem from the crusaders in 1187?",
+    "options": [
+      "Suleiman the Magnificent",
+      "Saladin",
+      "Genghis Khan",
+      "Mansa Musa"
+    ],
+    "answer": "Saladin",
+    "explanation": "He spared most of the people inside. Richard the Lionheart fought him in the Third Crusade but never took the city.",
+    "hint": "He was Richard the Lionheart's great rival.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-005",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 9,
+    "question": "What did John Wycliffe's followers do in the 1380s that angered the Church?",
+    "options": [
+      "Translated the Bible into English",
+      "Crowned a new Pope in London",
+      "Built a church without a roof",
+      "Said that the Earth goes round the Sun"
+    ],
+    "answer": "Translated the Bible into English",
+    "explanation": "The Bible was in Latin, which few people could read. The Church banned the English version.",
+    "hint": "Most people couldn't understand the Latin version.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-006",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 9,
+    "question": "Who was queen of England for only nine days in 1553?",
+    "options": [
+      "Catherine Howard",
+      "Mary, Queen of Scots",
+      "Anne of Cleves",
+      "Lady Jane Grey"
+    ],
+    "answer": "Lady Jane Grey",
+    "explanation": "Edward VI had named her to keep the throne Protestant. Mary I took over and later had her executed.",
+    "hint": "She was a teenager, and a cousin of Edward VI.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-007",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 9,
+    "question": "Why did Robert Kett lead a rebellion in Norfolk in 1549?",
+    "options": [
+      "The French had landed nearby",
+      "Landowners were fencing off shared land",
+      "Women had been given the vote",
+      "The king had banned beer"
+    ],
+    "answer": "Landowners were fencing off shared land",
+    "explanation": "This was called enclosure. The rebels took over Norwich before an army defeated them.",
+    "hint": "Poor people needed the land to feed their animals.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-008",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 9,
+    "question": "Charles I made inland towns pay 'ship money'. Why were people so angry?",
+    "options": [
+      "He wanted to be paid in gold",
+      "Only women had to pay it",
+      "He hadn't asked Parliament",
+      "It was spent on his own yacht"
+    ],
+    "answer": "He hadn't asked Parliament",
+    "explanation": "It was meant for coastal towns in wartime. He charged everyone, even in peacetime, to avoid needing Parliament.",
+    "hint": "Who was supposed to agree to new taxes?",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-009",
+    "subject": "history",
+    "topic": "georgians",
+    "level": 9,
+    "question": "What was the South Sea Bubble of 1720?",
+    "options": [
+      "A rush to buy shares that crashed",
+      "A storm that sank the navy",
+      "A new kind of diving machine",
+      "A mistake in drawing a map"
+    ],
+    "answer": "A rush to buy shares that crashed",
+    "explanation": "The price shot up, then collapsed, and many people were ruined. Isaac Newton lost a fortune.",
+    "hint": "Prices went up and up, and then 'pop'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-010",
+    "subject": "history",
+    "topic": "industry",
+    "level": 9,
+    "question": "Why were the Tolpuddle Martyrs sent to Australia in 1834?",
+    "options": [
+      "They'd formed a union of farm workers",
+      "They'd spied for the French",
+      "They'd burned down a mill",
+      "They'd refused to go to church"
+    ],
+    "answer": "They'd formed a union of farm workers",
+    "explanation": "The six men from Dorset had sworn a secret oath. After huge protests they were pardoned.",
+    "hint": "They wanted to stand together for better wages.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-011",
+    "subject": "history",
+    "topic": "victorians",
+    "level": 9,
+    "question": "What did scrapping the Corn Laws in 1846 do?",
+    "options": [
+      "Stopped children from farming",
+      "Made everyone grow wheat",
+      "Gave farmers the right to vote",
+      "Let cheaper foreign grain into Britain"
+    ],
+    "answer": "Let cheaper foreign grain into Britain",
+    "explanation": "The laws had kept bread dear to protect landowners. Ending them split Robert Peel's own party.",
+    "hint": "It was meant to make bread cheaper.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-012",
+    "subject": "history",
+    "topic": "america",
+    "level": 9,
+    "question": "Abraham Lincoln's Emancipation Proclamation of 1863 said who was free?",
+    "options": [
+      "Everyone living in Washington",
+      "Every prisoner of war",
+      "All women over 21",
+      "Enslaved people in the rebel states"
+    ],
+    "answer": "Enslaved people in the rebel states",
+    "explanation": "The Civil War had to be won to make it real. Slavery ended across the whole USA in 1865.",
+    "hint": "It was made during the Civil War, against the South.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-013",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 9,
+    "question": "Which soldiers are specially remembered on Anzac Day for fighting at Gallipoli in 1915?",
+    "options": [
+      "Belgians and French",
+      "Indians and Nepalis",
+      "Australians and New Zealanders",
+      "Americans and Canadians"
+    ],
+    "answer": "Australians and New Zealanders",
+    "explanation": "The landings in Turkey failed after eight months. British, French and Indian troops fought there too.",
+    "hint": "The A and the NZ in ANZAC are a clue.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-014",
+    "subject": "history",
+    "topic": "nazi-germany",
+    "level": 9,
+    "question": "What did Germany's Enabling Act of March 1933 let Hitler do?",
+    "options": [
+      "Print money for free",
+      "Make laws without parliament",
+      "Choose the next Pope",
+      "Take back land from France"
+    ],
+    "answer": "Make laws without parliament",
+    "explanation": "It ended democracy in Germany. Communist members had been arrested, and Nazi guards stood in the hall.",
+    "hint": "After this, nobody could vote against his laws.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-015",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 9,
+    "question": "What was Operation Barbarossa, in June 1941?",
+    "options": [
+      "The Allied landings in Italy",
+      "Germany's invasion of the Soviet Union",
+      "Japan's attack on Pearl Harbor",
+      "Britain's escape from Dunkirk"
+    ],
+    "answer": "Germany's invasion of the Soviet Union",
+    "explanation": "Hitler and Stalin had promised in 1939 not to fight each other. The winter and huge distances helped to stop the Germans.",
+    "hint": "Hitler broke a promise he'd made to Stalin.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-016",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 9,
+    "question": "What did Alan Turing and others do at Bletchley Park?",
+    "options": [
+      "Planned food rationing",
+      "Broke coded German messages",
+      "Trained pilots for the RAF",
+      "Built the first atom bomb"
+    ],
+    "answer": "Broke coded German messages",
+    "explanation": "The Germans thought their Enigma machine was unbreakable. Reading the messages helped to protect ships.",
+    "hint": "The Germans used a machine called Enigma.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-017",
+    "subject": "history",
+    "topic": "modern-britain",
+    "level": 9,
+    "question": "Which Health Minister set up the NHS in 1948?",
+    "options": [
+      "Aneurin Bevan",
+      "Winston Churchill",
+      "Margaret Thatcher",
+      "David Lloyd George"
+    ],
+    "answer": "Aneurin Bevan",
+    "explanation": "He was a former miner from Wales. He wanted care to be free for everyone when they needed it.",
+    "hint": "He came from a Welsh mining town.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-018",
+    "subject": "history",
+    "topic": "empire",
+    "level": 9,
+    "question": "What happened to British India when it became independent in August 1947?",
+    "options": [
+      "It was split into India and Pakistan",
+      "It became part of Australia",
+      "It chose a new British king",
+      "It joined up with China"
+    ],
+    "answer": "It was split into India and Pakistan",
+    "explanation": "Millions of people had to move, and as many as a million or more were killed in the violence.",
+    "hint": "The split was mostly along religious lines.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-019",
+    "subject": "history",
+    "topic": "america",
+    "level": 9,
+    "question": "Rosa Parks was arrested in Montgomery in 1955. What did Black people there do next?",
+    "options": [
+      "Marched to New York",
+      "Built their own railway",
+      "Refused to use the buses for a year",
+      "Stopped paying all taxes"
+    ],
+    "answer": "Refused to use the buses for a year",
+    "explanation": "The bus boycott was led by a young Martin Luther King. The Supreme Court ruled against separate seating in 1956.",
+    "hint": "She'd been told to give up her seat.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l9-020",
+    "subject": "history",
+    "topic": "modern-britain",
+    "level": 9,
+    "question": "Why did Britain and France attack Egypt in 1956?",
+    "options": [
+      "Egypt had stopped selling cotton",
+      "Egypt had taken control of the Suez Canal",
+      "Egypt had invaded Greece",
+      "Egypt had sunk a British liner"
+    ],
+    "answer": "Egypt had taken control of the Suez Canal",
+    "explanation": "The USA forced them to pull out. It showed that Britain was no longer a superpower.",
+    "hint": "It was about a shortcut for ships.",
+    "checkBy": null
+  }
+]

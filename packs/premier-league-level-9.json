@@ -1,0 +1,342 @@
+[
+  {
+    "id": "premier-league-l9-001",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 9,
+    "question": "Who scored in the first Premier League match shown live on Sky, for Nottingham Forest against Liverpool in 1992?",
+    "options": [
+      "Stan Collymore",
+      "Nigel Clough",
+      "Ian Rush",
+      "Teddy Sheringham"
+    ],
+    "answer": "Teddy Sheringham",
+    "explanation": "It was the only goal of the match. He joined Tottenham later that month and won the first Golden Boot.",
+    "hint": "He won the first Premier League Golden Boot.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-002",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 9,
+    "question": "Who was the first manager to be sacked in the Premier League, in February 1993?",
+    "options": [
+      "Ian Porterfield",
+      "Brian Clough",
+      "Howard Wilkinson",
+      "Graeme Souness"
+    ],
+    "answer": "Ian Porterfield",
+    "explanation": "He was in charge of Chelsea. He had scored Sunderland's winner in the 1973 FA Cup final.",
+    "hint": "He was Chelsea's manager.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-003",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 9,
+    "question": "What appeared on the back of Premier League shirts for the first time in 1993/94?",
+    "options": [
+      "The club badge",
+      "Players' names",
+      "The sponsor's name",
+      "The captain's armband"
+    ],
+    "answer": "Players' names",
+    "explanation": "Each player also got a number for the whole season. Before that, the starting team just wore 1 to 11.",
+    "hint": "Fans can now buy shirts with them on.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-004",
+    "subject": "premier-league",
+    "topic": "firsts",
+    "level": 9,
+    "question": "Which technology helped to give Edin Džeko a goal for Manchester City against Cardiff in January 2014, a league first?",
+    "options": [
+      "Goal-line technology",
+      "A chip in his boot",
+      "VAR",
+      "An electronic flag"
+    ],
+    "answer": "Goal-line technology",
+    "explanation": "The ball was only just over the line. VAR didn't arrive until 2019.",
+    "hint": "It was five years before VAR.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-005",
+    "subject": "premier-league",
+    "topic": "strange-tales",
+    "level": 9,
+    "question": "Why did Southampton let an unknown called Ali Dia play in 1996?",
+    "options": [
+      "A caller pretending to be George Weah recommended him",
+      "He won a competition on TV",
+      "He was the manager's cousin",
+      "He scored ten goals in a charity match"
+    ],
+    "answer": "A caller pretending to be George Weah recommended him",
+    "explanation": "He came on for Matt Le Tissier, played terribly and was taken off again. He never played for them after that.",
+    "hint": "It started with a phone call.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-006",
+    "subject": "premier-league",
+    "topic": "strange-tales",
+    "level": 9,
+    "question": "What did Darren Bent's shot hit on its way into Liverpool's net in 2009?",
+    "options": [
+      "A beach ball",
+      "A corner flag",
+      "A pigeon",
+      "The referee's head"
+    ],
+    "answer": "A beach ball",
+    "explanation": "A Liverpool fan had thrown it on. The goal should have been disallowed, and Sunderland won 1-0.",
+    "hint": "You'd take one on a summer holiday.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-007",
+    "subject": "premier-league",
+    "topic": "strange-tales",
+    "level": 9,
+    "question": "Which club's owner, a TV cook, shouted 'Let's be 'avin' you!' to the fans at half-time in 2005?",
+    "options": [
+      "Watford",
+      "Norwich City",
+      "Reading",
+      "Ipswich Town"
+    ],
+    "answer": "Norwich City",
+    "explanation": "It was Delia Smith. The fans were quiet and the team lost 3-2 to Manchester City.",
+    "hint": "Their nickname is the Canaries.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-008",
+    "subject": "premier-league",
+    "topic": "strange-tales",
+    "level": 9,
+    "question": "Which pop star had a statue outside Fulham's ground from 2011 to 2013?",
+    "options": [
+      "Freddie Mercury",
+      "Elvis Presley",
+      "Michael Jackson",
+      "David Bowie"
+    ],
+    "answer": "Michael Jackson",
+    "explanation": "Owner Mohamed Al-Fayed was his friend. The next owner took it down, and Al-Fayed blamed that for relegation.",
+    "hint": "He sang Thriller.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-009",
+    "subject": "premier-league",
+    "topic": "strange-tales",
+    "level": 9,
+    "question": "Which two Newcastle United team-mates were sent off for fighting each other in 2005?",
+    "options": [
+      "Alan Shearer and Shay Given",
+      "Nolberto Solano and Jermaine Jenas",
+      "Titus Bramble and Steven Taylor",
+      "Lee Bowyer and Kieron Dyer"
+    ],
+    "answer": "Lee Bowyer and Kieron Dyer",
+    "explanation": "It was during a 3-0 defeat by Aston Villa. Newcastle finished with only eight players.",
+    "hint": "Their surnames almost rhyme.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-010",
+    "subject": "premier-league",
+    "topic": "big-scores",
+    "level": 9,
+    "question": "Manchester United beat which team 8-2 in August 2011?",
+    "options": [
+      "Ipswich Town",
+      "Arsenal",
+      "Wigan Athletic",
+      "Tottenham Hotspur"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Wayne Rooney scored a hat-trick. It was the most goals this club had let in since 1896.",
+    "hint": "Arsène Wenger was their manager.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-011",
+    "subject": "premier-league",
+    "topic": "big-scores",
+    "level": 9,
+    "question": "Who lifted his shirt to show the words 'Why always me?' in a 6-1 win at Old Trafford in 2011?",
+    "options": [
+      "Mario Balotelli",
+      "Samir Nasri",
+      "Edin Džeko",
+      "Carlos Tevez"
+    ],
+    "answer": "Mario Balotelli",
+    "explanation": "The day before the match, fireworks had set fire to his bathroom.",
+    "hint": "He's an Italian striker.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-012",
+    "subject": "premier-league",
+    "topic": "big-scores",
+    "level": 9,
+    "question": "Which Leeds United striker scored all four goals in a 4-3 win over Liverpool in November 2000?",
+    "options": [
+      "Mark Viduka",
+      "Alan Smith",
+      "Harry Kewell",
+      "Robbie Keane"
+    ],
+    "answer": "Mark Viduka",
+    "explanation": "Liverpool led 2-0 and 3-2. Leeds reached the Champions League semi-finals that season.",
+    "hint": "He's Australian.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-013",
+    "subject": "premier-league",
+    "topic": "comebacks",
+    "level": 9,
+    "question": "Manchester United were 3-0 down at half-time in September 2001, and won 5-3. Who were they playing?",
+    "options": [
+      "Chelsea",
+      "Tottenham Hotspur",
+      "Everton",
+      "Newcastle United"
+    ],
+    "answer": "Tottenham Hotspur",
+    "explanation": "All five goals came in the second half, and David Beckham got the last one.",
+    "hint": "They were playing at White Hart Lane.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-014",
+    "subject": "premier-league",
+    "topic": "title-races",
+    "level": 9,
+    "question": "Tottenham lost fourth place to Arsenal on the last day of 2005/06. What had happened to their players?",
+    "options": [
+      "They went to the wrong ground",
+      "Their bus broke down",
+      "They fell ill the night before",
+      "Their kit was stolen"
+    ],
+    "answer": "They fell ill the night before",
+    "explanation": "People blamed a lasagne at the hotel, but tests found a virus. Tottenham lost 2-1 at West Ham.",
+    "hint": "A lasagne got the blame.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-015",
+    "subject": "premier-league",
+    "topic": "unbeaten-runs",
+    "level": 9,
+    "question": "Liverpool went 68 home league matches without defeat. Who ended the run in January 2021?",
+    "options": [
+      "Brighton & Hove Albion",
+      "Fulham",
+      "Manchester City",
+      "Burnley"
+    ],
+    "answer": "Burnley",
+    "explanation": "Ashley Barnes scored a late penalty. Liverpool then lost their next five home league matches too.",
+    "hint": "They play at Turf Moor.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-016",
+    "subject": "premier-league",
+    "topic": "unbeaten-runs",
+    "level": 9,
+    "question": "Chelsea went 86 home league matches without defeat. Who ended the run in October 2008?",
+    "options": [
+      "Arsenal",
+      "Hull City",
+      "Liverpool",
+      "Manchester United"
+    ],
+    "answer": "Liverpool",
+    "explanation": "Xabi Alonso's shot went in off José Bosingwa. Chelsea had last lost at home in the league in February 2004.",
+    "hint": "Xabi Alonso scored the goal.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-017",
+    "subject": "premier-league",
+    "topic": "relegation",
+    "level": 9,
+    "question": "Derby County won only one match in the whole of 2007/08. Who did they beat?",
+    "options": [
+      "Sunderland",
+      "Newcastle United",
+      "Fulham",
+      "Reading"
+    ],
+    "answer": "Newcastle United",
+    "explanation": "Kenny Miller scored the only goal. Derby were relegated in March, earlier than any team before them.",
+    "hint": "They play in black and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-018",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 9,
+    "question": "Who scored Brighton's first ever Premier League goal, in September 2017?",
+    "options": [
+      "Tomer Hemed",
+      "Pascal Groß",
+      "Glenn Murray",
+      "Anthony Knockaert"
+    ],
+    "answer": "Pascal Groß",
+    "explanation": "He scored twice in a 3-1 win over West Brom. Brighton had lost their first two matches without scoring.",
+    "hint": "He's a German midfielder.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-019",
+    "subject": "premier-league",
+    "topic": "red-cards",
+    "level": 9,
+    "question": "Steven Gerrard came on at half-time against Manchester United in March 2015. What happened next?",
+    "options": [
+      "He was sent off after about 40 seconds",
+      "He put on the wrong shirt",
+      "He hurt his knee in the tunnel",
+      "He scored with his first touch"
+    ],
+    "answer": "He was sent off after about 40 seconds",
+    "explanation": "He stamped on Ander Herrera. It was his last match against United, and Liverpool lost 2-1.",
+    "hint": "He didn't get to play for long.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l9-020",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 9,
+    "question": "Who owns Brighton, made his money from betting and is known at the poker table as 'the Lizard'?",
+    "options": [
+      "Tony Bloom",
+      "Dick Knight",
+      "Paul Barber",
+      "Steve Gibson"
+    ],
+    "answer": "Tony Bloom",
+    "explanation": "He paid for the new stadium, and his company's data helps to find players. His grandfather was the club's vice-chairman.",
+    "hint": "His surname is what flowers do.",
+    "checkBy": null
+  }
+]

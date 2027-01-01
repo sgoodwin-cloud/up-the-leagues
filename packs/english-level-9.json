@@ -1,0 +1,342 @@
+[
+  {
+    "id": "english-l9-001",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 9,
+    "question": "Which sentence uses 'who' or 'whom' correctly?",
+    "options": [
+      "Whom scored the first goal?",
+      "The player whom I think scored is Leo.",
+      "The player who I think scored is Leo.",
+      "To who did you pass the ball?"
+    ],
+    "answer": "The player who I think scored is Leo.",
+    "explanation": "Take out 'I think' and you get 'who scored'. Use 'who' for the person doing something.",
+    "hint": "Cover up 'I think' and read it again.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-002",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 9,
+    "question": "'I saw the man with the telescope.' Why is this sentence ambiguous?",
+    "options": [
+      "It has no verb in it",
+      "We can't tell who had the telescope",
+      "We can't tell when it happened",
+      "We can't tell if the man was seen"
+    ],
+    "answer": "We can't tell who had the telescope",
+    "explanation": "Either I looked through the telescope, or the man was carrying it.",
+    "hint": "There are two ways to picture it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-003",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 9,
+    "question": "Which phrase contains a split infinitive?",
+    "options": [
+      "To boldly go",
+      "Going boldly",
+      "To go boldly",
+      "Boldly to go"
+    ],
+    "answer": "To boldly go",
+    "explanation": "The infinitive is 'to go', and 'boldly' splits it. Most experts now say that's fine.",
+    "hint": "Look for a word between 'to' and the verb.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-004",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 9,
+    "question": "Which sentence keeps its list in matching form?",
+    "options": [
+      "She likes running, to swim and cycling.",
+      "She likes running, swimming and cycling.",
+      "She likes to run, swimming and bikes.",
+      "She likes running, swims and cycling."
+    ],
+    "answer": "She likes running, swimming and cycling.",
+    "explanation": "Every item has the same '-ing' form. This is called parallel structure.",
+    "hint": "Do all the items have the same ending?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-005",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 9,
+    "question": "What does 'Had I known, I'd have come' mean?",
+    "options": [
+      "I knew, so I came",
+      "Did I know I was coming?",
+      "I didn't come, so I knew",
+      "If I had known, I'd have come"
+    ],
+    "answer": "If I had known, I'd have come",
+    "explanation": "Formal English can drop 'if' and swap the first two words round.",
+    "hint": "Which small word has been left out?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-006",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 9,
+    "question": "A 'laconic' reply is what?",
+    "options": [
+      "Very loud",
+      "Very short",
+      "Very funny",
+      "Very rude"
+    ],
+    "answer": "Very short",
+    "explanation": "When Sparta was told 'If I enter your land, I'll destroy it', its laconic reply is said to have been 'If'.",
+    "hint": "It's named after the area around Sparta, where people didn't waste words.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-007",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 9,
+    "question": "Your friend corrects every tiny mistake you make. Which word describes them?",
+    "options": [
+      "Altruistic",
+      "Nonchalant",
+      "Apathetic",
+      "Pedantic"
+    ],
+    "answer": "Pedantic",
+    "explanation": "'Apathetic' means not caring, 'altruistic' means unselfish and 'nonchalant' means relaxed.",
+    "hint": "It's someone who fusses over small details and rules.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-008",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 9,
+    "question": "A football match needs a 'disinterested' referee. What does that mean?",
+    "options": [
+      "One who talks to the players",
+      "One who is bored by football",
+      "One who is new to the job",
+      "One who doesn't favour either side"
+    ],
+    "answer": "One who doesn't favour either side",
+    "explanation": "It means having nothing to gain. Someone who is bored is 'uninterested'.",
+    "hint": "It isn't the same as 'uninterested'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-009",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 9,
+    "question": "Which words are 'superfluous' in 'a free gift' and 'a round circle'?",
+    "options": [
+      "None of them",
+      "A and a",
+      "Free and round",
+      "Gift and circle"
+    ],
+    "answer": "Free and round",
+    "explanation": "'Superfluous' means more than you need. Gifts are always free and circles are always round.",
+    "hint": "It means 'not needed'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-010",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 9,
+    "question": "'He's the very pineapple of politeness!' says Mrs Malaprop, who means 'pinnacle'. What is this kind of mistake called?",
+    "options": [
+      "A spoonerism",
+      "A malapropism",
+      "An anagram",
+      "A palindrome"
+    ],
+    "answer": "A malapropism",
+    "explanation": "The word comes from her name. She's a character in The Rivals, a play from 1775.",
+    "hint": "It's named after her.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-011",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 9,
+    "question": "A poet writes 'O Death, where is your sting?' What is it called when you speak to someone absent or to an idea?",
+    "options": [
+      "Parenthesis",
+      "Enjambment",
+      "Apostrophe",
+      "Assonance"
+    ],
+    "answer": "Apostrophe",
+    "explanation": "It shares its name with the punctuation mark, but it's a different thing.",
+    "hint": "It sounds like a punctuation mark.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-012",
+    "subject": "english",
+    "topic": "drama",
+    "level": 9,
+    "question": "In drama, what is a 'foil'?",
+    "options": [
+      "A fake sword used on stage",
+      "A speech that nobody hears",
+      "A scene that gets cut",
+      "A character who contrasts with another"
+    ],
+    "answer": "A character who contrasts with another",
+    "explanation": "Calm Banquo makes Macbeth's ambition stand out, just as shiny foil made jewels look brighter.",
+    "hint": "Jewellers once put shiny foil behind gems to show them off.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-013",
+    "subject": "english",
+    "topic": "drama",
+    "level": 9,
+    "question": "The Greeks had a word for the mistake or flaw that brings down a tragic hero. What is it?",
+    "options": [
+      "Comedy",
+      "Chorus",
+      "Hamartia",
+      "Catharsis"
+    ],
+    "answer": "Hamartia",
+    "explanation": "Macbeth's ambition is often given as an example. 'Catharsis' is the release of emotion the audience feels.",
+    "hint": "The Greek word meant 'to miss the mark'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-014",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 9,
+    "question": "What is a 'Bildungsroman'?",
+    "options": [
+      "A story told in letters",
+      "A story set in the future",
+      "A story about growing up",
+      "A story about building a house"
+    ],
+    "answer": "A story about growing up",
+    "explanation": "The word is German. Jane Eyre and Great Expectations are well-known examples.",
+    "hint": "Its hero starts as a child.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-015",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 9,
+    "question": "What is an 'elegy'?",
+    "options": [
+      "A poem that praises a hero's wars",
+      "A funny five-line poem",
+      "A poem mourning someone who has died",
+      "A poem that tells a love story"
+    ],
+    "answer": "A poem mourning someone who has died",
+    "explanation": "Thomas Gray's 'Elegy Written in a Country Churchyard' is a famous one.",
+    "hint": "You might hear one at a funeral.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-016",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 9,
+    "question": "In Wilfred Owen's poem, what is the 'old lie' that 'Dulce et decorum est' tells?",
+    "options": [
+      "That every soldier gets a medal",
+      "That the war would be over by Christmas",
+      "That it's sweet to die for your country",
+      "That gas masks always work"
+    ],
+    "answer": "That it's sweet to die for your country",
+    "explanation": "The Latin line is by the Roman poet Horace. Owen describes a gas attack to show how wrong it is.",
+    "hint": "The next words in Latin are 'pro patria mori'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-017",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 9,
+    "question": "In The Merchant of Venice, what does Shylock demand when Antonio can't pay him back?",
+    "options": [
+      "A pound of flesh",
+      "A chest of gold",
+      "His daughter's hand",
+      "Ten years in prison"
+    ],
+    "answer": "A pound of flesh",
+    "explanation": "Portia saves Antonio by pointing out that the deal says nothing about taking any blood.",
+    "hint": "It's now a saying for a debt that's cruel to collect.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-018",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 9,
+    "question": "In Hamlet, what does the ghost tell Hamlet?",
+    "options": [
+      "He will never be king",
+      "His uncle murdered his father",
+      "His mother is a witch",
+      "His friend has betrayed him"
+    ],
+    "answer": "His uncle murdered his father",
+    "explanation": "Claudius poisoned the old king, then married his widow. The ghost wants Hamlet to take revenge.",
+    "hint": "It's the ghost of Hamlet's father.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-019",
+    "subject": "english",
+    "topic": "literature",
+    "level": 9,
+    "question": "In Great Expectations, who secretly pays for Pip to become a gentleman?",
+    "options": [
+      "Estella",
+      "Miss Havisham",
+      "Magwitch",
+      "Joe Gargery"
+    ],
+    "answer": "Magwitch",
+    "explanation": "He was the convict Pip helped on the marshes as a boy. Pip had thought it was Miss Havisham.",
+    "hint": "Pip met this person in a churchyard.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l9-020",
+    "subject": "english",
+    "topic": "literature",
+    "level": 9,
+    "question": "In Nineteen Eighty-Four, what is the Ministry of Truth's real job?",
+    "options": [
+      "Running schools",
+      "Printing money",
+      "Catching spies",
+      "Telling lies"
+    ],
+    "answer": "Telling lies",
+    "explanation": "It rewrites old newspapers so that the Party is always right. Winston Smith works there.",
+    "hint": "Its name means the opposite of what it does.",
+    "checkBy": null
+  }
+]
