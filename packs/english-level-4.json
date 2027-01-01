@@ -338,5 +338,345 @@
     "explanation": "They tell actors how to move or speak, and are often in italics or brackets.",
     "hint": "They aren't spoken aloud.",
     "checkBy": null
+  },
+  {
+    "id": "english-l4-021",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 4,
+    "question": "Which sentence uses an apostrophe correctly?",
+    "options": [
+      "Jame's bike is outside.",
+      "The bike's are outside.",
+      "That bike is your's.",
+      "James's bike is outside."
+    ],
+    "answer": "James's bike is outside.",
+    "explanation": "The bike belongs to James, so you add an apostrophe to his whole name. You can add 's or just an apostrophe.",
+    "hint": "Start with the owner's whole name.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-022",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 4,
+    "question": "Which word needs a hyphen in 'a well known actor'?",
+    "options": [
+      "known-actor",
+      "well-known",
+      "None of them",
+      "a-well"
+    ],
+    "answer": "well-known",
+    "explanation": "The two words work together as one adjective before the noun, so a hyphen links them.",
+    "hint": "Which two words work together as one description?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-023",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 4,
+    "question": "'Let's eat, Grandma!' What goes wrong if you take out the comma?",
+    "options": [
+      "It becomes a question",
+      "Grandma does the eating",
+      "It sounds as if Grandma is the food",
+      "Nothing changes"
+    ],
+    "answer": "It sounds as if Grandma is the food",
+    "explanation": "The comma shows that you're talking to Grandma, not about eating her.",
+    "hint": "Read it aloud without a pause.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-024",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 4,
+    "question": "Which word is a determiner in 'Those shoes hurt'?",
+    "options": [
+      "shoes",
+      "hurt",
+      "Those",
+      "None of them"
+    ],
+    "answer": "Those",
+    "explanation": "A determiner comes before a noun and tells you which one. 'The', 'my' and 'some' are others.",
+    "hint": "It tells you which shoes.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-025",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 4,
+    "question": "Which sentence is a command?",
+    "options": [
+      "The door is shut.",
+      "Shut the door.",
+      "Who shut the door?",
+      "She shut the door."
+    ],
+    "answer": "Shut the door.",
+    "explanation": "Commands start with the verb. They leave out 'you', because it's obvious who is meant.",
+    "hint": "Which one tells you to do something?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-026",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 4,
+    "question": "Which word is an abstract noun?",
+    "options": [
+      "bravery",
+      "sword",
+      "soldier",
+      "London"
+    ],
+    "answer": "bravery",
+    "explanation": "You can't see or touch it. Feelings and ideas such as 'love' and 'freedom' are abstract nouns too.",
+    "hint": "You can't touch it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-027",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 4,
+    "question": "Which sentence uses 'could have' correctly?",
+    "options": [
+      "I could have won.",
+      "I could of won.",
+      "I coulda have won.",
+      "I could off won."
+    ],
+    "answer": "I could have won.",
+    "explanation": "'Could of' is a common mistake, because 'could've' sounds just like it.",
+    "hint": "It's what 'could've' is short for.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-028",
+    "subject": "english",
+    "topic": "clauses",
+    "level": 4,
+    "question": "Which of these is only a fragment, not a full sentence?",
+    "options": [
+      "Stop!",
+      "Because it was late.",
+      "It was late.",
+      "We went home."
+    ],
+    "answer": "Because it was late.",
+    "explanation": "'Because' needs another part to finish the thought, such as 'We left because it was late'.",
+    "hint": "Which one leaves you waiting for more?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-029",
+    "subject": "english",
+    "topic": "spelling",
+    "level": 4,
+    "question": "How do you spell the word that means 'apart'?",
+    "options": [
+      "seperate",
+      "seprate",
+      "separate",
+      "separete"
+    ],
+    "answer": "separate",
+    "explanation": "One way to remember it is that there's 'a rat' in the middle.",
+    "hint": "Look for 'a rat' inside it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-030",
+    "subject": "english",
+    "topic": "spelling",
+    "level": 4,
+    "question": "Which word completes the sentence? 'The ___ of the school gave a speech.'",
+    "options": [
+      "princaple",
+      "principle",
+      "prinsipal",
+      "principal"
+    ],
+    "answer": "principal",
+    "explanation": "The person is the 'principal'. A 'principle' is a rule or belief you live by.",
+    "hint": "The last three letters are also a word for a friend.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-031",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 4,
+    "question": "Which word is closest in meaning to 'vivid'?",
+    "options": [
+      "Bright and clear",
+      "Quick and quiet",
+      "Small and thin",
+      "Dull and grey"
+    ],
+    "answer": "Bright and clear",
+    "explanation": "A vivid dream feels very real. It comes from a Latin word to do with being alive.",
+    "hint": "Think of a vivid colour.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-032",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 4,
+    "question": "If someone is 'gullible', what are they like?",
+    "options": [
+      "Easily tricked",
+      "Very greedy",
+      "Often angry",
+      "Good at sport"
+    ],
+    "answer": "Easily tricked",
+    "explanation": "A gullible person believes anything you tell them.",
+    "hint": "They'd believe you if you said the Moon was made of cheese.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-033",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 4,
+    "question": "What does the prefix 'inter' mean in 'international'?",
+    "options": [
+      "Inside",
+      "Between",
+      "Against",
+      "After"
+    ],
+    "answer": "Between",
+    "explanation": "An international match is played between nations. 'Interrupt' has the same prefix.",
+    "hint": "Think about who plays in an international match.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-034",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 4,
+    "question": "What is 'as busy as a bee' an example of, as well as a simile?",
+    "options": [
+      "A haiku",
+      "A cliché",
+      "A pun",
+      "A rhyme"
+    ],
+    "answer": "A cliché",
+    "explanation": "It's a phrase that has been used so often that it's lost its punch.",
+    "hint": "It's been said too many times.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-035",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 4,
+    "question": "'I used to be a banker, but I lost interest.' What makes this joke work?",
+    "options": [
+      "'Banker' is misspelled",
+      "It's a true story",
+      "It rhymes",
+      "'Interest' has two meanings"
+    ],
+    "answer": "'Interest' has two meanings",
+    "explanation": "It's a pun. Interest is extra money that a bank pays you, and it also means wanting to know more.",
+    "hint": "Which word could mean two things?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-036",
+    "subject": "english",
+    "topic": "inference",
+    "level": 4,
+    "question": "'Mia's hands shook as she opened the envelope.' How does Mia probably feel?",
+    "options": [
+      "Sleepy",
+      "Proud",
+      "Nervous",
+      "Bored"
+    ],
+    "answer": "Nervous",
+    "explanation": "The writer shows you how she feels instead of telling you.",
+    "hint": "What makes your hands shake?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-037",
+    "subject": "english",
+    "topic": "language",
+    "level": 4,
+    "question": "Which sentence is the most formal?",
+    "options": [
+      "I wanna moan about this.",
+      "This is rubbish, mate.",
+      "Hiya, got a problem.",
+      "I am writing to complain."
+    ],
+    "answer": "I am writing to complain.",
+    "explanation": "Formal writing uses full words and avoids slang. You'd use it for a letter to someone you don't know.",
+    "hint": "Which would suit a letter to a company?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-038",
+    "subject": "english",
+    "topic": "writing",
+    "level": 4,
+    "question": "In a newspaper, what is the 'headline'?",
+    "options": [
+      "The title above a story",
+      "The words under a photo",
+      "The writer's name",
+      "The price of the paper"
+    ],
+    "answer": "The title above a story",
+    "explanation": "The writer's name is called the byline, and the words under a photo are the caption.",
+    "hint": "It's in the biggest letters.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-039",
+    "subject": "english",
+    "topic": "drama",
+    "level": 4,
+    "question": "In a play, what is a 'monologue'?",
+    "options": [
+      "The end of a play",
+      "A chat between two people",
+      "A scene with no words",
+      "A long speech by one person"
+    ],
+    "answer": "A long speech by one person",
+    "explanation": "'Mono' means 'one'. A chat between two or more people is a dialogue.",
+    "hint": "'Mono' means one.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l4-040",
+    "subject": "english",
+    "topic": "literature",
+    "level": 4,
+    "question": "Who wrote Oliver Twist, about a boy who asks for more food?",
+    "options": [
+      "William Shakespeare",
+      "Roald Dahl",
+      "Charles Dickens",
+      "J.K. Rowling"
+    ],
+    "answer": "Charles Dickens",
+    "explanation": "He knew about being poor. He had to work in a factory when he was 12.",
+    "hint": "He wrote about poor children in Victorian London.",
+    "checkBy": null
   }
 ]

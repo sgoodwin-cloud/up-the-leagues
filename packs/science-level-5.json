@@ -508,5 +508,345 @@
     "explanation": "It's a distance of about 9.5 trillion km. The nearest star after the Sun is over 4 light years away.",
     "hint": "It sounds like a time, but it isn't.",
     "checkBy": null
+  },
+  {
+    "id": "science-l5-031",
+    "subject": "science",
+    "topic": "cells",
+    "level": 5,
+    "question": "A bacterium divides in two every 20 minutes. How many are there after 2 hours, starting with one?",
+    "options": [
+      "12",
+      "128",
+      "6",
+      "64"
+    ],
+    "answer": "64",
+    "explanation": "Two hours is six lots of 20 minutes. Doubling six times gives 2, 4, 8, 16, 32, 64.",
+    "hint": "How many times does it double?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-032",
+    "subject": "science",
+    "topic": "cells",
+    "level": 5,
+    "question": "Which tiny structures do plant cells have that let them make their own food?",
+    "options": [
+      "Mitochondria",
+      "Chloroplasts",
+      "Chromosomes",
+      "Ribosomes"
+    ],
+    "answer": "Chloroplasts",
+    "explanation": "They're packed with a green substance that traps light. Root cells don't have any, as it's dark underground.",
+    "hint": "They're green.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-033",
+    "subject": "science",
+    "topic": "blood",
+    "level": 5,
+    "question": "What do platelets in your blood do?",
+    "options": [
+      "Help it to clot",
+      "Make it red",
+      "Kill germs",
+      "Carry oxygen"
+    ],
+    "answer": "Help it to clot",
+    "explanation": "They rush to a cut and stick together, which helps to form a scab.",
+    "hint": "You need them when you cut yourself.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-034",
+    "subject": "science",
+    "topic": "breathing",
+    "level": 5,
+    "question": "Which tiny air sacs in your lungs let oxygen into your blood?",
+    "options": [
+      "Ventricles",
+      "Bronchi",
+      "Capillaries",
+      "Alveoli"
+    ],
+    "answer": "Alveoli",
+    "explanation": "You have hundreds of millions of them. Together they have a huge surface.",
+    "hint": "They look like tiny bunches of grapes.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-035",
+    "subject": "science",
+    "topic": "digestion",
+    "level": 5,
+    "question": "What does bile, made by your liver, do to fat?",
+    "options": [
+      "Makes it taste better",
+      "Turns it into sugar",
+      "Carries it to the heart",
+      "Breaks it into tiny drops"
+    ],
+    "answer": "Breaks it into tiny drops",
+    "explanation": "Smaller drops have a bigger surface, so enzymes can digest them faster.",
+    "hint": "It works a bit like washing-up liquid.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-036",
+    "subject": "science",
+    "topic": "digestion",
+    "level": 5,
+    "question": "Why can't you digest fibre, though it's still good for you?",
+    "options": [
+      "It's made of metal",
+      "We have no enzymes that can break it down",
+      "Our stomach acid is too strong for it",
+      "It dissolves in the mouth"
+    ],
+    "answer": "We have no enzymes that can break it down",
+    "explanation": "Fibre gives your gut something to push against, which keeps food moving.",
+    "hint": "Something has to cut food molecules up.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-037",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 5,
+    "question": "Most boys have one X and one Y chromosome. What do most girls have?",
+    "options": [
+      "Two Y chromosomes",
+      "Two X chromosomes",
+      "Two Xs and a Y",
+      "Only one X chromosome"
+    ],
+    "answer": "Two X chromosomes",
+    "explanation": "You get an X from your mother. The father's sperm carries either an X or a Y.",
+    "hint": "They don't usually have a Y.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-038",
+    "subject": "science",
+    "topic": "evolution",
+    "level": 5,
+    "question": "Which scientist explained evolution by natural selection in On the Origin of Species, in 1859?",
+    "options": [
+      "Louis Pasteur",
+      "Charles Darwin",
+      "Isaac Newton",
+      "Gregor Mendel"
+    ],
+    "answer": "Charles Darwin",
+    "explanation": "He collected evidence for it on a five-year voyage on HMS Beagle.",
+    "hint": "He sailed around the world on HMS Beagle.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-039",
+    "subject": "science",
+    "topic": "immunity",
+    "level": 5,
+    "question": "Alexander Fleming noticed mould killing bacteria in a dish in 1928. What did this lead to?",
+    "options": [
+      "Aspirin",
+      "Insulin",
+      "The flu vaccine",
+      "Penicillin"
+    ],
+    "answer": "Penicillin",
+    "explanation": "It was the first antibiotic to be used widely, and it has saved millions of lives.",
+    "hint": "It was the first famous antibiotic.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-040",
+    "subject": "science",
+    "topic": "ecosystems",
+    "level": 5,
+    "question": "Wolves were brought back to Yellowstone Park in the 1990s. What happened to the number of elk, which they eat?",
+    "options": [
+      "It stayed the same",
+      "It fell",
+      "It fell to zero",
+      "It doubled"
+    ],
+    "answer": "It fell",
+    "explanation": "With fewer elk eating them, some young trees have grown back too.",
+    "hint": "More predators means what for the prey?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-041",
+    "subject": "science",
+    "topic": "atoms",
+    "level": 5,
+    "question": "What is in the nucleus of an atom?",
+    "options": [
+      "Only neutrons",
+      "Only electrons",
+      "Protons and neutrons",
+      "Protons and electrons"
+    ],
+    "answer": "Protons and neutrons",
+    "explanation": "Nearly all of an atom's mass is in there, even though it's tiny. Electrons move around outside it.",
+    "hint": "Electrons are somewhere else.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-042",
+    "subject": "science",
+    "topic": "periodic-table",
+    "level": 5,
+    "question": "What are the gases in the last column of the periodic table, such as helium and neon, known for?",
+    "options": [
+      "They all burn easily",
+      "They hardly react with anything",
+      "They all smell strongly",
+      "They're all poisonous"
+    ],
+    "answer": "They hardly react with anything",
+    "explanation": "They're called the noble gases. Their outer shells are full, so they have no need to react.",
+    "hint": "They're called 'noble' because they keep to themselves.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-043",
+    "subject": "science",
+    "topic": "metals",
+    "level": 5,
+    "question": "What two things does iron need in order to rust?",
+    "options": [
+      "Oil and air",
+      "Salt and sunlight",
+      "Water and oxygen",
+      "Heat and carbon dioxide"
+    ],
+    "answer": "Water and oxygen",
+    "explanation": "Paint and oil stop rust by keeping both of them away from the metal.",
+    "hint": "Think about why bikes rust when they're left outside.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-044",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 5,
+    "question": "What do you call a reaction that gives out heat, such as burning?",
+    "options": [
+      "Exothermic",
+      "Endothermic",
+      "Catalytic",
+      "Neutral"
+    ],
+    "answer": "Exothermic",
+    "explanation": "Hand warmers use one of these. The opposite sort takes heat in and feels cold.",
+    "hint": "'Ex' means out, as in 'exit'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-045",
+    "subject": "science",
+    "topic": "pressure",
+    "level": 5,
+    "question": "Why is a dam thicker at the bottom than at the top?",
+    "options": [
+      "Fish push on it there",
+      "The concrete is softer there",
+      "The water is colder there",
+      "Water pressure is greater deeper down"
+    ],
+    "answer": "Water pressure is greater deeper down",
+    "explanation": "The deeper you go, the more water there is above, pressing down.",
+    "hint": "Think about your ears at the bottom of a deep pool.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-046",
+    "subject": "science",
+    "topic": "motion",
+    "level": 5,
+    "question": "Gravity on the Moon is about 1/6 of Earth's. A rock weighs 60 N on Earth. What does it weigh on the Moon?",
+    "options": [
+      "10 N",
+      "360 N",
+      "60 N",
+      "6 N"
+    ],
+    "answer": "10 N",
+    "explanation": "Its weight drops to a sixth, but its mass doesn't change at all.",
+    "hint": "Divide by 6.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-047",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 5,
+    "question": "Why do the wires in a plug have plastic around them?",
+    "options": [
+      "Plastic doesn't let electricity through",
+      "Plastic makes the current faster",
+      "Plastic keeps the wires cool",
+      "Plastic is magnetic"
+    ],
+    "answer": "Plastic doesn't let electricity through",
+    "explanation": "It's an insulator, so it stops you getting a shock.",
+    "hint": "What would happen if you touched bare wire?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-048",
+    "subject": "science",
+    "topic": "energy",
+    "level": 5,
+    "question": "A machine takes in 200 J and does 150 J of useful work. How efficient is it?",
+    "options": [
+      "75%",
+      "50%",
+      "25%",
+      "150%"
+    ],
+    "answer": "75%",
+    "explanation": "150 ÷ 200 = 0.75. The other 50 J is wasted, usually as heat.",
+    "hint": "Divide the useful energy by the total.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-049",
+    "subject": "science",
+    "topic": "light",
+    "level": 5,
+    "question": "A straw in a glass of water looks bent. Why?",
+    "options": [
+      "Water bends plastic",
+      "The water pushes the straw",
+      "The glass is curved",
+      "Light bends as it leaves the water"
+    ],
+    "answer": "Light bends as it leaves the water",
+    "explanation": "Light travels more slowly in water than in air, so it changes direction where they meet.",
+    "hint": "The straw is still straight. What is bending?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l5-050",
+    "subject": "science",
+    "topic": "space",
+    "level": 5,
+    "question": "What keeps the planets going round the Sun?",
+    "options": [
+      "The Sun's light",
+      "Magnetism",
+      "Wind from space",
+      "The Sun's gravity"
+    ],
+    "answer": "The Sun's gravity",
+    "explanation": "Without it, each planet would fly off in a straight line.",
+    "hint": "It also keeps your feet on the ground.",
+    "checkBy": null
   }
 ]

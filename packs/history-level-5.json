@@ -338,5 +338,345 @@
     "explanation": "Britain had promised to help this country. It declared war two days later.",
     "hint": "It's the country just east of Germany.",
     "checkBy": null
+  },
+  {
+    "id": "history-l5-021",
+    "subject": "history",
+    "topic": "romans",
+    "level": 5,
+    "question": "What did Roman people do at the baths, as well as get clean?",
+    "options": [
+      "Race chariots",
+      "Meet friends and chat",
+      "Vote for the emperor",
+      "Train for the army"
+    ],
+    "answer": "Meet friends and chat",
+    "explanation": "They were a bit like a leisure centre. They had hot and cold rooms, and some had gyms and libraries.",
+    "hint": "Think of a modern leisure centre.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-022",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 5,
+    "question": "What was the Magna Carta's name in English?",
+    "options": [
+      "Great Charter",
+      "King's Law",
+      "Long Letter",
+      "Old Map"
+    ],
+    "answer": "Great Charter",
+    "explanation": "It's Latin. King John agreed to it at Runnymede, by the Thames, in 1215.",
+    "hint": "'Magna' is related to 'magnify'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-023",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 5,
+    "question": "Which two princes vanished from the Tower of London in 1483?",
+    "options": [
+      "Henry VIII and his brother Arthur",
+      "Edward V and his brother Richard",
+      "James I and his brother Charles",
+      "William and Harold"
+    ],
+    "answer": "Edward V and his brother Richard",
+    "explanation": "Their uncle became King Richard III. Many people think he had them killed, but nobody has proved it.",
+    "hint": "One of them was supposed to be king.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-024",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 5,
+    "question": "Where were Richard III's bones found in 2012?",
+    "options": [
+      "In a cave in Wales",
+      "Under a car park in Leicester",
+      "At the bottom of the Thames",
+      "In a tomb in Westminster Abbey"
+    ],
+    "answer": "Under a car park in Leicester",
+    "explanation": "DNA from living relatives of his sister helped to prove that it was him.",
+    "hint": "It was a very ordinary place in the Midlands.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-025",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 5,
+    "question": "In the Middle Ages, what was 'trial by ordeal'?",
+    "options": [
+      "Testing guilt with pain or danger",
+      "Writing a long confession",
+      "Asking a jury of neighbours",
+      "Paying a fine to the king"
+    ],
+    "answer": "Testing guilt with pain or danger",
+    "explanation": "You might have to hold hot iron. If your hand healed cleanly, God was thought to have shown you were innocent.",
+    "hint": "Hot iron might be involved.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-026",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 5,
+    "question": "Which explorer is said to have laid his cloak over a puddle for Elizabeth I?",
+    "options": [
+      "Christopher Columbus",
+      "Francis Drake",
+      "James Cook",
+      "Walter Raleigh"
+    ],
+    "answer": "Walter Raleigh",
+    "explanation": "The story probably isn't true. He did try to set up a colony in America and name it Virginia after her.",
+    "hint": "He's linked with potatoes and tobacco too.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-027",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 5,
+    "question": "What did the Tudor 'Poor Laws' of 1601 make each parish do?",
+    "options": [
+      "Give everyone a vote",
+      "Build a castle",
+      "Collect money to help the poor",
+      "Send the poor to Australia"
+    ],
+    "answer": "Collect money to help the poor",
+    "explanation": "People who were too old or ill to work got help. Those who could work but refused were punished.",
+    "hint": "Somebody local had to pay.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-028",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 5,
+    "question": "In 1620 the Mayflower took the Pilgrims from England to which place?",
+    "options": [
+      "North America",
+      "India",
+      "South Africa",
+      "Australia"
+    ],
+    "answer": "North America",
+    "explanation": "They wanted to worship in their own way. Thanksgiving remembers their first harvest there, in 1621.",
+    "hint": "The USA celebrates Thanksgiving because of them.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-029",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 5,
+    "question": "King James I was also king of another country before he ruled England. Which one?",
+    "options": [
+      "Denmark",
+      "Scotland",
+      "Spain",
+      "France"
+    ],
+    "answer": "Scotland",
+    "explanation": "He was James VI there. He got the English throne in 1603, as Elizabeth I had no children.",
+    "hint": "He was the son of Mary, Queen of Scots.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-030",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 5,
+    "question": "What did Oliver Cromwell's government ban at Christmas?",
+    "options": [
+      "Going to work",
+      "Giving to the poor",
+      "Parties and special services",
+      "Snowball fights"
+    ],
+    "answer": "Parties and special services",
+    "explanation": "Strict Puritans thought Christmas had become too wild, and that the Bible didn't ask for it.",
+    "hint": "Puritans didn't like too much fun.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-031",
+    "subject": "history",
+    "topic": "empire",
+    "level": 5,
+    "question": "Why did Britain start sending convicts to Australia in 1788?",
+    "options": [
+      "Australia had asked for workers",
+      "Its prisons were too full",
+      "To look for gold",
+      "To fight a war there"
+    ],
+    "answer": "Its prisons were too full",
+    "explanation": "Before that it had sent them to America, but the USA had won its independence.",
+    "hint": "It had run out of room.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-032",
+    "subject": "history",
+    "topic": "industry",
+    "level": 5,
+    "question": "What was the Great Exhibition of 1851?",
+    "options": [
+      "A sale of Queen Victoria's jewels",
+      "A parade of soldiers",
+      "A football tournament",
+      "A huge show of inventions from around the world"
+    ],
+    "answer": "A huge show of inventions from around the world",
+    "explanation": "It was held in Hyde Park in the Crystal Palace, a giant building of glass and iron.",
+    "hint": "It was held in a building made of glass.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-033",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 5,
+    "question": "Why was surgery so dangerous before the 1840s, apart from infection?",
+    "options": [
+      "There were no knives",
+      "There was nothing good to stop the pain",
+      "Nobody knew where the heart was",
+      "Doctors weren't allowed to cut"
+    ],
+    "answer": "There was nothing good to stop the pain",
+    "explanation": "Patients were awake, so surgeons rushed. Then ether and chloroform were found to put people to sleep.",
+    "hint": "Patients were awake.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-034",
+    "subject": "history",
+    "topic": "politics",
+    "level": 5,
+    "question": "What was the 1832 Great Reform Act about?",
+    "options": [
+      "Who could go to school",
+      "How long people could work",
+      "Who could vote, and for which places",
+      "What people could eat"
+    ],
+    "answer": "Who could vote, and for which places",
+    "explanation": "It gave new cities such as Manchester their own MPs, but most men and all women still couldn't vote.",
+    "hint": "New cities like Manchester had no MPs before it.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-035",
+    "subject": "history",
+    "topic": "votes",
+    "level": 5,
+    "question": "What did some suffragettes do in prison to protest?",
+    "options": [
+      "They dug a tunnel",
+      "They fought the king",
+      "They refused to eat",
+      "They wrote a song"
+    ],
+    "answer": "They refused to eat",
+    "explanation": "The prisons force-fed them, which was painful and dangerous. It shocked many people.",
+    "hint": "It was called a hunger strike.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-036",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 5,
+    "question": "Why did 'pals battalions' make losses in the First World War so hard for some towns?",
+    "options": [
+      "They were only 14 years old",
+      "They had to fight against their friends",
+      "They had been given no guns at all",
+      "Friends from one town often died together"
+    ],
+    "answer": "Friends from one town often died together",
+    "explanation": "The Accrington Pals lost most of their men in the first half hour or so of the Battle of the Somme.",
+    "hint": "Think about who was in each group.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-037",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 5,
+    "question": "Which new machine was first used in battle at the Somme, in September 1916?",
+    "options": [
+      "The atom bomb",
+      "The jet",
+      "The tank",
+      "The submarine"
+    ],
+    "answer": "The tank",
+    "explanation": "The first ones were slow and often broke down. They could cross trenches and barbed wire.",
+    "hint": "It could drive over barbed wire.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-038",
+    "subject": "history",
+    "topic": "between-the-wars",
+    "level": 5,
+    "question": "What was the General Strike of 1926 in support of?",
+    "options": [
+      "Teachers",
+      "Doctors",
+      "Coal miners",
+      "Farmers"
+    ],
+    "answer": "Coal miners",
+    "explanation": "Mine owners wanted them to work longer for less money. Millions stopped work for nine days.",
+    "hint": "They worked underground.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-039",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 5,
+    "question": "In May and June 1940, over 330,000 soldiers were rescued from which beaches?",
+    "options": [
+      "Dunkirk",
+      "Gallipoli",
+      "Normandy",
+      "Brighton"
+    ],
+    "answer": "Dunkirk",
+    "explanation": "Navy ships and hundreds of small boats brought them back across the Channel.",
+    "hint": "It's in northern France, and there's a 2017 film about it.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l5-040",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 5,
+    "question": "What was the Holocaust?",
+    "options": [
+      "The Nazis' murder of six million Jews",
+      "A long battle in the Russian winter",
+      "Germany's bombing of British cities",
+      "Germany's surrender to the Allies"
+    ],
+    "answer": "The Nazis' murder of six million Jews",
+    "explanation": "They also killed Roma people, disabled people and many others. Auschwitz was the largest camp.",
+    "hint": "It's remembered every year on 27 January.",
+    "checkBy": null
   }
 ]

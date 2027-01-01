@@ -338,5 +338,345 @@
     "explanation": "He cost £75 million, a record for a defender at the time. Sadio Mané had come from there too.",
     "hint": "Sadio Mané made the same move.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-021",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 8,
+    "question": "Jürgen Klinsmann was accused of diving before he joined Tottenham in 1994. How did he celebrate his first goal?",
+    "options": [
+      "He booked himself with a yellow card",
+      "He shook the referee's hand",
+      "He dived along the grass",
+      "He sat down and sulked"
+    ],
+    "answer": "He dived along the grass",
+    "explanation": "The joke made English fans love him. He was Footballer of the Year that season.",
+    "hint": "He made a joke about what people said of him.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-022",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 8,
+    "question": "Which Middlesbrough striker, nicknamed 'the White Feather', pulled his shirt over his head after scoring?",
+    "options": [
+      "Mikkel Beck",
+      "Emerson",
+      "Fabrizio Ravanelli",
+      "Hamilton Ricard"
+    ],
+    "answer": "Fabrizio Ravanelli",
+    "explanation": "He scored a hat-trick on his debut against Liverpool in 1996. His nickname came from his grey hair.",
+    "hint": "He's an Italian with grey hair.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-023",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 8,
+    "question": "Which skilful Georgian starred for Manchester City when they went down in 1996?",
+    "options": [
+      "Georgi Kinkladze",
+      "Temuri Ketsbaia",
+      "Uwe Rösler",
+      "Shota Arveladze"
+    ],
+    "answer": "Georgi Kinkladze",
+    "explanation": "City fans sang about him to the tune of Wonderwall. His solo goal against Southampton is still famous.",
+    "hint": "His first name is almost the name of his country.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-024",
+    "subject": "premier-league",
+    "topic": "golden-boot",
+    "level": 8,
+    "question": "Dion Dublin shared the 1997/98 Golden Boot with Michael Owen and Chris Sutton. Which club was he at?",
+    "options": [
+      "Aston Villa",
+      "Leicester City",
+      "Derby County",
+      "Coventry City"
+    ],
+    "answer": "Coventry City",
+    "explanation": "All three got 18 goals. He later became a TV presenter on Homes Under the Hammer.",
+    "hint": "They play in sky blue.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-025",
+    "subject": "premier-league",
+    "topic": "relegation",
+    "level": 8,
+    "question": "Which club went down in 2001 after 34 years in a row in the top division?",
+    "options": [
+      "Norwich City",
+      "Ipswich Town",
+      "Coventry City",
+      "Derby County"
+    ],
+    "answer": "Coventry City",
+    "explanation": "They didn't come back for 25 years. They even dropped to League Two in 2017.",
+    "hint": "They won the 1987 FA Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-026",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Which Yorkshire club's fans sang 'It's just like watching Brazil' in their only Premier League season?",
+    "options": [
+      "Barnsley's",
+      "Bradford City's",
+      "Sheffield United's",
+      "Hull City's"
+    ],
+    "answer": "Barnsley's",
+    "explanation": "They went down in 1998, but won at Anfield on the way.",
+    "hint": "They play at Oakwell.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-027",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 8,
+    "question": "Which gravel-voiced manager took Burnley to seventh place in 2017/18?",
+    "options": [
+      "Owen Coyle",
+      "Eddie Howe",
+      "Sean Dyche",
+      "Chris Wilder"
+    ],
+    "answer": "Sean Dyche",
+    "explanation": "It put the small Lancashire club into Europe for the first time in 51 years.",
+    "hint": "His nickname is the 'Ginger Mourinho'.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-028",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 8,
+    "question": "Jürgen Klopp was best man at David Wagner's wedding. Which club did Wagner take up to the Premier League?",
+    "options": [
+      "Bournemouth",
+      "Huddersfield Town",
+      "Norwich City",
+      "Leeds United"
+    ],
+    "answer": "Huddersfield Town",
+    "explanation": "They won promotion in 2017 on penalties, and stayed up in their first season.",
+    "hint": "They won three league titles in a row in the 1920s.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-029",
+    "subject": "premier-league",
+    "topic": "owners",
+    "level": 8,
+    "question": "Cardiff City's owner made fans furious in 2012. What did he change?",
+    "options": [
+      "The kick-off times to midnight",
+      "The shirts from blue to red",
+      "The club's name to Wales United",
+      "The pitch from grass to plastic"
+    ],
+    "answer": "The shirts from blue to red",
+    "explanation": "Vincent Tan thought red was luckier. After protests, the club went back to blue in 2015.",
+    "hint": "Their nickname is the Bluebirds.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-030",
+    "subject": "premier-league",
+    "topic": "own-goals",
+    "level": 8,
+    "question": "Jonathan Walters had a nightmare for Stoke against Chelsea in January 2013. What did he do?",
+    "options": [
+      "Two penalties over the bar",
+      "Three handballs and a booking",
+      "Two own goals and a missed penalty",
+      "Two red cards in one match"
+    ],
+    "answer": "Two own goals and a missed penalty",
+    "explanation": "Chelsea won 4-0. His penalty hit the bar near the end.",
+    "hint": "He scored twice, but not for Stoke.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-031",
+    "subject": "premier-league",
+    "topic": "goalkeepers",
+    "level": 8,
+    "question": "Which Tottenham goalkeeper scored against Watford in 2007 with a long free kick that bounced over Ben Foster?",
+    "options": [
+      "Brad Friedel",
+      "Heurelho Gomes",
+      "Paul Robinson",
+      "David James"
+    ],
+    "answer": "Paul Robinson",
+    "explanation": "Robinson and Foster were both England goalkeepers. The kick was from more than 80 yards out.",
+    "hint": "He was England's number one at the 2006 World Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-032",
+    "subject": "premier-league",
+    "topic": "strange-tales",
+    "level": 8,
+    "question": "Aston Villa's goalkeeper Peter Enckelman let in a strange goal against Birmingham in 2002. How?",
+    "options": [
+      "He threw the ball into his own net",
+      "A throw-in rolled under his foot",
+      "The ball burst as he caught it",
+      "A dog ran off with the ball"
+    ],
+    "answer": "A throw-in rolled under his foot",
+    "explanation": "Olof Mellberg threw it back to him. It only counted because the referee thought he'd touched it.",
+    "hint": "One of his own defenders threw it to him.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-033",
+    "subject": "premier-league",
+    "topic": "awards",
+    "level": 8,
+    "question": "Which West Ham midfielder was named Footballer of the Year in 2011, although his team finished bottom?",
+    "options": [
+      "Michael Carrick",
+      "Joe Cole",
+      "Mark Noble",
+      "Scott Parker"
+    ],
+    "answer": "Scott Parker",
+    "explanation": "Football writers voted for him. He left for Tottenham that summer.",
+    "hint": "He later managed Fulham, Bournemouth and Burnley.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-034",
+    "subject": "premier-league",
+    "topic": "wonder-goals",
+    "level": 8,
+    "question": "Which Stoke City midfielder scored from inside his own half at Chelsea in April 2015?",
+    "options": [
+      "Glenn Whelan",
+      "Steven N'Zonzi",
+      "Charlie Adam",
+      "Stephen Ireland"
+    ],
+    "answer": "Charlie Adam",
+    "explanation": "The goalkeeper, Thibaut Courtois, ran back and got a hand to it, but couldn't keep it out.",
+    "hint": "He's a Scot who used to play for Blackpool.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-035",
+    "subject": "premier-league",
+    "topic": "hat-tricks",
+    "level": 8,
+    "question": "Wayne Rooney finished a hat-trick for Everton against West Ham in 2017. What was special about the third goal?",
+    "options": [
+      "It went in off the referee",
+      "He was lying on the ground",
+      "He hit it from his own half",
+      "He scored it with his back"
+    ],
+    "answer": "He hit it from his own half",
+    "explanation": "Goalkeeper Joe Hart had come out to clear the ball. It went straight to Rooney, who hit it first time.",
+    "hint": "The goalkeeper was a very long way off.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-036",
+    "subject": "premier-league",
+    "topic": "strange-tales",
+    "level": 8,
+    "question": "Hull's Jimmy Bullard scored at Manchester City in 2009. How did the team celebrate?",
+    "options": [
+      "He put on the referee's shirt",
+      "He pretended to give a telling-off",
+      "They all played dead",
+      "They pretended to row a boat"
+    ],
+    "answer": "He pretended to give a telling-off",
+    "explanation": "His team-mates sat in a circle as he wagged his finger. Their manager had done that for real there a year before.",
+    "hint": "They copied something their manager had done.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-037",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 8,
+    "question": "Which Brighton-born defender came through the club's youth teams and became captain in 2019?",
+    "options": [
+      "Dan Burn",
+      "Lewis Dunk",
+      "Shane Duffy",
+      "Adam Webster"
+    ],
+    "answer": "Lewis Dunk",
+    "explanation": "He played in League One for Brighton first. He's headed plenty of goals at both ends.",
+    "hint": "He formed a partnership with Shane Duffy.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-038",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 8,
+    "question": "Graham Potter took Chelsea back to his old club Brighton in October 2022. What was the result?",
+    "options": [
+      "Brighton won 4-1",
+      "Chelsea won 1-0",
+      "It was 0-0",
+      "Chelsea won 4-1"
+    ],
+    "answer": "Brighton won 4-1",
+    "explanation": "Chelsea scored two own goals in the first half. It was Potter's first defeat as Chelsea's manager.",
+    "hint": "The home fans loved every minute.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-039",
+    "subject": "premier-league",
+    "topic": "strange-tales",
+    "level": 8,
+    "question": "What did Newcastle manager Alan Pardew do to Hull's David Meyler in March 2014?",
+    "options": [
+      "Headbutted him",
+      "Hugged him",
+      "Kicked the ball at him",
+      "Tripped him up"
+    ],
+    "answer": "Headbutted him",
+    "explanation": "It happened by the touchline. He was banned from seven matches and fined by his club.",
+    "hint": "It was the sort of thing players get sent off for.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l8-040",
+    "subject": "premier-league",
+    "topic": "red-cards",
+    "level": 8,
+    "question": "What did Sheffield Wednesday's Paolo Di Canio do after being sent off against Arsenal in 1998?",
+    "options": [
+      "Pushed the referee over",
+      "Kicked down the corner flag",
+      "Took the referee's whistle",
+      "Refused to leave for an hour"
+    ],
+    "answer": "Pushed the referee over",
+    "explanation": "Referee Paul Alcock stumbled backwards and fell. Di Canio was banned for 11 matches.",
+    "hint": "The referee ended up sitting on the grass.",
+    "checkBy": null
   }
 ]

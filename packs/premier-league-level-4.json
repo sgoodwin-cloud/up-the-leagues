@@ -338,5 +338,345 @@
     "explanation": "He won the Golden Boot, the Champions League and the Ballon d'Or that year.",
     "hint": "He won his first Ballon d'Or that year.",
     "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-021",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club is nicknamed the Foxes?",
+    "options": [
+      "Wolverhampton Wanderers",
+      "Leicester City",
+      "Watford",
+      "Hull City"
+    ],
+    "answer": "Leicester City",
+    "explanation": "Leicestershire has a long history of fox hunting. Before kick-off, a horn call rings round the ground.",
+    "hint": "They won a famous title in 2016.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-022",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club plays in black and gold and is nicknamed Wolves?",
+    "options": [
+      "Burnley",
+      "Watford",
+      "Wolverhampton Wanderers",
+      "Norwich City"
+    ],
+    "answer": "Wolverhampton Wanderers",
+    "explanation": "They play at Molineux, where there's a statue of Billy Wright, who captained England 90 times.",
+    "hint": "The nickname is the start of the city's name.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-023",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club's fans sing 'I'm Forever Blowing Bubbles'?",
+    "options": [
+      "Aston Villa",
+      "Fulham",
+      "Everton",
+      "West Ham United"
+    ],
+    "answer": "West Ham United",
+    "explanation": "They've sung it since the 1920s. Bubbles float out of machines before home matches.",
+    "hint": "They're an East London club.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-024",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club plays at Craven Cottage, next to the River Thames?",
+    "options": [
+      "Fulham",
+      "Brentford",
+      "Chelsea",
+      "Crystal Palace"
+    ],
+    "answer": "Fulham",
+    "explanation": "There's a real cottage in one corner of the ground. The players' changing rooms are in it.",
+    "hint": "They play in white and black.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-025",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club is nicknamed the Bees?",
+    "options": [
+      "Hull City",
+      "Watford",
+      "Brentford",
+      "Burnley"
+    ],
+    "answer": "Brentford",
+    "explanation": "They were promoted to the Premier League in 2021 and beat Arsenal in their first match.",
+    "hint": "They're from West London and play in red and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-026",
+    "subject": "premier-league",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Who are Brighton's main rivals?",
+    "options": [
+      "Bournemouth",
+      "Crystal Palace",
+      "Portsmouth",
+      "Southampton"
+    ],
+    "answer": "Crystal Palace",
+    "explanation": "The clubs are about 40 miles apart. The rivalry grew in the 1970s, when both were trying to get promoted.",
+    "hint": "They're from South London.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-027",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 4,
+    "question": "What is the name of the stadium where Brighton have played since 2011?",
+    "options": [
+      "The Amex",
+      "The Dell",
+      "The Withdean",
+      "The Goldstone"
+    ],
+    "answer": "The Amex",
+    "explanation": "It's in Falmer, on the edge of the city. Before that they played at an athletics track, Withdean.",
+    "hint": "It's named after a credit card company.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-028",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Which country does Kevin De Bruyne play for?",
+    "options": [
+      "Denmark",
+      "Belgium",
+      "Netherlands",
+      "Germany"
+    ],
+    "answer": "Belgium",
+    "explanation": "He won six Premier League titles with Manchester City before he left for Napoli in 2025.",
+    "hint": "Eden Hazard played for it too.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-029",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Which country does Son Heung-min play for?",
+    "options": [
+      "South Korea",
+      "Japan",
+      "Vietnam",
+      "China"
+    ],
+    "answer": "South Korea",
+    "explanation": "He was the first Asian player to win the Premier League Golden Boot, in 2021/22.",
+    "hint": "Its capital is Seoul.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-030",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Which country did Chelsea's Eden Hazard play for?",
+    "options": [
+      "Switzerland",
+      "Spain",
+      "Belgium",
+      "France"
+    ],
+    "answer": "Belgium",
+    "explanation": "He won the league twice with Chelsea, then joined Real Madrid in 2019.",
+    "hint": "He played with Kevin De Bruyne and Romelu Lukaku.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-031",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Which club did Steven Gerrard play for in the Premier League?",
+    "options": [
+      "Manchester United",
+      "Liverpool",
+      "Chelsea",
+      "Everton"
+    ],
+    "answer": "Liverpool",
+    "explanation": "He played 504 league matches for them, but never won the title.",
+    "hint": "He's famous for a Champions League final in Istanbul.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-032",
+    "subject": "premier-league",
+    "topic": "players",
+    "level": 4,
+    "question": "Which Manchester United player was known for free kicks and wore number 7 before Cristiano Ronaldo?",
+    "options": [
+      "Roy Keane",
+      "Paul Scholes",
+      "Ryan Giggs",
+      "David Beckham"
+    ],
+    "answer": "David Beckham",
+    "explanation": "He left for Real Madrid in 2003. George Best and Eric Cantona had worn the shirt before him.",
+    "hint": "There's a film about bending it like him.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-033",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 4,
+    "question": "Which manager led Manchester United to 13 Premier League titles?",
+    "options": [
+      "Matt Busby",
+      "Arsène Wenger",
+      "Alex Ferguson",
+      "José Mourinho"
+    ],
+    "answer": "Alex Ferguson",
+    "explanation": "He was in charge from 1986 to 2013. Nobody else has won more than six.",
+    "hint": "He's Scottish.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-034",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 4,
+    "question": "Who was Liverpool's manager from 2015 to 2024?",
+    "options": [
+      "Jürgen Klopp",
+      "Arne Slot",
+      "Rafael Benítez",
+      "Brendan Rodgers"
+    ],
+    "answer": "Jürgen Klopp",
+    "explanation": "He won the Champions League in 2019 and the Premier League in 2020. He called himself 'the normal one'.",
+    "hint": "He came from Borussia Dortmund.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-035",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 4,
+    "question": "Who became Arsenal's manager in December 2019, after playing for the club?",
+    "options": [
+      "Thierry Henry",
+      "Mikel Arteta",
+      "Cesc Fàbregas",
+      "Unai Emery"
+    ],
+    "answer": "Mikel Arteta",
+    "explanation": "He had been Pep Guardiola's assistant at Manchester City. He won the FA Cup in his first season.",
+    "hint": "He's Spanish and used to be a midfielder.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-036",
+    "subject": "premier-league",
+    "topic": "transfers",
+    "level": 4,
+    "question": "Arsenal signed Declan Rice in 2023 for over £100 million. Which club did he leave?",
+    "options": [
+      "Chelsea",
+      "Aston Villa",
+      "Brighton",
+      "West Ham United"
+    ],
+    "answer": "West Ham United",
+    "explanation": "His last match for them was the 2023 Europa Conference League final, which he won as captain.",
+    "hint": "He'd just won a European trophy with them.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-037",
+    "subject": "premier-league",
+    "topic": "golden-boot",
+    "level": 4,
+    "question": "Which Manchester City striker won the Golden Boot in his first two seasons in England?",
+    "options": [
+      "Gabriel Jesus",
+      "Sergio Agüero",
+      "Erling Haaland",
+      "Carlos Tevez"
+    ],
+    "answer": "Erling Haaland",
+    "explanation": "He scored 36 goals in 2022/23 and 27 in 2023/24.",
+    "hint": "He's Norwegian.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-038",
+    "subject": "premier-league",
+    "topic": "survival",
+    "level": 4,
+    "question": "What happens to the three teams that finish at the bottom of the Premier League?",
+    "options": [
+      "They lose their stadium",
+      "They go down to the Championship",
+      "They play each other again",
+      "They start next season on minus points"
+    ],
+    "answer": "They go down to the Championship",
+    "explanation": "Three teams come up to take their places. The third is decided by the play-offs.",
+    "hint": "It's called relegation.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-039",
+    "subject": "premier-league",
+    "topic": "matches",
+    "level": 4,
+    "question": "What do Premier League clubs traditionally do on Boxing Day?",
+    "options": [
+      "Sign new players",
+      "Have the day off",
+      "Play football",
+      "Give tickets away"
+    ],
+    "answer": "Play football",
+    "explanation": "Matches over Christmas are an English tradition. Many other countries stop for a winter break.",
+    "hint": "Other countries have a break, but England doesn't.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l4-040",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 4,
+    "question": "Which is the biggest club ground in the Premier League?",
+    "options": [
+      "Stamford Bridge",
+      "Old Trafford",
+      "Anfield",
+      "Villa Park"
+    ],
+    "answer": "Old Trafford",
+    "explanation": "It holds about 74,000 people. Bobby Charlton called it the 'Theatre of Dreams'.",
+    "hint": "It's called the 'Theatre of Dreams'.",
+    "checkBy": null
   }
 ]

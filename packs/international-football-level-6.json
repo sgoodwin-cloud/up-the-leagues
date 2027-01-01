@@ -338,5 +338,345 @@
     "explanation": "They were called the Mighty Magyars. Their run ended in the 1954 World Cup final.",
     "hint": "Ferenc Puskás was their captain.",
     "checkBy": null
+  },
+  {
+    "id": "international-football-l6-021",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Who scored in the 1982 World Cup final for Italy and ran off screaming with his fists clenched?",
+    "options": [
+      "Marco Tardelli",
+      "Paolo Rossi",
+      "Claudio Gentile",
+      "Alessandro Altobelli"
+    ],
+    "answer": "Marco Tardelli",
+    "explanation": "The celebration is so well known in Italy that it's just called his 'cry' or 'scream'.",
+    "hint": "He was a midfielder for Juventus.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-022",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 6,
+    "question": "Who scored the USA's header against Brazil in the 122nd minute of their 2011 World Cup quarter-final?",
+    "options": [
+      "Mia Hamm",
+      "Alex Morgan",
+      "Hope Solo",
+      "Abby Wambach"
+    ],
+    "answer": "Abby Wambach",
+    "explanation": "The USA had been down to ten players for nearly an hour. They went on to win on penalties.",
+    "hint": "She was known for scoring with her head.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-023",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Which captain finished off a famous team move to score Brazil's fourth goal in the 1970 final?",
+    "options": [
+      "Jairzinho",
+      "Carlos Alberto",
+      "Rivellino",
+      "Tostão"
+    ],
+    "answer": "Carlos Alberto",
+    "explanation": "Nearly the whole team touched the ball before Pelé rolled it into his path. Brazil beat Italy 4-1.",
+    "hint": "He was the right-back.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-024",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Which France right-back scored a brilliant volley against Argentina at the 2018 World Cup?",
+    "options": [
+      "Djibril Sidibé",
+      "Raphaël Varane",
+      "Benjamin Pavard",
+      "Lucas Hernandez"
+    ],
+    "answer": "Benjamin Pavard",
+    "explanation": "It was voted goal of the tournament. France won 4-3 and went on to win the trophy.",
+    "hint": "He was 22 and played for Stuttgart.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-025",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Who scored two headers in the 1998 World Cup final to beat Brazil?",
+    "options": [
+      "Emmanuel Petit",
+      "Zinedine Zidane",
+      "Youri Djorkaeff",
+      "Thierry Henry"
+    ],
+    "answer": "Zinedine Zidane",
+    "explanation": "Both came from corners in the first half. Petit added a third near the end.",
+    "hint": "He was sent off in the final eight years later.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-026",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Brazil's Ronaldo was left out of the 1998 World Cup final, then put back in just before it. Why?",
+    "options": [
+      "He'd argued with the referee",
+      "He'd lost his boots",
+      "He'd had a fit that day",
+      "He'd missed the bus"
+    ],
+    "answer": "He'd had a fit that day",
+    "explanation": "He didn't play well. Four years later he scored both goals in the final.",
+    "hint": "It was a health problem.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-027",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Dennis Bergkamp controlled a long pass and scored in the last minute of a 1998 quarter-final. Who did the Dutch beat?",
+    "options": [
+      "Italy",
+      "Brazil",
+      "Germany",
+      "Argentina"
+    ],
+    "answer": "Argentina",
+    "explanation": "He needed just three touches: one to stop it, one to go past Roberto Ayala and one to score.",
+    "hint": "They'd knocked England out in the round before.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-028",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "Saeed Al-Owairan ran from his own half past five Belgians to score in 1994. Who was he playing for?",
+    "options": [
+      "Egypt",
+      "Iran",
+      "Saudi Arabia",
+      "Morocco"
+    ],
+    "answer": "Saudi Arabia",
+    "explanation": "The goal took his team into the last 16 at their first World Cup.",
+    "hint": "It's the largest country in the Middle East.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-029",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "What happened for the first time at a World Cup in the 1982 semi-final between West Germany and France?",
+    "options": [
+      "A goal by a goalkeeper",
+      "A penalty shoot-out",
+      "A golden goal",
+      "A streaker on the pitch"
+    ],
+    "answer": "A penalty shoot-out",
+    "explanation": "It had finished 3-3, and West Germany won it 5-4. The rule had been brought in for 1978 but not needed.",
+    "hint": "The score was 3-3 after extra time.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-030",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "England lost the 1990 World Cup semi-final on penalties. Stuart Pearce missed one. Who missed the other?",
+    "options": [
+      "David Platt",
+      "Gary Lineker",
+      "Chris Waddle",
+      "Peter Beardsley"
+    ],
+    "answer": "Chris Waddle",
+    "explanation": "He hit his high over the bar. Pearce, Waddle and Gareth Southgate later made fun of it in a pizza advert.",
+    "hint": "He was a winger with a famous mullet.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-031",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "Stuart Pearce scored a penalty at Euro 96 and roared at the crowd, six years after missing one. Who were England playing?",
+    "options": [
+      "Spain",
+      "Scotland",
+      "Germany",
+      "Netherlands"
+    ],
+    "answer": "Spain",
+    "explanation": "It was the quarter-final, and England won the shoot-out 4-2. It was their first ever shoot-out win.",
+    "hint": "They won Euro 2024 against England.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-032",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 6,
+    "question": "What did singer Diana Ross do at the opening ceremony of the 1994 World Cup?",
+    "options": [
+      "Forgot the words to her song",
+      "Scored from halfway",
+      "Fell off the stage",
+      "Missed a penalty from close up"
+    ],
+    "answer": "Missed a penalty from close up",
+    "explanation": "The goal was meant to split in two when she scored. It fell apart anyway.",
+    "hint": "It involved a ball and a goal.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-033",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "Which 18-year-old scored four goals for England at Euro 2004?",
+    "options": [
+      "Joe Cole",
+      "Aaron Lennon",
+      "Wayne Rooney",
+      "Theo Walcott"
+    ],
+    "answer": "Wayne Rooney",
+    "explanation": "He broke a bone in his foot in the quarter-final against Portugal, and England went out without him.",
+    "hint": "He played for Everton then.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-034",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "Who volleyed England's winner against Belgium in the last minute of extra time at the 1990 World Cup?",
+    "options": [
+      "Mark Wright",
+      "David Platt",
+      "John Barnes",
+      "Gary Lineker"
+    ],
+    "answer": "David Platt",
+    "explanation": "Paul Gascoigne floated the free kick over, and he hit it as he spun round. He'd come on as a substitute.",
+    "hint": "He was an Aston Villa midfielder.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-035",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "David Beckham's stoppage-time free kick in October 2001 took England to the World Cup. Who were they playing?",
+    "options": [
+      "Finland",
+      "Germany",
+      "Albania",
+      "Greece"
+    ],
+    "answer": "Greece",
+    "explanation": "It was at Old Trafford and finished 2-2. He'd run almost non-stop all match.",
+    "hint": "They won the Euros three years later.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-036",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 6,
+    "question": "Which goalkeeper, called a 'clown' by Brian Clough, stopped England from reaching the 1974 World Cup?",
+    "options": [
+      "Dino Zoff",
+      "Ivo Viktor",
+      "Sepp Maier",
+      "Jan Tomaszewski"
+    ],
+    "answer": "Jan Tomaszewski",
+    "explanation": "Poland drew 1-1 at Wembley in October 1973, though England had about 35 shots.",
+    "hint": "He played for Poland.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-037",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 6,
+    "question": "Which England winger won the Golden Boot and was best player at the Women's Euros in 2022?",
+    "options": [
+      "Beth Mead",
+      "Chloe Kelly",
+      "Nikita Parris",
+      "Lauren Hemp"
+    ],
+    "answer": "Beth Mead",
+    "explanation": "She scored six goals. She'd been left out of the Olympic squad the year before.",
+    "hint": "She played for Arsenal.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-038",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 6,
+    "question": "Who is the England women's team's record scorer, with 52 goals?",
+    "options": [
+      "Ellen White",
+      "Kelly Smith",
+      "Beth Mead",
+      "Fara Williams"
+    ],
+    "answer": "Ellen White",
+    "explanation": "She celebrated by making goggles with her fingers. She retired after winning Euro 2022.",
+    "hint": "She played for Manchester City and made 'goggles' with her hands.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-039",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 6,
+    "question": "What did Kelly Smith do after scoring for England against Japan at the 2007 World Cup?",
+    "options": [
+      "Did three cartwheels",
+      "Ran out of the stadium",
+      "Took off her boot and kissed it",
+      "Hugged the referee"
+    ],
+    "answer": "Took off her boot and kissed it",
+    "explanation": "She scored again and took both boots off. She's often called England's best ever woman player.",
+    "hint": "It involved something she was wearing.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l6-040",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 6,
+    "question": "Which Asian team came back to beat Germany 2-1 in the group stage of the 2022 World Cup?",
+    "options": [
+      "Australia",
+      "Iran",
+      "Japan",
+      "Qatar"
+    ],
+    "answer": "Japan",
+    "explanation": "They beat Spain 2-1 as well, and won the group. Their fans tidied up the stadium after matches.",
+    "hint": "Their fans are famous for tidying up.",
+    "checkBy": null
   }
 ]

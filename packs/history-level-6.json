@@ -338,5 +338,345 @@
     "explanation": "Communist East Germany built it to stop people escaping to the West.",
     "hint": "It's named after the city.",
     "checkBy": null
+  },
+  {
+    "id": "history-l6-021",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 6,
+    "question": "What did the Vikings do in 793 that shocked Christian Europe?",
+    "options": [
+      "They captured the king of France",
+      "They raided the monastery at Lindisfarne",
+      "They burned down the city of Rome",
+      "They sailed all the way to America"
+    ],
+    "answer": "They raided the monastery at Lindisfarne",
+    "explanation": "It's an island off Northumberland. Monks were killed and treasures taken.",
+    "hint": "It happened on a holy island in the north-east.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-022",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 6,
+    "question": "Which Viking king ruled England, Denmark and Norway in the 1020s and 1030s?",
+    "options": [
+      "Harald Hardrada",
+      "Cnut",
+      "Alfred",
+      "Ragnar"
+    ],
+    "answer": "Cnut",
+    "explanation": "The story says he told the sea to stop, to show that even a king couldn't control it.",
+    "hint": "He's famous for getting his feet wet.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-023",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 6,
+    "question": "Which weapon helped the English to beat bigger French armies at Crécy and Agincourt?",
+    "options": [
+      "The longbow",
+      "The musket",
+      "The cannon",
+      "The catapult"
+    ],
+    "answer": "The longbow",
+    "explanation": "A good archer could shoot ten or more arrows a minute. It took years of practice.",
+    "hint": "You needed strong arms and years of practice.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-024",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 6,
+    "question": "What was the 'Silk Road'?",
+    "options": [
+      "A street of shops in London",
+      "A road paved with cloth",
+      "Trade routes linking China with Europe",
+      "A river in India"
+    ],
+    "answer": "Trade routes linking China with Europe",
+    "explanation": "Spices, paper, ideas and diseases travelled along it as well as silk.",
+    "hint": "It was thousands of miles long.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-025",
+    "subject": "history",
+    "topic": "renaissance",
+    "level": 6,
+    "question": "What did Nicolaus Copernicus say in 1543 that upset many people?",
+    "options": [
+      "The Earth goes round the Sun",
+      "The stars are holes in the sky",
+      "The Moon is made of gas",
+      "The Earth is flat"
+    ],
+    "answer": "The Earth goes round the Sun",
+    "explanation": "Most people thought that everything went round the Earth. Galileo later got into trouble for agreeing.",
+    "hint": "It's about what is in the middle.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-026",
+    "subject": "history",
+    "topic": "renaissance",
+    "level": 6,
+    "question": "Who painted the ceiling of the Sistine Chapel in Rome?",
+    "options": [
+      "Leonardo da Vinci",
+      "Raphael",
+      "Vincent van Gogh",
+      "Michelangelo"
+    ],
+    "answer": "Michelangelo",
+    "explanation": "It took him about four years, working on a high platform. He saw himself as a sculptor, not a painter.",
+    "hint": "He also carved the statue of David.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-027",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 6,
+    "question": "Why did Mary I marry Philip of Spain, though many people in England were against it?",
+    "options": [
+      "She wanted a Catholic heir",
+      "She wanted to live in Spain",
+      "Parliament made her",
+      "She'd lost a war to him"
+    ],
+    "answer": "She wanted a Catholic heir",
+    "explanation": "A revolt led by Thomas Wyatt tried to stop the marriage. The couple never had a child.",
+    "hint": "Think about her religion and who would rule next.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-028",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 6,
+    "question": "Who was the first European to sail from Europe to India, arriving in 1498?",
+    "options": [
+      "Francis Drake",
+      "Marco Polo",
+      "Christopher Columbus",
+      "Vasco da Gama"
+    ],
+    "answer": "Vasco da Gama",
+    "explanation": "He was from Portugal and went round the bottom of Africa. Columbus had been looking for India too.",
+    "hint": "He was Portuguese.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-029",
+    "subject": "history",
+    "topic": "empire",
+    "level": 6,
+    "question": "Which two empires did Spanish conquerors destroy in the Americas in the 1500s?",
+    "options": [
+      "The Romans and the Greeks",
+      "The Ottomans and the Mughals",
+      "The Aztecs and the Incas",
+      "The Zulus and the Mongols"
+    ],
+    "answer": "The Aztecs and the Incas",
+    "explanation": "Cortés took Mexico and Pizarro took Peru. European diseases such as smallpox killed huge numbers.",
+    "hint": "They were in Mexico and Peru.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-030",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 6,
+    "question": "What did Isaac Newton publish in 1687 that changed science?",
+    "options": [
+      "The theory of evolution",
+      "The first map of the world",
+      "The first periodic table",
+      "His laws of motion and gravity"
+    ],
+    "answer": "His laws of motion and gravity",
+    "explanation": "The book is called the Principia for short. The story that an apple made him think of gravity came from Newton himself.",
+    "hint": "An apple comes into the story.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-031",
+    "subject": "history",
+    "topic": "france",
+    "level": 6,
+    "question": "What was the guillotine used for in the French Revolution?",
+    "options": [
+      "Printing posters",
+      "Cutting off heads",
+      "Firing cannonballs",
+      "Baking bread"
+    ],
+    "answer": "Cutting off heads",
+    "explanation": "King Louis XVI and Queen Marie Antoinette both died this way in 1793. It was meant to be quick.",
+    "hint": "Louis XVI and Marie Antoinette found out.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-032",
+    "subject": "history",
+    "topic": "napoleon",
+    "level": 6,
+    "question": "Why did Napoleon's invasion of Russia in 1812 go so badly?",
+    "options": [
+      "His army ran out of food and froze",
+      "His ships were sunk",
+      "He got lost in the desert",
+      "His soldiers refused to go"
+    ],
+    "answer": "His army ran out of food and froze",
+    "explanation": "Hundreds of thousands went in, and only a small part came back. The Russians burned crops as they fell back.",
+    "hint": "Think about the Russian winter.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-033",
+    "subject": "history",
+    "topic": "industry",
+    "level": 6,
+    "question": "What did children under ten and all women stop doing in Britain after an 1842 law?",
+    "options": [
+      "Working in shops",
+      "Going to school on Saturdays",
+      "Working underground in mines",
+      "Cleaning chimneys"
+    ],
+    "answer": "Working underground in mines",
+    "explanation": "A report had shocked people with drawings of children pulling coal carts.",
+    "hint": "It was dark and dangerous work.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-034",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 6,
+    "question": "What did Joseph Lister start using in the 1860s to make surgery safer?",
+    "options": [
+      "Acid to kill germs",
+      "Gas to put people to sleep",
+      "Ice to stop bleeding",
+      "X-rays to see bones"
+    ],
+    "answer": "Acid to kill germs",
+    "explanation": "He had read Louis Pasteur's work on germs. Far fewer of his patients died of infected wounds.",
+    "hint": "He'd been reading about germs.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-035",
+    "subject": "history",
+    "topic": "medicine",
+    "level": 6,
+    "question": "Who was the Jamaican nurse who set up the 'British Hotel' to help soldiers in the Crimean War?",
+    "options": [
+      "Florence Nightingale",
+      "Mary Seacole",
+      "Edith Cavell",
+      "Elizabeth Fry"
+    ],
+    "answer": "Mary Seacole",
+    "explanation": "The British government had turned down her offer to help, so she paid her own way.",
+    "hint": "She isn't as famous as Florence Nightingale.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-036",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 6,
+    "question": "What was Germany's U-boat campaign trying to do to Britain?",
+    "options": [
+      "Block the River Thames",
+      "Bomb London",
+      "Land soldiers in Scotland",
+      "Starve it by sinking supply ships"
+    ],
+    "answer": "Starve it by sinking supply ships",
+    "explanation": "Britain bought much of its food from abroad. Ships began to travel in groups called convoys to stay safe.",
+    "hint": "Britain is an island that buys a lot of its food.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-037",
+    "subject": "history",
+    "topic": "russia",
+    "level": 6,
+    "question": "What happened to Tsar Nicholas II and his family in July 1918?",
+    "options": [
+      "They died in a shipwreck",
+      "They were shot by Bolsheviks",
+      "They won back the throne",
+      "They moved to London"
+    ],
+    "answer": "They were shot by Bolsheviks",
+    "explanation": "For years people claimed to be his daughter Anastasia. DNA tests showed that the whole family had died.",
+    "hint": "There was a legend that one daughter, Anastasia, got away.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-038",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 6,
+    "question": "What did Japan attack on 7 December 1941, which brought the USA into the war?",
+    "options": [
+      "Singapore",
+      "Sydney",
+      "Pearl Harbor",
+      "New York"
+    ],
+    "answer": "Pearl Harbor",
+    "explanation": "It was a US naval base in Hawaii. More than 2,400 Americans were killed.",
+    "hint": "It's a naval base in Hawaii.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-039",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 6,
+    "question": "Which two Japanese cities were hit by atomic bombs in August 1945?",
+    "options": [
+      "Kyoto and Kobe",
+      "Sapporo and Nagoya",
+      "Hiroshima and Nagasaki",
+      "Tokyo and Osaka"
+    ],
+    "answer": "Hiroshima and Nagasaki",
+    "explanation": "Japan surrendered days later. They're still the only times nuclear weapons have been used in war.",
+    "hint": "One begins with H and the other with N.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l6-040",
+    "subject": "history",
+    "topic": "cold-war",
+    "level": 6,
+    "question": "What was the 'space race' of the 1950s and 1960s?",
+    "options": [
+      "The USA and Soviet Union competing in space",
+      "Britain and France building satellites",
+      "A film about rockets",
+      "A contest to find new planets"
+    ],
+    "answer": "The USA and Soviet Union competing in space",
+    "explanation": "The Soviets put the first person in space in 1961, and the Americans landed on the Moon in 1969.",
+    "hint": "The two sides in the Cold War were in it.",
+    "checkBy": null
   }
 ]

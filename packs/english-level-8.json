@@ -338,5 +338,345 @@
     "explanation": "Whoever holds it is allowed to speak. When it's smashed, all order on the island has gone.",
     "hint": "Boys may only speak when they're holding it.",
     "checkBy": null
+  },
+  {
+    "id": "english-l8-021",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 8,
+    "question": "Which sentence says clearly who was walking home?",
+    "options": [
+      "Walking home, I saw a fox.",
+      "Walking home, a fox appeared.",
+      "Walking home, my phone rang.",
+      "Walking home, the rain started."
+    ],
+    "answer": "Walking home, I saw a fox.",
+    "explanation": "The person doing the walking has to come straight after the comma. The others make a fox, rain or a phone walk.",
+    "hint": "Who or what comes right after the comma?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-022",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 8,
+    "question": "'The team have put on their coats.' Why can 'have' be right in British English?",
+    "options": [
+      "It's in the future tense",
+      "'Has' is only for questions",
+      "'Team' has an 's' missing",
+      "It treats the team as separate people"
+    ],
+    "answer": "It treats the team as separate people",
+    "explanation": "'The team has won' sees them as one thing. British English lets you choose, but American English mostly uses 'has'.",
+    "hint": "Think about how many coats there are.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-023",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 8,
+    "question": "Which sentence uses 'comprise' in the traditional way?",
+    "options": [
+      "The set is comprising of ten.",
+      "The set comprises of ten books.",
+      "The set comprises ten books.",
+      "Ten books comprise of the set."
+    ],
+    "answer": "The set comprises ten books.",
+    "explanation": "'Comprise' means 'is made up of', so careful writers leave out the 'of'.",
+    "hint": "The word already has 'of' in its meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-024",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 8,
+    "question": "'It was Mia who broke it.' How is this different from 'Mia broke it'?",
+    "options": [
+      "It says that Mia is sorry",
+      "It puts more stress on Mia",
+      "It means Mia had help",
+      "It happened longer ago"
+    ],
+    "answer": "It puts more stress on Mia",
+    "explanation": "The facts are the same. Splitting the sentence like this makes one part stand out.",
+    "hint": "Say it out loud. Which word is strongest?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-025",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 8,
+    "question": "A newspaper prints: 'We was [sic] robbed.' What does '[sic]' tell you?",
+    "options": [
+      "The mistake was in the original",
+      "It was said as a joke",
+      "Some words have been left out",
+      "The speaker was feeling ill"
+    ],
+    "answer": "The mistake was in the original",
+    "explanation": "It's Latin for 'thus'. The paper is saying that it copied the words exactly.",
+    "hint": "The paper doesn't want to be blamed for 'was'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-026",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "A 'gregarious' person likes what?",
+    "options": [
+      "Being left alone",
+      "Tidying up",
+      "Arguing about money",
+      "Being with other people"
+    ],
+    "answer": "Being with other people",
+    "explanation": "It comes from the Latin word for a flock or herd.",
+    "hint": "They'd enjoy a big party.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-027",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "Which of these is the most 'ostentatious'?",
+    "options": [
+      "A gold-plated car",
+      "A quiet walk",
+      "A packed lunch",
+      "A plain grey jumper"
+    ],
+    "answer": "A gold-plated car",
+    "explanation": "It means showing off how rich or important you are.",
+    "hint": "Somebody wants you to notice it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-028",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "You feel 'lethargic' after lunch. What do you feel like doing?",
+    "options": [
+      "Nothing much",
+      "Shouting at someone",
+      "Running around",
+      "Eating again"
+    ],
+    "answer": "Nothing much",
+    "explanation": "It means tired and without energy. The noun is 'lethargy'.",
+    "hint": "You'd probably slump on the sofa.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-029",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "A medicine 'alleviates' pain. What does it do?",
+    "options": [
+      "Moves it somewhere else",
+      "Makes it less bad",
+      "Finds out its cause",
+      "Makes it much worse"
+    ],
+    "answer": "Makes it less bad",
+    "explanation": "It doesn't have to cure the problem, only ease it. The opposite is 'aggravate'.",
+    "hint": "It's why you'd take it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-030",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "'Ominous' clouds gather. What do they suggest?",
+    "options": [
+      "It's nearly morning",
+      "The weather will stay fine",
+      "Nobody is watching",
+      "Something bad is coming"
+    ],
+    "answer": "Something bad is coming",
+    "explanation": "The word is linked to 'omen', a sign of what's to come.",
+    "hint": "Look for the word 'omen' inside it.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-031",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "What does the root 'circum' mean in 'circumference' and 'circumnavigate'?",
+    "options": [
+      "Across",
+      "Before",
+      "Between",
+      "Around"
+    ],
+    "answer": "Around",
+    "explanation": "The circumference goes around a circle. To circumnavigate the world is to sail around it.",
+    "hint": "What does a circumference do to a circle?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-032",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 8,
+    "question": "'What do we need? We need a new park.' What is asking a question and then answering it yourself called?",
+    "options": [
+      "Litotes",
+      "Alliteration",
+      "Hyperbole",
+      "Hypophora"
+    ],
+    "answer": "Hypophora",
+    "explanation": "A rhetorical question is left unanswered. This one lets a speaker answer what people are thinking.",
+    "hint": "It starts like 'hypothesis'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-033",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 8,
+    "question": "'... government of the people, by the people, for the people.' What is repeating the same ending called?",
+    "options": [
+      "Assonance",
+      "Epistrophe",
+      "Oxymoron",
+      "Anaphora"
+    ],
+    "answer": "Epistrophe",
+    "explanation": "These words are from Lincoln's Gettysburg Address. Anaphora repeats the start instead.",
+    "hint": "It's the opposite of anaphora.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-034",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 8,
+    "question": "What is odd about the word 'sleepless' in 'I had a sleepless night'?",
+    "options": [
+      "It really describes the person",
+      "It means the opposite",
+      "It's in the wrong tense",
+      "It should be a noun"
+    ],
+    "answer": "It really describes the person",
+    "explanation": "A night can't sleep or stay awake. Moving a describing word like this is called a transferred epithet.",
+    "hint": "Who didn't sleep?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-035",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 8,
+    "question": "What is a 'dramatic monologue' in poetry?",
+    "options": [
+      "Two characters having an argument",
+      "The writer talking about a real event",
+      "One character speaking to a silent listener",
+      "A poem acted out by a whole class"
+    ],
+    "answer": "One character speaking to a silent listener",
+    "explanation": "Robert Browning was famous for them. You learn about the speaker from what they let slip.",
+    "hint": "'Mono' means one.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-036",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 8,
+    "question": "Which pair of words is a half-rhyme, not a full one?",
+    "options": [
+      "Stone and bone",
+      "Moon and June",
+      "Shape and keep",
+      "Night and light"
+    ],
+    "answer": "Shape and keep",
+    "explanation": "The ending sound matches but the vowel doesn't. Poets use it when a full rhyme would sound too neat.",
+    "hint": "Which pair doesn't quite sound right?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-037",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 8,
+    "question": "Who wrote The Charge of the Light Brigade, with the line 'Into the valley of Death rode the six hundred'?",
+    "options": [
+      "Alfred, Lord Tennyson",
+      "William Wordsworth",
+      "Wilfred Owen",
+      "Robert Browning"
+    ],
+    "answer": "Alfred, Lord Tennyson",
+    "explanation": "He was Poet Laureate, and wrote it in 1854 after reading about the battle in a newspaper.",
+    "hint": "He was a lord, and Queen Victoria's Poet Laureate.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-038",
+    "subject": "english",
+    "topic": "literature",
+    "level": 8,
+    "question": "In Frankenstein, what does the Creature ask Victor to make for him?",
+    "options": [
+      "A new face",
+      "A house in the mountains",
+      "A female companion",
+      "A suit of armour"
+    ],
+    "answer": "A female companion",
+    "explanation": "He's lonely, as everyone runs from him. Victor starts the work but then destroys it.",
+    "hint": "The Creature is very lonely.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-039",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 8,
+    "question": "Macbeth is safe until Birnam Wood comes to his castle. How does the wood 'move'?",
+    "options": [
+      "A flood washes it there",
+      "The witches use magic",
+      "Soldiers carry its branches",
+      "An earthquake shifts the trees"
+    ],
+    "answer": "Soldiers carry its branches",
+    "explanation": "Malcolm tells each man to cut a branch, to hide how many of them there are.",
+    "hint": "The attackers want to hide.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l8-040",
+    "subject": "english",
+    "topic": "literature",
+    "level": 8,
+    "question": "In Jane Eyre, what is Mr Rochester hiding in the attic?",
+    "options": [
+      "His wife",
+      "A pile of gold",
+      "A stolen painting",
+      "His brother's body"
+    ],
+    "answer": "His wife",
+    "explanation": "Jane only finds out on the day of her own wedding to him. Charlotte Brontë wrote the book in 1847.",
+    "hint": "It stops Jane's wedding.",
+    "checkBy": null
   }
 ]

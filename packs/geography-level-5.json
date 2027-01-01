@@ -338,5 +338,345 @@
     "explanation": "It's in Egypt and joins the Mediterranean and the Red Sea. It opened in 1869.",
     "hint": "It's in Egypt.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l5-021",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 5,
+    "question": "Lines of longitude all meet at two places. Where?",
+    "options": [
+      "The North and South Poles",
+      "The Equator and the tropics",
+      "The Atlantic and the Pacific",
+      "London and Sydney"
+    ],
+    "answer": "The North and South Poles",
+    "explanation": "Lines of latitude never meet, which is why they're called parallels.",
+    "hint": "Think of the segments of an orange.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-022",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 5,
+    "question": "In a six-figure grid reference, which do you read first?",
+    "options": [
+      "The scale",
+      "How far across (east)",
+      "How far up (north)",
+      "The height"
+    ],
+    "answer": "How far across (east)",
+    "explanation": "The first three figures go across and the last three go up. People say 'along the corridor, then up the stairs'.",
+    "hint": "'Along the corridor and up the stairs.'",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-023",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 5,
+    "question": "Which city is the largest in Brazil?",
+    "options": [
+      "São Paulo",
+      "Brasília",
+      "Salvador",
+      "Rio de Janeiro"
+    ],
+    "answer": "São Paulo",
+    "explanation": "Over 11 million people live in the city itself. Brasília is the capital, which was built in the 1950s.",
+    "hint": "It isn't the capital, or the city with the famous carnival.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-024",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 5,
+    "question": "Which mountain range separates France from Spain?",
+    "options": [
+      "The Andes",
+      "The Pyrenees",
+      "The Urals",
+      "The Alps"
+    ],
+    "answer": "The Pyrenees",
+    "explanation": "The tiny country of Andorra is high up in the middle of them.",
+    "hint": "Andorra is in the middle of it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-025",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 5,
+    "question": "What is the highest mountain in Africa?",
+    "options": [
+      "Kilimanjaro",
+      "Everest",
+      "Table Mountain",
+      "Mont Blanc"
+    ],
+    "answer": "Kilimanjaro",
+    "explanation": "It's a volcano in Tanzania. There's ice at the top, even though it's close to the Equator.",
+    "hint": "It's in Tanzania.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-026",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 5,
+    "question": "Which four countries are in the United Kingdom?",
+    "options": [
+      "England, Wales, Jersey and Scotland",
+      "England, Scotland, Wales and Northern Ireland",
+      "England, Scotland, Wales and Ireland",
+      "England, Scotland, Ireland and the Isle of Man"
+    ],
+    "answer": "England, Scotland, Wales and Northern Ireland",
+    "explanation": "Great Britain is the big island with only three of them on it. The Republic of Ireland is a separate country.",
+    "hint": "Be careful with the last one.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-027",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 5,
+    "question": "What does a river do most of as it slows down near its mouth?",
+    "options": [
+      "Cuts deep into its bed",
+      "Flows back uphill",
+      "Drops what it's carrying",
+      "Freezes"
+    ],
+    "answer": "Drops what it's carrying",
+    "explanation": "This is called deposition. Slow water hasn't the energy to carry mud and sand.",
+    "hint": "Slow water has less energy.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-028",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 5,
+    "question": "What is the line of high land between two river basins called?",
+    "options": [
+      "A spit",
+      "A floodplain",
+      "A watershed",
+      "A delta"
+    ],
+    "answer": "A watershed",
+    "explanation": "Rain that falls on one side flows to one river, and rain on the other side flows to another.",
+    "hint": "'Shed' is an old word for 'divide'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-029",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 5,
+    "question": "What is a bay?",
+    "options": [
+      "A tall pillar of rock in the sea",
+      "A curved inlet where softer rock has worn away",
+      "A tunnel through a cliff",
+      "A strip of sand out to sea"
+    ],
+    "answer": "A curved inlet where softer rock has worn away",
+    "explanation": "The harder rock on each side is left sticking out as headlands.",
+    "hint": "It's between two headlands.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-030",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 5,
+    "question": "The Moon is the main cause of which change at the coast?",
+    "options": [
+      "The colour of the sand",
+      "The wind",
+      "The waves",
+      "The tides"
+    ],
+    "answer": "The tides",
+    "explanation": "Its gravity pulls on the sea. Most places get two high tides about every 25 hours.",
+    "hint": "It happens roughly twice a day.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-031",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 5,
+    "question": "Which scale goes from 1 to 5 to show how strong a hurricane is?",
+    "options": [
+      "The pH scale",
+      "The Mohs scale",
+      "The Richter scale",
+      "The Saffir-Simpson scale"
+    ],
+    "answer": "The Saffir-Simpson scale",
+    "explanation": "Category 5 is the worst, with winds of over 250 km/h.",
+    "hint": "It has a double-barrelled name.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-032",
+    "subject": "geography",
+    "topic": "hazards",
+    "level": 5,
+    "question": "In 2010 an Icelandic volcano stopped flights across Europe. Why?",
+    "options": [
+      "Its ash could have damaged plane engines",
+      "Its noise stopped pilots hearing",
+      "Its heat had melted the runways",
+      "Its lava had reached the coast of Britain"
+    ],
+    "answer": "Its ash could have damaged plane engines",
+    "explanation": "It's called Eyjafjallajökull. Over 100,000 flights were cancelled.",
+    "hint": "Something in the air was dangerous.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-033",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 5,
+    "question": "What sort of weather does a 'cold front' usually bring as it passes?",
+    "options": [
+      "Clear skies, then a heatwave",
+      "Heavy rain, then cooler air",
+      "Snow, then warmer air",
+      "Weeks of thick fog"
+    ],
+    "answer": "Heavy rain, then cooler air",
+    "explanation": "Cold air pushes under warm air and forces it up fast, which makes tall clouds.",
+    "hint": "It's blue with triangles on a weather map.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-034",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 5,
+    "question": "What is the difference between the Arctic and Antarctica?",
+    "options": [
+      "There isn't any difference",
+      "Antarctica is in the north",
+      "The Arctic is the one with penguins",
+      "The Arctic is mostly sea, and Antarctica is land"
+    ],
+    "answer": "The Arctic is mostly sea, and Antarctica is land",
+    "explanation": "Polar bears live in the Arctic and penguins live in the south, so they never meet.",
+    "hint": "What is under the ice?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-035",
+    "subject": "geography",
+    "topic": "ecosystems",
+    "level": 5,
+    "question": "Which biome is cold and flat, has no trees and is found around the Arctic?",
+    "options": [
+      "Tundra",
+      "Taiga",
+      "Desert scrub",
+      "Savanna"
+    ],
+    "answer": "Tundra",
+    "explanation": "The ground below the surface stays frozen, so tree roots can't go down far.",
+    "hint": "It's further north than the forests.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-036",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 5,
+    "question": "Where is the largest ice sheet in the world?",
+    "options": [
+      "Antarctica",
+      "Canada",
+      "Iceland",
+      "Greenland"
+    ],
+    "answer": "Antarctica",
+    "explanation": "It holds most of the fresh water on Earth, and it's nearly 5 km thick in places.",
+    "hint": "Penguins live at its edges.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-037",
+    "subject": "geography",
+    "topic": "population",
+    "level": 5,
+    "question": "What does 'infant mortality' measure?",
+    "options": [
+      "How many babies die before they're one",
+      "How long people live",
+      "How many children go to school",
+      "How many babies are born"
+    ],
+    "answer": "How many babies die before they're one",
+    "explanation": "It's usually counted for every 1,000 births. It falls as health care and clean water improve.",
+    "hint": "'Mortality' is to do with death.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-038",
+    "subject": "geography",
+    "topic": "settlement",
+    "level": 5,
+    "question": "What is a 'shanty town'?",
+    "options": [
+      "A holiday resort",
+      "A town with no cars",
+      "A village on a mountain",
+      "A poor area of homemade houses"
+    ],
+    "answer": "A poor area of homemade houses",
+    "explanation": "In Brazil they're called favelas. Many don't have proper water or sewage pipes.",
+    "hint": "In Brazil they're called favelas.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-039",
+    "subject": "geography",
+    "topic": "resources",
+    "level": 5,
+    "question": "What is 'hydroelectric power' made from?",
+    "options": [
+      "Burning wood",
+      "Moving water",
+      "Hot rocks",
+      "Wind"
+    ],
+    "answer": "Moving water",
+    "explanation": "A dam holds back a river, and the water spins turbines as it rushes through.",
+    "hint": "'Hydro' comes from the Greek for water.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l5-040",
+    "subject": "geography",
+    "topic": "development",
+    "level": 5,
+    "question": "Why do some countries try not to rely on selling just one crop, such as coffee?",
+    "options": [
+      "If its price falls, they lose a lot of money",
+      "Coffee is bad for the soil everywhere",
+      "People get bored of it",
+      "They aren't allowed to"
+    ],
+    "answer": "If its price falls, they lose a lot of money",
+    "explanation": "Prices can change suddenly. One disease or drought can ruin everything too.",
+    "hint": "Don't put all your eggs in one basket.",
+    "checkBy": null
   }
 ]

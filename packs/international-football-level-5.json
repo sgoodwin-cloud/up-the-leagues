@@ -338,5 +338,345 @@
     "explanation": "They've won it seven times, including three in a row from 2006 to 2010.",
     "hint": "Mohamed Salah plays for them.",
     "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l5-021",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Pelé won his first World Cup at 17, in 1958. Which country hosted it?",
+    "options": [
+      "Sweden",
+      "France",
+      "Switzerland",
+      "Mexico"
+    ],
+    "answer": "Sweden",
+    "explanation": "He scored twice in the final, when Brazil beat the hosts 5-2.",
+    "hint": "The home team played in yellow too, so Brazil had to wear blue.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-022",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 5,
+    "question": "Where do Northern Ireland's men play their home matches?",
+    "options": [
+      "Hampden Park, Glasgow",
+      "Ravenhill, Derry",
+      "Windsor Park, Belfast",
+      "Croke Park, Dublin"
+    ],
+    "answer": "Windsor Park, Belfast",
+    "explanation": "It's also the home of the club Linfield. George Best played for his country there.",
+    "hint": "It shares its name with a royal castle.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-023",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "How many players can a country take to a men's World Cup now?",
+    "options": [
+      "30",
+      "11",
+      "20",
+      "26"
+    ],
+    "answer": "26",
+    "explanation": "It was 23 until 2022. It went up because the tournament had been moved and Covid was still about.",
+    "hint": "It used to be 23.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-024",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 5,
+    "question": "Who scored an overhead kick against Denmark in November 2025 as Scotland reached the World Cup?",
+    "options": [
+      "Lyndon Dykes",
+      "John McGinn",
+      "Scott McTominay",
+      "Andy Robertson"
+    ],
+    "answer": "Scott McTominay",
+    "explanation": "It came after three minutes at Hampden Park. Scotland won 4-2 with two goals in stoppage time.",
+    "hint": "He plays for Napoli.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-025",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 5,
+    "question": "Which Wales striker fooled three Belgium defenders with one turn at Euro 2016, then scored?",
+    "options": [
+      "Hal Robson-Kanu",
+      "Sam Vokes",
+      "Gareth Bale",
+      "Aaron Ramsey"
+    ],
+    "answer": "Hal Robson-Kanu",
+    "explanation": "He didn't even have a club at the time. Wales won the quarter-final 3-1.",
+    "hint": "He has a double-barrelled name.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-026",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 5,
+    "question": "Who put England ahead after just two minutes of the Euro 2020 final against Italy?",
+    "options": [
+      "Luke Shaw",
+      "Kieran Trippier",
+      "Raheem Sterling",
+      "Harry Kane"
+    ],
+    "answer": "Luke Shaw",
+    "explanation": "It was his first goal for England, and the fastest ever in a Euros final. Italy came back to win on penalties.",
+    "hint": "He was a Manchester United left-back.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-027",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 5,
+    "question": "Who captained England at the 2023 Women's World Cup, as Leah Williamson was injured?",
+    "options": [
+      "Lucy Bronze",
+      "Millie Bright",
+      "Keira Walsh",
+      "Steph Houghton"
+    ],
+    "answer": "Millie Bright",
+    "explanation": "She's a Chelsea centre-back who grew up around horses in Derbyshire.",
+    "hint": "She played for Chelsea.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-028",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 5,
+    "question": "Which country hosted the Women's Euros in 2025?",
+    "options": [
+      "Sweden",
+      "France",
+      "Germany",
+      "Switzerland"
+    ],
+    "answer": "Switzerland",
+    "explanation": "The final was in Basel. England were behind in all three of their knockout matches, but still won it.",
+    "hint": "It's famous for mountains and chocolate.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-029",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 5,
+    "question": "Which two countries hosted the 2023 Women's World Cup together?",
+    "options": [
+      "Norway and Sweden",
+      "USA and Canada",
+      "Australia and New Zealand",
+      "Japan and South Korea"
+    ],
+    "answer": "Australia and New Zealand",
+    "explanation": "It was the first one with 32 teams, and the first to be held in two countries.",
+    "hint": "Matches were on in the morning in the UK.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-030",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Whose long free kick floated over David Seaman to knock England out of the 2002 World Cup?",
+    "options": [
+      "Rivaldo's",
+      "Cafu's",
+      "Ronaldinho's",
+      "Roberto Carlos's"
+    ],
+    "answer": "Ronaldinho's",
+    "explanation": "People still argue about whether he meant it. He was sent off a few minutes later.",
+    "hint": "He's Brazilian and known for his smile.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-031",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Which 18-year-old ran from near halfway to score for England against Argentina in 1998?",
+    "options": [
+      "David Beckham",
+      "Wayne Rooney",
+      "Joe Cole",
+      "Michael Owen"
+    ],
+    "answer": "Michael Owen",
+    "explanation": "England drew 2-2 and lost on penalties. He won the Ballon d'Or three years later.",
+    "hint": "He played for Liverpool then.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-032",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 5,
+    "question": "At which tournament did England beat the Netherlands 4-1, with two goals each for Shearer and Sheringham?",
+    "options": [
+      "The 1990 World Cup",
+      "Euro 2004",
+      "Euro 96",
+      "The 1998 World Cup"
+    ],
+    "answer": "Euro 96",
+    "explanation": "The one Dutch goal knocked Scotland out, because it put the Netherlands above them on goals scored.",
+    "hint": "It was played in England.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-033",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 5,
+    "question": "Why do people still argue about Geoff Hurst's second goal in the 1966 World Cup final?",
+    "options": [
+      "The ball may not have crossed the line",
+      "He may have been offside",
+      "He may have used his hand",
+      "The match may have been over"
+    ],
+    "answer": "The ball may not have crossed the line",
+    "explanation": "It hit the bar and bounced down. The linesman, from Azerbaijan in the Soviet Union, said it was in.",
+    "hint": "Today, goal-line technology would settle it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-034",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 5,
+    "question": "Who scored both England goals in the 1966 World Cup semi-final against Portugal?",
+    "options": [
+      "Bobby Charlton",
+      "Geoff Hurst",
+      "Martin Peters",
+      "Roger Hunt"
+    ],
+    "answer": "Bobby Charlton",
+    "explanation": "He played for Manchester United and had one of the hardest shots in the world.",
+    "hint": "His brother was in the team too.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-035",
+    "subject": "international-football",
+    "topic": "shocks",
+    "level": 5,
+    "question": "Which country knocked Italy out of the play-offs for the 2022 World Cup with a stoppage-time goal?",
+    "options": [
+      "North Macedonia",
+      "Albania",
+      "Iceland",
+      "Georgia"
+    ],
+    "answer": "North Macedonia",
+    "explanation": "Italy had won the Euros only eight months before. It was the second World Cup in a row that they'd missed.",
+    "hint": "Its capital is Skopje.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-036",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 5,
+    "question": "Which country won the Africa Cup of Nations for the first time in February 2022, with a Sadio Mané penalty?",
+    "options": [
+      "Mali",
+      "Burkina Faso",
+      "Senegal",
+      "Guinea"
+    ],
+    "answer": "Senegal",
+    "explanation": "They beat Mohamed Salah's Egypt in the shoot-out.",
+    "hint": "Its capital is Dakar.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-037",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 5,
+    "question": "Which hosts won the 2023 Africa Cup of Nations, after sacking their manager halfway through it?",
+    "options": [
+      "Cameroon",
+      "Ivory Coast",
+      "Ghana",
+      "Morocco"
+    ],
+    "answer": "Ivory Coast",
+    "explanation": "They only just got out of their group. Sébastien Haller, who had recovered from cancer, scored the winner.",
+    "hint": "Didier Drogba played for them.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-038",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 5,
+    "question": "Which England centre-back scored with his head in the 2018 World Cup quarter-final and is nicknamed 'Slabhead'?",
+    "options": [
+      "Harry Maguire",
+      "Kyle Walker",
+      "John Stones",
+      "Gary Cahill"
+    ],
+    "answer": "Harry Maguire",
+    "explanation": "Team-mate Jamie Vardy gave him the name. He'd been to Euro 2016 as a fan.",
+    "hint": "He played for Leicester City and Manchester United.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-039",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 5,
+    "question": "The USA set a Women's World Cup record in 2019 by beating Thailand. What was the score?",
+    "options": [
+      "8-0",
+      "13-0",
+      "21-0",
+      "10-1"
+    ],
+    "answer": "13-0",
+    "explanation": "Alex Morgan scored five. Some people said that they celebrated too much.",
+    "hint": "They scored more than one goal every seven minutes.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l5-040",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 5,
+    "question": "Gareth Bale's team-mates held up a flag in 2019 listing three things 'in that order'. Wales was first. What was last?",
+    "options": [
+      "Madrid",
+      "England",
+      "Tottenham",
+      "Golf"
+    ],
+    "answer": "Madrid",
+    "explanation": "It said 'Wales. Golf. Madrid.' Real Madrid fans were furious, and booed him in his next match.",
+    "hint": "It upset the fans of his club.",
+    "checkBy": null
   }
 ]

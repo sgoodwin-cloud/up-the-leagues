@@ -338,5 +338,345 @@
     "explanation": "He was brilliant as both a defender and a striker, and was never booked or sent off.",
     "hint": "He shares his first name with Toshack.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l4-021",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 4,
+    "question": "Why is playing for your country called 'winning a cap'?",
+    "options": [
+      "Players used to be given a real cap",
+      "Captains chose the team",
+      "Managers used to wear caps",
+      "Fans threw their hats in the air"
+    ],
+    "answer": "Players used to be given a real cap",
+    "explanation": "The FA agreed the idea in 1886. England players still get one today, made of velvet with a tassel.",
+    "hint": "It's exactly what it sounds like.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-022",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 4,
+    "question": "Where does the word 'soccer' come from?",
+    "options": [
+      "The word 'sock'",
+      "The word 'association'",
+      "An American player called Socker",
+      "A Spanish word for ball"
+    ],
+    "answer": "The word 'association'",
+    "explanation": "It's English slang from the 1880s. 'Association football' was the full name, to tell it apart from rugby.",
+    "hint": "Look at what the letters FA stand for.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-023",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Which club, formed in 1862, is the oldest professional football club in the world?",
+    "options": [
+      "Nottingham Forest",
+      "Stoke City",
+      "Notts County",
+      "Aston Villa"
+    ],
+    "answer": "Notts County",
+    "explanation": "They were one of the 12 clubs that started the Football League in 1888.",
+    "hint": "They play in black and white stripes.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-024",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 4,
+    "question": "Why are Sheffield Wednesday called 'Wednesday'?",
+    "options": [
+      "Their founder was called Wednesday",
+      "They won their first cup on a Wednesday",
+      "They began as a club that played on Wednesdays",
+      "Their ground only opened on Wednesdays"
+    ],
+    "answer": "They began as a club that played on Wednesdays",
+    "explanation": "They were cricketers first, and Wednesday was their afternoon off work.",
+    "hint": "It was some people's afternoon off.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-025",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 4,
+    "question": "What do Everton traditionally throw to fans before home matches?",
+    "options": [
+      "Flowers",
+      "Toffees",
+      "Scarves",
+      "Footballs"
+    ],
+    "answer": "Toffees",
+    "explanation": "Someone dressed as the 'Toffee Lady' does it. There were famous sweet shops near their old ground.",
+    "hint": "It matches their nickname.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-026",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 4,
+    "question": "Why does a goalkeeper wear a different colour from the rest of the team?",
+    "options": [
+      "So they can swap with a team-mate",
+      "So the crowd can see them at night",
+      "So the referee can tell who can use their hands",
+      "So they stay warmer"
+    ],
+    "answer": "So the referee can tell who can use their hands",
+    "explanation": "Until 1909, goalkeepers in Britain wore the same shirt as everyone else.",
+    "hint": "What can a goalkeeper do that nobody else can?",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-027",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 4,
+    "question": "How many substitutes can a Premier League team use in a match now?",
+    "options": [
+      "Two",
+      "Three",
+      "Five",
+      "Seven"
+    ],
+    "answer": "Five",
+    "explanation": "It was three for years. It went up because of Covid in 2020, and for good in 2022.",
+    "hint": "It used to be three.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-028",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 4,
+    "question": "The old Wembley Stadium opened in 1923. What was it first called?",
+    "options": [
+      "The Olympic Stadium",
+      "The Empire Stadium",
+      "The People's Ground",
+      "The Royal Arena"
+    ],
+    "answer": "The Empire Stadium",
+    "explanation": "It was built for the British Empire Exhibition. It was nearly knocked down soon after.",
+    "hint": "Britain ruled about a quarter of the world then.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-029",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 4,
+    "question": "What did many English clubs put up in the 1950s so they could play in the evening?",
+    "options": [
+      "Floodlights",
+      "Big screens",
+      "Glass roofs",
+      "Giant heaters"
+    ],
+    "answer": "Floodlights",
+    "explanation": "Before that, winter matches had to start early in the afternoon, before it got dark.",
+    "hint": "It gets dark early in winter.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-030",
+    "subject": "football-history",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "What colour was the ball in the 1966 World Cup final?",
+    "options": [
+      "White",
+      "Black and white",
+      "Orange",
+      "Yellow"
+    ],
+    "answer": "Orange",
+    "explanation": "A German player took it home. It came back to England in 1996 and is now in a museum.",
+    "hint": "It's also a fruit.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-031",
+    "subject": "football-history",
+    "topic": "equipment",
+    "level": 4,
+    "question": "What was wrong with old leather footballs when it rained?",
+    "options": [
+      "They floated away",
+      "They turned soft and burst",
+      "They soaked up water and got very heavy",
+      "They shrank to half the size"
+    ],
+    "answer": "They soaked up water and got very heavy",
+    "explanation": "They had laces too, which could hurt if you headed the wrong part.",
+    "hint": "Imagine heading a wet sponge.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-032",
+    "subject": "football-history",
+    "topic": "trophies",
+    "level": 4,
+    "question": "Which two teams usually play in the Community Shield in August?",
+    "options": [
+      "The two FA Cup finalists",
+      "The top two in the league",
+      "The league champions and FA Cup winners",
+      "The two newest clubs"
+    ],
+    "answer": "The league champions and FA Cup winners",
+    "explanation": "It opens the season, and the money goes to charity. It used to be called the Charity Shield.",
+    "hint": "One won the league. What did the other win?",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-033",
+    "subject": "football-history",
+    "topic": "trophies",
+    "level": 4,
+    "question": "What does 'Ballon d'Or' mean in English?",
+    "options": [
+      "Gold boot",
+      "Golden ball",
+      "Top goal",
+      "Best player"
+    ],
+    "answer": "Golden ball",
+    "explanation": "A French magazine, France Football, started it in 1956.",
+    "hint": "It's in French, and the trophy looks just like it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-034",
+    "subject": "football-history",
+    "topic": "trophies",
+    "level": 4,
+    "question": "Why is the English League Cup called the Carabao Cup?",
+    "options": [
+      "An energy drink company pays for the name",
+      "It's named after a famous player",
+      "It's the Latin word for league",
+      "It was first played in a town called Carabao"
+    ],
+    "answer": "An energy drink company pays for the name",
+    "explanation": "It's been the Milk Cup, the Coca-Cola Cup and the Worthington Cup too.",
+    "hint": "The name has been sold many times.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-035",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 4,
+    "question": "What is a 'derby'?",
+    "options": [
+      "The first match of a season",
+      "A match between two local rivals",
+      "A match with no goals",
+      "A match played in the rain"
+    ],
+    "answer": "A match between two local rivals",
+    "explanation": "The Merseyside one is between Liverpool and Everton. Nobody is quite sure where the word comes from.",
+    "hint": "Brighton have one, but it's an unusually long way.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-036",
+    "subject": "football-history",
+    "topic": "fans",
+    "level": 4,
+    "question": "Which Italian company is famous for its football sticker albums?",
+    "options": [
+      "Lego",
+      "Ferrari",
+      "Panini",
+      "Nutella"
+    ],
+    "answer": "Panini",
+    "explanation": "It started in Modena in 1961. Its first World Cup album was for 1970.",
+    "hint": "It's also a kind of toasted sandwich.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-037",
+    "subject": "football-history",
+    "topic": "women",
+    "level": 4,
+    "question": "Which club has won the Women's FA Cup the most times?",
+    "options": [
+      "Manchester City",
+      "Chelsea",
+      "Arsenal",
+      "Liverpool"
+    ],
+    "answer": "Arsenal",
+    "explanation": "They've won it 14 times. They were started in 1987 by Vic Akers, who was also the men's kit man.",
+    "hint": "They play in red and white.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-038",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 4,
+    "question": "Which Liverpool and Scotland striker is known as 'King Kenny'?",
+    "options": [
+      "Kenny Dalglish",
+      "Kenny Miller",
+      "Kenny Burns",
+      "Kenny Sansom"
+    ],
+    "answer": "Kenny Dalglish",
+    "explanation": "He also won the league as Liverpool's manager, and a stand at Anfield is named after him.",
+    "hint": "A stand at Anfield is named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-039",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 4,
+    "question": "Which sport did the word 'hat-trick' come from?",
+    "options": [
+      "Cricket",
+      "Horse racing",
+      "Golf",
+      "Rugby"
+    ],
+    "answer": "Cricket",
+    "explanation": "In 1858 H. H. Stephenson took three wickets in three balls. Fans collected money and bought him a hat.",
+    "hint": "It was first used for taking three wickets.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l4-040",
+    "subject": "football-history",
+    "topic": "early-days",
+    "level": 4,
+    "question": "Until the 1950s, on which holiday did English clubs often play a full set of matches?",
+    "options": [
+      "Christmas Day",
+      "Mother's Day",
+      "Bonfire Night",
+      "Easter Sunday"
+    ],
+    "answer": "Christmas Day",
+    "explanation": "Some teams then played each other again on Boxing Day.",
+    "hint": "You'd probably have been opening presents.",
+    "checkBy": null
   }
 ]

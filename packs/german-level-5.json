@@ -338,5 +338,345 @@
     "explanation": "'Zumachen' is to close. It splits when you give an order.",
     "hint": "'Tür' sounds a bit like the English word.",
     "checkBy": null
+  },
+  {
+    "id": "german-l5-021",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Ich habe das Spiel ___.' (I won the match.)",
+    "options": [
+      "gewonnen",
+      "gewannen",
+      "gewinnen",
+      "gewinnt"
+    ],
+    "answer": "gewonnen",
+    "explanation": "It's from 'gewinnen', to win. The vowel changes from I to O, a bit like 'begin' and 'begun'.",
+    "hint": "The vowel changes.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-022",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Wir ___ nach Hause gegangen.' (We went home.)",
+    "options": [
+      "waren",
+      "werden",
+      "haben",
+      "sind"
+    ],
+    "answer": "sind",
+    "explanation": "Verbs of going from place to place use 'sein', not 'haben'.",
+    "hint": "'Gehen' is about moving from place to place.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-023",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "What does 'Er hat seinen Schlüssel verloren' mean?",
+    "options": [
+      "He lost his key",
+      "He needs his key",
+      "He found his key",
+      "He broke his key"
+    ],
+    "answer": "He lost his key",
+    "explanation": "'Verloren' comes from 'verlieren'. Verbs that start with 'ver-' don't get a 'ge-'.",
+    "hint": "He's probably stuck outside his front door.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-024",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "What does 'Was hast du am Wochenende gemacht?' mean?",
+    "options": [
+      "Where were you at the weekend?",
+      "What did you do at the weekend?",
+      "When does the weekend start?",
+      "What are you doing at the weekend?"
+    ],
+    "answer": "What did you do at the weekend?",
+    "explanation": "'Gemacht' comes from 'machen', to do or to make.",
+    "hint": "It asks about something that's over.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-025",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 5,
+    "question": "What does 'Es war sehr lustig' mean?",
+    "options": [
+      "It was very sad",
+      "It was very late",
+      "It is very loud",
+      "It was very funny"
+    ],
+    "answer": "It was very funny",
+    "explanation": "'Lustig' means funny, and 'traurig' means sad.",
+    "hint": "You'd say it about a good comedy.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-026",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 5,
+    "question": "Which sentence means 'I know that you're right'?",
+    "options": [
+      "Ich weiß, dass hast du recht",
+      "Ich weiß, dass du recht hast",
+      "Ich weiß, dass du hast recht",
+      "Ich weiß, du dass recht hast"
+    ],
+    "answer": "Ich weiß, dass du recht hast",
+    "explanation": "'Dass' sends the verb to the end. In German you 'have' right.",
+    "hint": "'Dass' sends the verb to the end.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-027",
+    "subject": "german",
+    "topic": "word-order",
+    "level": 5,
+    "question": "Which sentence means 'I get up at six'?",
+    "options": [
+      "Ich stehe um sechs auf",
+      "Ich um sechs aufstehe",
+      "Ich stehe auf um sechs",
+      "Ich aufstehe um sechs"
+    ],
+    "answer": "Ich stehe um sechs auf",
+    "explanation": "'Aufstehen' splits in two, and 'auf' goes to the very end.",
+    "hint": "The verb is 'aufstehen', and it splits.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-028",
+    "subject": "german",
+    "topic": "cases",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Ich komme aus ___ Schweiz.' (I come from Switzerland.)",
+    "options": [
+      "der",
+      "den",
+      "die",
+      "das"
+    ],
+    "answer": "der",
+    "explanation": "It's 'die Schweiz', but 'aus' turns 'die' into 'der'.",
+    "hint": "It's 'die Schweiz', but 'aus' changes that.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-029",
+    "subject": "german",
+    "topic": "cases",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Ich spiele mit ___ Bruder.' (with my brother)",
+    "options": [
+      "mein",
+      "meinen",
+      "meiner",
+      "meinem"
+    ],
+    "answer": "meinem",
+    "explanation": "'Mit' always needs the dative, so 'mein' becomes 'meinem' before a 'der' word.",
+    "hint": "'Mit dem Bus' has the same ending.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-030",
+    "subject": "german",
+    "topic": "cases",
+    "level": 5,
+    "question": "'Ich gehe ohne meinen Hund.' What does 'ohne' mean?",
+    "options": [
+      "After",
+      "Without",
+      "Behind",
+      "With"
+    ],
+    "answer": "Without",
+    "explanation": "It's the opposite of 'mit'.",
+    "hint": "It's the opposite of 'mit'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-031",
+    "subject": "german",
+    "topic": "future",
+    "level": 5,
+    "question": "What does 'Es wird morgen regnen' mean?",
+    "options": [
+      "It will rain tomorrow",
+      "It might rain today",
+      "It rains every morning",
+      "It rained this morning"
+    ],
+    "answer": "It will rain tomorrow",
+    "explanation": "'Wird' is from 'werden', which makes the future. 'Morgen' can also mean morning.",
+    "hint": "'Werden' makes the future.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-032",
+    "subject": "german",
+    "topic": "comparatives",
+    "level": 5,
+    "question": "What does 'Ich esse lieber Pizza als Nudeln' mean?",
+    "options": [
+      "I don't like pizza or pasta",
+      "I eat pizza after pasta",
+      "I'd rather eat pizza than pasta",
+      "I love pizza and pasta"
+    ],
+    "answer": "I'd rather eat pizza than pasta",
+    "explanation": "'Gern' shows you like doing something, and 'lieber' shows you like it more.",
+    "hint": "'Lieber' is what 'gern' turns into.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-033",
+    "subject": "german",
+    "topic": "comparatives",
+    "level": 5,
+    "question": "What does 'Sie ist genauso alt wie ich' mean?",
+    "options": [
+      "She's younger than me",
+      "She's as old as she looks",
+      "She's just as old as me",
+      "She's older than me"
+    ],
+    "answer": "She's just as old as me",
+    "explanation": "'So ... wie' means as ... as. 'Als' means than.",
+    "hint": "They could be in the same school year.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-034",
+    "subject": "german",
+    "topic": "commands",
+    "level": 5,
+    "question": "What does 'Setz dich!' tell you to do?",
+    "options": [
+      "Be quiet",
+      "Come here",
+      "Sit down",
+      "Stand up"
+    ],
+    "answer": "Sit down",
+    "explanation": "'Setzen Sie sich' is the polite form, which you'd use to an adult you don't know.",
+    "hint": "Look around for a chair.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-035",
+    "subject": "german",
+    "topic": "reflexive-verbs",
+    "level": 5,
+    "question": "What does 'Ich fühle mich nicht gut' mean?",
+    "options": [
+      "I don't feel well",
+      "I'm feeling good",
+      "I don't feel it",
+      "I'm not very good at it"
+    ],
+    "answer": "I don't feel well",
+    "explanation": "'Sich fühlen' means to feel. The 'mich' is myself.",
+    "hint": "You might stay off school.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-036",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 5,
+    "question": "In German, what is 'ein Rock'?",
+    "options": [
+      "A stone",
+      "A loud song",
+      "A rocket",
+      "A skirt"
+    ],
+    "answer": "A skirt",
+    "explanation": "A rock is 'ein Stein' or 'ein Felsen'. Rock music is just 'Rock' or 'Rockmusik'.",
+    "hint": "You'd find it in a clothes shop.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-037",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 5,
+    "question": "What does 'bald' mean in 'Bis bald!'?",
+    "options": [
+      "Brave",
+      "Goodnight",
+      "Without hair",
+      "Soon"
+    ],
+    "answer": "Soon",
+    "explanation": "'Bis bald' is see you soon. Someone with no hair is 'kahl' or has 'eine Glatze'.",
+    "hint": "You say 'Bis bald!' to a friend as you leave.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-038",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "'Flugzeug' is made of 'flight' and 'thing'. What is it?",
+    "options": [
+      "A bird",
+      "An aeroplane",
+      "A kite",
+      "An airport"
+    ],
+    "answer": "An aeroplane",
+    "explanation": "'Zeug' turns up in other words too. 'Spielzeug' is a toy, a 'play thing'.",
+    "hint": "It takes you on holiday.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-039",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 5,
+    "question": "Which word completes the sentence? 'Der Film ist toll. Ich liebe ___.' (I love it.)",
+    "options": [
+      "sie",
+      "er",
+      "ihn",
+      "es"
+    ],
+    "answer": "ihn",
+    "explanation": "'Film' is a 'der' word, so 'it' is 'er', which turns into 'ihn' here.",
+    "hint": "'Film' is a 'der' word.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l5-040",
+    "subject": "german",
+    "topic": "opinions",
+    "level": 5,
+    "question": "What does 'Das gefällt mir' mean?",
+    "options": [
+      "I like that",
+      "I'm full",
+      "I fell over",
+      "That belongs to me"
+    ],
+    "answer": "I like that",
+    "explanation": "It really says 'that pleases me', so the thing you like comes first.",
+    "hint": "It really says 'that pleases me'.",
+    "checkBy": null
   }
 ]

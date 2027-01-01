@@ -338,5 +338,345 @@
     "explanation": "In an allegory, the characters stand for something else. Napoleon the pig stands for Stalin.",
     "hint": "Think about Russia.",
     "checkBy": null
+  },
+  {
+    "id": "english-l5-021",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 5,
+    "question": "Which sentence uses a dash correctly?",
+    "options": [
+      "He opened - the box it was empty.",
+      "He opened the box it - was empty.",
+      "He - opened the box it was empty.",
+      "He opened the box - it was empty."
+    ],
+    "answer": "He opened the box - it was empty.",
+    "explanation": "The dash makes you pause before the surprise.",
+    "hint": "Where would you pause for effect?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-022",
+    "subject": "english",
+    "topic": "punctuation",
+    "level": 5,
+    "question": "What do the three dots of an ellipsis show in 'I thought you were...'?",
+    "options": [
+      "Someone is shouting",
+      "A list is starting",
+      "The sentence trails off",
+      "The speaker is asking something"
+    ],
+    "answer": "The sentence trails off",
+    "explanation": "Writers use it to build tension or to show that someone stops before the end.",
+    "hint": "Does the speaker finish?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-023",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 5,
+    "question": "Which sentence is in the present perfect tense?",
+    "options": [
+      "I will lose my keys.",
+      "I had lost my keys.",
+      "I lost my keys.",
+      "I have lost my keys."
+    ],
+    "answer": "I have lost my keys.",
+    "explanation": "It uses 'have' or 'has'. It links the past to now: the keys are still missing.",
+    "hint": "Which one means the keys are still missing now?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-024",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 5,
+    "question": "Which sentence uses 'its' or 'it's' correctly?",
+    "options": [
+      "The dog lost it's ball.",
+      "The dog lost its ball.",
+      "The dog lost its' ball.",
+      "Its a lovely day."
+    ],
+    "answer": "The dog lost its ball.",
+    "explanation": "'Its' shows that something belongs to it. 'It's' is always short for 'it is' or 'it has'.",
+    "hint": "Try swapping in 'it is'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-025",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 5,
+    "question": "Which word is the object in 'The goalkeeper saved the penalty'?",
+    "options": [
+      "penalty",
+      "saved",
+      "the",
+      "goalkeeper"
+    ],
+    "answer": "penalty",
+    "explanation": "The goalkeeper does the saving, so that's the subject. The object has the action done to it.",
+    "hint": "What got saved?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-026",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 5,
+    "question": "Which word is a superlative?",
+    "options": [
+      "strangely",
+      "strange",
+      "stranger",
+      "strangest"
+    ],
+    "answer": "strangest",
+    "explanation": "Superlatives compare three or more things and often end in '-est'. 'Stranger' is a comparative.",
+    "hint": "It would win a contest.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-027",
+    "subject": "english",
+    "topic": "grammar",
+    "level": 5,
+    "question": "Which sentence has a double negative, which standard English avoids?",
+    "options": [
+      "I didn't do nothing.",
+      "I didn't do anything.",
+      "I did nothing.",
+      "I never did it."
+    ],
+    "answer": "I didn't do nothing.",
+    "explanation": "The two negatives cancel out, so it really says that you did something.",
+    "hint": "Count the 'no' words.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-028",
+    "subject": "english",
+    "topic": "spelling",
+    "level": 5,
+    "question": "Which word completes the sentence? 'You need to ___ every day to improve.'",
+    "options": [
+      "practise",
+      "practice",
+      "practiss",
+      "practis"
+    ],
+    "answer": "practise",
+    "explanation": "In British English, the verb has an S and the noun has a C. 'Advise' and 'advice' work the same way.",
+    "hint": "It's the verb, like 'advise'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-029",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "Which word means 'to keep putting something off'?",
+    "options": [
+      "Procrastinate",
+      "Anticipate",
+      "Investigate",
+      "Exaggerate"
+    ],
+    "answer": "Procrastinate",
+    "explanation": "It comes from a Latin word for tomorrow, 'cras'.",
+    "hint": "It's what you do when you tidy your room instead of doing homework.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-030",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "What does the root 'chron' mean in 'chronological' and 'synchronise'?",
+    "options": [
+      "Sound",
+      "Time",
+      "Colour",
+      "Water"
+    ],
+    "answer": "Time",
+    "explanation": "Chronological order is the order things happened in. It comes from a Greek word.",
+    "hint": "Think about what synchronised swimmers have to keep to.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-031",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "Which word means 'impossible to believe'?",
+    "options": [
+      "Infallible",
+      "Inedible",
+      "Invisible",
+      "Incredible"
+    ],
+    "answer": "Incredible",
+    "explanation": "'Inedible' means you can't eat it, and 'infallible' means never wrong.",
+    "hint": "The root 'cred' is to do with believing.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-032",
+    "subject": "english",
+    "topic": "vocabulary",
+    "level": 5,
+    "question": "A character is described as 'arrogant'. What does that mean?",
+    "options": [
+      "They copy others",
+      "They think they're better than others",
+      "They always help others",
+      "They're frightened of others"
+    ],
+    "answer": "They think they're better than others",
+    "explanation": "'Confident' is a kinder word. 'Arrogant' means taking it too far.",
+    "hint": "It's being confident, but too much so.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-033",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 5,
+    "question": "'The fire crackled and hissed.' Which technique makes you hear the fire?",
+    "options": [
+      "Hyperbole",
+      "Onomatopoeia",
+      "Simile",
+      "Irony"
+    ],
+    "answer": "Onomatopoeia",
+    "explanation": "The words sound like the noises they describe.",
+    "hint": "Say the two verbs aloud.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-034",
+    "subject": "english",
+    "topic": "techniques",
+    "level": 5,
+    "question": "What is 'imagery' in writing?",
+    "options": [
+      "Photos that go with a story",
+      "Words that the writer made up",
+      "The picture on a book's cover",
+      "Words that appeal to the senses"
+    ],
+    "answer": "Words that appeal to the senses",
+    "explanation": "It helps you to see, hear, smell, taste or feel what's being described.",
+    "hint": "It paints a picture in your head.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-035",
+    "subject": "english",
+    "topic": "persuasion",
+    "level": 5,
+    "question": "An advert says 'Nine out of ten dentists agree.' What is it using to persuade you?",
+    "options": [
+      "A threat",
+      "A story and a joke",
+      "A statistic and experts",
+      "A rhyme"
+    ],
+    "answer": "A statistic and experts",
+    "explanation": "Numbers sound like proof, and we tend to trust experts. Always ask who was counted.",
+    "hint": "There's a number, and some people who should know.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-036",
+    "subject": "english",
+    "topic": "persuasion",
+    "level": 5,
+    "question": "What is 'bias' in a newspaper article?",
+    "options": [
+      "Using short sentences",
+      "Favouring one side unfairly",
+      "Having lots of facts",
+      "Spelling mistakes"
+    ],
+    "answer": "Favouring one side unfairly",
+    "explanation": "A biased writer may leave out facts that don't fit, or choose loaded words.",
+    "hint": "Is the writer being fair to both sides?",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-037",
+    "subject": "english",
+    "topic": "narrative",
+    "level": 5,
+    "question": "What is a 'cliffhanger'?",
+    "options": [
+      "The first line of a story",
+      "A happy ending",
+      "An ending that leaves you in suspense",
+      "A story about climbing"
+    ],
+    "answer": "An ending that leaves you in suspense",
+    "explanation": "Writers use it at the end of a chapter or an episode, so you have to find out what happens next.",
+    "hint": "It makes you want the next episode.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-038",
+    "subject": "english",
+    "topic": "poetry",
+    "level": 5,
+    "question": "What is a 'limerick'?",
+    "options": [
+      "A 14-line poem",
+      "A funny five-line poem",
+      "A poem with no rhyme",
+      "A sad poem about love"
+    ],
+    "answer": "A funny five-line poem",
+    "explanation": "Many start with 'There was a young man from...'. Edward Lear made them famous.",
+    "hint": "They often start 'There was a young lady from...'.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-039",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 5,
+    "question": "In Romeo and Juliet, how does Romeo die?",
+    "options": [
+      "He falls from a balcony",
+      "He drinks poison",
+      "He drowns",
+      "He is stabbed by Tybalt"
+    ],
+    "answer": "He drinks poison",
+    "explanation": "He thinks Juliet is dead, but she's only asleep. When she wakes and finds him, she stabs herself.",
+    "hint": "He thinks Juliet is already dead.",
+    "checkBy": null
+  },
+  {
+    "id": "english-l5-040",
+    "subject": "english",
+    "topic": "shakespeare",
+    "level": 5,
+    "question": "In The Tempest, what is Prospero?",
+    "options": [
+      "A prince of Denmark",
+      "A ghost in a castle",
+      "A king of Scotland",
+      "A magician living on an island"
+    ],
+    "answer": "A magician living on an island",
+    "explanation": "He uses magic to raise the storm at the start, and a spirit called Ariel helps him.",
+    "hint": "A tempest is a storm. Who starts it?",
+    "checkBy": null
   }
 ]

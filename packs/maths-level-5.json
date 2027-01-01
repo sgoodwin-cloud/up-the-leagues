@@ -838,5 +838,565 @@
       "explanation": "5 and x go into both parts. 5x x 2x = 10x² and 5x x 3 = 15x."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l5-031",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 5,
+    "question": "Solve 4(x + 3) = 2(x + 10).",
+    "options": [
+      "x = 16",
+      "x = 4",
+      "x = 3.5",
+      "x = 7"
+    ],
+    "answer": "x = 4",
+    "explanation": "Expand both sides to get 4x + 12 = 2x + 20. Then 2x = 8.",
+    "hint": "Multiply out both brackets first.",
+    "variant": {
+      "question": "Solve 5(x - 1) = 3(x + 3).",
+      "options": [
+        "x = 7",
+        "x = 2",
+        "x = 4",
+        "x = 1"
+      ],
+      "answer": "x = 7",
+      "explanation": "Expand both sides to get 5x - 5 = 3x + 9. Then 2x = 14."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-032",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 5,
+    "question": "Expand 2x(x - 5).",
+    "options": [
+      "2x² + 10x",
+      "3x - 10x",
+      "2x² - 5",
+      "2x² - 10x"
+    ],
+    "answer": "2x² - 10x",
+    "explanation": "Multiply both terms by 2x. 2x times x is 2x², and 2x times -5 is -10x.",
+    "hint": "The 2x multiplies everything in the bracket.",
+    "variant": {
+      "question": "Expand 3x(x + 4).",
+      "options": [
+        "3x² + 7x",
+        "4x + 12x",
+        "3x² + 4",
+        "3x² + 12x"
+      ],
+      "answer": "3x² + 12x",
+      "explanation": "Multiply both terms by 3x. 3x times x is 3x², and 3x times 4 is 12x."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-033",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 5,
+    "question": "Simplify a⁹ ÷ a³.",
+    "options": [
+      "a⁶",
+      "a³",
+      "a²⁷",
+      "a¹²"
+    ],
+    "answer": "a⁶",
+    "explanation": "When you divide powers of the same letter, take the small numbers away: 9 - 3 = 6.",
+    "hint": "Think about cancelling a x a x a from the top and bottom.",
+    "variant": {
+      "question": "Simplify a¹⁰ ÷ a².",
+      "options": [
+        "a⁸",
+        "a²⁰",
+        "a⁵",
+        "a¹²"
+      ],
+      "answer": "a⁸",
+      "explanation": "When you divide powers of the same letter, take the small numbers away: 10 - 2 = 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-034",
+    "subject": "maths",
+    "topic": "standard-form",
+    "level": 5,
+    "question": "What is 0.00036 in standard form?",
+    "options": [
+      "3.6 x 10⁴",
+      "36 x 10⁻⁴",
+      "3.6 x 10⁻⁴",
+      "3.6 x 10⁻³"
+    ],
+    "answer": "3.6 x 10⁻⁴",
+    "explanation": "You move the decimal point four places to get from 3.6 to 0.00036.",
+    "hint": "How many places does the decimal point move?",
+    "variant": {
+      "question": "What is 0.0052 in standard form?",
+      "options": [
+        "5.2 x 10³",
+        "5.2 x 10⁻³",
+        "5.2 x 10⁻²",
+        "52 x 10⁻³"
+      ],
+      "answer": "5.2 x 10⁻³",
+      "explanation": "You move the decimal point three places to get from 5.2 to 0.0052."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-035",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 5,
+    "question": "Which point is exactly halfway between (2, 3) and (8, 11)?",
+    "options": [
+      "(6, 8)",
+      "(5, 7)",
+      "(10, 14)",
+      "(3, 4)"
+    ],
+    "answer": "(5, 7)",
+    "explanation": "Find the middle of each: (2 + 8) ÷ 2 = 5 and (3 + 11) ÷ 2 = 7.",
+    "hint": "Find the middle of 2 and 8, then of 3 and 11.",
+    "variant": {
+      "question": "Which point is exactly halfway between (1, 4) and (7, 10)?",
+      "options": [
+        "(8, 14)",
+        "(3, 3)",
+        "(6, 6)",
+        "(4, 7)"
+      ],
+      "answer": "(4, 7)",
+      "explanation": "Find the middle of each: (1 + 7) ÷ 2 = 4 and (4 + 10) ÷ 2 = 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-036",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 5,
+    "question": "A circle has a circumference of 20π cm. What is its radius?",
+    "options": [
+      "5 cm",
+      "20 cm",
+      "40 cm",
+      "10 cm"
+    ],
+    "answer": "10 cm",
+    "explanation": "The circumference is 2 x π x radius, and 2 x 10 = 20.",
+    "hint": "Circumference is π times the diameter.",
+    "variant": {
+      "question": "A circle has a circumference of 14π cm. What is its radius?",
+      "options": [
+        "7 cm",
+        "3.5 cm",
+        "28 cm",
+        "14 cm"
+      ],
+      "answer": "7 cm",
+      "explanation": "The circumference is 2 x π x radius, and 2 x 7 = 14."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-037",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 5,
+    "question": "What do the angles inside a pentagon add up to?",
+    "options": [
+      "500°",
+      "900°",
+      "360°",
+      "540°"
+    ],
+    "answer": "540°",
+    "explanation": "You can split a pentagon into 3 triangles, and 3 x 180° = 540°.",
+    "hint": "How many triangles can you split it into from one corner?",
+    "variant": {
+      "question": "What do the angles inside a seven-sided shape add up to?",
+      "options": [
+        "700°",
+        "1,260°",
+        "720°",
+        "900°"
+      ],
+      "answer": "900°",
+      "explanation": "You can split it into 5 triangles, and 5 x 180° = 900°."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-038",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 5,
+    "question": "A shop buys a game for £25 and sells it for £40. What is the percentage profit?",
+    "options": [
+      "40%",
+      "15%",
+      "60%",
+      "37.5%"
+    ],
+    "answer": "60%",
+    "explanation": "The profit is £15, and 15 is 60% of the £25 it cost.",
+    "hint": "Compare the profit with what the shop paid.",
+    "variant": {
+      "question": "A shop buys a toy for £20 and sells it for £27. What is the percentage profit?",
+      "options": [
+        "7%",
+        "35%",
+        "27%",
+        "26%"
+      ],
+      "answer": "35%",
+      "explanation": "The profit is £7, and 7 is 35% of the £20 it cost."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-039",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 5,
+    "question": "You flip a fair coin and roll a fair dice. What is the chance of a head and a six?",
+    "options": [
+      "1/8",
+      "2/3",
+      "1/6",
+      "1/12"
+    ],
+    "answer": "1/12",
+    "explanation": "The chances are 1/2 and 1/6. Multiply them, because you need both to happen.",
+    "hint": "There are 2 x 6 possible results altogether.",
+    "variant": {
+      "question": "You flip a fair coin and roll a fair dice. What is the chance of a tail and an even number?",
+      "options": [
+        "1/2",
+        "1/4",
+        "1/3",
+        "1/12"
+      ],
+      "answer": "1/4",
+      "explanation": "The chances are 1/2 and 1/2. Multiply them, because you need both to happen."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-040",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 5,
+    "question": "Solve 7 - 2x = 1.",
+    "options": [
+      "x = 3",
+      "x = 4",
+      "x = -3",
+      "x = 1/5"
+    ],
+    "answer": "x = 3",
+    "explanation": "Add 2x to both sides to get 7 = 1 + 2x. Then 2x = 6.",
+    "hint": "What do you have to take from 7 to leave 1?",
+    "variant": {
+      "question": "Solve 10 - 3x = 4.",
+      "options": [
+        "x = 4/7",
+        "x = 2",
+        "x = -2",
+        "x = 7"
+      ],
+      "answer": "x = 2",
+      "explanation": "Add 3x to both sides to get 10 = 4 + 3x. Then 3x = 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-041",
+    "subject": "maths",
+    "topic": "factors",
+    "level": 5,
+    "question": "A = 2³ x 3 and B = 2² x 3². What is their highest common factor?",
+    "options": [
+      "12",
+      "6",
+      "72",
+      "36"
+    ],
+    "answer": "12",
+    "explanation": "Take what they share. Both have 2² and 3, and 4 x 3 = 12.",
+    "hint": "Use the lower power of each prime.",
+    "variant": {
+      "question": "A = 2² x 5 and B = 2³ x 5². What is their highest common factor?",
+      "options": [
+        "100",
+        "20",
+        "200",
+        "10"
+      ],
+      "answer": "20",
+      "explanation": "Take what they share. Both have 2² and 5, and 4 x 5 = 20."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-042",
+    "subject": "maths",
+    "topic": "speed",
+    "level": 5,
+    "question": "A car goes 90 km in 1 hour 15 minutes. What is its average speed?",
+    "options": [
+      "72 km/h",
+      "78 km/h",
+      "75 km/h",
+      "112.5 km/h"
+    ],
+    "answer": "72 km/h",
+    "explanation": "1 hour 15 minutes is 1.25 hours, and 90 ÷ 1.25 = 72.",
+    "hint": "What is 15 minutes as a decimal of an hour?",
+    "variant": {
+      "question": "A bus goes 70 km in 1 hour 45 minutes. What is its average speed?",
+      "options": [
+        "40 km/h",
+        "122.5 km/h",
+        "45 km/h",
+        "48 km/h"
+      ],
+      "answer": "40 km/h",
+      "explanation": "1 hour 45 minutes is 1.75 hours, and 70 ÷ 1.75 = 40."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-043",
+    "subject": "maths",
+    "topic": "formulas",
+    "level": 5,
+    "question": "Make t the subject of v = u + at.",
+    "options": [
+      "t = (v + u) ÷ a",
+      "t = v - u - a",
+      "t = (v - u) ÷ a",
+      "t = v - u ÷ a"
+    ],
+    "answer": "t = (v - u) ÷ a",
+    "explanation": "Take u from both sides to get v - u = at. Then divide both sides by a.",
+    "hint": "Move the u first.",
+    "variant": {
+      "question": "Make q the subject of p = 2q - r.",
+      "options": [
+        "q = 2p + r",
+        "q = (p + r) ÷ 2",
+        "q = p + r ÷ 2",
+        "q = (p - r) ÷ 2"
+      ],
+      "answer": "q = (p + r) ÷ 2",
+      "explanation": "Add r to both sides to get p + r = 2q. Then divide both sides by 2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-044",
+    "subject": "maths",
+    "topic": "area",
+    "level": 5,
+    "question": "A triangle has an area of 24 cm² and a base of 8 cm. What is its height?",
+    "options": [
+      "192 cm",
+      "6 cm",
+      "3 cm",
+      "12 cm"
+    ],
+    "answer": "6 cm",
+    "explanation": "Base x height ÷ 2 is 24, so base x height is 48. Then 48 ÷ 8 = 6.",
+    "hint": "Double the area first.",
+    "variant": {
+      "question": "A triangle has an area of 35 cm² and a base of 10 cm. What is its height?",
+      "options": [
+        "14 cm",
+        "7 cm",
+        "350 cm",
+        "3.5 cm"
+      ],
+      "answer": "7 cm",
+      "explanation": "Base x height ÷ 2 is 35, so base x height is 70. Then 70 ÷ 10 = 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-045",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 5,
+    "question": "A ship sails on a bearing of 070°. What bearing takes it straight back?",
+    "options": [
+      "160°",
+      "290°",
+      "110°",
+      "250°"
+    ],
+    "answer": "250°",
+    "explanation": "Going back means turning right round, which is 180°. 70 + 180 = 250.",
+    "hint": "It has to turn half a circle.",
+    "variant": {
+      "question": "A ship sails on a bearing of 110°. What bearing takes it straight back?",
+      "options": [
+        "250°",
+        "290°",
+        "070°",
+        "200°"
+      ],
+      "answer": "290°",
+      "explanation": "Going back means turning right round, which is 180°. 110 + 180 = 290."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-046",
+    "subject": "maths",
+    "topic": "estimating",
+    "level": 5,
+    "question": "What is 0.04782 to 2 significant figures?",
+    "options": [
+      "0.047",
+      "0.05",
+      "0.0478",
+      "0.048"
+    ],
+    "answer": "0.048",
+    "explanation": "Zeros at the start don't count, so the first two figures are 4 and 7. The 8 after them rounds the 7 up.",
+    "hint": "Start counting at the 4.",
+    "variant": {
+      "question": "What is 0.03461 to 2 significant figures?",
+      "options": [
+        "0.03",
+        "0.0346",
+        "0.034",
+        "0.035"
+      ],
+      "answer": "0.035",
+      "explanation": "Zeros at the start don't count, so the first two figures are 3 and 4. The 6 after them rounds the 4 up."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-047",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 5,
+    "question": "The numbers 3, 5, 5, 8 and x have a mean of 6. What is x?",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "21"
+    ],
+    "answer": "9",
+    "explanation": "Five numbers with a mean of 6 add up to 30. The other four add up to 21, which leaves 9.",
+    "hint": "What must all five add up to?",
+    "variant": {
+      "question": "The numbers 4, 6, 7, 10 and x have a mean of 7. What is x?",
+      "options": [
+        "8",
+        "27",
+        "7",
+        "6"
+      ],
+      "answer": "8",
+      "explanation": "Five numbers with a mean of 7 add up to 35. The other four add up to 27, which leaves 8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-048",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 5,
+    "question": "The point (3, -2) is reflected in the x-axis. Where does it go?",
+    "options": [
+      "(3, 2)",
+      "(-2, 3)",
+      "(-3, 2)",
+      "(-3, -2)"
+    ],
+    "answer": "(3, 2)",
+    "explanation": "It jumps to the other side of the x-axis, so the height flips from -2 to 2. It stays 3 across.",
+    "hint": "The x-axis is the one that goes across.",
+    "variant": {
+      "question": "The point (-4, 5) is reflected in the y-axis. Where does it go?",
+      "options": [
+        "(-4, -5)",
+        "(4, 5)",
+        "(4, -5)",
+        "(5, -4)"
+      ],
+      "answer": "(4, 5)",
+      "explanation": "It jumps to the other side of the y-axis, so -4 across becomes 4 across. It stays 5 up."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-049",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 5,
+    "question": "A price goes up by 10%, then by 10% again. What is the overall increase?",
+    "options": [
+      "100%",
+      "11%",
+      "21%",
+      "20%"
+    ],
+    "answer": "21%",
+    "explanation": "Start with £100. It goes up to £110, then 10% of £110 is £11, which makes £121.",
+    "hint": "Try it with £100. The second rise is a bit bigger.",
+    "variant": {
+      "question": "A price goes up by 20%, then by 20% again. What is the overall increase?",
+      "options": [
+        "400%",
+        "22%",
+        "40%",
+        "44%"
+      ],
+      "answer": "44%",
+      "explanation": "Start with £100. It goes up to £120, then 20% of £120 is £24, which makes £144."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l5-050",
+    "subject": "maths",
+    "topic": "equations",
+    "level": 5,
+    "question": "Three whole numbers in a row add up to 72. What is the largest?",
+    "options": [
+      "24",
+      "36",
+      "25",
+      "26"
+    ],
+    "answer": "25",
+    "explanation": "The middle one is 72 ÷ 3 = 24, so they are 23, 24 and 25.",
+    "hint": "Start with the one in the middle.",
+    "variant": {
+      "question": "Three whole numbers in a row add up to 96. What is the largest?",
+      "options": [
+        "34",
+        "48",
+        "32",
+        "33"
+      ],
+      "answer": "33",
+      "explanation": "The middle one is 96 ÷ 3 = 32, so they are 31, 32 and 33."
+    },
+    "checkBy": null
   }
 ]

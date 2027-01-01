@@ -838,5 +838,565 @@
       "explanation": "x² - 16 factorises to (x + 4)(x - 4). Dividing by (x + 4) leaves x - 4."
     },
     "checkBy": null
+  },
+  {
+    "id": "maths-l7-031",
+    "subject": "maths",
+    "topic": "simultaneous-equations",
+    "level": 7,
+    "question": "4x + y = 14 and x + y = 5. What is x?",
+    "options": [
+      "9",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": "3",
+    "explanation": "Take one from the other: 3x = 9, so x = 3.",
+    "hint": "Both have one y, so subtract to lose it.",
+    "variant": {
+      "question": "5x + y = 22 and x + y = 6. What is x?",
+      "options": [
+        "4",
+        "16",
+        "5",
+        "2"
+      ],
+      "answer": "4",
+      "explanation": "Take one from the other: 4x = 16, so x = 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-032",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 7,
+    "question": "Solve x² - 2x - 15 = 0.",
+    "options": [
+      "x = 5 or x = 3",
+      "x = 15 or x = -1",
+      "x = 5 or x = -3",
+      "x = -5 or x = 3"
+    ],
+    "answer": "x = 5 or x = -3",
+    "explanation": "It factorises to (x - 5)(x + 3) = 0.",
+    "hint": "You need two numbers that multiply to -15 and add to -2.",
+    "variant": {
+      "question": "Solve x² + 2x - 24 = 0.",
+      "options": [
+        "x = 4 or x = -6",
+        "x = 4 or x = 6",
+        "x = -4 or x = 6",
+        "x = 3 or x = -8"
+      ],
+      "answer": "x = 4 or x = -6",
+      "explanation": "It factorises to (x - 4)(x + 6) = 0."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-033",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 7,
+    "question": "Factorise 2x² + 7x + 3.",
+    "options": [
+      "(x + 1)(x + 3)",
+      "(2x + 1)(x + 3)",
+      "(2x + 3)(x + 1)",
+      "(2x + 1)(x + 7)"
+    ],
+    "answer": "(2x + 1)(x + 3)",
+    "explanation": "Check by expanding: 2x² + 6x + x + 3.",
+    "hint": "The middle numbers must give 7x altogether.",
+    "variant": {
+      "question": "Factorise 3x² + 7x + 2.",
+      "options": [
+        "(3x + 2)(x + 1)",
+        "(3x + 1)(x + 2)",
+        "(3x + 1)(x + 7)",
+        "(x + 1)(x + 2)"
+      ],
+      "answer": "(3x + 1)(x + 2)",
+      "explanation": "Check by expanding: 3x² + 6x + x + 2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-034",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 7,
+    "question": "Expand (2x + 3)(x - 4).",
+    "options": [
+      "2x² - x - 12",
+      "2x² - 11x - 12",
+      "2x² + 5x - 12",
+      "2x² - 5x - 12"
+    ],
+    "answer": "2x² - 5x - 12",
+    "explanation": "You get 2x² - 8x + 3x - 12.",
+    "hint": "Multiply each part of the first bracket by each part of the second.",
+    "variant": {
+      "question": "Expand (3x - 1)(x + 2).",
+      "options": [
+        "3x² + 5x - 2",
+        "3x² + 7x - 2",
+        "3x² - 5x - 2",
+        "3x² + x - 2"
+      ],
+      "answer": "3x² + 5x - 2",
+      "explanation": "You get 3x² + 6x - x - 2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-035",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 7,
+    "question": "Simplify 6a⁵ ÷ 2a².",
+    "options": [
+      "4a³",
+      "12a³",
+      "3a³",
+      "3a⁷"
+    ],
+    "answer": "3a³",
+    "explanation": "Divide the numbers, and take the powers away: 5 - 2 = 3.",
+    "hint": "Divide the big numbers, then subtract the small ones.",
+    "variant": {
+      "question": "Simplify 12a⁷ ÷ 4a³.",
+      "options": [
+        "8a⁴",
+        "48a⁴",
+        "3a¹⁰",
+        "3a⁴"
+      ],
+      "answer": "3a⁴",
+      "explanation": "Divide the numbers, and take the powers away: 7 - 3 = 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-036",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 7,
+    "question": "What is √2 x √8?",
+    "options": [
+      "8",
+      "16",
+      "4",
+      "√10"
+    ],
+    "answer": "4",
+    "explanation": "√2 x √8 is √16, which is 4.",
+    "hint": "Multiply the numbers first, then take the square root.",
+    "variant": {
+      "question": "What is √3 x √12?",
+      "options": [
+        "6",
+        "36",
+        "√15",
+        "18"
+      ],
+      "answer": "6",
+      "explanation": "√3 x √12 is √36, which is 6."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-037",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 7,
+    "question": "Which of these is the same as √45?",
+    "options": [
+      "15",
+      "3√5",
+      "9√5",
+      "5√3"
+    ],
+    "answer": "3√5",
+    "explanation": "45 is 9 x 5, and the square root of 9 is 3.",
+    "hint": "Which square number goes into 45?",
+    "variant": {
+      "question": "Which of these is the same as √75?",
+      "options": [
+        "15",
+        "3√5",
+        "25√3",
+        "5√3"
+      ],
+      "answer": "5√3",
+      "explanation": "75 is 25 x 3, and the square root of 25 is 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-038",
+    "subject": "maths",
+    "topic": "standard-form",
+    "level": 7,
+    "question": "What is (4 x 10⁻³) x (2 x 10⁵)?",
+    "options": [
+      "8 x 10²",
+      "6 x 10²",
+      "8 x 10⁻¹⁵",
+      "8 x 10⁸"
+    ],
+    "answer": "8 x 10²",
+    "explanation": "Multiply 4 by 2, then add the powers: -3 + 5 = 2.",
+    "hint": "Add the powers, and remember that one is negative.",
+    "variant": {
+      "question": "What is (3 x 10⁻²) x (2 x 10⁶)?",
+      "options": [
+        "6 x 10⁻¹²",
+        "6 x 10⁸",
+        "5 x 10⁴",
+        "6 x 10⁴"
+      ],
+      "answer": "6 x 10⁴",
+      "explanation": "Multiply 3 by 2, then add the powers: -2 + 6 = 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-039",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 7,
+    "question": "An £800 phone loses 25% of its value every year. What is it worth after 2 years?",
+    "options": [
+      "£400",
+      "£600",
+      "£450",
+      "£425"
+    ],
+    "answer": "£450",
+    "explanation": "£800 x 0.75 is £600, and £600 x 0.75 is £450.",
+    "hint": "The second year's loss is 25% of a smaller amount.",
+    "variant": {
+      "question": "A £1,600 bike loses 25% of its value every year. What is it worth after 2 years?",
+      "options": [
+        "£900",
+        "£1,200",
+        "£800",
+        "£850"
+      ],
+      "answer": "£900",
+      "explanation": "£1,600 x 0.75 is £1,200, and £1,200 x 0.75 is £900."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-040",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 7,
+    "question": "Trainers cost £63 after 30% off. What did they cost before?",
+    "options": [
+      "£84",
+      "£90",
+      "£93",
+      "£81.90"
+    ],
+    "answer": "£90",
+    "explanation": "£63 is 70% of the old price. So 10% is £9, and 100% is £90.",
+    "hint": "£63 is 70% of what you want.",
+    "variant": {
+      "question": "A game costs £48 after 40% off. What did it cost before?",
+      "options": [
+        "£80",
+        "£67.20",
+        "£72",
+        "£88"
+      ],
+      "answer": "£80",
+      "explanation": "£48 is 60% of the old price. So 10% is £8, and 100% is £80."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-041",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 7,
+    "question": "A right-angled triangle's longest side is 20 cm. Cos of one angle is 0.6. How long is the side next to that angle?",
+    "options": [
+      "12 cm",
+      "33 cm",
+      "26 cm",
+      "16 cm"
+    ],
+    "answer": "12 cm",
+    "explanation": "Cos is the side next to the angle, divided by the longest side. So it's 20 x 0.6.",
+    "hint": "Cos uses the side next to the angle and the longest side.",
+    "variant": {
+      "question": "A right-angled triangle's longest side is 30 cm. Cos of one angle is 0.8. How long is the side next to that angle?",
+      "options": [
+        "37.5 cm",
+        "18 cm",
+        "38 cm",
+        "24 cm"
+      ],
+      "answer": "24 cm",
+      "explanation": "Cos is the side next to the angle, divided by the longest side. So it's 30 x 0.8."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-042",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 7,
+    "question": "A slice of a circle has a radius of 6 cm and an angle of 60°. What is its area, in terms of π?",
+    "options": [
+      "6π cm²",
+      "36π cm²",
+      "2π cm²",
+      "12π cm²"
+    ],
+    "answer": "6π cm²",
+    "explanation": "The whole circle is 36π cm², and 60° is 1/6 of a full turn.",
+    "hint": "What fraction of 360° is 60°?",
+    "variant": {
+      "question": "A slice of a circle has a radius of 9 cm and an angle of 40°. What is its area, in terms of π?",
+      "options": [
+        "2π cm²",
+        "18π cm²",
+        "9π cm²",
+        "81π cm²"
+      ],
+      "answer": "9π cm²",
+      "explanation": "The whole circle is 81π cm², and 40° is 1/9 of a full turn."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-043",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 7,
+    "question": "What is the midpoint of the line from (2, 3) to (8, 11)?",
+    "options": [
+      "(3, 4)",
+      "(10, 14)",
+      "(5, 7)",
+      "(6, 8)"
+    ],
+    "answer": "(5, 7)",
+    "explanation": "Halfway from 2 to 8 is 5, and halfway from 3 to 11 is 7.",
+    "hint": "Find the average of the x numbers, then of the y numbers.",
+    "variant": {
+      "question": "What is the midpoint of the line from (1, 4) to (7, 10)?",
+      "options": [
+        "(8, 14)",
+        "(3, 3)",
+        "(6, 6)",
+        "(4, 7)"
+      ],
+      "answer": "(4, 7)",
+      "explanation": "Halfway from 1 to 7 is 4, and halfway from 4 to 10 is 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-044",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 7,
+    "question": "What is the gradient of the line through (2, 1) and (6, 13)?",
+    "options": [
+      "4",
+      "3",
+      "12",
+      "1/3"
+    ],
+    "answer": "3",
+    "explanation": "It goes up 12 while it goes across 4, and 12 ÷ 4 is 3.",
+    "hint": "Divide how far it goes up by how far it goes across.",
+    "variant": {
+      "question": "What is the gradient of the line through (1, 3) and (5, 11)?",
+      "options": [
+        "2",
+        "8",
+        "4",
+        "1/2"
+      ],
+      "answer": "2",
+      "explanation": "It goes up 8 while it goes across 4, and 8 ÷ 4 is 2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-045",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 7,
+    "question": "A spinner lands on red with a probability of 0.3. You spin it twice. What is the chance of exactly one red?",
+    "options": [
+      "0.6",
+      "0.42",
+      "0.21",
+      "0.51"
+    ],
+    "answer": "0.42",
+    "explanation": "Red then not red is 0.3 x 0.7 = 0.21. Not red then red is 0.21 too.",
+    "hint": "The red could come first or second.",
+    "variant": {
+      "question": "A spinner lands on red with a probability of 0.4. You spin it twice. What is the chance of exactly one red?",
+      "options": [
+        "0.64",
+        "0.24",
+        "0.8",
+        "0.48"
+      ],
+      "answer": "0.48",
+      "explanation": "Red then not red is 0.4 x 0.6 = 0.24. Not red then red is 0.24 too."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-046",
+    "subject": "maths",
+    "topic": "angles",
+    "level": 7,
+    "question": "A line touches a circle at T. O is the centre and P is on the line. Angle OPT is 32°. How big is angle TOP?",
+    "options": [
+      "148°",
+      "58°",
+      "90°",
+      "32°"
+    ],
+    "answer": "58°",
+    "explanation": "The line from the centre to T meets the touching line at 90°. So it's 180 - 90 - 32.",
+    "hint": "There's a right angle at T.",
+    "variant": {
+      "question": "A line touches a circle at T. O is the centre and P is on the line. Angle OPT is 41°. How big is angle TOP?",
+      "options": [
+        "139°",
+        "49°",
+        "90°",
+        "41°"
+      ],
+      "answer": "49°",
+      "explanation": "The line from the centre to T meets the touching line at 90°. So it's 180 - 90 - 41."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-047",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 7,
+    "question": "In 10 matches a team scored no goals twice, 1 goal three times, 2 goals four times and 4 goals once. What is the mean?",
+    "options": [
+      "2.5",
+      "2",
+      "1.5",
+      "1.75"
+    ],
+    "answer": "1.5",
+    "explanation": "The goals add up to 0 + 3 + 8 + 4 = 15, and 15 ÷ 10 is 1.5.",
+    "hint": "First find how many goals they scored altogether.",
+    "variant": {
+      "question": "In 10 matches a team scored no goals once, 1 goal four times, 2 goals three times and 5 goals twice. What is the mean?",
+      "options": [
+        "2",
+        "2.5",
+        "8",
+        "1.5"
+      ],
+      "answer": "2",
+      "explanation": "The goals add up to 0 + 4 + 6 + 10 = 20, and 20 ÷ 10 is 2."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-048",
+    "subject": "maths",
+    "topic": "ratio",
+    "level": 7,
+    "question": "Ann and Ben share some money in the ratio 5:3. Ann gets £14 more than Ben. How much did they share?",
+    "options": [
+      "£35",
+      "£56",
+      "£42",
+      "£112"
+    ],
+    "answer": "£56",
+    "explanation": "Ann has 2 more parts, so one part is £7. There are 8 parts altogether.",
+    "hint": "How many parts more does Ann get?",
+    "variant": {
+      "question": "Ann and Ben share some money in the ratio 7:4. Ann gets £15 more than Ben. How much did they share?",
+      "options": [
+        "£35",
+        "£20",
+        "£165",
+        "£55"
+      ],
+      "answer": "£55",
+      "explanation": "Ann has 3 more parts, so one part is £5. There are 11 parts altogether."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-049",
+    "subject": "maths",
+    "topic": "inequalities",
+    "level": 7,
+    "question": "How many whole numbers fit -2 ≤ x < 4?",
+    "options": [
+      "6",
+      "7",
+      "5",
+      "4"
+    ],
+    "answer": "6",
+    "explanation": "They are -2, -1, 0, 1, 2 and 3. The 4 isn't included.",
+    "hint": "List them, and take care at each end.",
+    "variant": {
+      "question": "How many whole numbers fit -3 < x ≤ 5?",
+      "options": [
+        "6",
+        "8",
+        "7",
+        "9"
+      ],
+      "answer": "8",
+      "explanation": "They are -2, -1, 0, 1, 2, 3, 4 and 5. The -3 isn't included."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l7-050",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 7,
+    "question": "A sequence goes 2, 6, 18, 54, ... What is the 7th term?",
+    "options": [
+      "126",
+      "4,374",
+      "486",
+      "1,458"
+    ],
+    "answer": "1,458",
+    "explanation": "Each term is 3 times the last one: 162, 486, 1,458.",
+    "hint": "What do you multiply by each time?",
+    "variant": {
+      "question": "A sequence goes 5, 10, 20, 40, ... What is the 7th term?",
+      "options": [
+        "640",
+        "160",
+        "320",
+        "70"
+      ],
+      "answer": "320",
+      "explanation": "Each term is twice the last one: 80, 160, 320."
+    },
+    "checkBy": null
   }
 ]

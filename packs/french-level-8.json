@@ -338,5 +338,345 @@
     "explanation": "'Faute de' means 'for lack of'.",
     "hint": "'Faute de' tells you something was missing.",
     "checkBy": null
+  },
+  {
+    "id": "french-l8-021",
+    "subject": "french",
+    "topic": "subjunctive",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Je veux que tu ___ heureux.' (I want you to be happy.)",
+    "options": [
+      "seras",
+      "être",
+      "sois",
+      "es"
+    ],
+    "answer": "sois",
+    "explanation": "After 'je veux que', you need the subjunctive. 'Sois' comes from 'être'.",
+    "hint": "It isn't the normal word for 'you are'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-022",
+    "subject": "french",
+    "topic": "subjunctive",
+    "level": 8,
+    "question": "What does 'Il est possible qu'il pleuve' mean?",
+    "options": [
+      "It can't rain",
+      "It's raining hard",
+      "It might rain",
+      "It has to rain"
+    ],
+    "answer": "It might rain",
+    "explanation": "'Pleuve' is the subjunctive of 'pleuvoir', because it isn't certain.",
+    "hint": "'Possible' means the same in both languages.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-023",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 8,
+    "question": "What does 'Tu aurais dû me le dire' mean?",
+    "options": [
+      "You could tell me",
+      "You should have told me",
+      "You would never tell me",
+      "You must tell me"
+    ],
+    "answer": "You should have told me",
+    "explanation": "'Aurais dû' means 'should have'.",
+    "hint": "The person is a bit cross.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-024",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "What does 'Elle avait oublié son sac' mean?",
+    "options": [
+      "She often forgets her bag",
+      "She has forgotten her bag",
+      "She would forget her bag",
+      "She had forgotten her bag"
+    ],
+    "answer": "She had forgotten her bag",
+    "explanation": "'Avait' with a past participle goes one step further back into the past.",
+    "hint": "'Avait' means 'had'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-025",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "'Les fleurs qu'il a ___ sont belles.' (The flowers he bought are beautiful.) Which word fits?",
+    "options": [
+      "acheter",
+      "achetées",
+      "achetés",
+      "acheté"
+    ],
+    "answer": "achetées",
+    "explanation": "'Fleurs' is feminine plural and comes before the verb, so the participle gets '-es'.",
+    "hint": "'Fleurs' is feminine and plural.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-026",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "Which sentence means 'I'm talking to them about it'?",
+    "options": [
+      "Je parle leur en",
+      "Je leur en parle",
+      "J'en leur parle",
+      "Je les y parle"
+    ],
+    "answer": "Je leur en parle",
+    "explanation": "'Leur' is 'to them' and 'en' is 'about it'. 'En' always comes last.",
+    "hint": "'En' goes straight before the verb.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-027",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "What does 'ceux qui jouent bien' mean?",
+    "options": [
+      "Those who play well",
+      "The ones who play music",
+      "He who plays well",
+      "These good toys"
+    ],
+    "answer": "Those who play well",
+    "explanation": "'Ceux' stands for a group of people or things that are masculine.",
+    "hint": "It's about more than one person.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-028",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "Two bags are for sale. You ask, 'Lequel préfères-tu?' What are you asking?",
+    "options": [
+      "Which one do you prefer?",
+      "Do you prefer this shop?",
+      "Where do you prefer to go?",
+      "Why do you prefer it?"
+    ],
+    "answer": "Which one do you prefer?",
+    "explanation": "'Lequel' is 'which one'. For a feminine word it's 'laquelle'.",
+    "hint": "There are two to choose from.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-029",
+    "subject": "french",
+    "topic": "passive",
+    "level": 8,
+    "question": "What does 'La maison sera vendue' mean?",
+    "options": [
+      "They will sell a house",
+      "The house was sold",
+      "The house is for sale",
+      "The house will be sold"
+    ],
+    "answer": "The house will be sold",
+    "explanation": "'Sera' is 'will be', and 'vendue' matches the feminine word 'maison'.",
+    "hint": "'Sera' is in the future.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-030",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 8,
+    "question": "What does 'Je n'arrive pas à dormir' mean?",
+    "options": [
+      "I can't get to sleep",
+      "I've just woken up",
+      "I won't arrive asleep",
+      "I'm not sleeping here"
+    ],
+    "answer": "I can't get to sleep",
+    "explanation": "'Arriver à' plus a verb means to manage to do something.",
+    "hint": "It isn't about arriving anywhere.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-031",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 8,
+    "question": "What does 'Ça vaut la peine' mean?",
+    "options": [
+      "It costs too much",
+      "It's worth it",
+      "It hurts a lot",
+      "It's a waste of time"
+    ],
+    "answer": "It's worth it",
+    "explanation": "'Valoir' means to be worth, and 'la peine' is the effort.",
+    "hint": "You'd say it about something good that takes effort.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-032",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 8,
+    "question": "What does 'Elle a envie de partir' mean?",
+    "options": [
+      "She's jealous of the trip",
+      "She has to leave",
+      "She's about to leave",
+      "She feels like leaving"
+    ],
+    "answer": "She feels like leaving",
+    "explanation": "'Avoir envie de' means to want or feel like something. It isn't about being envious.",
+    "hint": "'Envie' is a false friend here.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-033",
+    "subject": "french",
+    "topic": "comparisons",
+    "level": 8,
+    "question": "What does 'Plus je m'entraîne, plus je progresse' mean?",
+    "options": [
+      "I don't train any more",
+      "I've trained enough to get better",
+      "I train more than I used to",
+      "The more I train, the better I get"
+    ],
+    "answer": "The more I train, the better I get",
+    "explanation": "French puts 'plus' at the start of both halves.",
+    "hint": "'Plus ..., plus ...' works like 'the more ..., the more ...'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-034",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 8,
+    "question": "What does 'Il est en retraite' mean?",
+    "options": [
+      "He's retired",
+      "He's late",
+      "He's being treated",
+      "He's running away"
+    ],
+    "answer": "He's retired",
+    "explanation": "'Prendre sa retraite' is to stop working for good. 'En retard' is late.",
+    "hint": "He's probably over 60.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-035",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 8,
+    "question": "What does 'éventuellement' mean?",
+    "options": [
+      "Every time",
+      "Quickly",
+      "In the end",
+      "Possibly"
+    ],
+    "answer": "Possibly",
+    "explanation": "'Eventually' is 'finalement' or 'à la fin'.",
+    "hint": "It isn't 'eventually'. It's less certain.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-036",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 8,
+    "question": "What does 'Elle est tombée à l'eau', said about a plan, mean?",
+    "options": [
+      "It went very smoothly",
+      "It was changed a little",
+      "It didn't happen",
+      "It was made by the sea"
+    ],
+    "answer": "It didn't happen",
+    "explanation": "Literally, the plan 'fell in the water'.",
+    "hint": "What happens to a letter you drop in a river?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-037",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 8,
+    "question": "A player 'a mis les pieds dans le plat'. What did the player do?",
+    "options": [
+      "Said something embarrassing",
+      "Tripped over",
+      "Scored with both feet",
+      "Ate too much"
+    ],
+    "answer": "Said something embarrassing",
+    "explanation": "Literally, the player 'put their feet in the dish'. It's like putting your foot in it.",
+    "hint": "There's a similar English saying about a foot.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-038",
+    "subject": "french",
+    "topic": "reading",
+    "level": 8,
+    "question": "'Le concert a été annulé à cause de la grève.' Why was there no concert?",
+    "options": [
+      "The singer was ill",
+      "There was a strike",
+      "It was snowing",
+      "The hall was full"
+    ],
+    "answer": "There was a strike",
+    "explanation": "'Annulé' is cancelled, and 'la grève' is when workers stop working.",
+    "hint": "Workers had stopped working.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-039",
+    "subject": "french",
+    "topic": "reading",
+    "level": 8,
+    "question": "'Il parle couramment trois langues.' What can he do?",
+    "options": [
+      "Speak three languages a little",
+      "Teach three classes",
+      "Run while talking",
+      "Speak three languages fluently"
+    ],
+    "answer": "Speak three languages fluently",
+    "explanation": "'Couramment' means fluently. It's linked to 'courir', to run.",
+    "hint": "He's very good at it.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l8-040",
+    "subject": "french",
+    "topic": "prepositions",
+    "level": 8,
+    "question": "What does 'au lieu de regarder la télé' mean?",
+    "options": [
+      "Instead of watching TV",
+      "After watching TV",
+      "While watching TV",
+      "In order to watch TV"
+    ],
+    "answer": "Instead of watching TV",
+    "explanation": "'Au lieu de' is like the English 'in lieu of'.",
+    "hint": "He did something else.",
+    "checkBy": null
   }
 ]

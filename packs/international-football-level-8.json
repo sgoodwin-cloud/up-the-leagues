@@ -338,5 +338,345 @@
     "explanation": "It was in front of 90,000 people in California, and the photo went around the world.",
     "hint": "Lots of male players had celebrated the same way.",
     "checkBy": null
+  },
+  {
+    "id": "international-football-l8-021",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 8,
+    "question": "Who went past most of Brazil's defence to score for England at the Maracanã in 1984?",
+    "options": [
+      "Peter Beardsley",
+      "Mark Hateley",
+      "John Barnes",
+      "Chris Waddle"
+    ],
+    "answer": "John Barnes",
+    "explanation": "He was 20 and playing for Watford. England won 2-0, their first win in Brazil.",
+    "hint": "He rapped on England's 1990 World Cup song.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-022",
+    "subject": "international-football",
+    "topic": "shocks",
+    "level": 8,
+    "question": "Which team beat Argentina, the holders, in the opening match of the 1990 World Cup?",
+    "options": [
+      "Romania",
+      "Costa Rica",
+      "Cameroon",
+      "Egypt"
+    ],
+    "answer": "Cameroon",
+    "explanation": "They had two players sent off but still won 1-0. François Omam-Biyik scored.",
+    "hint": "Roger Milla played for them.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-023",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "Who scored the goal when the Republic of Ireland beat Italy 1-0 at the 1994 World Cup?",
+    "options": [
+      "John Aldridge",
+      "Tony Cascarino",
+      "Roy Keane",
+      "Ray Houghton"
+    ],
+    "answer": "Ray Houghton",
+    "explanation": "The Glasgow-born midfielder had also scored Ireland's winner against England at Euro 88.",
+    "hint": "He also scored against England at Euro 88.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-024",
+    "subject": "international-football",
+    "topic": "odd-facts",
+    "level": 8,
+    "question": "Scotland kicked off against Estonia in October 1996, and it was stopped after three seconds. Why?",
+    "options": [
+      "Estonia's team hadn't turned up",
+      "The ball burst at once",
+      "A power cut hit the ground",
+      "Someone had stolen the goals"
+    ],
+    "answer": "Estonia's team hadn't turned up",
+    "explanation": "They were angry that the kick-off had been moved to the afternoon. Scottish fans sang 'One team in Tallinn'.",
+    "hint": "Scotland were the only team on the pitch.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-025",
+    "subject": "international-football",
+    "topic": "shocks",
+    "level": 8,
+    "question": "Which tiny nation beat Austria 1-0 in 1990, with a goalkeeper in a bobble hat?",
+    "options": [
+      "Faroe Islands",
+      "Liechtenstein",
+      "San Marino",
+      "Malta"
+    ],
+    "answer": "Faroe Islands",
+    "explanation": "It was their first competitive match. They had to play it in Sweden, as they had no grass pitch at home.",
+    "hint": "They're between Scotland and Iceland.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-026",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "How did Thierry Henry help France to knock Ireland out of a World Cup play-off in 2009?",
+    "options": [
+      "He hid the match ball",
+      "He handled the ball before a goal",
+      "He distracted the goalkeeper",
+      "He dived to win a penalty"
+    ],
+    "answer": "He handled the ball before a goal",
+    "explanation": "William Gallas scored from his pass. Ireland even asked to join the World Cup as a 33rd team.",
+    "hint": "It was against the rules, but the referee missed it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-027",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "Why was Diego Maradona sent home from the 1994 World Cup?",
+    "options": [
+      "He failed a drugs test",
+      "He punched a referee",
+      "He was too unfit to run",
+      "He missed training"
+    ],
+    "answer": "He failed a drugs test",
+    "explanation": "He'd just scored against Greece and screamed into a TV camera. He never played for Argentina again.",
+    "hint": "It was found after the Nigeria match.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-028",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 8,
+    "question": "Carlos Valderrama had a huge ball of blond curls. Which country was he captain of?",
+    "options": [
+      "Chile",
+      "Mexico",
+      "Uruguay",
+      "Colombia"
+    ],
+    "answer": "Colombia",
+    "explanation": "He played at three World Cups, in 1990, 1994 and 1998. There's a giant statue of him in his home town.",
+    "hint": "They play in yellow.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-029",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "How did Colombia's goalkeeper René Higuita help Cameroon to win in 1990?",
+    "options": [
+      "He scored an own goal from a corner",
+      "He lost the ball to Roger Milla near halfway",
+      "He was sent off for fighting",
+      "He let a back-pass roll past him"
+    ],
+    "answer": "He lost the ball to Roger Milla near halfway",
+    "explanation": "He was trying to dribble round him. Milla ran on and scored into the empty net.",
+    "hint": "He liked to come a long way out of his goal.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-030",
+    "subject": "international-football",
+    "topic": "goalkeepers",
+    "level": 8,
+    "question": "Mexico's goalkeeper Jorge Campos was short, and wore dazzling kits. What else was unusual about him?",
+    "options": [
+      "He only had one eye",
+      "He sometimes played as a striker",
+      "He never wore boots",
+      "He played in a cape"
+    ],
+    "answer": "He sometimes played as a striker",
+    "explanation": "He scored over 30 goals in his career. He designed a lot of his bright kits himself.",
+    "hint": "He could play at both ends.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-031",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 8,
+    "question": "What did France's players do at the 2010 World Cup after Nicolas Anelka was sent home?",
+    "options": [
+      "Wore his shirt",
+      "Flew home with him",
+      "Walked off in the middle of a match",
+      "Refused to train"
+    ],
+    "answer": "Refused to train",
+    "explanation": "They stayed on the team bus, and the manager had to read out their letter. They finished last in the group.",
+    "hint": "They went on strike.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-032",
+    "subject": "international-football",
+    "topic": "managers",
+    "level": 8,
+    "question": "Why did Spain sack their manager two days before their first match at the 2018 World Cup?",
+    "options": [
+      "He'd forgotten his passport",
+      "He'd picked too few players",
+      "He'd insulted the king",
+      "He'd agreed to join Real Madrid"
+    ],
+    "answer": "He'd agreed to join Real Madrid",
+    "explanation": "Julen Lopetegui hadn't told them until just before it came out. Real Madrid sacked him that October.",
+    "hint": "He had a new job lined up.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-033",
+    "subject": "international-football",
+    "topic": "awards",
+    "level": 8,
+    "question": "Which Croatia striker won the Golden Boot at the 1998 World Cup?",
+    "options": [
+      "Zvonimir Boban",
+      "Davor Šuker",
+      "Robert Prosinečki",
+      "Alen Bokšić"
+    ],
+    "answer": "Davor Šuker",
+    "explanation": "He scored six goals as Croatia came third. He joined Arsenal a year later.",
+    "hint": "He went on to play for Arsenal and West Ham.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-034",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 8,
+    "question": "What was Bobby Moore falsely accused of, just before the 1970 World Cup?",
+    "options": [
+      "Hitting a policeman",
+      "Stealing a bracelet",
+      "Fixing a match",
+      "Crashing a taxi"
+    ],
+    "answer": "Stealing a bracelet",
+    "explanation": "It happened in a hotel shop in Colombia. He was held for days, then joined the team and played brilliantly.",
+    "hint": "It was said to have happened in a jewellery shop.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-035",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 8,
+    "question": "Why did England's Gordon Banks miss the 1970 World Cup quarter-final against West Germany?",
+    "options": [
+      "He was suspended",
+      "He'd lost his kit",
+      "He had a bad stomach",
+      "He had a broken finger"
+    ],
+    "answer": "He had a bad stomach",
+    "explanation": "Peter Bonetti played instead. England were 2-0 up but lost 3-2, and some people thought Banks had been poisoned.",
+    "hint": "He'd had something bad to eat or drink.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-036",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 8,
+    "question": "Which 17-year-old did Sven-Göran Eriksson take to the 2006 World Cup, but never use?",
+    "options": [
+      "Theo Walcott",
+      "Ashley Young",
+      "Gareth Bale",
+      "Aaron Lennon"
+    ],
+    "answer": "Theo Walcott",
+    "explanation": "He hadn't yet played for Arsenal's first team. He was the youngest person to play for England that May.",
+    "hint": "He'd just moved from Southampton to Arsenal.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-037",
+    "subject": "international-football",
+    "topic": "womens-world-cup",
+    "level": 8,
+    "question": "Which Japanese captain won both the Golden Boot and the Golden Ball at the 2011 Women's World Cup?",
+    "options": [
+      "Aya Miyama",
+      "Saki Kumagai",
+      "Yuki Nagasato",
+      "Homare Sawa"
+    ],
+    "answer": "Homare Sawa",
+    "explanation": "She equalised in the 117th minute of the final. She played at six World Cups.",
+    "hint": "Her surname has four letters.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-038",
+    "subject": "international-football",
+    "topic": "womens-world-cup",
+    "level": 8,
+    "question": "Which Brazilian midfielder played at seven Women's World Cups, from 1995 to 2019?",
+    "options": [
+      "Sissi",
+      "Cristiane",
+      "Formiga",
+      "Marta"
+    ],
+    "answer": "Formiga",
+    "explanation": "No other man or woman has played at so many. Her nickname means 'ant', because she worked so hard.",
+    "hint": "Her nickname is the Portuguese word for 'ant'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-039",
+    "subject": "international-football",
+    "topic": "lionesses",
+    "level": 8,
+    "question": "England beat which team for the first time to finish third at the 2015 Women's World Cup?",
+    "options": [
+      "France",
+      "USA",
+      "Germany",
+      "Japan"
+    ],
+    "answer": "Germany",
+    "explanation": "Fara Williams scored a penalty in extra time. England had been trying to beat them for over 30 years.",
+    "hint": "They were the European champions.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l8-040",
+    "subject": "international-football",
+    "topic": "africa",
+    "level": 8,
+    "question": "Which group of African islands, with about 500,000 people, got to its first World Cup in 2026?",
+    "options": [
+      "Seychelles",
+      "Cape Verde",
+      "Mauritius",
+      "Comoros"
+    ],
+    "answer": "Cape Verde",
+    "explanation": "They also got through the group stage. The islands are in the Atlantic, off Senegal.",
+    "hint": "They're in the Atlantic Ocean, and used to belong to Portugal.",
+    "checkBy": null
   }
 ]

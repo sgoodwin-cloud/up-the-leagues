@@ -338,5 +338,345 @@
     "explanation": "Many people came to Britain to help to rebuild it after the war, and worked in jobs such as nursing.",
     "hint": "It docked at Tilbury in 1948.",
     "checkBy": null
+  },
+  {
+    "id": "history-l8-021",
+    "subject": "history",
+    "topic": "anglo-saxons",
+    "level": 8,
+    "question": "Who is usually seen as the first king of all England, from 927?",
+    "options": [
+      "Harold Godwinson",
+      "Athelstan",
+      "Canute",
+      "Edward the Confessor"
+    ],
+    "answer": "Athelstan",
+    "explanation": "He was Alfred the Great's grandson. He took York from the Vikings, then beat a joint army at Brunanburh.",
+    "hint": "He was Alfred the Great's grandson.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-022",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 8,
+    "question": "Who were the Knights Templar?",
+    "options": [
+      "Robbers who attacked pilgrims",
+      "Builders of cathedrals",
+      "Kings who shared one castle",
+      "Monks who were also soldiers"
+    ],
+    "answer": "Monks who were also soldiers",
+    "explanation": "They began by protecting pilgrims on the way to Jerusalem. They became so rich that they ran an early sort of bank.",
+    "hint": "They fought in the Crusades and lived by religious rules.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-023",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 8,
+    "question": "Queen Isabella came back from France in 1326 with an army. What did she do?",
+    "options": [
+      "Conquered Scotland",
+      "Burned down London",
+      "Made peace with Wales",
+      "Removed her husband, Edward II"
+    ],
+    "answer": "Removed her husband, Edward II",
+    "explanation": "She was called the 'She-Wolf of France'. Her teenage son became Edward III.",
+    "hint": "Her son became king as a teenager.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-024",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 8,
+    "question": "What did Edward I order in 1290?",
+    "options": [
+      "All men had to learn French",
+      "Nobody could eat meat",
+      "All Jews had to leave England",
+      "Every village had to build a wall"
+    ],
+    "answer": "All Jews had to leave England",
+    "explanation": "They weren't officially allowed back until the 1650s. Jewish people had faced attacks for years before that.",
+    "hint": "It was a cruel order against one religious group.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-025",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 8,
+    "question": "Who led a great Welsh revolt against Henry IV from 1400?",
+    "options": [
+      "Owain Glyndŵr",
+      "Henry Tudor",
+      "William Wallace",
+      "Llywelyn the Great"
+    ],
+    "answer": "Owain Glyndŵr",
+    "explanation": "He held his own parliament and was called Prince of Wales. Nobody knows for sure where or when he died.",
+    "hint": "Shakespeare called him Glendower.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-026",
+    "subject": "history",
+    "topic": "wars-of-the-roses",
+    "level": 8,
+    "question": "Towton in 1461 is often called the bloodiest battle ever fought in England. What was the weather like?",
+    "options": [
+      "Calm and mild",
+      "Thick fog all day",
+      "Blazing hot sun",
+      "A snowstorm"
+    ],
+    "answer": "A snowstorm",
+    "explanation": "The wind blew into the faces of the Lancaster side, so their arrows fell short. York won.",
+    "hint": "It was fought in Yorkshire in March.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-027",
+    "subject": "history",
+    "topic": "exploration",
+    "level": 8,
+    "question": "Ferdinand Magellan set out in 1519 on the first voyage round the world. Why didn't he finish it?",
+    "options": [
+      "He turned back at Africa",
+      "He was killed in the Philippines",
+      "He sailed off course to India",
+      "He decided to stay in Brazil"
+    ],
+    "answer": "He was killed in the Philippines",
+    "explanation": "Only one of his five ships made it home, with about 18 men. Juan Sebastián Elcano was in charge by then.",
+    "hint": "He got involved in a battle on an island.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-028",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 8,
+    "question": "How were secret letters smuggled to Mary, Queen of Scots, when she was a prisoner in 1586?",
+    "options": [
+      "Tied to pigeons",
+      "Sewn into a saddle",
+      "In beer barrels",
+      "Inside loaves of bread"
+    ],
+    "answer": "In beer barrels",
+    "explanation": "Elizabeth's spies knew all about it and were reading every one. They led to Mary's trial.",
+    "hint": "They came with her drinks.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-029",
+    "subject": "history",
+    "topic": "civil-war",
+    "level": 8,
+    "question": "What was Pride's Purge, in December 1648?",
+    "options": [
+      "The king sacked all of his ministers",
+      "London's rubbish was cleared",
+      "Churches threw away their statues",
+      "Soldiers kept many MPs out of Parliament"
+    ],
+    "answer": "Soldiers kept many MPs out of Parliament",
+    "explanation": "Colonel Pride stopped those who wanted a deal with Charles I. The MPs who were left put the king on trial.",
+    "hint": "Colonel Pride stood at the door with a list.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-030",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 8,
+    "question": "What happened at Glencoe in the Scottish Highlands in 1692?",
+    "options": [
+      "Soldiers killed the people they'd stayed with",
+      "A castle was hit by lightning",
+      "The king met the clan chiefs for a feast",
+      "Two clans raced to the top of a mountain"
+    ],
+    "answer": "Soldiers killed the people they'd stayed with",
+    "explanation": "The MacDonalds' chief had been late in swearing loyalty to William III. About 30 of his people were killed.",
+    "hint": "The soldiers had been the clan's guests.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-031",
+    "subject": "history",
+    "topic": "women",
+    "level": 8,
+    "question": "What did Mary Wollstonecraft argue for in her 1792 book?",
+    "options": [
+      "Girls should get a proper education",
+      "Children should work in mines",
+      "Women should stay at home",
+      "Kings should have more power"
+    ],
+    "answer": "Girls should get a proper education",
+    "explanation": "She said women only seemed less clever because nobody taught them. Her daughter wrote Frankenstein.",
+    "hint": "She wanted girls and boys to have the same chances.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-032",
+    "subject": "history",
+    "topic": "america",
+    "level": 8,
+    "question": "In 1803 the USA doubled in size. How?",
+    "options": [
+      "It was given Alaska by Russia",
+      "It drained a giant lake",
+      "It bought a huge area from France",
+      "It won a war with Canada"
+    ],
+    "answer": "It bought a huge area from France",
+    "explanation": "The Louisiana Purchase cost 15 million dollars. Napoleon needed the money for his wars.",
+    "hint": "Napoleon needed some money.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-033",
+    "subject": "history",
+    "topic": "empire",
+    "level": 8,
+    "question": "Which leader helped to free Venezuela, Colombia, Ecuador and Peru from Spain in the 1800s?",
+    "options": [
+      "Simón Bolívar",
+      "Christopher Columbus",
+      "Che Guevara",
+      "Francisco Pizarro"
+    ],
+    "answer": "Simón Bolívar",
+    "explanation": "He's called 'the Liberator'. Bolivia is named after him.",
+    "hint": "A country in South America is named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-034",
+    "subject": "history",
+    "topic": "industry",
+    "level": 8,
+    "question": "What is Ada Lovelace famous for writing in the 1840s?",
+    "options": [
+      "The first computer program",
+      "The rules of cricket",
+      "A cure for smallpox",
+      "The first detective story"
+    ],
+    "answer": "The first computer program",
+    "explanation": "It was for a machine designed by Charles Babbage, which was never finished. Her father was the poet Lord Byron.",
+    "hint": "She worked with Charles Babbage on his calculating machine.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-035",
+    "subject": "history",
+    "topic": "america",
+    "level": 8,
+    "question": "What was the 'Trail of Tears' in the 1830s?",
+    "options": [
+      "A pipeline carrying water to cities",
+      "Native Americans forced to leave their homes",
+      "Enslaved people escaping north to Canada",
+      "Settlers looking for gold in the west"
+    ],
+    "answer": "Native Americans forced to leave their homes",
+    "explanation": "The US government made them move west of the Mississippi. Thousands died of cold, hunger and disease.",
+    "hint": "People had to walk hundreds of miles against their will.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-036",
+    "subject": "history",
+    "topic": "empire",
+    "level": 8,
+    "question": "What did Emily Hobhouse tell people in Britain about in 1901, during the Boer War?",
+    "options": [
+      "A plan to sell South Africa",
+      "Soldiers refusing to fight",
+      "Terrible camps for women and children",
+      "Gold hidden by the army"
+    ],
+    "answer": "Terrible camps for women and children",
+    "explanation": "The British were holding Boer families there, and over 20,000 died. Black Africans were held in camps too.",
+    "hint": "She had visited places where families were being held.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-037",
+    "subject": "history",
+    "topic": "ireland",
+    "level": 8,
+    "question": "What did Irish rebels do in Dublin at Easter in 1916?",
+    "options": [
+      "Sank the king's ship in the harbour",
+      "Built a wall around the city",
+      "Took over the Post Office and other buildings",
+      "Held the first free election"
+    ],
+    "answer": "Took over the Post Office and other buildings",
+    "explanation": "Britain crushed the rising in six days and shot its leaders. That made many more people want independence.",
+    "hint": "It's called the Easter Rising.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-038",
+    "subject": "history",
+    "topic": "public-health",
+    "level": 8,
+    "question": "What killed more people between 1918 and 1920 than the whole of the First World War?",
+    "options": [
+      "A famine in France",
+      "Smoking",
+      "A flu pandemic",
+      "An earthquake in Japan"
+    ],
+    "answer": "A flu pandemic",
+    "explanation": "It was called 'Spanish flu', though it didn't start in Spain. It killed tens of millions of people.",
+    "hint": "Covid is often compared with it.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-039",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 8,
+    "question": "What happened at Nuremberg in 1945 and 1946?",
+    "options": [
+      "The United Nations was started",
+      "Hitler signed the surrender",
+      "The atomic bomb was built",
+      "Nazi leaders were put on trial"
+    ],
+    "answer": "Nazi leaders were put on trial",
+    "explanation": "Twelve of them were sentenced to death. It set the idea that leaders can be tried for crimes against humanity.",
+    "hint": "It took place in a court.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l8-040",
+    "subject": "history",
+    "topic": "cold-war",
+    "level": 8,
+    "question": "Stalin blocked the roads and railways into West Berlin in 1948. How did the city survive?",
+    "options": [
+      "Planes flew in food and coal",
+      "People dug tunnels to France",
+      "Farmers grew food in the parks",
+      "Ships came up the river"
+    ],
+    "answer": "Planes flew in food and coal",
+    "explanation": "At its peak, a plane landed nearly every minute. Stalin gave up after 11 months.",
+    "hint": "The only way in was over the top.",
+    "checkBy": null
   }
 ]

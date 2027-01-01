@@ -338,5 +338,345 @@
     "explanation": "Cameroon are the Indomitable Lions and Ghana are the Black Stars.",
     "hint": "They wear green.",
     "checkBy": null
+  },
+  {
+    "id": "international-football-l4-021",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Who has scored more international goals than any other man?",
+    "options": [
+      "Cristiano Ronaldo",
+      "Lionel Messi",
+      "Harry Kane",
+      "Pelé"
+    ],
+    "answer": "Cristiano Ronaldo",
+    "explanation": "He has scored over 140 goals for Portugal, and was the first man to play 200 internationals.",
+    "hint": "He's from the island of Madeira.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-022",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 4,
+    "question": "Which country's men's team is nicknamed 'Les Bleus'?",
+    "options": [
+      "Italy",
+      "Belgium",
+      "Switzerland",
+      "France"
+    ],
+    "answer": "France",
+    "explanation": "It means 'the Blues'. Their badge is a cockerel.",
+    "hint": "The nickname is in their own language.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-023",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 4,
+    "question": "Which country's men's team is nicknamed the 'Azzurri'?",
+    "options": [
+      "Italy",
+      "Croatia",
+      "Spain",
+      "Portugal"
+    ],
+    "answer": "Italy",
+    "explanation": "It means 'the blues', but their flag is green, white and red. Blue was the colour of the old royal family.",
+    "hint": "Their flag has no blue in it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-024",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 4,
+    "question": "Which German became manager of England's men in January 2025?",
+    "options": [
+      "Thomas Tuchel",
+      "Julian Nagelsmann",
+      "Ralf Rangnick",
+      "Jürgen Klopp"
+    ],
+    "answer": "Thomas Tuchel",
+    "explanation": "He'd already won the Champions League with Chelsea, in 2021.",
+    "hint": "He'd been Chelsea's manager.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-025",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 4,
+    "question": "Which England and Arsenal winger scored a late equaliser against Switzerland at Euro 2024?",
+    "options": [
+      "Phil Foden",
+      "Anthony Gordon",
+      "Cole Palmer",
+      "Bukayo Saka"
+    ],
+    "answer": "Bukayo Saka",
+    "explanation": "It came in the 80th minute of the quarter-final. England won on penalties, and he scored one of those too.",
+    "hint": "He wears number 7 for Arsenal.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-026",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 4,
+    "question": "Who was England's goalkeeper at the 2018 and 2022 World Cups?",
+    "options": [
+      "Joe Hart",
+      "Jordan Pickford",
+      "Nick Pope",
+      "Dean Henderson"
+    ],
+    "answer": "Jordan Pickford",
+    "explanation": "He saved a penalty against Colombia in 2018 with one hand as he dived. He plays for Everton.",
+    "hint": "He plays for Everton.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-027",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Which country is the host of the 2027 Women's World Cup?",
+    "options": [
+      "Brazil",
+      "Spain",
+      "USA",
+      "China"
+    ],
+    "answer": "Brazil",
+    "explanation": "It's the first Women's World Cup to be held in South America.",
+    "hint": "It's in South America.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-028",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Which three countries are the main hosts of the 2030 men's World Cup?",
+    "options": [
+      "Spain, Portugal and Morocco",
+      "Italy, Greece and Turkey",
+      "Japan, China and South Korea",
+      "England, France and Germany"
+    ],
+    "answer": "Spain, Portugal and Morocco",
+    "explanation": "Uruguay, Argentina and Paraguay get one match each too, because it's 100 years since the first World Cup.",
+    "hint": "Two are in Europe and one is in Africa.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-029",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 4,
+    "question": "Who is hosting the men's Euros in 2028?",
+    "options": [
+      "The UK and Ireland",
+      "France",
+      "Spain and Portugal",
+      "Italy and Turkey"
+    ],
+    "answer": "The UK and Ireland",
+    "explanation": "The final will be at Wembley. Cardiff, Glasgow and Dublin are due to have matches too.",
+    "hint": "You might be able to get to a match by train.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-030",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 4,
+    "question": "Which country won the Copa América in both 2021 and 2024?",
+    "options": [
+      "Uruguay",
+      "Argentina",
+      "Chile",
+      "Brazil"
+    ],
+    "answer": "Argentina",
+    "explanation": "They won the World Cup in between, so that's three big trophies in a row.",
+    "hint": "They won a World Cup in between.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-031",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Which country does Virgil van Dijk play for?",
+    "options": [
+      "Netherlands",
+      "Denmark",
+      "Germany",
+      "Belgium"
+    ],
+    "answer": "Netherlands",
+    "explanation": "He's their captain, as well as Liverpool's. They play in orange.",
+    "hint": "They play in orange.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-032",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Which country does Luka Modrić play for?",
+    "options": [
+      "Slovenia",
+      "Poland",
+      "Serbia",
+      "Croatia"
+    ],
+    "answer": "Croatia",
+    "explanation": "He led them to the World Cup final in 2018, though under four million people live there.",
+    "hint": "Their shirts have red and white squares.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-033",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 4,
+    "question": "Many countries have stars above the badge on their shirts. What does a star usually mean?",
+    "options": [
+      "They've hosted the Euros",
+      "They've won a World Cup",
+      "They've never lost at home",
+      "They've scored 100 goals"
+    ],
+    "answer": "They've won a World Cup",
+    "explanation": "England have one, for 1966. Brazil have five, more than anyone else.",
+    "hint": "England have one.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-034",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 4,
+    "question": "Which Brazilian broke Pelé's record of 77 goals for the men's team in 2023?",
+    "options": [
+      "Neymar",
+      "Ronaldo",
+      "Ronaldinho",
+      "Vinícius Júnior"
+    ],
+    "answer": "Neymar",
+    "explanation": "He went back to Santos, where he'd started out, in 2025. Pelé had played there too.",
+    "hint": "He wore number 10 and played for Barcelona and PSG.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-035",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 4,
+    "question": "Which country's men's team is called the 'Socceroos'?",
+    "options": [
+      "South Africa",
+      "Australia",
+      "Canada",
+      "New Zealand"
+    ],
+    "answer": "Australia",
+    "explanation": "It's a mix of 'soccer' and 'kangaroos'.",
+    "hint": "Which animal is hiding in the name?",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-036",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 4,
+    "question": "Which England player scored with a cheeky backheel against Sweden in the Euro 2022 semi-final?",
+    "options": [
+      "Ella Toone",
+      "Alessia Russo",
+      "Beth Mead",
+      "Fran Kirby"
+    ],
+    "answer": "Alessia Russo",
+    "explanation": "It went through the goalkeeper's legs. She came on as a substitute in every match at that tournament.",
+    "hint": "She plays as a striker for Arsenal now.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-037",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 4,
+    "question": "Which England goalkeeper saved two penalties in the shoot-out that won Euro 2025?",
+    "options": [
+      "Hannah Hampton",
+      "Ellie Roebuck",
+      "Mary Earps",
+      "Karen Bardsley"
+    ],
+    "answer": "Hannah Hampton",
+    "explanation": "She was born with an eye problem, and doctors once told her that she shouldn't play football.",
+    "hint": "She plays for Chelsea.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-038",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 4,
+    "question": "What is unusual about the way Chloe Kelly takes penalties?",
+    "options": [
+      "She does a hop before she runs up",
+      "She starts from the halfway line",
+      "She kicks with both feet",
+      "She shuts her eyes"
+    ],
+    "answer": "She does a hop before she runs up",
+    "explanation": "One of hers in Euro 2025 was hit at 110 km/h, harder than any goal in the men's Premier League the season before.",
+    "hint": "It happens before the run-up.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-039",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 4,
+    "question": "What is the name of the England song with the words 'It's coming home'?",
+    "options": [
+      "Sweet Caroline",
+      "World in Motion",
+      "Vindaloo",
+      "Three Lions"
+    ],
+    "answer": "Three Lions",
+    "explanation": "Comedians David Baddiel and Frank Skinner sang it with the Lightning Seeds for Euro 96.",
+    "hint": "It's named after England's badge.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l4-040",
+    "subject": "international-football",
+    "topic": "nations",
+    "level": 4,
+    "question": "What colour do the Republic of Ireland play in at home?",
+    "options": [
+      "Blue",
+      "Green",
+      "White",
+      "Orange"
+    ],
+    "answer": "Green",
+    "explanation": "So does Northern Ireland. Ireland is often called the 'Emerald Isle'.",
+    "hint": "Ireland is called the 'Emerald Isle'.",
+    "checkBy": null
   }
 ]

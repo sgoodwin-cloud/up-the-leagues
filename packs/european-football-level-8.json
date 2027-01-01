@@ -338,5 +338,345 @@
     "explanation": "They got the draw they needed at Barcelona on the last day. Diego Simeone was the manager.",
     "hint": "They won it again in 2021.",
     "checkBy": null
+  },
+  {
+    "id": "european-football-l8-021",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 8,
+    "question": "Porto scored a late goal at Old Trafford in 2004 to knock out Manchester United. What did José Mourinho do?",
+    "options": [
+      "Ran down the touchline to celebrate",
+      "Hugged Sir Alex Ferguson",
+      "Went to hide in the tunnel",
+      "Threw his coat into the crowd"
+    ],
+    "answer": "Ran down the touchline to celebrate",
+    "explanation": "Costinha scored it in the last minute. Porto went on to win the whole competition.",
+    "hint": "It was the first time many English fans had noticed him.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-022",
+    "subject": "european-football",
+    "topic": "managers",
+    "level": 8,
+    "question": "Who managed the young Ajax team that won the 1995 Champions League?",
+    "options": [
+      "Johan Cruyff",
+      "Dick Advocaat",
+      "Louis van Gaal",
+      "Guus Hiddink"
+    ],
+    "answer": "Louis van Gaal",
+    "explanation": "Davids, Seedorf, Kluivert and the De Boer twins all played for him. He later managed Manchester United.",
+    "hint": "He later managed Manchester United.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-023",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 8,
+    "question": "Which two Manchester United midfielders missed the 1999 Champions League final because they were banned?",
+    "options": [
+      "Nicky Butt and Roy Keane",
+      "Roy Keane and Paul Scholes",
+      "Ryan Giggs and David Beckham",
+      "Paul Scholes and Phil Neville"
+    ],
+    "answer": "Roy Keane and Paul Scholes",
+    "explanation": "Both had been booked in the semi-final at Juventus. Nicky Butt and David Beckham played in the middle instead.",
+    "hint": "One of them was the captain.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-024",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 8,
+    "question": "Which two clubs met in the first all-Italian Champions League final, in 2003?",
+    "options": [
+      "AC Milan and Juventus",
+      "Lazio and Inter",
+      "Inter and AC Milan",
+      "Roma and Juventus"
+    ],
+    "answer": "AC Milan and Juventus",
+    "explanation": "It was 0-0 at Old Trafford, and Milan won on penalties. Andriy Shevchenko scored the last one.",
+    "hint": "One is from Milan, and the other is from Turin.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-025",
+    "subject": "european-football",
+    "topic": "english-clubs",
+    "level": 8,
+    "question": "Which English club reached the Champions League semi-finals in 2001 but lost to Valencia?",
+    "options": [
+      "Leeds United",
+      "Liverpool",
+      "Chelsea",
+      "Newcastle United"
+    ],
+    "answer": "Leeds United",
+    "explanation": "They'd borrowed huge sums to buy players. Six years later they were in League One.",
+    "hint": "Their manager was David O'Leary.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-026",
+    "subject": "european-football",
+    "topic": "semi-finals",
+    "level": 8,
+    "question": "Barcelona had to travel nearly 1,000 km by bus to play Inter in April 2010. Why?",
+    "options": [
+      "The team was scared of flying",
+      "Their plane had been stolen",
+      "Volcanic ash had stopped flights",
+      "Airport staff were on strike"
+    ],
+    "answer": "Volcanic ash had stopped flights",
+    "explanation": "The cloud came from Iceland. They lost 3-1, and Inter went on to win the competition.",
+    "hint": "Something in Iceland caused it.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-027",
+    "subject": "european-football",
+    "topic": "records",
+    "level": 8,
+    "question": "How many Italian league titles in a row did Juventus win from 2012 to 2020?",
+    "options": [
+      "Eleven",
+      "Nine",
+      "Five",
+      "Seven"
+    ],
+    "answer": "Nine",
+    "explanation": "It's a record for Italy. Inter ended the run in 2021, with Antonio Conte, who had started it, as their manager.",
+    "hint": "It was one for each year from 2012 to 2020.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-028",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 8,
+    "question": "Fiorentina fans rioted in 1990 when their star was sold to Juventus. Who was he?",
+    "options": [
+      "Roberto Baggio",
+      "Gabriel Batistuta",
+      "Paolo Rossi",
+      "Gianluca Vialli"
+    ],
+    "answer": "Roberto Baggio",
+    "explanation": "He later refused to take a penalty against Fiorentina, and picked up one of their scarves as he left the pitch.",
+    "hint": "He missed a famous penalty at the 1994 World Cup.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-029",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Which small Italian city's club won the UEFA Cup in 1995 and 1999, thanks to money from a milk company?",
+    "options": [
+      "Parma's",
+      "Bologna's",
+      "Genoa's",
+      "Verona's"
+    ],
+    "answer": "Parma's",
+    "explanation": "Buffon, Cannavaro and Crespo all played there. The company went bust in 2003 in a huge fraud.",
+    "hint": "The city is also known for its ham and cheese.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-030",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 8,
+    "question": "Which Argentina striker was nicknamed 'Batigol' and scored over 200 goals for Fiorentina?",
+    "options": [
+      "Claudio Caniggia",
+      "Hernán Crespo",
+      "Gabriel Batistuta",
+      "Abel Balbo"
+    ],
+    "answer": "Gabriel Batistuta",
+    "explanation": "He stayed with the club when it went down in 1993. Fans put up a statue of him.",
+    "hint": "The start of his nickname is the start of his surname.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-031",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 8,
+    "question": "Why did AC Milan's Marco van Basten play his last match at just 28?",
+    "options": [
+      "He was banned for life",
+      "He became a film star",
+      "His ankle was badly damaged",
+      "He fell out with his manager"
+    ],
+    "answer": "His ankle was badly damaged",
+    "explanation": "He'd already won the Ballon d'Or three times. He announced that he was retiring two years later.",
+    "hint": "It was an injury.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-032",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 8,
+    "question": "Real Madrid's Hugo Sánchez, from Mexico, was top scorer in Spain five times. How did he celebrate goals?",
+    "options": [
+      "With a handstand",
+      "With a somersault",
+      "By blowing a whistle",
+      "With a cartwheel"
+    ],
+    "answer": "With a somersault",
+    "explanation": "His sister was an Olympic gymnast and had taught him how to do it.",
+    "hint": "His sister was a gymnast.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-033",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 8,
+    "question": "Which Lyon midfielder from Brazil is often called the best free-kick taker ever?",
+    "options": [
+      "Roberto Carlos",
+      "Rivaldo",
+      "Juninho Pernambucano",
+      "Ronaldinho"
+    ],
+    "answer": "Juninho Pernambucano",
+    "explanation": "He scored over 70 from free kicks. His shots dipped and swerved so much that goalkeepers couldn't read them.",
+    "hint": "Another Brazilian with the same first name played for Middlesbrough.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-034",
+    "subject": "european-football",
+    "topic": "transfers",
+    "level": 8,
+    "question": "From which club did Real Madrid buy Zinedine Zidane in 2001, for a world record fee?",
+    "options": [
+      "AC Milan",
+      "Juventus",
+      "Marseille",
+      "Bordeaux"
+    ],
+    "answer": "Juventus",
+    "explanation": "It cost about €77 million. Nobody was sold for more until 2009.",
+    "hint": "It's an Italian club.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-035",
+    "subject": "european-football",
+    "topic": "clubs",
+    "level": 8,
+    "question": "Rangers ran out of money in 2012. Where did they have to start again?",
+    "options": [
+      "In Northern Ireland",
+      "In England's top division",
+      "In a league for reserves",
+      "In Scotland's fourth level"
+    ],
+    "answer": "In Scotland's fourth level",
+    "explanation": "It took them four years to get back to the top, and nine to win the league again.",
+    "hint": "They had to work their way back up.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-036",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 8,
+    "question": "Which Swede came on for Barcelona in the 2006 final and set up both goals against Arsenal?",
+    "options": [
+      "Kim Källström",
+      "Zlatan Ibrahimović",
+      "Freddie Ljungberg",
+      "Henrik Larsson"
+    ],
+    "answer": "Henrik Larsson",
+    "explanation": "It was nearly his last match for the club. He'd scored 242 goals for Celtic before that.",
+    "hint": "He was a Celtic legend.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-037",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 8,
+    "question": "Arsenal played most of the 2006 Champions League final with ten men. Who had been sent off?",
+    "options": [
+      "Jens Lehmann",
+      "Ashley Cole",
+      "Emmanuel Eboué",
+      "Sol Campbell"
+    ],
+    "answer": "Jens Lehmann",
+    "explanation": "The goalkeeper brought down Samuel Eto'o after 18 minutes. Sol Campbell still put Arsenal 1-0 up.",
+    "hint": "He was Arsenal's goalkeeper.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-038",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 8,
+    "question": "Which goalkeeper saved three penalties in the 2001 Champions League final shoot-out?",
+    "options": [
+      "Santiago Cañizares",
+      "Oliver Kahn",
+      "Gianluigi Buffon",
+      "Edwin van der Sar"
+    ],
+    "answer": "Oliver Kahn",
+    "explanation": "Bayern Munich beat Valencia. Two years earlier, they'd lost the final to two goals in stoppage time.",
+    "hint": "He was Bayern Munich's fierce German keeper.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-039",
+    "subject": "european-football",
+    "topic": "shocks",
+    "level": 8,
+    "question": "Which club from Gibraltar beat Celtic 1-0 in July 2016?",
+    "options": [
+      "Manchester 62",
+      "Lincoln Red Imps",
+      "Europa Point",
+      "St Joseph's"
+    ],
+    "answer": "Lincoln Red Imps",
+    "explanation": "It was Brendan Rodgers' first competitive match as Celtic manager. Celtic won the second match 3-0.",
+    "hint": "Part of the name sounds like an English city.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l8-040",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 8,
+    "question": "Why did Nigel Spink suddenly become a hero for Aston Villa in the 1982 European Cup final?",
+    "options": [
+      "He stopped a fan on the pitch",
+      "He played with a broken leg",
+      "He scored with his first touch",
+      "He came on in goal after ten minutes"
+    ],
+    "answer": "He came on in goal after ten minutes",
+    "explanation": "Jimmy Rimmer was hurt. Spink had only played one match for Villa before, but kept Bayern Munich out.",
+    "hint": "The first-choice goalkeeper got injured.",
+    "checkBy": null
   }
 ]
