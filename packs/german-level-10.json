@@ -1,0 +1,342 @@
+[
+  {
+    "id": "german-l10-001",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 10,
+    "question": "What does 'Ich hätte gehen sollen' mean?",
+    "options": [
+      "I had to go",
+      "I should have gone",
+      "I was allowed to go",
+      "I would like to go"
+    ],
+    "answer": "I should have gone",
+    "explanation": "With a modal verb, German puts two infinitives together at the end.",
+    "hint": "'Sollen' is linked to 'should'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-002",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 10,
+    "question": "What does 'Er soll sehr reich sein' mean?",
+    "options": [
+      "He should try to get rich",
+      "He wants to be rich",
+      "He's said to be very rich",
+      "He used to be rich"
+    ],
+    "answer": "He's said to be very rich",
+    "explanation": "'Sollen' can mean that people say something is true, but you can't be sure.",
+    "hint": "The speaker has only heard about it.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-003",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 10,
+    "question": "What does 'Das lässt sich machen' mean?",
+    "options": [
+      "That can be done",
+      "He lets himself go",
+      "Let me do that",
+      "That was left undone"
+    ],
+    "answer": "That can be done",
+    "explanation": "'Sich lassen' with an infinitive works like a passive with 'can'.",
+    "hint": "It's good news if you've asked for a favour.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-004",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 10,
+    "question": "What does 'Hätte ich das gewusst, wäre ich gekommen' mean?",
+    "options": [
+      "Did I know that I was coming?",
+      "I hadn't known that he came",
+      "If I'd known that, I would have come",
+      "I knew that, so I came"
+    ],
+    "answer": "If I'd known that, I would have come",
+    "explanation": "You can drop 'wenn' and start with the verb, just like 'Had I known' in English.",
+    "hint": "English can do this too: 'Had I known...'",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-005",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 10,
+    "question": "A newspaper says 'Der Minister sagte, er sei krank.' What does 'sei' show?",
+    "options": [
+      "He was definitely ill",
+      "It's only what he said",
+      "He isn't ill any more",
+      "He'll be ill tomorrow"
+    ],
+    "answer": "It's only what he said",
+    "explanation": "'Sei' is a special form for reporting. The paper isn't promising that it's true.",
+    "hint": "The newspaper is being careful.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-006",
+    "subject": "german",
+    "topic": "verbs",
+    "level": 10,
+    "question": "'Umfahren' can mean two opposite things, depending on the stress. What are they?",
+    "options": [
+      "To drive around and to knock down",
+      "To buy a car and to sell one",
+      "To speed up and to slow down",
+      "To arrive and to leave"
+    ],
+    "answer": "To drive around and to knock down",
+    "explanation": "'Umfáhren' is to go round something. 'Úmfahren' is to run it over, so take care!",
+    "hint": "One is safe for the person in the road, and the other isn't.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-007",
+    "subject": "german",
+    "topic": "grammar",
+    "level": 10,
+    "question": "What does 'der schlafende Hund' mean?",
+    "options": [
+      "The dog's bed",
+      "The sleeping dog",
+      "The dog has slept",
+      "The dog that woke up"
+    ],
+    "answer": "The sleeping dog",
+    "explanation": "Add '-d' to an infinitive to get the '-ing' form, then add the adjective ending.",
+    "hint": "'Schlafen' means to sleep.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-008",
+    "subject": "german",
+    "topic": "grammar",
+    "level": 10,
+    "question": "Which sentence means 'He's ill. He's playing anyway'?",
+    "options": [
+      "Er ist krank. Trotzdem spielt er.",
+      "Er ist krank. Trotzdem er spielt.",
+      "Er ist krank. Deshalb spielt er.",
+      "Er ist krank. Obwohl spielt er."
+    ],
+    "answer": "Er ist krank. Trotzdem spielt er.",
+    "explanation": "'Trotzdem' comes first and the verb second. 'Deshalb' means 'that's why'.",
+    "hint": "The verb has to be the second thing in the sentence.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-009",
+    "subject": "german",
+    "topic": "grammar",
+    "level": 10,
+    "question": "What does 'Wir spielen, es sei denn, es regnet' mean?",
+    "options": [
+      "We played until it rained",
+      "We'll play, unless it rains",
+      "We'll play, even if it rains",
+      "We'll play, because it's raining"
+    ],
+    "answer": "We'll play, unless it rains",
+    "explanation": "'Es sei denn' is a fixed phrase, and the normal word order follows it.",
+    "hint": "They won't play in the rain.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-010",
+    "subject": "german",
+    "topic": "grammar",
+    "level": 10,
+    "question": "Which word completes the sentence? '___ Handy ist das?' (Whose phone is that?)",
+    "options": [
+      "Wer",
+      "Wen",
+      "Wem",
+      "Wessen"
+    ],
+    "answer": "Wessen",
+    "explanation": "'Wer' changes with the cases: 'wer, wen, wem, wessen'. 'Wem gehört das?' also asks who owns it.",
+    "hint": "It's the genitive of 'wer'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-011",
+    "subject": "german",
+    "topic": "nouns",
+    "level": 10,
+    "question": "'Der See' is a lake. What is 'die See'?",
+    "options": [
+      "The seal",
+      "A small pond",
+      "The sea",
+      "The view"
+    ],
+    "answer": "The sea",
+    "explanation": "The gender changes the meaning. 'Die Nordsee' is the North Sea and 'der Bodensee' is Lake Constance.",
+    "hint": "'Die Nordsee' is next to Germany and Britain.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-012",
+    "subject": "german",
+    "topic": "nouns",
+    "level": 10,
+    "question": "'Die Bank' has two plurals. 'Banken' look after money. What are 'Bänke'?",
+    "options": [
+      "Cash machines",
+      "River sides",
+      "Benches",
+      "Bankers"
+    ],
+    "answer": "Benches",
+    "explanation": "'Die Bank' means both a bank and a bench, but the plurals are different.",
+    "hint": "You'd find them in a park.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-013",
+    "subject": "german",
+    "topic": "nouns",
+    "level": 10,
+    "question": "What is 'Fernweh'?",
+    "options": [
+      "A fear of flying",
+      "A pain from sitting too long",
+      "A longing to travel far away",
+      "A phone call from abroad"
+    ],
+    "answer": "A longing to travel far away",
+    "explanation": "'Fern' is far and 'Weh' is pain. It's the opposite of 'Heimweh', or homesickness.",
+    "hint": "'Heimweh' means homesickness. This is the opposite.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-014",
+    "subject": "german",
+    "topic": "nouns",
+    "level": 10,
+    "question": "Your German neighbour says 'Ich habe jetzt Feierabend.' What does that mean?",
+    "options": [
+      "I'm lighting a fire",
+      "I'm having a party tonight",
+      "It's a public holiday",
+      "I've finished work for the day"
+    ],
+    "answer": "I've finished work for the day",
+    "explanation": "'Feier' means celebration and 'Abend' means evening, but it can be any time of day.",
+    "hint": "People say it as they leave the office.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-015",
+    "subject": "german",
+    "topic": "spelling",
+    "level": 10,
+    "question": "'Masse' means mass. What does 'Maße' mean?",
+    "options": [
+      "Masses of people",
+      "Mashed potato",
+      "Measurements",
+      "Machines"
+    ],
+    "answer": "Measurements",
+    "explanation": "'ß' comes after a long vowel and 'ss' after a short one, so the two words sound different.",
+    "hint": "You'd need them to buy a suit.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-016",
+    "subject": "german",
+    "topic": "reading",
+    "level": 10,
+    "question": "'Ich kann kaum gehen, geschweige denn laufen.' What does this person say?",
+    "options": [
+      "They can hardly walk, let alone run",
+      "They'd rather run than walk",
+      "They can walk but not very fast",
+      "They've just been for a run"
+    ],
+    "answer": "They can hardly walk, let alone run",
+    "explanation": "'Geschweige denn' means 'let alone'. It follows something negative, or 'kaum' (hardly).",
+    "hint": "Something is already hard, and the next thing is even harder.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-017",
+    "subject": "german",
+    "topic": "reading",
+    "level": 10,
+    "question": "'Kommst du mit?' 'Je nachdem.' What is the answer?",
+    "options": [
+      "After you",
+      "Yes, later",
+      "It depends",
+      "No, never"
+    ],
+    "answer": "It depends",
+    "explanation": "'Je nachdem' means 'depending on', and it can be an answer by itself.",
+    "hint": "They haven't made up their mind.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-018",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 10,
+    "question": "'Du hast wohl Tomaten auf den Augen!' What is this person telling you?",
+    "options": [
+      "You look tired",
+      "You need to eat more",
+      "Your face is red",
+      "You're missing something obvious"
+    ],
+    "answer": "You're missing something obvious",
+    "explanation": "Word for word, it's 'You've got tomatoes on your eyes'.",
+    "hint": "What can't you do with vegetables on your eyes?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-019",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 10,
+    "question": "'Da liegt der Hund begraben.' What does a German mean by this?",
+    "options": [
+      "That's where my pet is buried",
+      "That's the heart of the problem",
+      "That's a very sad story",
+      "That's a quiet place to live"
+    ],
+    "answer": "That's the heart of the problem",
+    "explanation": "Word for word, it's 'That's where the dog lies buried'.",
+    "hint": "You'd say it when you've worked out what's wrong.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l10-020",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 10,
+    "question": "A German says 'Jetzt haben wir den Salat!' What do they mean?",
+    "options": [
+      "We've won at last",
+      "Now we're in a mess",
+      "Lunch is served",
+      "We need to eat healthily"
+    ],
+    "answer": "Now we're in a mess",
+    "explanation": "Word for word, it's 'Now we have the salad'. You say it when something has gone wrong as you expected.",
+    "hint": "It isn't a happy moment.",
+    "checkBy": null
+  }
+]

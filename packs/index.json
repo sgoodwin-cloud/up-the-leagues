@@ -56,6 +56,20 @@
     "count": 20
   },
   {
+    "file": "english-level-9.json",
+    "subject": "english",
+    "group": "school",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "english-level-10.json",
+    "subject": "english",
+    "group": "school",
+    "level": 10,
+    "count": 20
+  },
+  {
     "file": "european-football-level-1.json",
     "subject": "european-football",
     "group": "football",
@@ -109,6 +123,20 @@
     "subject": "european-football",
     "group": "football",
     "level": 8,
+    "count": 20
+  },
+  {
+    "file": "european-football-level-9.json",
+    "subject": "european-football",
+    "group": "football",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "european-football-level-10.json",
+    "subject": "european-football",
+    "group": "football",
+    "level": 10,
     "count": 20
   },
   {
@@ -168,6 +196,20 @@
     "count": 20
   },
   {
+    "file": "football-history-level-9.json",
+    "subject": "football-history",
+    "group": "football",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "football-history-level-10.json",
+    "subject": "football-history",
+    "group": "football",
+    "level": 10,
+    "count": 20
+  },
+  {
     "file": "french-level-1.json",
     "subject": "french",
     "group": "school",
@@ -221,6 +263,20 @@
     "subject": "french",
     "group": "school",
     "level": 8,
+    "count": 20
+  },
+  {
+    "file": "french-level-9.json",
+    "subject": "french",
+    "group": "school",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "french-level-10.json",
+    "subject": "french",
+    "group": "school",
+    "level": 10,
     "count": 20
   },
   {
@@ -280,6 +336,20 @@
     "count": 20
   },
   {
+    "file": "geography-level-9.json",
+    "subject": "geography",
+    "group": "school",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "geography-level-10.json",
+    "subject": "geography",
+    "group": "school",
+    "level": 10,
+    "count": 20
+  },
+  {
     "file": "german-level-1.json",
     "subject": "german",
     "group": "school",
@@ -333,6 +403,20 @@
     "subject": "german",
     "group": "school",
     "level": 8,
+    "count": 20
+  },
+  {
+    "file": "german-level-9.json",
+    "subject": "german",
+    "group": "school",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "german-level-10.json",
+    "subject": "german",
+    "group": "school",
+    "level": 10,
     "count": 20
   },
   {
@@ -392,6 +476,20 @@
     "count": 20
   },
   {
+    "file": "history-level-9.json",
+    "subject": "history",
+    "group": "school",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "history-level-10.json",
+    "subject": "history",
+    "group": "school",
+    "level": 10,
+    "count": 20
+  },
+  {
     "file": "international-football-level-1.json",
     "subject": "international-football",
     "group": "football",
@@ -445,6 +543,20 @@
     "subject": "international-football",
     "group": "football",
     "level": 8,
+    "count": 20
+  },
+  {
+    "file": "international-football-level-9.json",
+    "subject": "international-football",
+    "group": "football",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "international-football-level-10.json",
+    "subject": "international-football",
+    "group": "football",
+    "level": 10,
     "count": 20
   },
   {
@@ -504,6 +616,20 @@
     "count": 30
   },
   {
+    "file": "maths-level-9.json",
+    "subject": "maths",
+    "group": "school",
+    "level": 9,
+    "count": 30
+  },
+  {
+    "file": "maths-level-10.json",
+    "subject": "maths",
+    "group": "school",
+    "level": 10,
+    "count": 30
+  },
+  {
     "file": "premier-league-level-1.json",
     "subject": "premier-league",
     "group": "football",
@@ -560,6 +686,20 @@
     "count": 20
   },
   {
+    "file": "premier-league-level-9.json",
+    "subject": "premier-league",
+    "group": "football",
+    "level": 9,
+    "count": 20
+  },
+  {
+    "file": "premier-league-level-10.json",
+    "subject": "premier-league",
+    "group": "football",
+    "level": 10,
+    "count": 20
+  },
+  {
     "file": "science-level-1.json",
     "subject": "science",
     "group": "school",
@@ -613,6 +753,20 @@
     "subject": "science",
     "group": "school",
     "level": 8,
+    "count": 30
+  },
+  {
+    "file": "science-level-9.json",
+    "subject": "science",
+    "group": "school",
+    "level": 9,
+    "count": 30
+  },
+  {
+    "file": "science-level-10.json",
+    "subject": "science",
+    "group": "school",
+    "level": 10,
     "count": 30
   }
 ]

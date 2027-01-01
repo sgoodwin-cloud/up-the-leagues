@@ -1,0 +1,342 @@
+[
+  {
+    "id": "international-football-l10-001",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Who scored 11 goals at the 1954 World Cup, but lost the final?",
+    "options": [
+      "Just Fontaine",
+      "Helmut Rahn",
+      "Sándor Kocsis",
+      "Ferenc Puskás"
+    ],
+    "answer": "Sándor Kocsis",
+    "explanation": "Hungary had beaten West Germany 8-3 in the group. They lost 3-2 in the final.",
+    "hint": "He was called 'the man with the golden head'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-002",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Who scored the winner for West Germany in the 1954 World Cup final?",
+    "options": [
+      "Helmut Rahn",
+      "Franz Beckenbauer",
+      "Uwe Seeler",
+      "Fritz Walter"
+    ],
+    "answer": "Helmut Rahn",
+    "explanation": "He scored twice. The radio commentator's shout of 'Tor! Tor! Tor!' is famous in Germany.",
+    "hint": "His first name is the same as a former chancellor, Kohl.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-003",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Which player took over as Brazil's star in 1962 when Pelé got injured?",
+    "options": [
+      "Zico",
+      "Garrincha",
+      "Sócrates",
+      "Jairzinho"
+    ],
+    "answer": "Garrincha",
+    "explanation": "His legs bent the same way, and defenders couldn't work him out. He scored twice against England.",
+    "hint": "His nickname means 'little bird'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-004",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Who scored Uruguay's winner to silence Brazil's Maracanã in 1950?",
+    "options": [
+      "Diego Forlán",
+      "Alcides Ghiggia",
+      "Juan Schiaffino",
+      "Obdulio Varela"
+    ],
+    "answer": "Alcides Ghiggia",
+    "explanation": "He said that only three people had silenced it: the Pope, Frank Sinatra and him.",
+    "hint": "He died in 2015, exactly 65 years after the match.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-005",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "El Salvador and Honduras fought a short war in 1969. What is it called?",
+    "options": [
+      "The Whistle War",
+      "The Penalty War",
+      "The Red Card War",
+      "The Football War"
+    ],
+    "answer": "The Football War",
+    "explanation": "It broke out just after they'd played for a place at the 1970 World Cup. The real causes were land and migration.",
+    "hint": "They had just played three tense matches.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-006",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Hungary beat El Salvador 10-1 in 1982. László Kiss came on and set a record. What was it?",
+    "options": [
+      "The longest throw-in",
+      "The most own goals",
+      "The fastest World Cup hat-trick",
+      "The earliest red card"
+    ],
+    "answer": "The fastest World Cup hat-trick",
+    "explanation": "It took him about seven minutes. He was the first substitute to get one at a World Cup.",
+    "hint": "He needed about seven minutes.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-007",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Who scored 16 World Cup goals for Germany, a record when he retired in 2014?",
+    "options": [
+      "Miroslav Klose",
+      "Gerd Müller",
+      "Thomas Müller",
+      "Jürgen Klinsmann"
+    ],
+    "answer": "Miroslav Klose",
+    "explanation": "He scored at four World Cups and was famous for doing a somersault.",
+    "hint": "He was born in Poland.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-008",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "What noisy plastic horn was heard everywhere at the 2010 World Cup?",
+    "options": [
+      "The didgeridoo",
+      "The vuvuzela",
+      "The kazoo",
+      "The bagpipe"
+    ],
+    "answer": "The vuvuzela",
+    "explanation": "TV companies had to filter out its buzz. It was banned from the next World Cup.",
+    "hint": "It comes from South Africa.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-009",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Who scored the first goal of the 2010 World Cup, the first one held in Africa?",
+    "options": [
+      "Benni McCarthy",
+      "Steven Pienaar",
+      "Javier Hernández",
+      "Siphiwe Tshabalala"
+    ],
+    "answer": "Siphiwe Tshabalala",
+    "explanation": "He smashed it into the top corner for South Africa, and his team-mates danced in a line. Mexico drew 1-1.",
+    "hint": "He played for South Africa.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-010",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "What did Stéphanie Frappart become the first woman to do, at the 2022 men's World Cup?",
+    "options": [
+      "Commentate on TV",
+      "Referee a match",
+      "Score a goal",
+      "Manage a team"
+    ],
+    "answer": "Referee a match",
+    "explanation": "It was Costa Rica against Germany, and her assistants were women as well.",
+    "hint": "She's French, and she had a whistle.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-011",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Which Argentina goalkeeper came on for an injured team-mate in 1990 and won two shoot-outs?",
+    "options": [
+      "Emiliano Martínez",
+      "Sergio Goycochea",
+      "Sergio Romero",
+      "Ubaldo Fillol"
+    ],
+    "answer": "Sergio Goycochea",
+    "explanation": "Nery Pumpido had broken his leg. Argentina knocked out Yugoslavia and Italy, but lost the final.",
+    "hint": "His first name is the same as Agüero's.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-012",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "In the 1998 World Cup, which defender kissed goalkeeper Fabien Barthez's bald head before matches?",
+    "options": [
+      "Bixente Lizarazu",
+      "Lilian Thuram",
+      "Marcel Desailly",
+      "Laurent Blanc"
+    ],
+    "answer": "Laurent Blanc",
+    "explanation": "It was meant to bring luck. He was suspended for the final, but still did it.",
+    "hint": "His surname means 'white' in French.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-013",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 10,
+    "question": "Lilian Thuram scored twice in the 1998 semi-final against Croatia. Why was that so surprising?",
+    "options": [
+      "They were his only goals for France",
+      "He was playing with a broken leg",
+      "He was the goalkeeper",
+      "He had been sent off"
+    ],
+    "answer": "They were his only goals for France",
+    "explanation": "He played 142 times for France, mostly as a defender, and never scored in any other match.",
+    "hint": "He played 142 times for his country.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-014",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 10,
+    "question": "Who was England's first manager, from 1946 to 1962?",
+    "options": [
+      "Alf Ramsey",
+      "Walter Winterbottom",
+      "Herbert Chapman",
+      "Stanley Rous"
+    ],
+    "answer": "Walter Winterbottom",
+    "explanation": "He took England to four World Cups, but a committee picked the team.",
+    "hint": "His surname has a season in it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-015",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 10,
+    "question": "Why did the referee stop England's match in Bulgaria twice in October 2019?",
+    "options": [
+      "A dispute about the ball",
+      "Racist abuse from the crowd",
+      "A pitch full of snow",
+      "A power cut"
+    ],
+    "answer": "Racist abuse from the crowd",
+    "explanation": "England chose to carry on and won 6-0, and Bulgaria had to play behind closed doors.",
+    "hint": "The referee followed a UEFA plan for dealing with it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-016",
+    "subject": "international-football",
+    "topic": "england",
+    "level": 10,
+    "question": "Who was the first manager from outside Britain to take charge of England's men, in 2001?",
+    "options": [
+      "Thomas Tuchel",
+      "Sven-Göran Eriksson",
+      "Fabio Capello",
+      "Arsène Wenger"
+    ],
+    "answer": "Sven-Göran Eriksson",
+    "explanation": "The Swede led England to three quarter-finals in a row.",
+    "hint": "He came from Sweden.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-017",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 10,
+    "question": "Who was Denmark's goalkeeper when they won Euro 92?",
+    "options": [
+      "Peter Schmeichel",
+      "Thomas Sørensen",
+      "Brian Laudrup",
+      "Kasper Schmeichel"
+    ],
+    "answer": "Peter Schmeichel",
+    "explanation": "He saved Marco van Basten's penalty in the semi-final shoot-out. Denmark beat Germany 2-0 in the final.",
+    "hint": "His son won the Premier League with Leicester.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-018",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 10,
+    "question": "Andrea Pirlo knocked England out of Euro 2012 with what sort of penalty?",
+    "options": [
+      "A shot off both posts",
+      "A chip down the middle",
+      "A pass to a team-mate",
+      "A shot with his heel"
+    ],
+    "answer": "A chip down the middle",
+    "explanation": "Joe Hart dived out of the way. Pirlo said he did it because Hart was trying to scare him.",
+    "hint": "The type of penalty is named after a Czech player.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-019",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 10,
+    "question": "Who scored for Germany in the 2003 and 2007 Women's World Cups and was world player of the year three times in a row?",
+    "options": [
+      "Alexandra Popp",
+      "Nadine Angerer",
+      "Steffi Jones",
+      "Birgit Prinz"
+    ],
+    "answer": "Birgit Prinz",
+    "explanation": "She won from 2003 to 2005, and scored 128 goals for Germany.",
+    "hint": "Her surname is German for 'prince'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l10-020",
+    "subject": "international-football",
+    "topic": "asia",
+    "level": 10,
+    "question": "Which small country won the Asian Cup in both 2019 and 2023?",
+    "options": [
+      "Bahrain",
+      "Qatar",
+      "Kuwait",
+      "Jordan"
+    ],
+    "answer": "Qatar",
+    "explanation": "They beat Japan in the first final and Jordan in the second, when Akram Afif scored three penalties.",
+    "hint": "It hosted the 2022 World Cup in between.",
+    "checkBy": null
+  }
+]

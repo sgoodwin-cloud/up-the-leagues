@@ -1,0 +1,342 @@
+[
+  {
+    "id": "geography-l9-001",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 9,
+    "question": "What is the jet stream?",
+    "options": [
+      "A fast, narrow wind high in the atmosphere",
+      "A warm current in the Atlantic",
+      "A stream that flows under ice",
+      "A trail left by a plane"
+    ],
+    "answer": "A fast, narrow wind high in the atmosphere",
+    "explanation": "It steers storms towards the UK. When it's further north than usual, we often get a fine, dry summer.",
+    "hint": "Planes flying east from America use it to save time.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-002",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 9,
+    "question": "What is a storm surge?",
+    "options": [
+      "The sea rising as a storm pushes water ashore",
+      "Rivers running backwards in summer",
+      "Lightning hitting the same place twice",
+      "A sudden gust before the rain"
+    ],
+    "answer": "The sea rising as a storm pushes water ashore",
+    "explanation": "It often does more damage than the wind. One killed over 300 people in eastern England in 1953.",
+    "hint": "It's the most dangerous part of many hurricanes.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-003",
+    "subject": "geography",
+    "topic": "earthquakes",
+    "level": 9,
+    "question": "In some earthquakes, buildings tip over whole as the ground turns soft. What is this called?",
+    "options": [
+      "Deposition",
+      "Condensation",
+      "Liquefaction",
+      "Saltation"
+    ],
+    "answer": "Liquefaction",
+    "explanation": "The shaking makes wet, loose soil behave like a liquid.",
+    "hint": "The ground acts like a liquid.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-004",
+    "subject": "geography",
+    "topic": "volcanoes",
+    "level": 9,
+    "question": "What is a lahar?",
+    "options": [
+      "A river of mud and ash from a volcano",
+      "A rock thrown out by a volcano",
+      "A crack that lets out gas",
+      "A lake of boiling lava"
+    ],
+    "answer": "A river of mud and ash from a volcano",
+    "explanation": "Rain or melted snow mixes with loose ash. One buried the town of Armero, Colombia, in 1985.",
+    "hint": "It needs both ash and water.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-005",
+    "subject": "geography",
+    "topic": "volcanoes",
+    "level": 9,
+    "question": "How does a caldera form?",
+    "options": [
+      "Wind wears a hole in soft rock",
+      "A volcano collapses into its empty magma chamber",
+      "A meteorite hits a mountain",
+      "Two rivers meet on top of a volcano"
+    ],
+    "answer": "A volcano collapses into its empty magma chamber",
+    "explanation": "It leaves a huge bowl, often with a lake in it. Yellowstone in the USA sits in one.",
+    "hint": "The magma underneath has gone.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-006",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 9,
+    "question": "What is a drumlin?",
+    "options": [
+      "An egg-shaped hill left by a glacier",
+      "A lake at the top of a mountain",
+      "A crack in the surface of a glacier",
+      "A cave made by melting ice"
+    ],
+    "answer": "An egg-shaped hill left by a glacier",
+    "explanation": "They often come in groups, like a basket of eggs. The blunt end usually faces where the ice came from.",
+    "hint": "A group of them looks like a basket of eggs.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-007",
+    "subject": "geography",
+    "topic": "climate-change",
+    "level": 9,
+    "question": "Extra carbon dioxide in the air is changing the sea. How?",
+    "options": [
+      "The water is getting saltier",
+      "The tides are disappearing",
+      "The water is getting more acidic",
+      "The waves are getting slower"
+    ],
+    "answer": "The water is getting more acidic",
+    "explanation": "The sea soaks up about a quarter of our carbon dioxide. Shellfish and corals then struggle to build shells.",
+    "hint": "Carbon dioxide dissolves in water to make a weak acid.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-008",
+    "subject": "geography",
+    "topic": "water",
+    "level": 9,
+    "question": "What is an aquifer?",
+    "options": [
+      "A lake made by a dam",
+      "Rock underground that holds water",
+      "A bridge that carries water",
+      "A machine that removes salt from water"
+    ],
+    "answer": "Rock underground that holds water",
+    "explanation": "Water soaks into tiny gaps in rocks such as chalk. Much of the tap water in south-east England comes from one.",
+    "hint": "You'd drill a well to reach it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-009",
+    "subject": "geography",
+    "topic": "water",
+    "level": 9,
+    "question": "Why has most of the Aral Sea in central Asia disappeared?",
+    "options": [
+      "Its rivers were used to water cotton fields",
+      "An earthquake cracked its bed",
+      "It was filled in to build a city",
+      "It drained into the Black Sea"
+    ],
+    "answer": "Its rivers were used to water cotton fields",
+    "explanation": "It was once the world's fourth largest lake. Some old fishing boats now sit in the desert.",
+    "hint": "The Soviet Union wanted to grow more cotton.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-010",
+    "subject": "geography",
+    "topic": "economy",
+    "level": 9,
+    "question": "What are 'remittances'?",
+    "options": [
+      "Fines for pollution",
+      "Taxes paid on foreign goods",
+      "Money that migrants send home",
+      "Loans from the World Bank"
+    ],
+    "answer": "Money that migrants send home",
+    "explanation": "For some countries, such as Nepal and Tajikistan, they make up a large part of the whole economy.",
+    "hint": "Think of someone working abroad to support their family.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-011",
+    "subject": "geography",
+    "topic": "economy",
+    "level": 9,
+    "question": "Many doctors trained in a poorer country move to a richer one. What is this called?",
+    "options": [
+      "Brain drain",
+      "Outsourcing",
+      "Counter-urbanisation",
+      "Natural decrease"
+    ],
+    "answer": "Brain drain",
+    "explanation": "The poorer country pays to train them but loses their skills.",
+    "hint": "The country is losing its most skilled people.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-012",
+    "subject": "geography",
+    "topic": "population",
+    "level": 9,
+    "question": "In 1798 Thomas Malthus made a gloomy prediction. What was it?",
+    "options": [
+      "Birth rates would fall to zero",
+      "Population would grow faster than food",
+      "The sea would cover the cities",
+      "Everyone would leave the countryside"
+    ],
+    "answer": "Population would grow faster than food",
+    "explanation": "He expected famine and disease to follow. So far, better farming has mostly kept up.",
+    "hint": "He thought people would run out of something.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-013",
+    "subject": "geography",
+    "topic": "cities",
+    "level": 9,
+    "question": "Bangkok has many times more people than Thailand's next biggest city. What sort of city is it?",
+    "options": [
+      "A ghost city",
+      "A primate city",
+      "A twin city",
+      "A garden city"
+    ],
+    "answer": "A primate city",
+    "explanation": "A primate city dominates its country. It has nothing to do with monkeys, as 'primate' also means 'first'.",
+    "hint": "It shares its name with monkeys and apes.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-014",
+    "subject": "geography",
+    "topic": "tourism",
+    "level": 9,
+    "question": "In tourism, what is 'leakage'?",
+    "options": [
+      "Holiday money going abroad",
+      "Tourists getting lost",
+      "Water wasted by hotel pools",
+      "Oil spilled by cruise ships"
+    ],
+    "answer": "Holiday money going abroad",
+    "explanation": "It happens when the hotels, airlines and tour companies belong to firms based abroad.",
+    "hint": "Who owns the hotel?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-015",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 9,
+    "question": "On the Mercator map, Greenland looks about as big as Africa. How do they really compare?",
+    "options": [
+      "Africa is about 14 times bigger",
+      "Africa is twice as big",
+      "Greenland is slightly bigger",
+      "They're about the same size"
+    ],
+    "answer": "Africa is about 14 times bigger",
+    "explanation": "The map stretches places near the poles. It was made for sailors, as it keeps directions true.",
+    "hint": "The map stretches anything near the poles.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-016",
+    "subject": "geography",
+    "topic": "maps",
+    "level": 9,
+    "question": "A map shades each county darker or lighter to show how many people live there per km². What type of map is it?",
+    "options": [
+      "A dot map",
+      "A topological map",
+      "A choropleth map",
+      "A contour map"
+    ],
+    "answer": "A choropleth map",
+    "explanation": "It's good for showing patterns, but it hides differences inside each area.",
+    "hint": "It comes from the Greek for 'area' and 'many'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-017",
+    "subject": "geography",
+    "topic": "oceans",
+    "level": 9,
+    "question": "How far out to sea can a country usually claim the fish and oil?",
+    "options": [
+      "1,000 nautical miles",
+      "12 nautical miles",
+      "3 nautical miles",
+      "200 nautical miles"
+    ],
+    "answer": "200 nautical miles",
+    "explanation": "This area is called the exclusive economic zone. A country's full control only goes out to 12.",
+    "hint": "Full control stops at 12, but this goes much further.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-018",
+    "subject": "geography",
+    "topic": "places",
+    "level": 9,
+    "question": "Where is the deepest part of the world's oceans?",
+    "options": [
+      "The Puerto Rico Trench",
+      "The Bermuda Triangle",
+      "The Mariana Trench",
+      "The Red Sea"
+    ],
+    "answer": "The Mariana Trench",
+    "explanation": "It's nearly 11 km deep, so Mount Everest would fit inside. One plate is sliding under another there.",
+    "hint": "It's in the western Pacific, near Guam.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-019",
+    "subject": "geography",
+    "topic": "places",
+    "level": 9,
+    "question": "Which country is completely surrounded by South Africa?",
+    "options": [
+      "Lesotho",
+      "Namibia",
+      "Botswana",
+      "Zimbabwe"
+    ],
+    "answer": "Lesotho",
+    "explanation": "It's a mountain kingdom, and all of it is more than 1,000 metres above sea level.",
+    "hint": "It's a small kingdom high in the mountains.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l9-020",
+    "subject": "geography",
+    "topic": "places",
+    "level": 9,
+    "question": "Kazakhstan, Kyrgyzstan and Uzbekistan were all part of which country until 1991?",
+    "options": [
+      "The Ottoman Empire",
+      "India",
+      "China",
+      "The Soviet Union"
+    ],
+    "answer": "The Soviet Union",
+    "explanation": "It broke up into 15 countries. The '-stan' ending means 'land of'.",
+    "hint": "Moscow was its capital.",
+    "checkBy": null
+  }
+]

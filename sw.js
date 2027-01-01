@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it works offline.
 // Raise VERSION here and in js/version.js on every release.
-const VERSION = '0.13.0';
+const VERSION = '0.14.0';
 
 // Other apps can share this web address, so only touch caches with this prefix.
 const PREFIX = 'up-the-leagues-';
@@ -54,6 +54,8 @@ const FILES = [
   'packs/english-level-6.json',
   'packs/english-level-7.json',
   'packs/english-level-8.json',
+  'packs/english-level-9.json',
+  'packs/english-level-10.json',
   'packs/european-football-level-1.json',
   'packs/european-football-level-2.json',
   'packs/european-football-level-3.json',
@@ -62,6 +64,8 @@ const FILES = [
   'packs/european-football-level-6.json',
   'packs/european-football-level-7.json',
   'packs/european-football-level-8.json',
+  'packs/european-football-level-9.json',
+  'packs/european-football-level-10.json',
   'packs/football-history-level-1.json',
   'packs/football-history-level-2.json',
   'packs/football-history-level-3.json',
@@ -70,6 +74,8 @@ const FILES = [
   'packs/football-history-level-6.json',
   'packs/football-history-level-7.json',
   'packs/football-history-level-8.json',
+  'packs/football-history-level-9.json',
+  'packs/football-history-level-10.json',
   'packs/french-level-1.json',
   'packs/french-level-2.json',
   'packs/french-level-3.json',
@@ -78,6 +84,8 @@ const FILES = [
   'packs/french-level-6.json',
   'packs/french-level-7.json',
   'packs/french-level-8.json',
+  'packs/french-level-9.json',
+  'packs/french-level-10.json',
   'packs/geography-level-1.json',
   'packs/geography-level-2.json',
   'packs/geography-level-3.json',
@@ -86,6 +94,8 @@ const FILES = [
   'packs/geography-level-6.json',
   'packs/geography-level-7.json',
   'packs/geography-level-8.json',
+  'packs/geography-level-9.json',
+  'packs/geography-level-10.json',
   'packs/german-level-1.json',
   'packs/german-level-2.json',
   'packs/german-level-3.json',
@@ -94,6 +104,8 @@ const FILES = [
   'packs/german-level-6.json',
   'packs/german-level-7.json',
   'packs/german-level-8.json',
+  'packs/german-level-9.json',
+  'packs/german-level-10.json',
   'packs/history-level-1.json',
   'packs/history-level-2.json',
   'packs/history-level-3.json',
@@ -102,6 +114,8 @@ const FILES = [
   'packs/history-level-6.json',
   'packs/history-level-7.json',
   'packs/history-level-8.json',
+  'packs/history-level-9.json',
+  'packs/history-level-10.json',
   'packs/index.json',
   'packs/international-football-level-1.json',
   'packs/international-football-level-2.json',
@@ -111,6 +125,8 @@ const FILES = [
   'packs/international-football-level-6.json',
   'packs/international-football-level-7.json',
   'packs/international-football-level-8.json',
+  'packs/international-football-level-9.json',
+  'packs/international-football-level-10.json',
   'packs/maths-level-1.json',
   'packs/maths-level-2.json',
   'packs/maths-level-3.json',
@@ -119,6 +135,8 @@ const FILES = [
   'packs/maths-level-6.json',
   'packs/maths-level-7.json',
   'packs/maths-level-8.json',
+  'packs/maths-level-9.json',
+  'packs/maths-level-10.json',
   'packs/premier-league-level-1.json',
   'packs/premier-league-level-2.json',
   'packs/premier-league-level-3.json',
@@ -127,6 +145,8 @@ const FILES = [
   'packs/premier-league-level-6.json',
   'packs/premier-league-level-7.json',
   'packs/premier-league-level-8.json',
+  'packs/premier-league-level-9.json',
+  'packs/premier-league-level-10.json',
   'packs/science-level-1.json',
   'packs/science-level-2.json',
   'packs/science-level-3.json',
@@ -135,6 +155,8 @@ const FILES = [
   'packs/science-level-6.json',
   'packs/science-level-7.json',
   'packs/science-level-8.json',
+  'packs/science-level-9.json',
+  'packs/science-level-10.json',
 ];
 
 const scope = self.registration.scope;

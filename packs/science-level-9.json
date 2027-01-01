@@ -1,0 +1,512 @@
+[
+  {
+    "id": "science-l9-001",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 9,
+    "question": "How many DNA bases does it take to code for one amino acid?",
+    "options": [
+      "Two",
+      "Four",
+      "One",
+      "Three"
+    ],
+    "answer": "Three",
+    "explanation": "A set of three is called a codon. With four kinds of base, threes give 64 combinations, plenty for 20 amino acids.",
+    "hint": "Pairs of four bases only give 16 combinations, and there are 20 amino acids.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-002",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 9,
+    "question": "Red-green colour blindness is caused by a recessive gene on the X chromosome. Why do more men have it?",
+    "options": [
+      "They pass it to each other",
+      "Their Y chromosome carries it",
+      "They only have one X chromosome",
+      "Their eyes have fewer cells"
+    ],
+    "answer": "They only have one X chromosome",
+    "explanation": "Women have two X chromosomes, so a working copy on one usually makes up for a faulty one.",
+    "hint": "Men are XY and women are XX.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-003",
+    "subject": "science",
+    "topic": "cells",
+    "level": 9,
+    "question": "Root cells take in minerals even when the soil has fewer than the root does. What do they need to do this?",
+    "options": [
+      "Very salty soil",
+      "Bright sunlight",
+      "Energy from respiration",
+      "A strong wind"
+    ],
+    "answer": "Energy from respiration",
+    "explanation": "This is called active transport. Diffusion alone would carry the minerals the other way.",
+    "hint": "They're moving the minerals 'uphill'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-004",
+    "subject": "science",
+    "topic": "senses",
+    "level": 9,
+    "question": "You look up from a book at a distant hill. What happens to the lenses in your eyes?",
+    "options": [
+      "They move forwards",
+      "They turn darker",
+      "They get thinner",
+      "They get fatter"
+    ],
+    "answer": "They get thinner",
+    "explanation": "A thin lens bends light less, which suits things far away. Muscles change its shape.",
+    "hint": "Light from far away needs less bending.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-005",
+    "subject": "science",
+    "topic": "hormones",
+    "level": 9,
+    "question": "Which hormone triggers the release of an egg from an ovary?",
+    "options": [
+      "LH",
+      "Testosterone",
+      "Adrenaline",
+      "Insulin"
+    ],
+    "answer": "LH",
+    "explanation": "LH is short for luteinising hormone. It rises sharply about halfway through the monthly cycle.",
+    "hint": "It's known by two letters.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-006",
+    "subject": "science",
+    "topic": "hormones",
+    "level": 9,
+    "question": "The thyroid gland makes a hormone called thyroxine. What does it control?",
+    "options": [
+      "How quickly blood clots",
+      "How tall your parents were",
+      "How much urine you make",
+      "How fast the body uses energy"
+    ],
+    "answer": "How fast the body uses energy",
+    "explanation": "This is your metabolic rate. With too little thyroxine, people often feel tired and cold.",
+    "hint": "Without enough of it, people feel tired and cold.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-007",
+    "subject": "science",
+    "topic": "ecosystems",
+    "level": 9,
+    "question": "Farmers often grow peas or clover to improve the soil. How do these plants help?",
+    "options": [
+      "Bacteria in their roots take in nitrogen from the air",
+      "Their roots turn sand into clay",
+      "They use no water at all",
+      "Their leaves keep all insects away"
+    ],
+    "answer": "Bacteria in their roots take in nitrogen from the air",
+    "explanation": "Plants need nitrogen compounds to make proteins, but most can't use nitrogen gas directly.",
+    "hint": "It involves the gas that makes up most of the air.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-008",
+    "subject": "science",
+    "topic": "blood",
+    "level": 9,
+    "question": "What do statins do?",
+    "options": [
+      "Make your heart beat faster",
+      "Thin the walls of your arteries",
+      "Lower the cholesterol in your blood",
+      "Kill bacteria in your blood"
+    ],
+    "answer": "Lower the cholesterol in your blood",
+    "explanation": "Too much cholesterol can build up in the arteries and block them. Millions of people in the UK take statins.",
+    "hint": "They help to stop fat building up in arteries.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-009",
+    "subject": "science",
+    "topic": "evolution",
+    "level": 9,
+    "question": "A new river splits a group of squirrels in two. Why might they become two different species?",
+    "options": [
+      "They choose to look different",
+      "Each group changes until they can't breed together",
+      "The river water changes their genes",
+      "Squirrels split up every thousand years"
+    ],
+    "answer": "Each group changes until they can't breed together",
+    "explanation": "Each side adapts to its own conditions. They're separate species once they can't have fertile young together.",
+    "hint": "Each side adapts to its own surroundings.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-010",
+    "subject": "science",
+    "topic": "plants",
+    "level": 9,
+    "question": "You move a lamp twice as far from a plant. How much light does the plant get now?",
+    "options": [
+      "Half as much",
+      "The same amount",
+      "A quarter as much",
+      "An eighth as much"
+    ],
+    "answer": "A quarter as much",
+    "explanation": "The light spreads over an area four times as big. This is called the inverse square law.",
+    "hint": "The light spreads out in two directions, across and down.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-011",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 9,
+    "question": "2Mg + O₂ → 2MgO. You have 4 moles of magnesium and 1 mole of oxygen. What is left over?",
+    "options": [
+      "3 moles of magnesium",
+      "1 mole of oxygen",
+      "Nothing",
+      "2 moles of magnesium"
+    ],
+    "answer": "2 moles of magnesium",
+    "explanation": "1 mole of oxygen only reacts with 2 moles of magnesium, so the oxygen runs out first.",
+    "hint": "Which one runs out first?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-012",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 9,
+    "question": "You dissolve 10 g of salt to make 250 cm³ of solution. What is its concentration? (1 dm³ is 1,000 cm³)",
+    "options": [
+      "2.5 g/dm³",
+      "25 g/dm³",
+      "40 g/dm³",
+      "2,500 g/dm³"
+    ],
+    "answer": "40 g/dm³",
+    "explanation": "There are four lots of 250 cm³ in 1 dm³, so there would be 4 x 10 g.",
+    "hint": "How much salt would be in 1,000 cm³?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-013",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 9,
+    "question": "A reaction should make 20 g of a medicine, but you only get 15 g. What is the percentage yield?",
+    "options": [
+      "5%",
+      "133%",
+      "25%",
+      "75%"
+    ],
+    "answer": "75%",
+    "explanation": "Divide what you got by what you could have got: 15 ÷ 20 = 0.75.",
+    "hint": "What fraction of the full amount did you get?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-014",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 9,
+    "question": "One mole of any gas takes up 24 dm³ at room temperature. How many moles are in 6 dm³ of oxygen?",
+    "options": [
+      "18",
+      "0.25",
+      "4",
+      "144"
+    ],
+    "answer": "0.25",
+    "explanation": "6 ÷ 24 = 0.25. It doesn't matter which gas it is.",
+    "hint": "Is there more or less than one mole?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-015",
+    "subject": "science",
+    "topic": "chemical-tests",
+    "level": 9,
+    "question": "You add sodium hydroxide to copper sulfate solution. What do you see?",
+    "options": [
+      "Blue jelly-like lumps",
+      "A lilac flame",
+      "White smoke",
+      "Green bubbles"
+    ],
+    "answer": "Blue jelly-like lumps",
+    "explanation": "The lumps are solid copper hydroxide. Iron compounds give green or reddish-brown ones.",
+    "hint": "Copper compounds are often the same colour as copper sulfate.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-016",
+    "subject": "science",
+    "topic": "materials",
+    "level": 9,
+    "question": "Lots of ethene molecules join together in a long chain. What do they make?",
+    "options": [
+      "Petrol",
+      "Glass",
+      "Sugar",
+      "Polythene"
+    ],
+    "answer": "Polythene",
+    "explanation": "The double bonds open up so the molecules can link. 'Poly' means many.",
+    "hint": "It's used for carrier bags.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-017",
+    "subject": "science",
+    "topic": "fuels",
+    "level": 9,
+    "question": "A hydrogen fuel cell powers a bus. What comes out of its exhaust?",
+    "options": [
+      "Only carbon dioxide",
+      "Hydrogen and nitrogen",
+      "Only water",
+      "Oxygen and soot"
+    ],
+    "answer": "Only water",
+    "explanation": "Hydrogen and oxygen react to make water, and the cell turns the energy into electricity.",
+    "hint": "What do you get when hydrogen joins with oxygen?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-018",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 9,
+    "question": "How does a catalyst speed up a reaction?",
+    "options": [
+      "It adds more of the chemicals",
+      "It makes the particles bigger",
+      "It gives a route that needs less energy",
+      "It heats up the particles"
+    ],
+    "answer": "It gives a route that needs less energy",
+    "explanation": "The energy needed to start a reaction is called the activation energy. With a catalyst, more collisions have enough.",
+    "hint": "Think of a tunnel through a hill instead of a road over the top.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-019",
+    "subject": "science",
+    "topic": "fuels",
+    "level": 9,
+    "question": "The formula for any alkane is CₙH₂ₙ₊₂. What is the formula of pentane, which has 5 carbon atoms?",
+    "options": [
+      "C₅H₇",
+      "C₅H₁₀",
+      "C₅H₁₂",
+      "C₅H₂"
+    ],
+    "answer": "C₅H₁₂",
+    "explanation": "Double the 5 and add 2, which makes 12 hydrogens.",
+    "hint": "Put 5 in place of n.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-020",
+    "subject": "science",
+    "topic": "materials",
+    "level": 9,
+    "question": "What is graphene?",
+    "options": [
+      "A plastic made from plants",
+      "A layer of carbon one atom thick",
+      "A gas made from burning coal",
+      "A kind of soft pencil metal"
+    ],
+    "answer": "A layer of carbon one atom thick",
+    "explanation": "It's very strong, very light and a good conductor. Scientists in Manchester won a Nobel Prize for work on it.",
+    "hint": "Graphite is a big pile of it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-021",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 9,
+    "question": "3 coulombs of charge pass through a 12 V battery. How much energy do they get?",
+    "options": [
+      "36 J",
+      "15 J",
+      "4 J",
+      "0.25 J"
+    ],
+    "answer": "36 J",
+    "explanation": "A volt is a joule for every coulomb, so 3 x 12 = 36 J.",
+    "hint": "12 V means 12 joules for each coulomb.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-022",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 9,
+    "question": "What happens to the resistance of a thermistor when it gets hotter?",
+    "options": [
+      "It switches to zero",
+      "It goes up",
+      "It goes down",
+      "It stays the same"
+    ],
+    "answer": "It goes down",
+    "explanation": "This is true of the usual kind, and makes it handy in thermostats and fire alarms. Ordinary wires do the opposite.",
+    "hint": "It does the opposite of an ordinary wire.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-023",
+    "subject": "science",
+    "topic": "waves",
+    "level": 9,
+    "question": "How does light stay inside a glass optical fibre?",
+    "options": [
+      "It sticks to the glass",
+      "It is pulled in by magnets",
+      "It reflects off the inside of the glass",
+      "It travels too fast to escape"
+    ],
+    "answer": "It reflects off the inside of the glass",
+    "explanation": "If light hits the edge at a big enough angle, it can't get out. This is called total internal reflection.",
+    "hint": "It behaves as if the sides were mirrors.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-024",
+    "subject": "science",
+    "topic": "heat",
+    "level": 9,
+    "question": "A pan of water is boiling at 100°C. Why doesn't it get hotter if you turn up the heat?",
+    "options": [
+      "The bubbles cool the water down",
+      "The pan blocks any extra heat",
+      "The energy goes into turning water into steam",
+      "The water can't hold any more bubbles"
+    ],
+    "answer": "The energy goes into turning water into steam",
+    "explanation": "The energy pulls the particles apart instead of speeding them up. It just boils away faster.",
+    "hint": "What happens to the water as it boils?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-025",
+    "subject": "science",
+    "topic": "pressure",
+    "level": 9,
+    "question": "Water has a density of 1,000 kg/m³ and gravity is 10 N/kg. How much pressure does the water add at 20 m down?",
+    "options": [
+      "2,000 Pa",
+      "500 Pa",
+      "200,000 Pa",
+      "20,000 Pa"
+    ],
+    "answer": "200,000 Pa",
+    "explanation": "Pressure is depth x density x gravity, so 20 x 1,000 x 10 = 200,000 Pa. That's about twice normal air pressure.",
+    "hint": "Multiply all three numbers.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-026",
+    "subject": "science",
+    "topic": "motion",
+    "level": 9,
+    "question": "A car's speed goes from 20 mph to 60 mph. With the same brakes, how much longer is its braking distance?",
+    "options": [
+      "40 times as long",
+      "6 times as long",
+      "3 times as long",
+      "9 times as long"
+    ],
+    "answer": "9 times as long",
+    "explanation": "The kinetic energy depends on speed squared. The speed is 3 times as big, so there's 9 times the energy to lose.",
+    "hint": "Kinetic energy depends on the speed squared.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-027",
+    "subject": "science",
+    "topic": "space",
+    "level": 9,
+    "question": "What will the Sun end up as, billions of years from now?",
+    "options": [
+      "A neutron star",
+      "A supernova",
+      "A black hole",
+      "A white dwarf"
+    ],
+    "answer": "A white dwarf",
+    "explanation": "First it will swell into a red giant, then lose its outer layers. It's too small to become a black hole.",
+    "hint": "It will be small, hot and pale.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-028",
+    "subject": "science",
+    "topic": "space",
+    "level": 9,
+    "question": "Faint microwaves reach Earth from every direction in space. What are they left over from?",
+    "options": [
+      "The birth of the Moon",
+      "Signals sent by satellites",
+      "The early universe",
+      "Storms on the Sun"
+    ],
+    "answer": "The early universe",
+    "explanation": "The light has been stretched into microwaves as the universe expanded. It was discovered by accident in the 1960s.",
+    "hint": "They've been travelling for nearly as long as there has been a universe.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-029",
+    "subject": "science",
+    "topic": "forces",
+    "level": 9,
+    "question": "How does an airbag make a crash less dangerous?",
+    "options": [
+      "It makes you slow down over a longer time",
+      "It pushes you back faster",
+      "It makes you weigh less",
+      "It takes away all your momentum before the crash"
+    ],
+    "answer": "It makes you slow down over a longer time",
+    "explanation": "Force is change in momentum ÷ time. If you take longer to stop, the force on you is smaller.",
+    "hint": "It's the same reason you bend your knees when you land.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l9-030",
+    "subject": "science",
+    "topic": "electricity",
+    "level": 9,
+    "question": "Two 6 Ω resistors are connected in parallel. What is their total resistance?",
+    "options": [
+      "6 Ω",
+      "36 Ω",
+      "12 Ω",
+      "3 Ω"
+    ],
+    "answer": "3 Ω",
+    "explanation": "The current has two paths, so twice as much flows. That's the same as half the resistance.",
+    "hint": "There are two paths, so is it easier or harder for current to flow?",
+    "checkBy": null
+  }
+]

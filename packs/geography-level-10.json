@@ -1,0 +1,342 @@
+[
+  {
+    "id": "geography-l10-001",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 10,
+    "question": "Parts of Scotland are still slowly rising. Why?",
+    "options": [
+      "It's being pushed by Norway",
+      "The sea is washing soil onto it",
+      "Magma is filling up underneath",
+      "The weight of ice has gone since the Ice Age"
+    ],
+    "answer": "The weight of ice has gone since the Ice Age",
+    "explanation": "The ice pressed the land down. It melted over 10,000 years ago, but the land is still springing back.",
+    "hint": "Think of a mattress after you get up.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-002",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 10,
+    "question": "Which needs the fastest water to pick it up from a river bed: clay, silt or sand?",
+    "options": [
+      "Silt",
+      "Sand",
+      "Clay",
+      "They're all the same"
+    ],
+    "answer": "Clay",
+    "explanation": "Clay has the tiniest grains, but they stick together. Sand is the easiest to move.",
+    "hint": "The smallest grains stick to each other.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-003",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 10,
+    "question": "At Lulworth Cove in Dorset, the sea broke through hard limestone. What did it do next?",
+    "options": [
+      "Built a beach across the gap",
+      "Turned the limestone into marble",
+      "Filled the hole with coral",
+      "Carved out the soft clay behind"
+    ],
+    "answer": "Carved out the soft clay behind",
+    "explanation": "The bands of rock run side by side with the coast. That left a round bay with a narrow entrance.",
+    "hint": "The bay is much wider than its entrance.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-004",
+    "subject": "geography",
+    "topic": "plates",
+    "level": 10,
+    "question": "The sea floor has matching magnetic stripes on each side of mid-ocean ridges. What did this help to prove?",
+    "options": [
+      "The Earth is shrinking",
+      "The sea floor is spreading apart",
+      "The oceans are getting shallower",
+      "The Moon causes earthquakes"
+    ],
+    "answer": "The sea floor is spreading apart",
+    "explanation": "New rock records the direction of Earth's magnetic field, which flips now and then. Older rock gets pushed outwards.",
+    "hint": "The stripes get older as you move away from the middle.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-005",
+    "subject": "geography",
+    "topic": "plates",
+    "level": 10,
+    "question": "Some earthquake waves, called S-waves, can't pass through the Earth's outer core. What does this tell us?",
+    "options": [
+      "The outer core is very cold",
+      "The outer core is magnetic",
+      "The outer core is hollow",
+      "The outer core is liquid"
+    ],
+    "answer": "The outer core is liquid",
+    "explanation": "S-waves shake from side to side, and a liquid can't spring back. The inner core is solid.",
+    "hint": "S-waves only travel through solids.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-006",
+    "subject": "geography",
+    "topic": "population",
+    "level": 10,
+    "question": "Ester Boserup disagreed with Malthus about population. What did she say?",
+    "options": [
+      "Needing more food makes people invent better farming",
+      "The Earth can only hold a billion people",
+      "People should all move to cities",
+      "Population always falls after a war"
+    ],
+    "answer": "Needing more food makes people invent better farming",
+    "explanation": "She thought that 'necessity is the mother of invention'. New methods can grow more on the same land.",
+    "hint": "'Necessity is the mother of invention.'",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-007",
+    "subject": "geography",
+    "topic": "cities",
+    "level": 10,
+    "question": "Burgess drew a city as rings. What shape did Hoyt use in his 1939 model?",
+    "options": [
+      "A star with six points",
+      "Squares, like a chessboard",
+      "One long straight line",
+      "Wedges, like slices of pizza"
+    ],
+    "answer": "Wedges, like slices of pizza",
+    "explanation": "He noticed that factories and the homes of richer people spread outwards along main roads and railways.",
+    "hint": "His areas spread out along roads and railways.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-008",
+    "subject": "geography",
+    "topic": "population",
+    "level": 10,
+    "question": "A country's birth rate falls, so for a while it has lots of workers and few children. What is this chance to grow richer called?",
+    "options": [
+      "A dependency trap",
+      "A baby boom",
+      "A demographic dividend",
+      "A population pyramid"
+    ],
+    "answer": "A demographic dividend",
+    "explanation": "South Korea is a good example. It only works if there are enough schools and jobs.",
+    "hint": "A 'dividend' is a pay-out.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-009",
+    "subject": "geography",
+    "topic": "population",
+    "level": 10,
+    "question": "On average, about how many children must each woman have for a population to stay the same without migration?",
+    "options": [
+      "1.0",
+      "3.3",
+      "1.5",
+      "2.1"
+    ],
+    "answer": "2.1",
+    "explanation": "Two replace the parents. The extra bit is because some children die before growing up.",
+    "hint": "It's just over the number of parents.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-010",
+    "subject": "geography",
+    "topic": "oceans",
+    "level": 10,
+    "question": "In the North Atlantic, cold salty water sinks. What does this help to drive?",
+    "options": [
+      "Waves on beaches",
+      "The Earth's magnetic field",
+      "The tides twice a day",
+      "A slow current around the world's oceans"
+    ],
+    "answer": "A slow current around the world's oceans",
+    "explanation": "It's sometimes called the ocean conveyor belt. Scientists worry that melting ice could weaken it.",
+    "hint": "It's nicknamed the 'conveyor belt'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-011",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 10,
+    "question": "Hot air rises at the Equator, moves away and sinks at about 30°. What is this loop called?",
+    "options": [
+      "A monsoon",
+      "A jet stream",
+      "A cold front",
+      "A Hadley cell"
+    ],
+    "answer": "A Hadley cell",
+    "explanation": "The wind blowing back to the Equator along the ground is the trade wind, which sailing ships used.",
+    "hint": "It's named after an English lawyer who studied trade winds.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-012",
+    "subject": "geography",
+    "topic": "weather",
+    "level": 10,
+    "question": "The Atacama Desert gets almost no rain, though it's next to the Pacific. Which is one reason?",
+    "options": [
+      "The wind never blows there, even in winter",
+      "The cold sea there gives off little moisture",
+      "The sea there is frozen for half the year",
+      "It's too far from any mountains for rain"
+    ],
+    "answer": "The cold sea there gives off little moisture",
+    "explanation": "It's also in the rain shadow of the Andes, which block damp air from the east.",
+    "hint": "A cold current flows up the coast from Antarctica.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-013",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 10,
+    "question": "The coast of England and Wales is split into 'sediment cells'. What is special about each one?",
+    "options": [
+      "It is owned by one company",
+      "It has only one type of rock",
+      "It has no beaches",
+      "Its sand hardly ever moves into the next"
+    ],
+    "answer": "Its sand hardly ever moves into the next",
+    "explanation": "This means that building sea defences affects places in the same cell, but usually not beyond.",
+    "hint": "Think about where longshore drift stops.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-014",
+    "subject": "geography",
+    "topic": "economy",
+    "level": 10,
+    "question": "A burger costs £5 in one country and £2 in another. What do economists use to compare incomes fairly?",
+    "options": [
+      "A time zone map",
+      "Purchasing power parity",
+      "The birth rate",
+      "The Gini coefficient"
+    ],
+    "answer": "Purchasing power parity",
+    "explanation": "It allows for the fact that the same money buys more in some places. The Big Mac Index is a light-hearted version.",
+    "hint": "It's about how much your money can buy.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-015",
+    "subject": "geography",
+    "topic": "development",
+    "level": 10,
+    "question": "What is Africa's 'Great Green Wall' meant to do?",
+    "options": [
+      "Slow the spread of desert by planting",
+      "Keep elephants away from farms",
+      "Stop floods along the Nile",
+      "Mark the border of Egypt"
+    ],
+    "answer": "Slow the spread of desert by planting",
+    "explanation": "It crosses the Sahel, just south of the Sahara. Now it also means looking after farmland, not just planting trees.",
+    "hint": "It's just south of the Sahara.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-016",
+    "subject": "geography",
+    "topic": "water",
+    "level": 10,
+    "question": "Ethiopia has built a giant dam on the Blue Nile. Which country downstream is most worried about its water?",
+    "options": [
+      "Nigeria",
+      "Egypt",
+      "Morocco",
+      "Kenya"
+    ],
+    "answer": "Egypt",
+    "explanation": "Nearly all of its water comes from the Nile. The dam is the biggest in Africa for making electricity.",
+    "hint": "Most of its people live along the Nile.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-017",
+    "subject": "geography",
+    "topic": "places",
+    "level": 10,
+    "question": "Uzbekistan is 'doubly landlocked'. What does that mean?",
+    "options": [
+      "Its neighbours are all landlocked too",
+      "It has lost its coast twice in wars",
+      "It has deserts on two sides of it",
+      "It has two lakes but no rivers"
+    ],
+    "answer": "Its neighbours are all landlocked too",
+    "explanation": "You have to cross at least two borders to reach the sea. Liechtenstein is the only other one.",
+    "hint": "How many borders must you cross to reach the sea?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-018",
+    "subject": "geography",
+    "topic": "places",
+    "level": 10,
+    "question": "You can drive from Alaska almost to the bottom of South America, except for one gap. Where is it?",
+    "options": [
+      "Between Canada and Alaska",
+      "Between Panama and Colombia",
+      "Between Mexico and the USA",
+      "Between Peru and Chile"
+    ],
+    "answer": "Between Panama and Colombia",
+    "explanation": "The Darién Gap is about 100 km of swamp and jungle with no road.",
+    "hint": "It's where Central America meets South America.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-019",
+    "subject": "geography",
+    "topic": "places",
+    "level": 10,
+    "question": "Point Nemo in the Pacific is the place furthest from any land. What do space agencies use the area for?",
+    "options": [
+      "Training astronauts to swim",
+      "Launching new rockets",
+      "Listening for aliens",
+      "Crashing old spacecraft"
+    ],
+    "answer": "Crashing old spacecraft",
+    "explanation": "The nearest people are often the astronauts passing overhead. The name means 'nobody' in Latin.",
+    "hint": "Nobody is there to get hit.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l10-020",
+    "subject": "geography",
+    "topic": "population",
+    "level": 10,
+    "question": "China limited most families to one child from about 1980. What problem does it face now?",
+    "options": [
+      "Too many babies in the cities",
+      "Too few people over 60",
+      "Too many schools and teachers",
+      "Too few workers for its many old people"
+    ],
+    "answer": "Too few workers for its many old people",
+    "explanation": "It changed the rule to two children in 2016 and three in 2021, but births have kept falling.",
+    "hint": "The children of the 1980s have fewer brothers and sisters to share the work.",
+    "checkBy": null
+  }
+]
