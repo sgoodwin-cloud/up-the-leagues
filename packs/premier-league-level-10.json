@@ -1,0 +1,342 @@
+[
+  {
+    "id": "premier-league-l10-001",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 10,
+    "question": "Who became the youngest Premier League manager, at 29, when he took over at Tottenham in 2021?",
+    "options": [
+      "Chris Coleman",
+      "Eddie Howe",
+      "Scott Parker",
+      "Ryan Mason"
+    ],
+    "answer": "Ryan Mason",
+    "explanation": "A head injury had ended his playing career. His second match was the League Cup final.",
+    "hint": "He'd played in midfield for Tottenham and Hull.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-002",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 10,
+    "question": "In 1996 Kevin Keegan said on TV 'I will love it if we beat them!' Which manager had upset him?",
+    "options": [
+      "Roy Evans",
+      "Alex Ferguson",
+      "Arsène Wenger",
+      "Kenny Dalglish"
+    ],
+    "answer": "Alex Ferguson",
+    "explanation": "He had suggested that other teams would try harder against his club than against Newcastle.",
+    "hint": "His team won the title that year.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-003",
+    "subject": "premier-league",
+    "topic": "managers",
+    "level": 10,
+    "question": "Who was Leicester City's manager when they won seven of their last nine matches to stay up in 2015?",
+    "options": [
+      "Martin O'Neill",
+      "Claudio Ranieri",
+      "Craig Shakespeare",
+      "Nigel Pearson"
+    ],
+    "answer": "Nigel Pearson",
+    "explanation": "He was sacked that summer, and Claudio Ranieri took over. Leicester then won the title.",
+    "hint": "He left just before the title season.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-004",
+    "subject": "premier-league",
+    "topic": "own-goals",
+    "level": 10,
+    "question": "Sunderland lost 3-1 at home to Charlton in February 2003. What was strange about Charlton's goals?",
+    "options": [
+      "They were all penalties",
+      "They were all own goals",
+      "They were all scored by the goalkeeper",
+      "They were all in the last minute"
+    ],
+    "answer": "They were all own goals",
+    "explanation": "They came within eight minutes. Two were by Michael Proctor and one was by Stephen Wright.",
+    "hint": "Charlton hardly had to do anything.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-005",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 10,
+    "question": "Thierry Henry kissed the grass after a hat-trick in Arsenal's last match at Highbury, in 2006. Who did Arsenal beat?",
+    "options": [
+      "Portsmouth",
+      "Middlesbrough",
+      "Wigan Athletic",
+      "Tottenham Hotspur"
+    ],
+    "answer": "Wigan Athletic",
+    "explanation": "Arsenal won 4-2, which took them above Tottenham into the last Champions League place.",
+    "hint": "They were in their first Premier League season.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-006",
+    "subject": "premier-league",
+    "topic": "grounds",
+    "level": 10,
+    "question": "Who scored the last Premier League goal at Goodison Park, for Everton against Southampton in May 2025?",
+    "options": [
+      "Iliman Ndiaye",
+      "Dwight McNeil",
+      "Beto",
+      "Dominic Calvert-Lewin"
+    ],
+    "answer": "Iliman Ndiaye",
+    "explanation": "He got both goals in a 2-0 win. The Everton women's team plays at Goodison now.",
+    "hint": "He plays for Senegal.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-007",
+    "subject": "premier-league",
+    "topic": "awards",
+    "level": 10,
+    "question": "Which goalkeeper won the Golden Glove three times in a row for Liverpool, from 2006 to 2008?",
+    "options": [
+      "Pepe Reina",
+      "Simon Mignolet",
+      "David James",
+      "Jerzy Dudek"
+    ],
+    "answer": "Pepe Reina",
+    "explanation": "He joined from Villarreal. His father was also a goalkeeper, and played in a European Cup final.",
+    "hint": "He's Spanish.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-008",
+    "subject": "premier-league",
+    "topic": "red-cards",
+    "level": 10,
+    "question": "Patrick Vieira, Duncan Ferguson and Richard Dunne share a Premier League record. What is it?",
+    "options": [
+      "Most red cards",
+      "Most own goals",
+      "Most matches in a row",
+      "Most headed goals"
+    ],
+    "answer": "Most red cards",
+    "explanation": "They each got eight. Ferguson needed fewer matches than the other two.",
+    "hint": "They often had to leave early.",
+    "checkBy": "2027-06-30"
+  },
+  {
+    "id": "premier-league-l10-009",
+    "subject": "premier-league",
+    "topic": "wonder-goals",
+    "level": 10,
+    "question": "David Beckham scored from the halfway line on the first day of 1996/97. Who was in goal for Wimbledon?",
+    "options": [
+      "Tim Flowers",
+      "Neil Sullivan",
+      "Dave Beasant",
+      "Hans Segers"
+    ],
+    "answer": "Neil Sullivan",
+    "explanation": "Beckham was 21, and the goal made him famous. United won 3-0 at Selhurst Park.",
+    "hint": "He played for Scotland.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-010",
+    "subject": "premier-league",
+    "topic": "wonder-goals",
+    "level": 10,
+    "question": "Which Belgian defender chipped Peter Schmeichel to finish a 5-0 win over Manchester United in 1996?",
+    "options": [
+      "Philippe Albert",
+      "Vincent Kompany",
+      "Georges Grün",
+      "Daniel Van Buyten"
+    ],
+    "answer": "Philippe Albert",
+    "explanation": "Newcastle fans still sing about him. United lost their next match 6-3 at Southampton.",
+    "hint": "His surname was also Queen Victoria's husband's name.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-011",
+    "subject": "premier-league",
+    "topic": "title-races",
+    "level": 10,
+    "question": "Blackburn lost at Liverpool on the last day of 1994/95 but still won the title. Why?",
+    "options": [
+      "They had already won it",
+      "Liverpool had points taken away",
+      "The match was played again",
+      "Manchester United didn't win either"
+    ],
+    "answer": "Manchester United didn't win either",
+    "explanation": "United drew 1-1 at West Ham, where goalkeeper Luděk Mikloško made save after save.",
+    "hint": "Another match was going on at West Ham.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-012",
+    "subject": "premier-league",
+    "topic": "shocks",
+    "level": 10,
+    "question": "Who scored a hat-trick when Aston Villa beat the champions, Liverpool, 7-2 in October 2020?",
+    "options": [
+      "Ollie Watkins",
+      "Ross Barkley",
+      "Jack Grealish",
+      "John McGinn"
+    ],
+    "answer": "Ollie Watkins",
+    "explanation": "All three came before half-time. He had joined from Brentford the month before.",
+    "hint": "He later scored a famous winner for England at Euro 2024.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-013",
+    "subject": "premier-league",
+    "topic": "technology",
+    "level": 10,
+    "question": "In June 2020 goal-line technology missed a Sheffield United goal at Aston Villa. Why did that matter so much?",
+    "options": [
+      "Sheffield United missed out on the title",
+      "The match had to be replayed",
+      "Villa stayed up by one point",
+      "The goalkeeper was banned"
+    ],
+    "answer": "Villa stayed up by one point",
+    "explanation": "Players had blocked the view of all seven cameras. Bournemouth went down instead.",
+    "hint": "Look at who went down at the end of that season.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-014",
+    "subject": "premier-league",
+    "topic": "relegation",
+    "level": 10,
+    "question": "Which club went down in 1992/93 with 49 points, more than some teams have stayed up with since?",
+    "options": [
+      "Middlesbrough",
+      "Nottingham Forest",
+      "Oldham Athletic",
+      "Crystal Palace"
+    ],
+    "answer": "Crystal Palace",
+    "explanation": "It was a 42-match season. Oldham won their last three matches to survive on goal difference.",
+    "hint": "They play at Selhurst Park.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-015",
+    "subject": "premier-league",
+    "topic": "relegation",
+    "level": 10,
+    "question": "Southampton were relegated with seven matches left in 2024/25. What was that?",
+    "options": [
+      "The first with no points",
+      "The earliest relegation in Premier League history",
+      "The first decided by a play-off",
+      "The first without winning a match"
+    ],
+    "answer": "The earliest relegation in Premier League history",
+    "explanation": "They ended with 12 points, just one more than Derby's record low. They had three managers during the season.",
+    "hint": "Derby and Huddersfield had gone down with six matches left.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-016",
+    "subject": "premier-league",
+    "topic": "teenagers",
+    "level": 10,
+    "question": "Michael Owen shared the Golden Boot in 1997/98. How old was he when the season ended?",
+    "options": [
+      "20",
+      "18",
+      "21",
+      "16"
+    ],
+    "answer": "18",
+    "explanation": "He scored 18 goals, the same as Dion Dublin and Chris Sutton. Then he starred at the World Cup.",
+    "hint": "It's the same as the number of goals he scored.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-017",
+    "subject": "premier-league",
+    "topic": "bans",
+    "level": 10,
+    "question": "How did the FA punish Eric Cantona for kicking a fan in January 1995?",
+    "options": [
+      "It sent him back to France",
+      "It made him play without pay",
+      "It gave him a one-match ban",
+      "It banned him for about eight months"
+    ],
+    "answer": "It banned him for about eight months",
+    "explanation": "He came back in October against Liverpool and scored a penalty. A court also gave him community service.",
+    "hint": "He missed the rest of the season and the start of the next.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-018",
+    "subject": "premier-league",
+    "topic": "brighton",
+    "level": 10,
+    "question": "Brighton beat Manchester United 4-0 in May 2022. Which midfielder, who later joined Chelsea, scored his first goal for the club?",
+    "options": [
+      "Enzo Fernández",
+      "Moisés Caicedo",
+      "Roméo Lavia",
+      "Cole Palmer"
+    ],
+    "answer": "Moisés Caicedo",
+    "explanation": "Marc Cucurella, Pascal Groß and Leandro Trossard got the others.",
+    "hint": "He's from Ecuador.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-019",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 10,
+    "question": "Manchester City won 18 league matches in a row in 2017. Who finally stopped them with a 0-0 draw?",
+    "options": [
+      "Stoke City",
+      "Burnley",
+      "Brighton & Hove Albion",
+      "Crystal Palace"
+    ],
+    "answer": "Crystal Palace",
+    "explanation": "Ederson saved a penalty in stoppage time, or City would have lost.",
+    "hint": "It was on New Year's Eve, in south London.",
+    "checkBy": null
+  },
+  {
+    "id": "premier-league-l10-020",
+    "subject": "premier-league",
+    "topic": "records",
+    "level": 10,
+    "question": "Which team were the first to score 100 goals in a Premier League season, in 2009/10?",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester United",
+      "Liverpool"
+    ],
+    "answer": "Chelsea",
+    "explanation": "They got 103 and won their last match 8-0 against Wigan to take the title by a point.",
+    "hint": "Carlo Ancelotti was their manager.",
+    "checkBy": null
+  }
+]

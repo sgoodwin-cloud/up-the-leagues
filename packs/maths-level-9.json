@@ -1,0 +1,842 @@
+[
+  {
+    "id": "maths-l9-001",
+    "subject": "maths",
+    "topic": "quadratics",
+    "level": 9,
+    "question": "Solve x² - 6x + 7 = 0.",
+    "options": [
+      "x = -3 ± √2",
+      "x = 3 ± √7",
+      "x = 3 ± √2",
+      "x = 6 ± √2"
+    ],
+    "answer": "x = 3 ± √2",
+    "explanation": "It's the same as (x - 3)² = 2. Take the square root of both sides, then add 3.",
+    "hint": "It doesn't factorise, so try completing the square.",
+    "variant": {
+      "question": "Solve x² - 8x + 11 = 0.",
+      "options": [
+        "x = -4 ± √5",
+        "x = 4 ± √5",
+        "x = 4 ± √11",
+        "x = 8 ± √5"
+      ],
+      "answer": "x = 4 ± √5",
+      "explanation": "It's the same as (x - 4)² = 5. Take the square root of both sides, then add 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-002",
+    "subject": "maths",
+    "topic": "simultaneous-equations",
+    "level": 9,
+    "question": "The line y = x + 1 crosses the circle x² + y² = 25 at (3, 4). Where else does it cross?",
+    "options": [
+      "(4, 5)",
+      "(-4, -3)",
+      "(-3, -4)",
+      "(-3, -2)"
+    ],
+    "answer": "(-4, -3)",
+    "explanation": "Put x + 1 in place of y and you get x² + x - 12 = 0. So x is 3 or -4, and y is one more.",
+    "hint": "The point has to fit both equations.",
+    "variant": {
+      "question": "The line y = x - 1 crosses the circle x² + y² = 25 at (4, 3). Where else does it cross?",
+      "options": [
+        "(3, 2)",
+        "(-4, -3)",
+        "(-3, -4)",
+        "(-4, -5)"
+      ],
+      "answer": "(-3, -4)",
+      "explanation": "Put x - 1 in place of y and you get x² - x - 12 = 0. So x is 4 or -3, and y is one less."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-003",
+    "subject": "maths",
+    "topic": "algebra",
+    "level": 9,
+    "question": "Simplify (x² + 5x + 6) ÷ (x² - 4).",
+    "options": [
+      "(x + 3)/(x - 2)",
+      "(5x + 6)/(-4)",
+      "(x + 2)/(x - 2)",
+      "(x + 3)/(x + 2)"
+    ],
+    "answer": "(x + 3)/(x - 2)",
+    "explanation": "The top is (x + 2)(x + 3) and the bottom is (x + 2)(x - 2). The (x + 2) cancels.",
+    "hint": "Factorise the top and the bottom first.",
+    "variant": {
+      "question": "Simplify (x² + 7x + 12) ÷ (x² - 9).",
+      "options": [
+        "(x + 3)/(x - 3)",
+        "(x + 4)/(x - 3)",
+        "(x + 4)/(x + 3)",
+        "(7x + 12)/(-9)"
+      ],
+      "answer": "(x + 4)/(x - 3)",
+      "explanation": "The top is (x + 3)(x + 4) and the bottom is (x + 3)(x - 3). The (x + 3) cancels."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-004",
+    "subject": "maths",
+    "topic": "surds",
+    "level": 9,
+    "question": "Which of these is the same as 4 ÷ (√5 - 1)?",
+    "options": [
+      "4√5 - 1",
+      "√5 + 1",
+      "√5 - 1",
+      "4√5 + 4"
+    ],
+    "answer": "√5 + 1",
+    "explanation": "Multiply top and bottom by √5 + 1. The bottom becomes 5 - 1 = 4, which cancels the 4 on top.",
+    "hint": "Use (a - b)(a + b) to get rid of the root on the bottom.",
+    "variant": {
+      "question": "Which of these is the same as 6 ÷ (√7 - 1)?",
+      "options": [
+        "6√7 + 6",
+        "√7 - 1",
+        "6√7 - 1",
+        "√7 + 1"
+      ],
+      "answer": "√7 + 1",
+      "explanation": "Multiply top and bottom by √7 + 1. The bottom becomes 7 - 1 = 6, which cancels the 6 on top."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-005",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 9,
+    "question": "8⁵ = 2ˣ. What is x?",
+    "options": [
+      "20",
+      "40",
+      "8",
+      "15"
+    ],
+    "answer": "15",
+    "explanation": "8 is 2³, so 8⁵ is (2³)⁵. Multiply the powers to get 2¹⁵.",
+    "hint": "Write 8 as a power of 2.",
+    "variant": {
+      "question": "9⁴ = 3ˣ. What is x?",
+      "options": [
+        "6",
+        "36",
+        "12",
+        "8"
+      ],
+      "answer": "8",
+      "explanation": "9 is 3², so 9⁴ is (3²)⁴. Multiply the powers to get 3⁸."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-006",
+    "subject": "maths",
+    "topic": "powers",
+    "level": 9,
+    "question": "What is 8/27 to the power of 2/3?",
+    "options": [
+      "16/81",
+      "4/9",
+      "2/3",
+      "16/27"
+    ],
+    "answer": "4/9",
+    "explanation": "The cube root of 8/27 is 2/3. Then square it to get 4/9.",
+    "hint": "The 3 means cube root and the 2 means square.",
+    "variant": {
+      "question": "What is 27/64 to the power of 2/3?",
+      "options": [
+        "9/16",
+        "3/4",
+        "9/64",
+        "9/32"
+      ],
+      "answer": "9/16",
+      "explanation": "The cube root of 27/64 is 3/4. Then square it to get 9/16."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-007",
+    "subject": "maths",
+    "topic": "sequences",
+    "level": 9,
+    "question": "What is the tenth term of 3, 6, 12, 24, ...?",
+    "options": [
+      "30",
+      "1,536",
+      "768",
+      "3,072"
+    ],
+    "answer": "1,536",
+    "explanation": "It doubles nine times to get from the first term to the tenth, so it's 3 x 2⁹ = 3 x 512.",
+    "hint": "How many times has it doubled by then? It isn't ten.",
+    "variant": {
+      "question": "What is the ninth term of 5, 10, 20, 40, ...?",
+      "options": [
+        "45",
+        "640",
+        "2,560",
+        "1,280"
+      ],
+      "answer": "1,280",
+      "explanation": "It doubles eight times to get from the first term to the ninth, so it's 5 x 2⁸ = 5 x 256."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-008",
+    "subject": "maths",
+    "topic": "functions",
+    "level": 9,
+    "question": "f(x) = 2x + 3 and g(x) = x - 4. What is f(g(x))?",
+    "options": [
+      "2x - 5",
+      "2x - 1",
+      "3x - 1",
+      "2x² - 5x - 12"
+    ],
+    "answer": "2x - 5",
+    "explanation": "Do g first, then f. That gives 2(x - 4) + 3 = 2x - 8 + 3 = 2x - 5.",
+    "hint": "Put the whole of g(x) in place of the x in f.",
+    "variant": {
+      "question": "f(x) = 3x + 1 and g(x) = x - 2. What is f(g(x))?",
+      "options": [
+        "3x² - 5x - 2",
+        "3x - 5",
+        "4x - 1",
+        "3x - 1"
+      ],
+      "answer": "3x - 5",
+      "explanation": "Do g first, then f. That gives 3(x - 2) + 1 = 3x - 6 + 1 = 3x - 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-009",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 9,
+    "question": "The curve y = x² is moved 3 to the right and 2 up. What is its new equation?",
+    "options": [
+      "y = (x + 3)² + 2",
+      "y = (x - 3)² + 2",
+      "y = (x - 2)² + 3",
+      "y = (x + 3)² - 2"
+    ],
+    "answer": "y = (x - 3)² + 2",
+    "explanation": "Its lowest point is now (3, 2). When x = 3, the bracket is 0 and y is 2.",
+    "hint": "Where is its lowest point now? Test that point.",
+    "variant": {
+      "question": "The curve y = x² is moved 4 to the left and 1 down. What is its new equation?",
+      "options": [
+        "y = (x - 4)² + 1",
+        "y = (x + 1)² - 4",
+        "y = (x + 4)² - 1",
+        "y = (x - 4)² - 1"
+      ],
+      "answer": "y = (x + 4)² - 1",
+      "explanation": "Its lowest point is now (-4, -1). When x = -4, the bracket is 0 and y is -1."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-010",
+    "subject": "maths",
+    "topic": "graphs",
+    "level": 9,
+    "question": "A line goes through (4, 3) at right angles to y = 2x + 1. What is its equation?",
+    "options": [
+      "y = 2x - 5",
+      "y = -x/2 + 5",
+      "y = -2x + 11",
+      "y = x/2 + 1"
+    ],
+    "answer": "y = -x/2 + 5",
+    "explanation": "Its gradient is -1/2, as 2 x -1/2 = -1. At x = 4, -x/2 is -2, so you add 5 to reach 3.",
+    "hint": "The two gradients multiply to make -1.",
+    "variant": {
+      "question": "A line goes through (6, 1) at right angles to y = 3x - 2. What is its equation?",
+      "options": [
+        "y = x/3 - 1",
+        "y = 3x - 17",
+        "y = -3x + 19",
+        "y = -x/3 + 3"
+      ],
+      "answer": "y = -x/3 + 3",
+      "explanation": "Its gradient is -1/3, as 3 x -1/3 = -1. At x = 6, -x/3 is -2, so you add 3 to reach 1."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-011",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 9,
+    "question": "A line just touches the circle x² + y² = 25 at (3, 4). What is the line's gradient?",
+    "options": [
+      "3/4",
+      "4/3",
+      "-3/4",
+      "-4/3"
+    ],
+    "answer": "-3/4",
+    "explanation": "The radius to (3, 4) has a gradient of 4/3. The line is at right angles to it, so it's -3/4.",
+    "hint": "It's at right angles to the radius.",
+    "variant": {
+      "question": "A line just touches the circle x² + y² = 169 at (5, 12). What is the line's gradient?",
+      "options": [
+        "12/5",
+        "-5/12",
+        "5/12",
+        "-12/5"
+      ],
+      "answer": "-5/12",
+      "explanation": "The radius to (5, 12) has a gradient of 12/5. The line is at right angles to it, so it's -5/12."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-012",
+    "subject": "maths",
+    "topic": "trigonometry",
+    "level": 9,
+    "question": "A triangle has sides of 3 cm, 5 cm and 7 cm. How big is its largest angle?",
+    "options": [
+      "60°",
+      "135°",
+      "120°",
+      "90°"
+    ],
+    "answer": "120°",
+    "explanation": "By the cosine rule, cos A = (9 + 25 - 49) ÷ 30 = -0.5. The angle with that cosine is 120°.",
+    "hint": "It's opposite the 7 cm side. Use the cosine rule.",
+    "variant": {
+      "question": "A triangle has sides of 5 cm, 7 cm and 8 cm. How big is the angle opposite the 7 cm side?",
+      "options": [
+        "90°",
+        "60°",
+        "45°",
+        "30°"
+      ],
+      "answer": "60°",
+      "explanation": "By the cosine rule, cos A = (25 + 64 - 49) ÷ 80 = 0.5. The angle with that cosine is 60°."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-013",
+    "subject": "maths",
+    "topic": "pythagoras",
+    "level": 9,
+    "question": "A box is 3 cm by 4 cm by 12 cm. What is the longest straight stick that fits inside?",
+    "options": [
+      "15 cm",
+      "12 cm",
+      "13 cm",
+      "19 cm"
+    ],
+    "answer": "13 cm",
+    "explanation": "Use Pythagoras in three dimensions: 9 + 16 + 144 = 169, and √169 = 13.",
+    "hint": "It goes from one corner to the opposite one, right through the middle.",
+    "variant": {
+      "question": "A box is 2 cm by 3 cm by 6 cm. What is the longest straight stick that fits inside?",
+      "options": [
+        "9 cm",
+        "7 cm",
+        "6 cm",
+        "11 cm"
+      ],
+      "answer": "7 cm",
+      "explanation": "Use Pythagoras in three dimensions: 4 + 9 + 36 = 49, and √49 = 7."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-014",
+    "subject": "maths",
+    "topic": "volume",
+    "level": 9,
+    "question": "A ball has a radius of 3 cm. What is its volume, in terms of π? (V = 4/3 x πr³)",
+    "options": [
+      "36π cm³",
+      "12π cm³",
+      "27π cm³",
+      "108π cm³"
+    ],
+    "answer": "36π cm³",
+    "explanation": "3³ is 27, and 27 x 4/3 = 36.",
+    "hint": "Cube the radius before you do anything else.",
+    "variant": {
+      "question": "A ball has a radius of 6 cm. What is its volume, in terms of π? (V = 4/3 x πr³)",
+      "options": [
+        "48π cm³",
+        "288π cm³",
+        "216π cm³",
+        "864π cm³"
+      ],
+      "answer": "288π cm³",
+      "explanation": "6³ is 216, and 216 x 4/3 = 288."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-015",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 9,
+    "question": "A slice of a circle has a radius of 6 cm and an angle of 150°. What is its area, in terms of π?",
+    "options": [
+      "30π cm²",
+      "5π cm²",
+      "15π cm²",
+      "36π cm²"
+    ],
+    "answer": "15π cm²",
+    "explanation": "The whole circle is 36π. 150° is 5/12 of 360°, and 5/12 of 36 is 15.",
+    "hint": "What fraction of the whole circle is it?",
+    "variant": {
+      "question": "A slice of a circle has a radius of 12 cm and an angle of 30°. What is its area, in terms of π?",
+      "options": [
+        "144π cm²",
+        "2π cm²",
+        "24π cm²",
+        "12π cm²"
+      ],
+      "answer": "12π cm²",
+      "explanation": "The whole circle is 144π. 30° is 1/12 of 360°, and 1/12 of 144 is 12."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-016",
+    "subject": "maths",
+    "topic": "circles",
+    "level": 9,
+    "question": "Triangle ABC is drawn in a circle. A line touching the circle at A makes 50° with AB, on the side away from C. How big is angle C?",
+    "options": [
+      "130°",
+      "100°",
+      "40°",
+      "50°"
+    ],
+    "answer": "50°",
+    "explanation": "This is the alternate segment theorem. The angle between the line and the chord equals the angle in the far part.",
+    "hint": "There's a circle rule called the alternate segment theorem.",
+    "variant": {
+      "question": "Triangle ABC is drawn in a circle. A line touching the circle at A makes 65° with AB, on the side away from C. How big is angle C?",
+      "options": [
+        "115°",
+        "130°",
+        "25°",
+        "65°"
+      ],
+      "answer": "65°",
+      "explanation": "This is the alternate segment theorem. The angle between the line and the chord equals the angle in the far part."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-017",
+    "subject": "maths",
+    "topic": "bounds",
+    "level": 9,
+    "question": "A dog runs 90 m, to the nearest 10 m, in 10 seconds, to the nearest second. Its speed must be less than what?",
+    "options": [
+      "9.5 m/s",
+      "10 m/s",
+      "9 m/s",
+      "10.5 m/s"
+    ],
+    "answer": "10 m/s",
+    "explanation": "The furthest is 95 m and the shortest time is 9.5 s. Then 95 ÷ 9.5 = 10.",
+    "hint": "The fastest speed is the longest distance in the shortest time.",
+    "variant": {
+      "question": "A dog runs 30 m, to the nearest 10 m, in 3 seconds, to the nearest second. Its speed must be less than what?",
+      "options": [
+        "14 m/s",
+        "11.5 m/s",
+        "12 m/s",
+        "10 m/s"
+      ],
+      "answer": "14 m/s",
+      "explanation": "The furthest is 35 m and the shortest time is 2.5 s. Then 35 ÷ 2.5 = 14."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-018",
+    "subject": "maths",
+    "topic": "proportion",
+    "level": 9,
+    "question": "y is inversely proportional to x². When x = 2, y = 9. What is y when x = 3?",
+    "options": [
+      "13.5",
+      "6",
+      "4",
+      "20.25"
+    ],
+    "answer": "4",
+    "explanation": "y x x² always makes the same number: 9 x 4 = 36. So y is 36 ÷ 9 = 4.",
+    "hint": "y times x squared never changes.",
+    "variant": {
+      "question": "y is inversely proportional to x². When x = 3, y = 8. What is y when x = 2?",
+      "options": [
+        "18",
+        "12",
+        "32",
+        "24"
+      ],
+      "answer": "18",
+      "explanation": "y x x² always makes the same number: 8 x 9 = 72. So y is 72 ÷ 4 = 18."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-019",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 9,
+    "question": "You roll a fair dice twice. What is the chance of getting at least one six?",
+    "options": [
+      "11/36",
+      "25/36",
+      "1/36",
+      "1/3"
+    ],
+    "answer": "11/36",
+    "explanation": "The chance of no sixes is 5/6 x 5/6 = 25/36. Anything else has at least one, so it's 11/36.",
+    "hint": "Work out the chance of getting none first.",
+    "variant": {
+      "question": "A fair spinner is numbered 1 to 5. You spin it twice. What is the chance of getting at least one 5?",
+      "options": [
+        "2/5",
+        "9/25",
+        "16/25",
+        "1/25"
+      ],
+      "answer": "9/25",
+      "explanation": "The chance of no 5s is 4/5 x 4/5 = 16/25. Anything else has at least one, so it's 9/25."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-020",
+    "subject": "maths",
+    "topic": "probability",
+    "level": 9,
+    "question": "A bag has 4 red and 6 blue counters. You take two without putting any back. What is the chance that both are red?",
+    "options": [
+      "4/25",
+      "2/5",
+      "1/5",
+      "2/15"
+    ],
+    "answer": "2/15",
+    "explanation": "The first is red with chance 4/10. Then 3 of the 9 left are red, and 4/10 x 3/9 = 2/15.",
+    "hint": "There's one red fewer for the second pick.",
+    "variant": {
+      "question": "A bag has 3 red and 5 blue counters. You take two without putting any back. What is the chance that both are red?",
+      "options": [
+        "1/4",
+        "3/28",
+        "3/8",
+        "9/64"
+      ],
+      "answer": "3/28",
+      "explanation": "The first is red with chance 3/8. Then 2 of the 7 left are red, and 3/8 x 2/7 = 3/28."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-021",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 9,
+    "question": "A car costs £10,000 and loses 10% of its value every year. What is it worth after 3 years?",
+    "options": [
+      "£8,100",
+      "£7,000",
+      "£9,700",
+      "£7,290"
+    ],
+    "answer": "£7,290",
+    "explanation": "Multiply by 0.9 three times: £9,000, then £8,100, then £7,290.",
+    "hint": "It loses less money each year, as 10% of a smaller number is less.",
+    "variant": {
+      "question": "A van costs £5,000 and loses 20% of its value every year. What is it worth after 3 years?",
+      "options": [
+        "£2,560",
+        "£2,000",
+        "£4,400",
+        "£3,200"
+      ],
+      "answer": "£2,560",
+      "explanation": "Multiply by 0.8 three times: £4,000, then £3,200, then £2,560."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-022",
+    "subject": "maths",
+    "topic": "percentages",
+    "level": 9,
+    "question": "£5,000 grows to £6,050 in 2 years of compound interest. What is the yearly rate?",
+    "options": [
+      "5%",
+      "10%",
+      "21%",
+      "10.5%"
+    ],
+    "answer": "10%",
+    "explanation": "£6,050 ÷ £5,000 = 1.21, and the square root of 1.21 is 1.1. That's 10% a year.",
+    "hint": "The same multiplier has been used twice.",
+    "variant": {
+      "question": "£4,000 grows to £5,760 in 2 years of compound interest. What is the yearly rate?",
+      "options": [
+        "22%",
+        "44%",
+        "20%",
+        "11%"
+      ],
+      "answer": "20%",
+      "explanation": "£5,760 ÷ £4,000 = 1.44, and the square root of 1.44 is 1.2. That's 20% a year."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-023",
+    "subject": "maths",
+    "topic": "rates",
+    "level": 9,
+    "question": "One tap fills a bath in 6 minutes and another fills it in 3 minutes. How long do they take together?",
+    "options": [
+      "4.5 minutes",
+      "2 minutes",
+      "1.5 minutes",
+      "9 minutes"
+    ],
+    "answer": "2 minutes",
+    "explanation": "In a minute they fill 1/6 + 1/3 = 1/2 of the bath, so it takes 2 minutes.",
+    "hint": "What fraction of the bath does each tap fill in one minute?",
+    "variant": {
+      "question": "One tap fills a tank in 12 minutes and another fills it in 4 minutes. How long do they take together?",
+      "options": [
+        "3 minutes",
+        "2 minutes",
+        "16 minutes",
+        "8 minutes"
+      ],
+      "answer": "3 minutes",
+      "explanation": "In a minute they fill 1/12 + 1/4 = 1/3 of the tank, so it takes 3 minutes."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-024",
+    "subject": "maths",
+    "topic": "counting",
+    "level": 9,
+    "question": "How many three-digit numbers can you make from 1, 2, 3, 4 and 5, using each digit no more than once?",
+    "options": [
+      "15",
+      "125",
+      "60",
+      "20"
+    ],
+    "answer": "60",
+    "explanation": "There are 5 choices for the first digit, 4 for the second and 3 for the third: 5 x 4 x 3.",
+    "hint": "How many choices are left for each digit?",
+    "variant": {
+      "question": "How many three-digit numbers can you make from 1, 2, 3, 4, 5 and 6, using each digit no more than once?",
+      "options": [
+        "30",
+        "216",
+        "18",
+        "120"
+      ],
+      "answer": "120",
+      "explanation": "There are 6 choices for the first digit, 5 for the second and 4 for the third: 6 x 5 x 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-025",
+    "subject": "maths",
+    "topic": "inequalities",
+    "level": 9,
+    "question": "Solve x² - 5x + 6 < 0.",
+    "options": [
+      "x < 6",
+      "-3 < x < -2",
+      "x < 2 or x > 3",
+      "2 < x < 3"
+    ],
+    "answer": "2 < x < 3",
+    "explanation": "It factorises to (x - 2)(x - 3). That's only negative when x is between 2 and 3.",
+    "hint": "Sketch the curve. Where does it dip below zero?",
+    "variant": {
+      "question": "Solve x² - 7x + 10 < 0.",
+      "options": [
+        "x < 2 or x > 5",
+        "x < 10",
+        "2 < x < 5",
+        "-5 < x < -2"
+      ],
+      "answer": "2 < x < 5",
+      "explanation": "It factorises to (x - 2)(x - 5). That's only negative when x is between 2 and 5."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-026",
+    "subject": "maths",
+    "topic": "speed",
+    "level": 9,
+    "question": "A van drives to a town at 60 km/h and comes back the same way at 40 km/h. What is its average speed?",
+    "options": [
+      "48 km/h",
+      "52 km/h",
+      "50 km/h",
+      "45 km/h"
+    ],
+    "answer": "48 km/h",
+    "explanation": "Say it's 120 km each way. That takes 2 hours and then 3 hours, and 240 ÷ 5 = 48.",
+    "hint": "It spends longer going slowly. Try it with a distance of 120 km.",
+    "variant": {
+      "question": "A van drives to a town at 60 km/h and comes back the same way at 30 km/h. What is its average speed?",
+      "options": [
+        "50 km/h",
+        "42 km/h",
+        "45 km/h",
+        "40 km/h"
+      ],
+      "answer": "40 km/h",
+      "explanation": "Say it's 60 km each way. That takes 1 hour and then 2 hours, and 120 ÷ 3 = 40."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-027",
+    "subject": "maths",
+    "topic": "proof",
+    "level": 9,
+    "question": "Simplify (n + 1)² - n².",
+    "options": [
+      "2n",
+      "1",
+      "n² + 1",
+      "2n + 1"
+    ],
+    "answer": "2n + 1",
+    "explanation": "(n + 1)² is n² + 2n + 1. It shows that square numbers next to each other are always an odd number apart.",
+    "hint": "Expand the bracket first.",
+    "variant": {
+      "question": "Simplify (n + 2)² - n².",
+      "options": [
+        "4n",
+        "4",
+        "2n + 4",
+        "4n + 4"
+      ],
+      "answer": "4n + 4",
+      "explanation": "(n + 2)² is n² + 4n + 4. Taking away n² leaves 4n + 4, which is always a multiple of 4."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-028",
+    "subject": "maths",
+    "topic": "ratio",
+    "level": 9,
+    "question": "a : b is 2 : 3 and b : c is 4 : 5. What is a : c?",
+    "options": [
+      "5 : 6",
+      "2 : 5",
+      "8 : 15",
+      "3 : 10"
+    ],
+    "answer": "8 : 15",
+    "explanation": "Make b the same in both. 2 : 3 is 8 : 12 and 4 : 5 is 12 : 15, so a : c is 8 : 15.",
+    "hint": "Change both ratios so that b is 12.",
+    "variant": {
+      "question": "a : b is 3 : 4 and b : c is 2 : 5. What is a : c?",
+      "options": [
+        "6 : 5",
+        "3 : 5",
+        "3 : 10",
+        "8 : 15"
+      ],
+      "answer": "3 : 10",
+      "explanation": "Make b the same in both. 2 : 5 is 4 : 10, so a : c is 3 : 10."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-029",
+    "subject": "maths",
+    "topic": "averages",
+    "level": 9,
+    "question": "10 boys have a mean score of 60 and 20 girls have a mean score of 75. What is the mean for everyone?",
+    "options": [
+      "67.5",
+      "70",
+      "72",
+      "65"
+    ],
+    "answer": "70",
+    "explanation": "The boys' total is 600 and the girls' is 1,500. That makes 2,100 ÷ 30 = 70.",
+    "hint": "There are twice as many girls, so it isn't halfway.",
+    "variant": {
+      "question": "12 boys have a mean score of 50 and 8 girls have a mean score of 75. What is the mean for everyone?",
+      "options": [
+        "65",
+        "62.5",
+        "58",
+        "60"
+      ],
+      "answer": "60",
+      "explanation": "The boys' total is 600 and the girls' is 600. That makes 1,200 ÷ 20 = 60."
+    },
+    "checkBy": null
+  },
+  {
+    "id": "maths-l9-030",
+    "subject": "maths",
+    "topic": "vectors",
+    "level": 9,
+    "question": "The vector from O to A is a, and from O to B is b. M is halfway along AB. What is the vector from O to M?",
+    "options": [
+      "½(b - a)",
+      "½(a + b)",
+      "½(a - b)",
+      "a + b"
+    ],
+    "answer": "½(a + b)",
+    "explanation": "Go along a, then half of AB, which is ½(b - a). That adds up to ½a + ½b.",
+    "hint": "To get from A to B you go back along a, then along b.",
+    "variant": {
+      "question": "The vector from O to A is a, and from O to B is b. P is a third of the way from A to B. What is the vector from O to P?",
+      "options": [
+        "⅓a + ⅔b",
+        "⅓(b - a)",
+        "⅓(a + b)",
+        "⅔a + ⅓b"
+      ],
+      "answer": "⅔a + ⅓b",
+      "explanation": "Go along a, then a third of AB, which is ⅓(b - a). That adds up to ⅔a + ⅓b."
+    },
+    "checkBy": null
+  }
+]

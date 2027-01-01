@@ -1,0 +1,342 @@
+[
+  {
+    "id": "football-history-l10-001",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 10,
+    "question": "In the FA's 1863 laws, what could a player do after a 'fair catch'?",
+    "options": [
+      "Run with the ball",
+      "Swap places with the goalkeeper",
+      "Throw it into the goal",
+      "Take a free kick"
+    ],
+    "answer": "Take a free kick",
+    "explanation": "They marked the spot with their heel. Rugby still has something like it, called the mark.",
+    "hint": "Rugby has something similar, called a 'mark'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-002",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 10,
+    "question": "Blackheath left the FA in 1863 over a rule. What did they want to keep?",
+    "options": [
+      "Using a square ball",
+      "Having 30 players a side",
+      "Playing at night",
+      "Kicking people's shins"
+    ],
+    "answer": "Kicking people's shins",
+    "explanation": "It was called hacking, and they said that without it the game would lose its courage. They helped to start the Rugby Football Union.",
+    "hint": "It was called 'hacking'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-003",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 10,
+    "question": "Which FA secretary had the idea for the FA Cup, and then won it as captain of Wanderers in 1872?",
+    "options": [
+      "Charles Alcock",
+      "Lord Kinnaird",
+      "William McGregor",
+      "Ebenezer Morley"
+    ],
+    "answer": "Charles Alcock",
+    "explanation": "He got the idea from a knockout contest between houses at his old school, Harrow.",
+    "hint": "He also arranged the first England v Scotland matches.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-004",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 10,
+    "question": "Lord Kinnaird played in nine early FA Cup finals. What did he do after winning his fifth, in 1882?",
+    "options": [
+      "Gave his medal to the Queen",
+      "Jumped into the river",
+      "Retired on the spot",
+      "Stood on his head in front of the crowd"
+    ],
+    "answer": "Stood on his head in front of the crowd",
+    "explanation": "He did it in front of the pavilion. He later ran the FA for 33 years.",
+    "hint": "It took good balance.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-005",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 10,
+    "question": "Who won the FA Cup in 1927, the only time it's left England?",
+    "options": [
+      "Celtic",
+      "Wrexham",
+      "Cardiff City",
+      "Swansea City"
+    ],
+    "answer": "Cardiff City",
+    "explanation": "Arsenal's goalkeeper, Dan Lewis, let the ball slip under him. He was Welsh, and blamed his shiny new jersey.",
+    "hint": "They're nicknamed the Bluebirds.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-006",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 10,
+    "question": "William Foulke, a giant Sheffield United goalkeeper around 1900, was famous for what?",
+    "options": [
+      "Being the first to wear gloves",
+      "Weighing over 20 stone",
+      "Playing in a top hat",
+      "Never letting in a goal"
+    ],
+    "answer": "Weighing over 20 stone",
+    "explanation": "He was called 'Fatty' Foulke. When he played for Chelsea, ball boys behind the goal made him look even bigger.",
+    "hint": "He was hard to push over.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-007",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 10,
+    "question": "Cuthbert Ottaway did something first in Glasgow on 30 November 1872. What?",
+    "options": [
+      "Got sent off",
+      "Captained England",
+      "Scored from a corner",
+      "Wore a cap in a match"
+    ],
+    "answer": "Captained England",
+    "explanation": "It was the first official international, and it finished 0-0. He died aged only 27.",
+    "hint": "It was the first official international.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-008",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 10,
+    "question": "Which club won the FA Cup five times between 1884 and 1891, and was one of the league's founders?",
+    "options": [
+      "Aston Villa",
+      "Blackburn Rovers",
+      "Derby County",
+      "Sunderland"
+    ],
+    "answer": "Blackburn Rovers",
+    "explanation": "That included three in a row from 1884. They didn't win the league until 1912.",
+    "hint": "They also won the Premier League, in 1995.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-009",
+    "subject": "football-history",
+    "topic": "war",
+    "level": 10,
+    "question": "What did West Ham win at Wembley in 1940, while the FA Cup was stopped because of the war?",
+    "options": [
+      "The Home Guard League",
+      "The Victory Shield",
+      "The Blitz Trophy",
+      "The Football League War Cup"
+    ],
+    "answer": "The Football League War Cup",
+    "explanation": "It ran until 1945. Players often turned out as guests for whichever club was near their base.",
+    "hint": "It was run by the Football League, not the FA.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-010",
+    "subject": "football-history",
+    "topic": "disasters",
+    "level": 10,
+    "question": "33 people died in a crush at an FA Cup match in 1946. Whose ground was it at?",
+    "options": [
+      "Preston North End's",
+      "Bolton Wanderers'",
+      "Everton's",
+      "Stoke City's"
+    ],
+    "answer": "Bolton Wanderers'",
+    "explanation": "It was at Burnden Park. So many came to see Stanley Matthews play that it was badly overcrowded.",
+    "hint": "The ground was called Burnden Park.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-011",
+    "subject": "football-history",
+    "topic": "coaches",
+    "level": 10,
+    "question": "Jimmy Hogan from Lancashire helped to change football between the wars. Where did he do most of his coaching?",
+    "options": [
+      "Brazil and Argentina",
+      "Japan and China",
+      "Austria and Hungary",
+      "Scotland and Ireland"
+    ],
+    "answer": "Austria and Hungary",
+    "explanation": "After Hungary beat England 6-3 in 1953, their president said that Hogan had taught them everything.",
+    "hint": "The team that won 6-3 at Wembley gave him credit.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-012",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 10,
+    "question": "Which referee from England rewrote the laws of the game in 1938 and later ran FIFA?",
+    "options": [
+      "Jack Taylor",
+      "Stanley Rous",
+      "Howard Webb",
+      "Ken Aston"
+    ],
+    "answer": "Stanley Rous",
+    "explanation": "He put them in a clear order that lasted almost 60 years. He lost the FIFA presidency to João Havelange in 1974.",
+    "hint": "His first name was the same as Matthews'.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-013",
+    "subject": "football-history",
+    "topic": "transfers",
+    "level": 10,
+    "question": "In 1949 stars such as Neil Franklin and Alfredo Di Stéfano went to play where, for huge wages?",
+    "options": [
+      "China",
+      "Saudi Arabia",
+      "Colombia",
+      "The USA"
+    ],
+    "answer": "Colombia",
+    "explanation": "The league had broken away from FIFA, so its clubs paid no transfer fees. This time was called 'El Dorado'.",
+    "hint": "Its capital is Bogotá.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-014",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 10,
+    "question": "Who was Len Shackleton, whose 1955 book had a blank page under 'What the average director knows about football'?",
+    "options": [
+      "Arsenal's strict manager",
+      "Sunderland's 'Clown Prince'",
+      "England's 1966 captain",
+      "The first TV commentator"
+    ],
+    "answer": "Sunderland's 'Clown Prince'",
+    "explanation": "He played one-twos off the corner flag. He also scored six on his debut for Newcastle, in a 13-0 win.",
+    "hint": "He loved to entertain and make people laugh.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-015",
+    "subject": "football-history",
+    "topic": "players-rights",
+    "level": 10,
+    "question": "Who led the players' union when it got rid of the £20 maximum wage in 1961?",
+    "options": [
+      "Jimmy Hill",
+      "Bobby Robson",
+      "Johnny Haynes",
+      "Brian Clough"
+    ],
+    "answer": "Jimmy Hill",
+    "explanation": "He later managed Coventry and presented Match of the Day. Johnny Haynes became the first £100-a-week player.",
+    "hint": "He was famous for his long chin, and later for TV.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-016",
+    "subject": "football-history",
+    "topic": "england",
+    "level": 10,
+    "question": "The USA beat England 1-0 in 1950. Who was the USA's goalscorer?",
+    "options": [
+      "Landon Donovan",
+      "Joe Gaetjens",
+      "Walter Bahr",
+      "Bert Patenaude"
+    ],
+    "answer": "Joe Gaetjens",
+    "explanation": "He was a student from Haiti who washed dishes in New York. In 1964 he disappeared under Haiti's cruel government.",
+    "hint": "He was born in Haiti.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-017",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 10,
+    "question": "Which Hungarian-born manager lived through the Holocaust, then won the European Cup twice with Benfica?",
+    "options": [
+      "Árpád Weisz",
+      "Ferenc Puskás",
+      "Béla Guttmann",
+      "Gusztáv Sebes"
+    ],
+    "answer": "Béla Guttmann",
+    "explanation": "He coached in about a dozen countries. Árpád Weisz, who won the Italian league with Inter, was killed in Auschwitz.",
+    "hint": "He's said to have put a curse on the club.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-018",
+    "subject": "football-history",
+    "topic": "numbers",
+    "level": 10,
+    "question": "In the traditional English 1 to 11, which position wore number 9?",
+    "options": [
+      "Left-back",
+      "Centre-forward",
+      "Right-winger",
+      "Goalkeeper"
+    ],
+    "answer": "Centre-forward",
+    "explanation": "The goalkeeper was 1, the wingers were 7 and 11, and the inside forwards were 8 and 10.",
+    "hint": "Alan Shearer always wore it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-019",
+    "subject": "football-history",
+    "topic": "womens-football",
+    "level": 10,
+    "question": "Who scored England women's first official goal, against Scotland in 1972?",
+    "options": [
+      "Sheila Parker",
+      "Hope Powell",
+      "Sylvia Gore",
+      "Lily Parr"
+    ],
+    "answer": "Sylvia Gore",
+    "explanation": "England won 3-2 in Greenock. She was known as the 'Denis Law of women's football'.",
+    "hint": "Her surname is also a word for blood.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l10-020",
+    "subject": "football-history",
+    "topic": "womens-football",
+    "level": 10,
+    "question": "Hope Powell took charge of England's women in 1998. What was special about her?",
+    "options": [
+      "She was the first woman to manage England",
+      "She had never played football",
+      "She managed the men as well",
+      "She was still playing for England"
+    ],
+    "answer": "She was the first woman to manage England",
+    "explanation": "She was also the first Black person to do it. She'd played 66 times for England and stayed for 15 years, and later managed Brighton.",
+    "hint": "All the managers before had something in common.",
+    "checkBy": null
+  }
+]

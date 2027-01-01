@@ -1,0 +1,342 @@
+[
+  {
+    "id": "french-l9-001",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 9,
+    "question": "Which word completes the sentence? 'Il faut que j'y ___.' (I have to go there.)",
+    "options": [
+      "irai",
+      "vais",
+      "aille",
+      "allé"
+    ],
+    "answer": "aille",
+    "explanation": "After 'il faut que' you need the subjunctive, and 'aller' becomes 'j'aille'.",
+    "hint": "It's the subjunctive of 'aller', which looks quite different.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-002",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 9,
+    "question": "What does 'Je veux que tu viennes' mean?",
+    "options": [
+      "I want you to come",
+      "I know that you're coming",
+      "I want to come with you",
+      "You want me to come"
+    ],
+    "answer": "I want you to come",
+    "explanation": "French says 'I want that you come'. 'Viennes' is the subjunctive of 'venir'.",
+    "hint": "Word for word, it's 'I want that you come'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-003",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 9,
+    "question": "What does 'Ferme la porte avant de partir' mean?",
+    "options": [
+      "Leave the door open",
+      "Open the door and leave",
+      "Close the door after you leave",
+      "Close the door before you leave"
+    ],
+    "answer": "Close the door before you leave",
+    "explanation": "'Avant de' goes with the infinitive. 'Après' would mean after.",
+    "hint": "'Avant' is the opposite of 'après'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-004",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 9,
+    "question": "What does 'Il aurait dû partir' mean?",
+    "options": [
+      "He had to leave",
+      "He would like to leave",
+      "He must be leaving",
+      "He should have left"
+    ],
+    "answer": "He should have left",
+    "explanation": "'Aurait dû' is the conditional perfect of 'devoir': 'would have had to'.",
+    "hint": "'Devoir' means 'must'. This is about something that didn't happen.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-005",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 9,
+    "question": "What does 'J'aurais pu gagner' mean?",
+    "options": [
+      "I was able to win",
+      "I could have won",
+      "I will be able to win",
+      "I can't win"
+    ],
+    "answer": "I could have won",
+    "explanation": "'Pu' comes from 'pouvoir'. 'J'aurais pu' means I had the chance, but it didn't happen.",
+    "hint": "'Pu' is from 'pouvoir'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-006",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 9,
+    "question": "What does 'Il me l'a donné' mean?",
+    "options": [
+      "I gave it to him",
+      "He gave me to her",
+      "It was given by him",
+      "He gave it to me"
+    ],
+    "answer": "He gave it to me",
+    "explanation": "'Me' means 'to me' and 'l'' means 'it'. 'Il' is the one doing the giving.",
+    "hint": "'Me' comes before 'l''.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-007",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 9,
+    "question": "How do you say 'Give it to me!' in French? ('It' is 'le ballon'.)",
+    "options": [
+      "Le donne-moi !",
+      "Me le donne !",
+      "Donne-moi-le !",
+      "Donne-le-moi !"
+    ],
+    "answer": "Donne-le-moi !",
+    "explanation": "In an order, the pronouns go after the verb: 'it' first, then 'me', which becomes 'moi'.",
+    "hint": "The order is the same as in English.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-008",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 9,
+    "question": "What does 'Ce qui m'intéresse, c'est l'histoire' mean?",
+    "options": [
+      "Who is interested in history?",
+      "This history isn't interesting",
+      "I'm interested in this story",
+      "What interests me is history"
+    ],
+    "answer": "What interests me is history",
+    "explanation": "'Ce qui' means 'what' when it's the subject of the verb.",
+    "hint": "'Ce qui' doesn't ask a question here.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-009",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 9,
+    "question": "'Ma voiture est bleue. Celle de Paul est rouge.' What is red?",
+    "options": [
+      "Paul's hair",
+      "My car",
+      "Paul's house",
+      "Paul's car"
+    ],
+    "answer": "Paul's car",
+    "explanation": "'Celle de Paul' means 'the one of Paul'. It's feminine to match 'voiture'.",
+    "hint": "'Celle' stands for a word in the first sentence.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-010",
+    "subject": "french",
+    "topic": "grammar",
+    "level": 9,
+    "question": "What does 'le magasin où travaille ma mère' mean?",
+    "options": [
+      "My mother's favourite shop",
+      "The shop or my mother's work",
+      "The shop where my mother works",
+      "The shop that my mother bought"
+    ],
+    "answer": "The shop where my mother works",
+    "explanation": "'Où' with an accent means 'where'. French can put the verb before the person.",
+    "hint": "'Où' has an accent, so it isn't 'or'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-011",
+    "subject": "french",
+    "topic": "grammar",
+    "level": 9,
+    "question": "Which word completes the sentence? 'C'est moi qui ___ raison.' (I'm the one who's right.)",
+    "options": [
+      "suis",
+      "ai",
+      "est",
+      "a"
+    ],
+    "answer": "ai",
+    "explanation": "'Qui' stands for 'moi', so the verb is the same as after 'je'. French says 'to have reason'.",
+    "hint": "Which form of 'avoir' goes with 'je'?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-012",
+    "subject": "french",
+    "topic": "grammar",
+    "level": 9,
+    "question": "What does 'pour que tu puisses dormir' mean?",
+    "options": [
+      "So that you can sleep",
+      "Because you can sleep",
+      "Even if you can sleep",
+      "When you could sleep"
+    ],
+    "answer": "So that you can sleep",
+    "explanation": "'Pour que' needs the subjunctive, and 'puisses' comes from 'pouvoir'.",
+    "hint": "'Pour' means 'for' or 'in order to'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-013",
+    "subject": "french",
+    "topic": "time",
+    "level": 9,
+    "question": "What does 'Dès qu'il arrivera, on mangera' mean?",
+    "options": [
+      "We'll eat until he arrives",
+      "Since he arrived, we've been eating",
+      "As soon as he arrives, we'll eat",
+      "If he arrives, we won't eat"
+    ],
+    "answer": "As soon as he arrives, we'll eat",
+    "explanation": "French uses the future tense after 'dès que', as he hasn't arrived yet.",
+    "hint": "Both things are in the future, one straight after the other.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-014",
+    "subject": "french",
+    "topic": "vocabulary",
+    "level": 9,
+    "question": "'Tout à coup, il a crié.' How did he shout?",
+    "options": [
+      "Every day",
+      "Suddenly",
+      "Quietly",
+      "Twice"
+    ],
+    "answer": "Suddenly",
+    "explanation": "'Tout à coup' means 'all of a sudden'. 'Un coup' is a hit or a blow.",
+    "hint": "Nobody was expecting it.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-015",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 9,
+    "question": "What is 'une déception'?",
+    "options": [
+      "A disappointment",
+      "A magic trick",
+      "A disguise",
+      "A lie"
+    ],
+    "answer": "A disappointment",
+    "explanation": "It's a false friend. To deceive someone is 'tromper' in French.",
+    "hint": "You might feel it when your team loses.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-016",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 9,
+    "question": "'Le gardien est blessé.' What has happened to the goalkeeper?",
+    "options": [
+      "He's been sold",
+      "He's lucky",
+      "He's injured",
+      "He's been blessed"
+    ],
+    "answer": "He's injured",
+    "explanation": "It's a false friend. 'Blessed' is 'béni' in French.",
+    "hint": "He may need to come off.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-017",
+    "subject": "french",
+    "topic": "phrases",
+    "level": 9,
+    "question": "What does 'Je m'en occupe' mean?",
+    "options": [
+      "I live there",
+      "I'll take care of it",
+      "I'm very busy",
+      "I don't care"
+    ],
+    "answer": "I'll take care of it",
+    "explanation": "'S'occuper de' means to look after or deal with something, and 'en' stands for 'it'.",
+    "hint": "You'd say it to offer to do a job.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-018",
+    "subject": "french",
+    "topic": "phrases",
+    "level": 9,
+    "question": "A sign on a door says 'Défense d'entrer'. What does it mean?",
+    "options": [
+      "Defenders' changing room",
+      "Use the other door",
+      "No entry",
+      "Please knock before you come in"
+    ],
+    "answer": "No entry",
+    "explanation": "'Défense de' followed by a verb tells you that something is forbidden. 'Défense de fumer' means no smoking.",
+    "hint": "'Défense de fumer' is on lots of signs too.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-019",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 9,
+    "question": "'Il est tombé dans les pommes.' What happened to him?",
+    "options": [
+      "He got very lucky",
+      "He found some fruit",
+      "He fell in love",
+      "He fainted"
+    ],
+    "answer": "He fainted",
+    "explanation": "Word for word, it's 'He fell in the apples'.",
+    "hint": "He needed to lie down.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l9-020",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 9,
+    "question": "'J'ai un chat dans la gorge.' What's wrong?",
+    "options": [
+      "I'm allergic to cats",
+      "I can't stop laughing",
+      "I've lost my cat",
+      "I have a sore, croaky throat"
+    ],
+    "answer": "I have a sore, croaky throat",
+    "explanation": "The French have a cat in the throat, while the English have a frog.",
+    "hint": "In English, it's a frog.",
+    "checkBy": null
+  }
+]

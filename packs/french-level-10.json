@@ -1,0 +1,342 @@
+[
+  {
+    "id": "french-l10-001",
+    "subject": "french",
+    "topic": "grammar",
+    "level": 10,
+    "question": "Which sentence is correct for 'She washed her hands'?",
+    "options": [
+      "Elle s'est lavée les mains.",
+      "Elle s'a lavé les mains.",
+      "Elle s'est lavé les mains.",
+      "Elle a lavée ses mains."
+    ],
+    "answer": "Elle s'est lavé les mains.",
+    "explanation": "'Lavé' doesn't get an extra 'e' here, as the thing she washed, 'les mains', comes after it.",
+    "hint": "'Lavé' only agrees if the thing washed comes before it.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-002",
+    "subject": "french",
+    "topic": "grammar",
+    "level": 10,
+    "question": "Which word completes the sentence? 'Le match ___ j'ai assisté était nul.' (the match I went to)",
+    "options": [
+      "duquel",
+      "auquel",
+      "que",
+      "lequel"
+    ],
+    "answer": "auquel",
+    "explanation": "You say 'assister à', and 'à' joins with 'lequel' to make 'auquel'.",
+    "hint": "The verb is 'assister à'. Where has the 'à' gone?",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-003",
+    "subject": "french",
+    "topic": "grammar",
+    "level": 10,
+    "question": "What does 'Il est parti sans que je le sache' mean?",
+    "options": [
+      "He left without me knowing",
+      "He knows that I left",
+      "He left without his bag",
+      "He left because I knew"
+    ],
+    "answer": "He left without me knowing",
+    "explanation": "'Sans que' needs the subjunctive, and 'sache' comes from 'savoir'.",
+    "hint": "'Sache' comes from 'savoir'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-004",
+    "subject": "french",
+    "topic": "grammar",
+    "level": 10,
+    "question": "What does 'On jouera, à moins qu'il ne pleuve' mean?",
+    "options": [
+      "We'll play, unless it rains",
+      "We'll play, even if it rains",
+      "We won't play, as it isn't raining",
+      "We'll play less if it rains"
+    ],
+    "answer": "We'll play, unless it rains",
+    "explanation": "This 'ne' doesn't make it negative. It's a formal extra that often follows 'à moins que'.",
+    "hint": "There's no 'pas', so the 'ne' isn't a real negative.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-005",
+    "subject": "french",
+    "topic": "grammar",
+    "level": 10,
+    "question": "What does 'Je crains qu'il ne soit malade' mean?",
+    "options": [
+      "I'm afraid that he isn't ill",
+      "I'm afraid that he's ill",
+      "I hope that he isn't ill",
+      "I know that he's ill"
+    ],
+    "answer": "I'm afraid that he's ill",
+    "explanation": "After verbs of fear, formal French adds a 'ne' that doesn't mean 'not'.",
+    "hint": "There's no 'pas'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-006",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 10,
+    "question": "In a French story you read 'ils firent'. What does it mean?",
+    "options": [
+      "They were on fire",
+      "They will do",
+      "They fired",
+      "They did"
+    ],
+    "answer": "They did",
+    "explanation": "It's the past historic of 'faire', a tense used in books.",
+    "hint": "It comes from 'faire'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-007",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 10,
+    "question": "What does 'J'ai failli tomber' mean?",
+    "options": [
+      "I fell badly",
+      "I nearly fell",
+      "I failed to fall",
+      "I'm about to fall"
+    ],
+    "answer": "I nearly fell",
+    "explanation": "'Faillir' with an infinitive means something almost happened but didn't.",
+    "hint": "They're still on their feet.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-008",
+    "subject": "french",
+    "topic": "verbs",
+    "level": 10,
+    "question": "What does 'Il a beau essayer, il n'y arrive pas' mean?",
+    "options": [
+      "He tries beautifully and succeeds",
+      "He tried once and gave up",
+      "However hard he tries, he can't do it",
+      "He's too handsome to try"
+    ],
+    "answer": "However hard he tries, he can't do it",
+    "explanation": "'Avoir beau' with an infinitive means doing something in vain. It isn't about looks.",
+    "hint": "'Beau' has nothing to do with looks here.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-009",
+    "subject": "french",
+    "topic": "phrases",
+    "level": 10,
+    "question": "What does 'quoi qu'il arrive' mean?",
+    "options": [
+      "What has arrived?",
+      "When he arrives",
+      "Why did he come?",
+      "Whatever happens"
+    ],
+    "answer": "Whatever happens",
+    "explanation": "'Arriver' can mean 'to happen' as well as 'to arrive'.",
+    "hint": "'Arriver' has a second meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-010",
+    "subject": "french",
+    "topic": "phrases",
+    "level": 10,
+    "question": "What does 'Ce n'est pas la peine' mean?",
+    "options": [
+      "There's no need",
+      "It isn't a pen",
+      "That's not fair",
+      "It doesn't hurt"
+    ],
+    "answer": "There's no need",
+    "explanation": "'La peine' can mean trouble or effort, so it's not worth the trouble.",
+    "hint": "You might say it when someone offers to help.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-011",
+    "subject": "french",
+    "topic": "phrases",
+    "level": 10,
+    "question": "Your friend says 'Je t'en veux.' How do they feel?",
+    "options": [
+      "In love with you",
+      "Proud of you",
+      "Angry with you",
+      "Worried about you"
+    ],
+    "answer": "Angry with you",
+    "explanation": "'En vouloir à quelqu'un' means to hold something against someone.",
+    "hint": "It doesn't mean 'I want you'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-012",
+    "subject": "french",
+    "topic": "phrases",
+    "level": 10,
+    "question": "What does 'n'importe qui' mean?",
+    "options": [
+      "Someone famous",
+      "Nobody important",
+      "Who cares?",
+      "Anyone at all"
+    ],
+    "answer": "Anyone at all",
+    "explanation": "It works with other words too: 'n'importe où' is anywhere and 'n'importe quand' is any time.",
+    "hint": "'N'importe où' means 'anywhere'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-013",
+    "subject": "french",
+    "topic": "phrases",
+    "level": 10,
+    "question": "A review says of a film, 'Il s'agit d'un jeune voleur.' What does that tell you?",
+    "options": [
+      "A young actor steals the show",
+      "It's for young people",
+      "It was made by a young thief",
+      "It's about a young thief"
+    ],
+    "answer": "It's about a young thief",
+    "explanation": "'Il s'agit de' tells you what something is about. 'Il' doesn't mean 'he' here.",
+    "hint": "It's how you say what a story is about.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-014",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 10,
+    "question": "What is 'mon ancienne école'?",
+    "options": [
+      "My history classroom",
+      "My school, which is very old",
+      "My school for old people",
+      "My old school, where I used to go"
+    ],
+    "answer": "My old school, where I used to go",
+    "explanation": "Before the noun, 'ancien' means 'former'. After it, it means very old.",
+    "hint": "The word comes before the noun, and that changes its meaning.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-015",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 10,
+    "question": "What is the difference between 'un grand homme' and 'un homme grand'?",
+    "options": [
+      "The first is great, the second is tall",
+      "The first is tall, the second is great",
+      "The first is older than the second",
+      "There isn't any difference"
+    ],
+    "answer": "The first is great, the second is tall",
+    "explanation": "Some French adjectives change meaning when they move. Napoleon was 'un grand homme'.",
+    "hint": "Napoleon was the first but, people say, not the second.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-016",
+    "subject": "french",
+    "topic": "vocabulary",
+    "level": 10,
+    "question": "'Le tour' is a trip or a lap. What is 'la tour'?",
+    "options": [
+      "A tourist",
+      "A tower",
+      "A racing bike",
+      "A turn in a game"
+    ],
+    "answer": "A tower",
+    "explanation": "The gender changes the meaning: 'la tour Eiffel' but 'le Tour de France'.",
+    "hint": "There's a famous one in Paris.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-017",
+    "subject": "french",
+    "topic": "french-speaking-world",
+    "level": 10,
+    "question": "In Belgium and Switzerland, 'septante' is a number. Which one?",
+    "options": [
+      "60",
+      "17",
+      "70",
+      "7"
+    ],
+    "answer": "70",
+    "explanation": "In France it's 'soixante-dix', or sixty-ten.",
+    "hint": "In France, it's 'sixty-ten'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-018",
+    "subject": "french",
+    "topic": "french-speaking-world",
+    "level": 10,
+    "question": "In French slang, 'femme' becomes 'meuf' and 'bizarre' becomes 'zarbi'. What is this slang called?",
+    "options": [
+      "Franglais",
+      "Creole",
+      "Patois",
+      "Verlan"
+    ],
+    "answer": "Verlan",
+    "explanation": "It swaps the sounds round. The name is 'l'envers', meaning 'the reverse', said backwards.",
+    "hint": "Say 'l'envers' backwards.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-019",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 10,
+    "question": "Your friend had a 'coup de foudre' at a party. What happened?",
+    "options": [
+      "They got struck by lightning",
+      "They had a fight",
+      "They fell in love at first sight",
+      "They broke a window"
+    ],
+    "answer": "They fell in love at first sight",
+    "explanation": "Word for word, it's a bolt of lightning.",
+    "hint": "It means 'bolt of lightning', but nobody got hurt.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l10-020",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 10,
+    "question": "'C'est la fin des haricots !' What does a French person mean?",
+    "options": [
+      "The shop has closed",
+      "Dinner is ready",
+      "That's very good news",
+      "That's it, all is lost"
+    ],
+    "answer": "That's it, all is lost",
+    "explanation": "Word for word, it's 'the end of the beans'. You say it when the last hope has gone.",
+    "hint": "Imagine you've run out of even the cheapest food.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "football-history-l9-001",
+    "subject": "football-history",
+    "topic": "equipment",
+    "level": 9,
+    "question": "Why did Sam Widdowson of Nottingham Forest cut down a pair of cricket pads in 1874?",
+    "options": [
+      "To fill a hole in the goal net",
+      "To make goalkeeper gloves",
+      "To mark the corners",
+      "To make the first shin pads"
+    ],
+    "answer": "To make the first shin pads",
+    "explanation": "He wore them outside his socks, and people laughed at first. He also helped to bring in the crossbar.",
+    "hint": "Players got kicked a lot.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-002",
+    "subject": "football-history",
+    "topic": "referees",
+    "level": 9,
+    "question": "What is a referee thought to have used for the first time at a Nottingham Forest match in 1878?",
+    "options": [
+      "A stopwatch",
+      "A whistle",
+      "A coin",
+      "A red card"
+    ],
+    "answer": "A whistle",
+    "explanation": "Before that, they had to shout or wave a handkerchief.",
+    "hint": "They blow it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-003",
+    "subject": "football-history",
+    "topic": "black-players",
+    "level": 9,
+    "question": "Andrew Watson was the first Black footballer to play for a country. Which one, in 1881?",
+    "options": [
+      "Brazil",
+      "Wales",
+      "Scotland",
+      "England"
+    ],
+    "answer": "Scotland",
+    "explanation": "He was captain on his first appearance, and his team beat England 6-1 in London.",
+    "hint": "They beat England that day.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-004",
+    "subject": "football-history",
+    "topic": "womens-football",
+    "level": 9,
+    "question": "Nettie Honeyball started a team in 1894. What was it?",
+    "options": [
+      "The first team in Brazil",
+      "The British Ladies' Football Club",
+      "Everton's youth team",
+      "A team for miners"
+    ],
+    "answer": "The British Ladies' Football Club",
+    "explanation": "She wanted to prove that women weren't 'ornamental and useless'. Over 10,000 people came to the first match.",
+    "hint": "She was a campaigner for women.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-005",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 9,
+    "question": "Blackburn Olympic won the 1883 FA Cup final against Old Etonians. Why did it matter?",
+    "options": [
+      "It was the first match under floodlights",
+      "It was the last FA Cup final",
+      "It ended 10-9",
+      "The first working-class team had won it"
+    ],
+    "answer": "The first working-class team had won it",
+    "explanation": "Some of them worked in cotton mills. Until then, teams from rich public schools and the army had won.",
+    "hint": "Who were the Old Etonians?",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-006",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 9,
+    "question": "Preston won 26-0 in an FA Cup match in 1887, still an English record. Who did they beat?",
+    "options": [
+      "Wigan",
+      "Darwen",
+      "Hyde",
+      "Bon Accord"
+    ],
+    "answer": "Hyde",
+    "explanation": "Jimmy Ross scored at least seven. Preston won the first league and cup double the year after next.",
+    "hint": "They're from near Manchester, and share their name with Dr Jekyll's other half.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-007",
+    "subject": "football-history",
+    "topic": "organisations",
+    "level": 9,
+    "question": "Where was FIFA started in 1904?",
+    "options": [
+      "Rio de Janeiro",
+      "Zurich",
+      "Paris",
+      "London"
+    ],
+    "answer": "Paris",
+    "explanation": "Seven European countries set it up. The English FA didn't join until the year after.",
+    "hint": "The 'F' words in its name are French.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-008",
+    "subject": "football-history",
+    "topic": "organisations",
+    "level": 9,
+    "question": "What does IFAB, a small group that first met in 1886, decide?",
+    "options": [
+      "The price of tickets",
+      "Who hosts the World Cup",
+      "The size of transfer fees",
+      "The laws of the game"
+    ],
+    "answer": "The laws of the game",
+    "explanation": "The four UK football associations still have half the votes, and FIFA has the rest.",
+    "hint": "The 'B' stands for 'Board', and it can change the offside rule.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-009",
+    "subject": "football-history",
+    "topic": "world-war-one",
+    "level": 9,
+    "question": "What was the Football Battalion of the First World War?",
+    "options": [
+      "An army unit with many footballers in it",
+      "A team that played in the trenches",
+      "A factory that made footballs",
+      "A league for soldiers' wives"
+    ],
+    "answer": "An army unit with many footballers in it",
+    "explanation": "Players from clubs such as Clapton Orient joined it. Walter Tull served in it.",
+    "hint": "Walter Tull was in it.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-010",
+    "subject": "football-history",
+    "topic": "broadcasting",
+    "level": 9,
+    "question": "What did the BBC do for the first time at Arsenal v Sheffield United in January 1927?",
+    "options": [
+      "Interviewed a player on the pitch",
+      "Showed a match in colour",
+      "Broadcast a match on the radio",
+      "Used slow-motion replays"
+    ],
+    "answer": "Broadcast a match on the radio",
+    "explanation": "A plan of the pitch split into numbered squares was printed so that listeners could follow.",
+    "hint": "TV hadn't started yet.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-011",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 9,
+    "question": "What did Arsenal manager Herbert Chapman get changed in 1932?",
+    "options": [
+      "The number of players in a team",
+      "The name of the local Tube station",
+      "The shape of the pitch",
+      "The colour of London's buses"
+    ],
+    "answer": "The name of the local Tube station",
+    "explanation": "Gillespie Road became Arsenal. It's the only Tube station named after a football club.",
+    "hint": "You'd see it on a map of the Underground.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-012",
+    "subject": "football-history",
+    "topic": "grounds",
+    "level": 9,
+    "question": "Derby County played at the Baseball Ground until 1997. Why was it called that?",
+    "options": [
+      "It was shaped like a bat",
+      "Its roof looked like a cap",
+      "It was built for baseball",
+      "The owner was called Mr Baseball"
+    ],
+    "answer": "It was built for baseball",
+    "explanation": "Local factory owner Francis Ley had seen the sport in America and tried to make it popular in Derby.",
+    "hint": "The name is a big clue.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-013",
+    "subject": "football-history",
+    "topic": "transfers",
+    "level": 9,
+    "question": "Which Scotland striker, later a Manchester United hero, joined Torino for over £100,000 in 1961?",
+    "options": [
+      "Kenny Dalglish",
+      "George Best",
+      "Denis Law",
+      "Jimmy Greaves"
+    ],
+    "answer": "Denis Law",
+    "explanation": "He came home after a year and won the 1964 Ballon d'Or. No British player had cost so much before.",
+    "hint": "United fans called him 'the King' long before Cantona.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-014",
+    "subject": "football-history",
+    "topic": "players-rights",
+    "level": 9,
+    "question": "George Eastham took Newcastle to court in 1963 and won. What did he want to change?",
+    "options": [
+      "Players weren't allowed to marry",
+      "Clubs could make them play on Sundays",
+      "Players had to buy their own boots",
+      "Clubs could stop players from leaving"
+    ],
+    "answer": "Clubs could stop players from leaving",
+    "explanation": "Clubs could keep a player even after the contract ended, and not pay him. He had gone on strike.",
+    "hint": "It was called the 'retain and transfer' system.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-015",
+    "subject": "football-history",
+    "topic": "brazil",
+    "level": 9,
+    "question": "Charles Miller came back to São Paulo from school in Southampton in 1894. What is he said to have brought?",
+    "options": [
+      "Two footballs and a rule book",
+      "The first bicycle in Brazil",
+      "A cricket bat and some stumps",
+      "A letter from Queen Victoria"
+    ],
+    "answer": "Two footballs and a rule book",
+    "explanation": "He's often called the father of Brazilian football. His father was a Scottish railway engineer.",
+    "hint": "He's called the father of a sport in Brazil.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-016",
+    "subject": "football-history",
+    "topic": "songs",
+    "level": 9,
+    "question": "You'll Never Walk Alone became Liverpool's song after a local band had a hit with it in 1963. Where is it from?",
+    "options": [
+      "A film about a football team",
+      "A TV advert for shoes",
+      "A musical called Carousel",
+      "A church hymn from Wales"
+    ],
+    "answer": "A musical called Carousel",
+    "explanation": "Gerry and the Pacemakers sang the version that topped the charts. Celtic and Dortmund fans sing it too.",
+    "hint": "Rodgers and Hammerstein wrote it for the stage.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-017",
+    "subject": "football-history",
+    "topic": "disasters",
+    "level": 9,
+    "question": "In 1985, 56 people died in a fire during a match. Whose ground was it at?",
+    "options": [
+      "Leeds United's",
+      "Huddersfield Town's",
+      "Bradford City's",
+      "Burnley's"
+    ],
+    "answer": "Bradford City's",
+    "explanation": "Rubbish under the old wooden stand caught light. Afterwards new wooden stands were banned.",
+    "hint": "It's called Valley Parade.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-018",
+    "subject": "football-history",
+    "topic": "managers",
+    "level": 9,
+    "question": "Which room at Anfield was famous as the place where Bill Shankly's coaches drank tea and planned matches?",
+    "options": [
+      "The Boot Room",
+      "The Press Box",
+      "The Trophy Room",
+      "The Laundry"
+    ],
+    "answer": "The Boot Room",
+    "explanation": "Bob Paisley, Joe Fagan and Roy Evans all went from there to become manager.",
+    "hint": "Something you wear was kept there.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-019",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 9,
+    "question": "Which England forward scored 28 goals in 23 internationals before the First World War, and played for Derby?",
+    "options": [
+      "Billy Meredith",
+      "Vivian Woodward",
+      "Steve Bloomer",
+      "Dixie Dean"
+    ],
+    "answer": "Steve Bloomer",
+    "explanation": "Derby fans still sing 'Steve Bloomer's Watchin'' before home matches.",
+    "hint": "Derby's fans sing about him watching.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l9-020",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 9,
+    "question": "Welsh winger Billy Meredith played until he was nearly 50. What did he often have in his mouth during matches?",
+    "options": [
+      "A pipe",
+      "A feather",
+      "A toothpick",
+      "A whistle"
+    ],
+    "answer": "A toothpick",
+    "explanation": "He starred for both Manchester clubs and helped to start a players' union in 1907.",
+    "hint": "It's small and made of wood.",
+    "checkBy": null
+  }
+]

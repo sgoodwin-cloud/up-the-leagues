@@ -1,0 +1,512 @@
+[
+  {
+    "id": "science-l10-001",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 10,
+    "question": "What do ribosomes do in a cell?",
+    "options": [
+      "Build proteins by following instructions",
+      "Break down old cells",
+      "Release energy from sugar",
+      "Store spare DNA"
+    ],
+    "answer": "Build proteins by following instructions",
+    "explanation": "A copy of the gene, called messenger RNA, travels out of the nucleus to a ribosome. Amino acids are joined up there.",
+    "hint": "They read a message copied from DNA.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-002",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 10,
+    "question": "A cell copies its DNA before it divides. What is each new molecule made of?",
+    "options": [
+      "Two old strands stuck together",
+      "Two completely new strands",
+      "One old strand and one new strand",
+      "A mixture of old and new in both strands"
+    ],
+    "answer": "One old strand and one new strand",
+    "explanation": "The two strands 'unzip' and each one acts as a pattern for a new partner.",
+    "hint": "The molecule unzips down the middle first.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-003",
+    "subject": "science",
+    "topic": "cells",
+    "level": 10,
+    "question": "Which small molecule carries energy around inside cells to where it's needed?",
+    "options": [
+      "DNA",
+      "ADH",
+      "ATP",
+      "LH"
+    ],
+    "answer": "ATP",
+    "explanation": "It's made during respiration. Your body recycles roughly its own weight of ATP every day.",
+    "hint": "It has three letters and ends in P.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-004",
+    "subject": "science",
+    "topic": "cells",
+    "level": 10,
+    "question": "Mitochondria have their own DNA. What do scientists think this tells us?",
+    "options": [
+      "They used to be the nucleus",
+      "They come from the food we eat",
+      "They were put there by viruses",
+      "They were once separate bacteria"
+    ],
+    "answer": "They were once separate bacteria",
+    "explanation": "Over a billion years ago, a larger cell took one in and they began to live together.",
+    "hint": "What else has its own small loop of DNA?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-005",
+    "subject": "science",
+    "topic": "immunity",
+    "level": 10,
+    "question": "Why does HIV make it hard for the body to fight other infections?",
+    "options": [
+      "It turns antibodies into viruses",
+      "It destroys important white blood cells",
+      "It stops the heart pumping blood",
+      "It eats up all your vitamins"
+    ],
+    "answer": "It destroys important white blood cells",
+    "explanation": "It attacks helper T cells, which organise the immune response. Modern medicines can keep it under control.",
+    "hint": "It attacks the cells that are meant to fight back.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-006",
+    "subject": "science",
+    "topic": "genetics",
+    "level": 10,
+    "question": "What can scientists do with CRISPR?",
+    "options": [
+      "See atoms with ordinary light",
+      "Bring dinosaurs back to life",
+      "Grow plants without any water",
+      "Cut and change DNA at an exact spot"
+    ],
+    "answer": "Cut and change DNA at an exact spot",
+    "explanation": "It's based on a trick bacteria use against viruses. Its inventors won the 2020 Nobel Prize in Chemistry.",
+    "hint": "It's sometimes called 'genetic scissors'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-007",
+    "subject": "science",
+    "topic": "evolution",
+    "level": 10,
+    "question": "The sickle cell gene can cause a serious blood disease. Why is it still common in parts of Africa?",
+    "options": [
+      "It's spread by mosquitoes",
+      "It makes people run faster",
+      "One copy helps protect against malaria",
+      "It only affects older people"
+    ],
+    "answer": "One copy helps protect against malaria",
+    "explanation": "People with one copy rarely get the disease but are less likely to die of malaria, so the gene is passed on.",
+    "hint": "Mosquitoes carry a deadly disease in the same places.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-008",
+    "subject": "science",
+    "topic": "nerves",
+    "level": 10,
+    "question": "Many nerve fibres are wrapped in a fatty layer called myelin. What does it do?",
+    "options": [
+      "Stops the nerve from growing",
+      "Keeps the nerve warm",
+      "Stores energy for running",
+      "Makes signals travel faster"
+    ],
+    "answer": "Makes signals travel faster",
+    "explanation": "The signal jumps between gaps in the layer. Multiple sclerosis damages it, which slows signals down.",
+    "hint": "It works a bit like the plastic around a wire.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-009",
+    "subject": "science",
+    "topic": "plants",
+    "level": 10,
+    "question": "What does the plant enzyme RuBisCO grab from the air?",
+    "options": [
+      "Water vapour",
+      "Nitrogen",
+      "Oxygen for the roots",
+      "Carbon dioxide"
+    ],
+    "answer": "Carbon dioxide",
+    "explanation": "It's the first step in turning carbon dioxide into sugar. It may be the most common protein on Earth.",
+    "hint": "Think about what plants need to make sugar.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-010",
+    "subject": "science",
+    "topic": "blood",
+    "level": 10,
+    "question": "Which metal is in haemoglobin, the red protein that carries oxygen?",
+    "options": [
+      "Iron",
+      "Copper",
+      "Calcium",
+      "Zinc"
+    ],
+    "answer": "Iron",
+    "explanation": "Some animals, such as octopuses, use copper instead, so their blood is blue.",
+    "hint": "You might be told to eat spinach or red meat to get more of it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-011",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 10,
+    "question": "Ice floats because it's less dense than water. Why is it less dense?",
+    "options": [
+      "Its molecules are held further apart",
+      "Its atoms have fewer electrons",
+      "Its molecules are lighter",
+      "It always has air bubbles in it"
+    ],
+    "answer": "Its molecules are held further apart",
+    "explanation": "Hydrogen bonds hold the molecules in an open pattern. Most other solids sink in their own liquid.",
+    "hint": "Water expands when it freezes.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-012",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 10,
+    "question": "A mole is an enormous number of particles. Roughly how many?",
+    "options": [
+      "6 x 10²³",
+      "6 x 10¹²",
+      "6 x 10⁶",
+      "6 x 10¹⁰⁰"
+    ],
+    "answer": "6 x 10²³",
+    "explanation": "It's called Avogadro's number. One mole of water is only about a tablespoon.",
+    "hint": "It's a 6 followed by more than 20 zeros, but far fewer than 100.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-013",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 10,
+    "question": "Butane and methylpropane are different gases, but both are C₄H₁₀. How can that be?",
+    "options": [
+      "Their atoms are joined in a different order",
+      "One has been heated",
+      "One has heavier atoms",
+      "One has lost some electrons"
+    ],
+    "answer": "Their atoms are joined in a different order",
+    "explanation": "They're called isomers. Butane's carbons are in a row, but methylpropane's make a branch.",
+    "hint": "Think of building two models from the same bricks.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-014",
+    "subject": "science",
+    "topic": "bonding",
+    "level": 10,
+    "question": "Your left hand isn't the same as your right, but it's a mirror image. Some molecules are like this too. Why does it matter?",
+    "options": [
+      "One form always weighs more",
+      "The two forms can affect the body differently",
+      "The two forms destroy each other",
+      "One form is always a gas"
+    ],
+    "answer": "The two forms can affect the body differently",
+    "explanation": "For example, one form of a molecule called carvone smells of spearmint and the other of caraway seeds.",
+    "hint": "Would a left glove fit a right hand?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-015",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 10,
+    "question": "N₂ + 3H₂ → 2NH₃. How many grams of ammonia can 28 g of nitrogen make? (N is 14 and H is 1)",
+    "options": [
+      "56 g",
+      "17 g",
+      "34 g",
+      "31 g"
+    ],
+    "answer": "34 g",
+    "explanation": "28 g is one mole of N₂, so it makes two moles of NH₃. Each weighs 14 + 3 = 17 g.",
+    "hint": "How many moles of ammonia does one mole of nitrogen make?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-016",
+    "subject": "science",
+    "topic": "materials",
+    "level": 10,
+    "question": "You warm an alcohol with an acid such as vinegar and it starts to smell fruity. What has formed?",
+    "options": [
+      "A metal oxide",
+      "A salt",
+      "An ester",
+      "An alkane"
+    ],
+    "answer": "An ester",
+    "explanation": "Esters give many fruits their smell, so they're used in sweets and perfumes.",
+    "hint": "It rhymes with 'Leicester'.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-017",
+    "subject": "science",
+    "topic": "calculations",
+    "level": 10,
+    "question": "25 cm³ of an acid is exactly neutralised by 50 cm³ of 0.1 mol/dm³ alkali. They react one to one. How strong is the acid?",
+    "options": [
+      "0.5 mol/dm³",
+      "0.1 mol/dm³",
+      "0.05 mol/dm³",
+      "0.2 mol/dm³"
+    ],
+    "answer": "0.2 mol/dm³",
+    "explanation": "Both hold the same number of moles. The acid has them in half the volume, so it's twice as concentrated.",
+    "hint": "The same number of particles are squeezed into half the volume.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-018",
+    "subject": "science",
+    "topic": "reactions",
+    "level": 10,
+    "question": "You double the concentration of a chemical and the reaction goes 4 times as fast. What if you treble it instead?",
+    "options": [
+      "6 times as fast",
+      "9 times as fast",
+      "8 times as fast",
+      "12 times as fast"
+    ],
+    "answer": "9 times as fast",
+    "explanation": "The rate depends on the concentration squared. 2² is 4 and 3² is 9. Chemists call this 'second order'.",
+    "hint": "How do you get from 2 to 4, apart from doubling?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-019",
+    "subject": "science",
+    "topic": "radioactivity",
+    "level": 10,
+    "question": "How can scientists tell how old a mummy or a wooden bowl is?",
+    "options": [
+      "By how much carbon-14 is left in it",
+      "By how much oxygen it gives off",
+      "By how well it conducts electricity",
+      "By how heavy it has become"
+    ],
+    "answer": "By how much carbon-14 is left in it",
+    "explanation": "Living things keep taking in carbon-14. When they die it slowly decays, with a half-life of about 5,700 years.",
+    "hint": "Living things take in a radioactive kind of a common element.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-020",
+    "subject": "science",
+    "topic": "periodic-table",
+    "level": 10,
+    "question": "Mendeleev left gaps in his 1869 periodic table. Why?",
+    "options": [
+      "For metals that had run out",
+      "For elements not yet discovered",
+      "To make it look tidier",
+      "Because he'd lost his notes"
+    ],
+    "answer": "For elements not yet discovered",
+    "explanation": "He predicted what the missing elements would be like. Gallium was found in 1875 and matched very well.",
+    "hint": "He was making a prediction.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-021",
+    "subject": "science",
+    "topic": "energy",
+    "level": 10,
+    "question": "What does E = mc² tell us?",
+    "options": [
+      "Light gets heavier as it slows down",
+      "Mass can turn into energy",
+      "Energy makes things move in circles",
+      "Everything cools down in the end"
+    ],
+    "answer": "Mass can turn into energy",
+    "explanation": "c is the speed of light, so c² is enormous. A tiny bit of mass is worth a huge amount of energy.",
+    "hint": "E is energy. What's m?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-022",
+    "subject": "science",
+    "topic": "waves",
+    "level": 10,
+    "question": "Shining light on some metals knocks electrons out. What did Einstein say this shows about light?",
+    "options": [
+      "It comes in tiny packets of energy",
+      "It needs air to travel through",
+      "It's made of electrons",
+      "It gets slower when it's brighter"
+    ],
+    "answer": "It comes in tiny packets of energy",
+    "explanation": "The packets are called photons. Einstein won his Nobel Prize for this, not for relativity.",
+    "hint": "The packets are called photons.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-023",
+    "subject": "science",
+    "topic": "particles",
+    "level": 10,
+    "question": "What are protons and neutrons made of?",
+    "options": [
+      "Quarks",
+      "Photons",
+      "Smaller protons",
+      "Electrons"
+    ],
+    "answer": "Quarks",
+    "explanation": "Each one contains three, held together by particles called gluons.",
+    "hint": "Their odd name appears in a James Joyce novel.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-024",
+    "subject": "science",
+    "topic": "particles",
+    "level": 10,
+    "question": "A positron is the antimatter partner of which particle?",
+    "options": [
+      "The proton",
+      "The electron",
+      "The neutron",
+      "The photon"
+    ],
+    "answer": "The electron",
+    "explanation": "It has the same mass but a positive charge. Hospital PET scanners use positrons.",
+    "hint": "Its charge is the opposite of a positron's.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-025",
+    "subject": "science",
+    "topic": "motion",
+    "level": 10,
+    "question": "You drop one ball and throw another sideways from the same height at the same moment. Ignore air. Which lands first?",
+    "options": [
+      "The dropped one",
+      "They land together",
+      "It depends how hard you throw",
+      "The thrown one"
+    ],
+    "answer": "They land together",
+    "explanation": "Gravity pulls both down in exactly the same way. Moving sideways makes no difference to falling.",
+    "hint": "Does moving sideways change how gravity pulls?",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-026",
+    "subject": "science",
+    "topic": "heat",
+    "level": 10,
+    "question": "What is special about -273°C?",
+    "options": [
+      "All metals melt there",
+      "Water turns to gas there",
+      "Nothing can get colder than that",
+      "Space is always that cold"
+    ],
+    "answer": "Nothing can get colder than that",
+    "explanation": "It's called absolute zero. Particles have as little energy as they possibly can.",
+    "hint": "It's 0 on the Kelvin scale.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-027",
+    "subject": "science",
+    "topic": "space",
+    "level": 10,
+    "question": "Galaxies spin too fast for the gravity of the stars we can see to hold them together. What may explain this?",
+    "options": [
+      "Air resistance",
+      "Black paint",
+      "Solar wind",
+      "Dark matter"
+    ],
+    "answer": "Dark matter",
+    "explanation": "Nobody has found out what it is, but there seems to be about five times more of it than ordinary matter.",
+    "hint": "We can't see it.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-028",
+    "subject": "science",
+    "topic": "particles",
+    "level": 10,
+    "question": "Which particle, predicted in 1964, was finally found at CERN in 2012?",
+    "options": [
+      "The electron",
+      "The photon",
+      "The Higgs boson",
+      "The neutron"
+    ],
+    "answer": "The Higgs boson",
+    "explanation": "It's linked to how other particles get their mass. Peter Higgs worked in Edinburgh.",
+    "hint": "It's named after a British scientist.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-029",
+    "subject": "science",
+    "topic": "space",
+    "level": 10,
+    "question": "The time a planet takes to orbit, squared, goes up with its distance from the Sun, cubed. A planet is 4 times as far away as Earth. How long is its year?",
+    "options": [
+      "16 Earth years",
+      "64 Earth years",
+      "8 Earth years",
+      "4 Earth years"
+    ],
+    "answer": "8 Earth years",
+    "explanation": "4 cubed is 64, and the square root of 64 is 8. This is one of Kepler's laws.",
+    "hint": "Cube the 4, then find the square root.",
+    "checkBy": null
+  },
+  {
+    "id": "science-l10-030",
+    "subject": "science",
+    "topic": "time",
+    "level": 10,
+    "question": "An astronaut flies away at close to the speed of light, then comes home. What do they find?",
+    "options": [
+      "Everyone has aged the same",
+      "No time has passed on Earth",
+      "Everyone on Earth has got younger",
+      "Everyone on Earth has aged more"
+    ],
+    "answer": "Everyone on Earth has aged more",
+    "explanation": "Einstein showed that time runs more slowly for fast-moving things. Clocks on fast planes have proved it.",
+    "hint": "Time runs more slowly when you're moving very fast.",
+    "checkBy": null
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "id": "european-football-l10-001",
+    "subject": "european-football",
+    "topic": "tactics",
+    "level": 10,
+    "question": "Helenio Herrera's Inter won two European Cups in the 1960s. Which style was the team famous for?",
+    "options": [
+      "Total Football",
+      "Tiki-taka",
+      "Catenaccio",
+      "Gegenpressing"
+    ],
+    "answer": "Catenaccio",
+    "explanation": "It means 'door bolt' in Italian. Inter defended with a spare man, then attacked quickly.",
+    "hint": "It means 'door bolt' in Italian.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-002",
+    "subject": "european-football",
+    "topic": "tactics",
+    "level": 10,
+    "question": "Which Ukrainian manager used computers and science to lead Dynamo Kyiv to two European trophies?",
+    "options": [
+      "Oleh Blokhin",
+      "Andriy Shevchenko",
+      "Valeriy Lobanovskyi",
+      "Mircea Lucescu"
+    ],
+    "answer": "Valeriy Lobanovskyi",
+    "explanation": "He started in the 1970s. Andriy Shevchenko took his Champions League medal to his grave in 2003.",
+    "hint": "Dynamo Kyiv's stadium is named after him.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-003",
+    "subject": "european-football",
+    "topic": "title-races",
+    "level": 10,
+    "question": "Why are Schalke called the 'four-minute champions' of 2001?",
+    "options": [
+      "They scored four goals in four minutes",
+      "Their last match only lasted four minutes",
+      "They won the title and lost it in a court case",
+      "They thought they'd won, but Bayern scored late"
+    ],
+    "answer": "They thought they'd won, but Bayern scored late",
+    "explanation": "Their fans were already on the pitch when Bayern equalised at Hamburg in stoppage time.",
+    "hint": "Another match hadn't finished yet.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-004",
+    "subject": "european-football",
+    "topic": "near-misses",
+    "level": 10,
+    "question": "What did Bayer Leverkusen do in 2002 to earn the nickname 'Neverkusen'?",
+    "options": [
+      "Lost every home match",
+      "Finished second in three competitions",
+      "Went a year without scoring",
+      "Refused to play in a final"
+    ],
+    "answer": "Finished second in three competitions",
+    "explanation": "They lost the league on the last day, then the German cup final and the Champions League final.",
+    "hint": "They kept nearly winning.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-005",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 10,
+    "question": "Which Belgian club won the title in 2025, for the first time since 1935?",
+    "options": [
+      "Standard Liège",
+      "Union Saint-Gilloise",
+      "Genk",
+      "Anderlecht"
+    ],
+    "answer": "Union Saint-Gilloise",
+    "explanation": "Brighton's owner, Tony Bloom, also owned part of it. It had been in the third division only about ten years before.",
+    "hint": "Kaoru Mitoma played for them on loan.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-006",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 10,
+    "question": "Who won the 2012 French league for the first time, ahead of a newly rich Paris Saint-Germain?",
+    "options": [
+      "Nice",
+      "Lille",
+      "Montpellier",
+      "Rennes"
+    ],
+    "answer": "Montpellier",
+    "explanation": "Olivier Giroud was the league's top scorer, and then he joined Arsenal.",
+    "hint": "Olivier Giroud was their striker.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-007",
+    "subject": "european-football",
+    "topic": "champions",
+    "level": 10,
+    "question": "Who managed Atlético Madrid to the Spanish title in 2014 and again in 2021?",
+    "options": [
+      "Diego Simeone",
+      "Luis Enrique",
+      "Unai Emery",
+      "Rafael Benítez"
+    ],
+    "answer": "Diego Simeone",
+    "explanation": "He also won the league as a player with them in 1996, as part of a league and cup double.",
+    "hint": "He's from Argentina, and his son Giovanni also plays.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-008",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 10,
+    "question": "Which goalkeeper had a 'spaghetti legs' wobble that helped Liverpool to win the 1984 final shoot-out?",
+    "options": [
+      "Jerzy Dudek",
+      "David James",
+      "Bruce Grobbelaar",
+      "Ray Clemence"
+    ],
+    "answer": "Bruce Grobbelaar",
+    "explanation": "He pretended to be scared, and two Roma players missed. It was Roma's home ground, too.",
+    "hint": "He played for Zimbabwe.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-009",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 10,
+    "question": "In the 1986 final, what did Steaua Bucharest's goalkeeper Helmuth Duckadam do in the shoot-out?",
+    "options": [
+      "Hurt his hand and had to go off",
+      "Saved one while lying down",
+      "Saved all four of Barcelona's penalties",
+      "Scored the winning penalty himself"
+    ],
+    "answer": "Saved all four of Barcelona's penalties",
+    "explanation": "Steaua won 2-0 on penalties after a 0-0 draw. He became known as the 'Hero of Seville'.",
+    "hint": "Barcelona didn't score any.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-010",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 10,
+    "question": "Which team did Real Madrid beat in the first European Cup final, in 1956?",
+    "options": [
+      "Reims",
+      "Hibernian",
+      "AC Milan",
+      "Partizan Belgrade"
+    ],
+    "answer": "Reims",
+    "explanation": "The French side were 2-0 up after ten minutes but lost 4-3. Raymond Kopa then left them for Real Madrid.",
+    "hint": "They're named after a French city known for champagne.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-011",
+    "subject": "european-football",
+    "topic": "finals",
+    "level": 10,
+    "question": "In which city did Manchester City win their first Champions League, in 2023?",
+    "options": [
+      "Madrid",
+      "London",
+      "Istanbul",
+      "Lisbon"
+    ],
+    "answer": "Istanbul",
+    "explanation": "It was at the same stadium where Liverpool had come back against AC Milan in 2005.",
+    "hint": "Liverpool had a famous night there as well.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-012",
+    "subject": "european-football",
+    "topic": "british-clubs",
+    "level": 10,
+    "question": "Who was the first British club to play in the European Cup, in 1955/56?",
+    "options": [
+      "Chelsea",
+      "Hibernian",
+      "Celtic",
+      "Manchester United"
+    ],
+    "answer": "Hibernian",
+    "explanation": "Chelsea were English champions but were talked out of entering. The Edinburgh side reached the semi-finals.",
+    "hint": "They come from Edinburgh.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-013",
+    "subject": "european-football",
+    "topic": "british-clubs",
+    "level": 10,
+    "question": "Which manager led Ipswich Town to win the UEFA Cup in 1981?",
+    "options": [
+      "Ron Atkinson",
+      "Alf Ramsey",
+      "Bobby Robson",
+      "George Burley"
+    ],
+    "answer": "Bobby Robson",
+    "explanation": "They beat the Dutch club AZ 5-4 over two legs. He became England manager the next year.",
+    "hint": "He later managed England, Barcelona and Newcastle.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-014",
+    "subject": "european-football",
+    "topic": "british-clubs",
+    "level": 10,
+    "question": "Which two clubs played in the first UEFA Cup final, in 1972?",
+    "options": [
+      "Celtic and Inter",
+      "Liverpool and Leeds",
+      "Tottenham and Wolves",
+      "Arsenal and Ajax"
+    ],
+    "answer": "Tottenham and Wolves",
+    "explanation": "It was played over two legs, and Tottenham won 3-2 altogether.",
+    "hint": "Both were English.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-015",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 10,
+    "question": "Which winger won six European Cups with Real Madrid between 1956 and 1966?",
+    "options": [
+      "Luis Figo",
+      "Amancio",
+      "Raymond Kopa",
+      "Francisco Gento"
+    ],
+    "answer": "Francisco Gento",
+    "explanation": "Three Real Madrid players matched his six in 2024: Dani Carvajal, Luka Modrić and Nacho.",
+    "hint": "He was so fast that he was nicknamed 'the Storm of Cantabria'.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-016",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 10,
+    "question": "Which AC Milan trio from the Netherlands won the European Cup in 1989 and 1990?",
+    "options": [
+      "Cruyff, Neeskens and Krol",
+      "Gullit, Rijkaard and Van Basten",
+      "Robben, Sneijder and Van Persie",
+      "Bergkamp, Kluivert and Davids"
+    ],
+    "answer": "Gullit, Rijkaard and Van Basten",
+    "explanation": "All three had won Euro 88 with the Netherlands. They were the top three for the 1988 Ballon d'Or too.",
+    "hint": "They had won Euro 88 together.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-017",
+    "subject": "european-football",
+    "topic": "players",
+    "level": 10,
+    "question": "Who scored a hat-trick for Juventus to knock out Atlético Madrid in March 2019?",
+    "options": [
+      "Mario Mandžukić",
+      "Cristiano Ronaldo",
+      "Álvaro Morata",
+      "Paulo Dybala"
+    ],
+    "answer": "Cristiano Ronaldo",
+    "explanation": "Juventus had lost the first leg 2-0. He'd already scored many goals against Atlético for Real Madrid.",
+    "hint": "He'd joined from Real Madrid the summer before.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-018",
+    "subject": "european-football",
+    "topic": "womens-football",
+    "level": 10,
+    "question": "Which club ended Lyon's run of five Women's Champions Leagues in a row, by winning in 2021?",
+    "options": [
+      "Arsenal",
+      "Wolfsburg",
+      "Barcelona",
+      "Chelsea"
+    ],
+    "answer": "Barcelona",
+    "explanation": "They beat Chelsea 4-0 in the final, with all four goals in the first 36 minutes.",
+    "hint": "Alexia Putellas was their captain on the pitch.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-019",
+    "subject": "european-football",
+    "topic": "womens-football",
+    "level": 10,
+    "question": "Who scored Arsenal's winning goal in the 2025 Women's Champions League final?",
+    "options": [
+      "Leah Williamson",
+      "Alessia Russo",
+      "Stina Blackstenius",
+      "Beth Mead"
+    ],
+    "answer": "Stina Blackstenius",
+    "explanation": "She came on as a substitute and scored in the 74th minute. Beth Mead passed to her.",
+    "hint": "She plays for Sweden.",
+    "checkBy": null
+  },
+  {
+    "id": "european-football-l10-020",
+    "subject": "european-football",
+    "topic": "grounds",
+    "level": 10,
+    "question": "Inter and AC Milan share a stadium. Inter fans call it the Giuseppe Meazza. Who was he?",
+    "options": [
+      "A striker who won two World Cups",
+      "A mayor of Milan",
+      "A priest who started the club",
+      "The architect who built it"
+    ],
+    "answer": "A striker who won two World Cups",
+    "explanation": "He won them with Italy in 1934 and 1938. He mostly played for Inter, though also for Milan.",
+    "hint": "He won things in 1934 and 1938.",
+    "checkBy": null
+  }
+]
