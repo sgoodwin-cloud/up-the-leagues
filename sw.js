@@ -1,6 +1,6 @@
 // Keeps a copy of the app on the device so it works offline.
 // Raise VERSION here and in js/version.js on every release.
-const VERSION = '0.16.0';
+const VERSION = '0.17.0';
 
 // Other apps can share this web address, so only touch caches with this prefix.
 const PREFIX = 'up-the-leagues-';
@@ -11,6 +11,8 @@ const FILES = [
   'manifest.webmanifest',
   'css/app.css',
   'css/theme.css',
+  'grounds/division-1.webp',
+  'grounds/division-8.webp',
   'icons/apple-touch-icon.png',
   'icons/crest.svg',
   'icons/icon-192.png',

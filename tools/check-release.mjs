@@ -7,7 +7,7 @@ import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(fileURLToPath(import.meta.url), '../..');
-const FOLDERS = ['css', 'js', 'icons', 'packs'];
+const FOLDERS = ['css', 'js', 'grounds', 'icons', 'packs'];
 
 const readVersion = (text) => text.match(/VERSION = '([^']+)'/)?.[1];
 const git = (...args) => execFileSync('git', args, { cwd: root, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] });

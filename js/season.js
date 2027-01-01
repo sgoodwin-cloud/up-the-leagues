@@ -5,7 +5,7 @@ import { TOP_DIVISION, nextSeasonFrom } from './engine/season.js';
 import { element } from './element.js';
 import { showDifficulty } from './match.js';
 import {
-  LINE_UP, RESULTS, SUBJECTS, divisionName, placeText, pointsText, scorelineFor, theDivision,
+  LINE_UP, RESULTS, SUBJECTS, divisionName, groundFor, placeText, pointsText, scorelineFor, theDivision,
 } from './theme/football.js';
 
 const $ = (id) => document.getElementById(id);
@@ -26,6 +26,12 @@ function targetNews({ points, played, results, position, canGoUp, canGoDown, sur
     else news.push('The bottom three go down.');
   }
   return news.join(' ');
+}
+
+// A new ground opens when the first season there starts.
+function showGround(status) {
+  $('ground').src = groundFor(status?.season.division ?? 1);
+  $('ground').hidden = false;
 }
 
 function showSeason(status) {
@@ -113,6 +119,7 @@ function showSquad(form) {
 }
 
 export function showSeasonScreens(status, form) {
+  showGround(status);
   showSeason(status);
   showNewSeason(status);
   showFixtures(status);

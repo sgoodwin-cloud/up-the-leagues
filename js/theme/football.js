@@ -73,6 +73,9 @@ export const scorelineFor = (score) => SCORELINES[Math.min(score, SCORELINES.len
 // The same scoreline as goals for and against.
 export const goalsFor = (score) => scorelineFor(score).split('-').map(Number);
 
+// The club's home ground, which grows with each division.
+export const groundFor = (division) => `grounds/division-${division}.webp`;
+
 export const divisionName = (division) => DIVISIONS[division - 1];
 
 // For the middle of a sentence: "the Championship", but "League One".

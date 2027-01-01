@@ -161,6 +161,8 @@ The longest-overdue rematches come first. In a match they score like any other q
 | Rematch won | 10 |
 | Promotion | 500 |
 
+**Home ground:** the club's ground is pictured at the top of the home screen, and there is one picture for each division, from a wooden stand in the County League to a packed stadium in the Premier Division. It changes when the first season in a new division starts, so relegation means moving back to the smaller one. The pictures are `grounds/division-1.webp` to `division-8.webp`, 1344 by 756. Computers trim the top and bottom, so nothing important goes near those edges.
+
 **Trophies (Milestone 5):** a trophy cabinet for promotions, cups and mastered questions; a cup; and derbies, which are bigger matches at the end of a school topic.
 
 **Cup (Milestone 5):** cup rounds are spread through the season, between league matches. Each cup match mixes subjects and difficulty levels in the same quiz, and every round has more hard questions than the one before, up to the final.
@@ -387,6 +389,7 @@ When a decision would help other apps, add an indented line under it: `- Lesson:
 | 30 Dec 2026 | Only listed logins can use the game's part of the project | A login for another app shouldn't open this one, or the other way round |
 | 30 Dec 2026 | Settle clashes in the database, not on each device | Two devices can then never disagree about the outcome |
 | 30 Dec 2026 | Add 480 questions, the first at Levels 7 and 8 | League Two needs Level 7 for its hard matches, and League One needs Levels 7 and 8. Levels 9 and 10 can wait until they are needed |
+| 1 Jan 2027 | Show a home ground that grows with each division | Nothing on screen showed how far the club had climbed. Stuart makes the pictures with an AI image tool, in one shared style |
 | 1 Jan 2027 | Add 480 questions, the first at Levels 9 and 10 | Every division now has its own easy, medium and hard questions, all the way to the Premier Division |
 | 1 Jan 2027 | Add 660 more questions at Levels 4 to 6 | In a simulation, a second season in the same division repeated about one question in six. Twenty more of each keeps questions fresh for about five seasons |
 | 1 Jan 2027 | Add 440 more questions at Levels 7 and 8 | Same reason as Levels 4 to 6: League Two and League One use these levels, so more seasons pass before questions repeat |
