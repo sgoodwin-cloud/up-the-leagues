@@ -338,5 +338,345 @@
     "explanation": "It was used in extra time in the 1990s and early 2000s, but it made teams too scared to attack.",
     "hint": "It was used in extra time.",
     "checkBy": null
+  },
+  {
+    "id": "football-history-l7-021",
+    "subject": "football-history",
+    "topic": "players",
+    "level": 7,
+    "question": "Who is Liverpool's record scorer, with 346 goals?",
+    "options": [
+      "Ian Rush",
+      "Roger Hunt",
+      "Robbie Fowler",
+      "Kenny Dalglish"
+    ],
+    "answer": "Ian Rush",
+    "explanation": "The Wales striker also scored five goals in FA Cup finals.",
+    "hint": "He's Welsh and had a famous moustache.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-022",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 7,
+    "question": "Whose FA Cup goal at Nottingham Forest in January 1990 is said to have saved Alex Ferguson's job?",
+    "options": [
+      "Bryan Robson's",
+      "Mark Robins'",
+      "Mark Hughes'",
+      "Brian McClair's"
+    ],
+    "answer": "Mark Robins'",
+    "explanation": "Manchester United went on to win the cup that year, Ferguson's first trophy there.",
+    "hint": "He later managed Coventry City for years.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-023",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 7,
+    "question": "Which League One club was 2-0 down at Chelsea in the FA Cup in 2015, but won 4-2?",
+    "options": [
+      "Oldham Athletic",
+      "Bradford City",
+      "Sheffield United",
+      "Wigan Athletic"
+    ],
+    "answer": "Bradford City",
+    "explanation": "José Mourinho's Chelsea were top of the Premier League and would be champions that year.",
+    "hint": "They play in claret and amber, in West Yorkshire.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-024",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 7,
+    "question": "Wrexham had finished bottom of the whole Football League, then beat the champions in the FA Cup in 1992. Who?",
+    "options": [
+      "Leeds United",
+      "Arsenal",
+      "Liverpool",
+      "Everton"
+    ],
+    "answer": "Arsenal",
+    "explanation": "Mickey Thomas, aged 37, hit a brilliant free kick, and Steve Watkin got the winner two minutes later.",
+    "hint": "They're a London club.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-025",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Which two actors bought Wrexham in 2021?",
+    "options": [
+      "Matt Damon and Ben Affleck",
+      "Tom Holland and Zendaya",
+      "Ryan Reynolds and Rob McElhenney",
+      "Will Ferrell and Jack Black"
+    ],
+    "answer": "Ryan Reynolds and Rob McElhenney",
+    "explanation": "They made a TV series about it. The club was promoted three seasons in a row, from 2023 to 2025.",
+    "hint": "One of them plays Deadpool.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-026",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Several Manchester United stars from the 'Class of 92' bought a small club in 2014. Which one?",
+    "options": [
+      "Bury",
+      "Salford City",
+      "FC United",
+      "Stockport County"
+    ],
+    "answer": "Salford City",
+    "explanation": "Giggs, Scholes, Butt and the Neville brothers took it from the eighth level to the Football League by 2019.",
+    "hint": "It's in the city next to Manchester.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-027",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Which club, winners of the FA Cup twice, was thrown out of the Football League in 2019?",
+    "options": [
+      "Macclesfield Town",
+      "Bolton Wanderers",
+      "Bury",
+      "Notts County"
+    ],
+    "answer": "Bury",
+    "explanation": "The owner couldn't show that he had enough money. It had been a member since 1894.",
+    "hint": "It's a town north of Manchester.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-028",
+    "subject": "football-history",
+    "topic": "clubs",
+    "level": 7,
+    "question": "Which pop star owned Watford as they rose from the Fourth Division to second in the First?",
+    "options": [
+      "Phil Collins",
+      "Robbie Williams",
+      "Elton John",
+      "Rod Stewart"
+    ],
+    "answer": "Elton John",
+    "explanation": "He'd been a fan since he was a boy. The manager was Graham Taylor, who went on to manage England.",
+    "hint": "He sang Rocket Man.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-029",
+    "subject": "football-history",
+    "topic": "matches",
+    "level": 7,
+    "question": "Leicester missed a stoppage-time penalty in the 2013 play-off semi-final. What did Watford do 20 seconds later?",
+    "options": [
+      "Scored at the other end",
+      "Had a man sent off",
+      "Let in an own goal",
+      "Conceded a corner"
+    ],
+    "answer": "Scored at the other end",
+    "explanation": "Troy Deeney hit it, and fans ran on to the pitch. Anthony Knockaert, later of Brighton, had missed the penalty.",
+    "hint": "Troy Deeney was the hero.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-030",
+    "subject": "football-history",
+    "topic": "money",
+    "level": 7,
+    "question": "Which match is called the richest game in football?",
+    "options": [
+      "The Club World Cup final",
+      "The Community Shield",
+      "The Championship play-off final",
+      "The FA Cup final"
+    ],
+    "answer": "The Championship play-off final",
+    "explanation": "The winners go up to the Premier League, which is worth well over £100 million to them.",
+    "hint": "The winners move up a division.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-031",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 7,
+    "question": "Whose stoppage-time shot from 35 yards saved Liverpool in the 2006 FA Cup final?",
+    "options": [
+      "Steven Gerrard's",
+      "Peter Crouch's",
+      "John Arne Riise's",
+      "Xabi Alonso's"
+    ],
+    "answer": "Steven Gerrard's",
+    "explanation": "It made the score 3-3 against West Ham, and Liverpool won on penalties. It's often named after him.",
+    "hint": "He was Liverpool's captain.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-032",
+    "subject": "football-history",
+    "topic": "records",
+    "level": 7,
+    "question": "How long did İlkay Gündoğan take to score in the 2023 FA Cup final, the fastest goal in its history?",
+    "options": [
+      "About 2 minutes",
+      "About 30 seconds",
+      "About 12 seconds",
+      "About 1 minute"
+    ],
+    "answer": "About 12 seconds",
+    "explanation": "He volleyed it in for Manchester City against Manchester United, then got the winner too.",
+    "hint": "It was almost straight from kick-off.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-033",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 7,
+    "question": "Whose goal won Crystal Palace the 2025 FA Cup, the club's first major trophy?",
+    "options": [
+      "Ismaïla Sarr's",
+      "Eberechi Eze's",
+      "Marc Guéhi's",
+      "Jean-Philippe Mateta's"
+    ],
+    "answer": "Eberechi Eze's",
+    "explanation": "They beat Manchester City 1-0. Goalkeeper Dean Henderson saved a penalty.",
+    "hint": "He joined Arsenal that summer.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-034",
+    "subject": "football-history",
+    "topic": "finals",
+    "level": 7,
+    "question": "Which 6 ft 7 in defender headed Newcastle's first goal in the 2025 League Cup final?",
+    "options": [
+      "Fabian Schär",
+      "Dan Burn",
+      "Lewis Hall",
+      "Sven Botman"
+    ],
+    "answer": "Dan Burn",
+    "explanation": "He grew up as a Newcastle fan near the city, and had played for Brighton. He'd just been picked for England.",
+    "hint": "He left Brighton for the club he supported.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-035",
+    "subject": "football-history",
+    "topic": "fa-cup",
+    "level": 7,
+    "question": "In January 2026 a club from the sixth level knocked the holders, Crystal Palace, out of the FA Cup. Who?",
+    "options": [
+      "Macclesfield",
+      "Lincoln City",
+      "Maidstone United",
+      "Sutton United"
+    ],
+    "answer": "Macclesfield",
+    "explanation": "They won 2-1. No non-League club had knocked out the holders since 1909.",
+    "hint": "The town in Cheshire was once famous for silk.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-036",
+    "subject": "football-history",
+    "topic": "tactics",
+    "level": 7,
+    "question": "What is a 'rabona'?",
+    "options": [
+      "A dive to win a free kick",
+      "A pass with the top of the back",
+      "Flicking the ball over your own head",
+      "Kicking with one leg wrapped behind the other"
+    ],
+    "answer": "Kicking with one leg wrapped behind the other",
+    "explanation": "Ángel Di María and Erik Lamela were known for it. It avoids having to use your weaker foot.",
+    "hint": "Your legs end up crossed.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-037",
+    "subject": "football-history",
+    "topic": "rules",
+    "level": 7,
+    "question": "In some lower leagues, what is a 'sin bin' for?",
+    "options": [
+      "Keeping the spare balls in",
+      "Sending a player off for ten minutes",
+      "Collecting fines from players",
+      "Throwing away old shirts"
+    ],
+    "answer": "Sending a player off for ten minutes",
+    "explanation": "It started in 2019 in grassroots football for players who argue with the referee. Rugby has one too.",
+    "hint": "Rugby and ice hockey have them as well.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-038",
+    "subject": "football-history",
+    "topic": "technology",
+    "level": 7,
+    "question": "Why do referees spray white foam on the pitch?",
+    "options": [
+      "To show how far back the wall must stand",
+      "To cover up muddy patches",
+      "To mark where a foul hurt someone",
+      "To cool down an injured player"
+    ],
+    "answer": "To show how far back the wall must stand",
+    "explanation": "It disappears in about a minute. It was used at a World Cup for the first time in 2014.",
+    "hint": "They use it at free kicks.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-039",
+    "subject": "football-history",
+    "topic": "womens-football",
+    "level": 7,
+    "question": "Which manager won seven WSL titles with Chelsea, then took the USA to Olympic gold in 2024?",
+    "options": [
+      "Hope Powell",
+      "Sarina Wiegman",
+      "Casey Stoney",
+      "Emma Hayes"
+    ],
+    "answer": "Emma Hayes",
+    "explanation": "She'd only been in charge of the USA for a few weeks. She comes from Camden, in London.",
+    "hint": "She's from London.",
+    "checkBy": null
+  },
+  {
+    "id": "football-history-l7-040",
+    "subject": "football-history",
+    "topic": "brighton",
+    "level": 7,
+    "question": "What was Withdean Stadium, where Brighton played from 1999 to 2011, built for?",
+    "options": [
+      "Greyhound racing",
+      "Athletics",
+      "Rugby",
+      "Cricket"
+    ],
+    "answer": "Athletics",
+    "explanation": "Fans had to sit a long way off behind a running track. Most of the seats had no roof.",
+    "hint": "There was a running track round the pitch.",
+    "checkBy": null
   }
 ]

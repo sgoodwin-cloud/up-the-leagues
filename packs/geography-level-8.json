@@ -338,5 +338,345 @@
     "explanation": "It has 12, because of islands in the Caribbean, the Pacific and the Indian Ocean. Russia has 11.",
     "hint": "It still has islands all over the world.",
     "checkBy": null
+  },
+  {
+    "id": "geography-l8-021",
+    "subject": "geography",
+    "topic": "rocks",
+    "level": 8,
+    "question": "Bare limestone in Yorkshire has deep cracks called grykes. What made them?",
+    "options": [
+      "Tree roots pulled the blocks apart",
+      "Earthquakes split the ground",
+      "Slightly acidic rain dissolved the rock",
+      "Roman miners cut them for lead"
+    ],
+    "answer": "Slightly acidic rain dissolved the rock",
+    "explanation": "Rain picks up carbon dioxide from the air, which makes it a weak acid. The flat blocks are called clints.",
+    "hint": "Rain is naturally a weak acid.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-022",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 8,
+    "question": "Plymouth's harbour is a 'ria'. What is a ria?",
+    "options": [
+      "A harbour dug out by people",
+      "A sea wall built by the Romans",
+      "A river valley flooded by the sea",
+      "A beach made of black sand"
+    ],
+    "answer": "A river valley flooded by the sea",
+    "explanation": "The sea rose after the last Ice Age. A fjord is similar, but a glacier carved it.",
+    "hint": "The sea level rose after the Ice Age.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-023",
+    "subject": "geography",
+    "topic": "coasts",
+    "level": 8,
+    "question": "What makes a wave 'destructive'?",
+    "options": [
+      "It's moving away from the beach",
+      "Its backwash is stronger than its swash",
+      "It's made by a passing ship",
+      "It carries sand up the beach"
+    ],
+    "answer": "Its backwash is stronger than its swash",
+    "explanation": "Swash runs up the beach, and backwash pulls sand back down. Storms make tall, steep waves like this.",
+    "hint": "Think about which way more sand moves.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-024",
+    "subject": "geography",
+    "topic": "rivers",
+    "level": 8,
+    "question": "What does a 'braided' river look like?",
+    "options": [
+      "Lots of small channels around islands of gravel",
+      "A spiral going down into a lake",
+      "Two rivers that never mix",
+      "One deep channel with straight sides"
+    ],
+    "answer": "Lots of small channels around islands of gravel",
+    "explanation": "It happens when a river is carrying more sand and stones than it can manage. Some of the best are in New Zealand.",
+    "hint": "Think of plaited hair.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-025",
+    "subject": "geography",
+    "topic": "glaciers",
+    "level": 8,
+    "question": "A huge boulder sits alone on a different type of rock. Ice left it there. What is it called?",
+    "options": [
+      "An arête",
+      "A stump",
+      "A drumlin",
+      "An erratic"
+    ],
+    "answer": "An erratic",
+    "explanation": "Some in Britain came all the way from Norway. They show scientists which way the ice moved.",
+    "hint": "The word also means 'unpredictable'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-026",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 8,
+    "question": "Iceland is part of a huge chain of mountains, mostly under the sea. What is it called?",
+    "options": [
+      "The Mariana Trench",
+      "The Mid-Atlantic Ridge",
+      "The Ring of Fire",
+      "The Great Rift Valley"
+    ],
+    "answer": "The Mid-Atlantic Ridge",
+    "explanation": "The plates move apart by about 2.5 cm a year there, so the Atlantic is slowly getting wider.",
+    "hint": "It runs down the middle of an ocean.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-027",
+    "subject": "geography",
+    "topic": "tectonics",
+    "level": 8,
+    "question": "About 300 million years ago, all the continents were joined together. What is that giant land called?",
+    "options": [
+      "Pangaea",
+      "Atlantis",
+      "Antarctica",
+      "Eurasia"
+    ],
+    "answer": "Pangaea",
+    "explanation": "The name is Greek for 'all Earth'. It began to split up about 200 million years ago.",
+    "hint": "It's Greek for 'all Earth'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-028",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 8,
+    "question": "Why is the land behind a mountain range often dry?",
+    "options": [
+      "Snow blocks all of the clouds",
+      "The mountains soak up rivers like a sponge",
+      "The rain has already fallen on the other side",
+      "The Sun never shines on it"
+    ],
+    "answer": "The rain has already fallen on the other side",
+    "explanation": "It's called a rain shadow. Damp air drops its rain as it's pushed up over the mountains.",
+    "hint": "It's called a 'rain shadow'.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-029",
+    "subject": "geography",
+    "topic": "climate",
+    "level": 8,
+    "question": "Fresh snow has a high 'albedo'. What does that mean?",
+    "options": [
+      "It's full of trapped air",
+      "It's very heavy",
+      "It reflects most of the sunlight",
+      "It melts very quickly"
+    ],
+    "answer": "It reflects most of the sunlight",
+    "explanation": "Dark things such as tarmac have a low albedo, so they get hot in the sun.",
+    "hint": "Why might you need sunglasses on a ski slope?",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-030",
+    "subject": "geography",
+    "topic": "economy",
+    "level": 8,
+    "question": "In many poorer cities, lots of people work in the 'informal economy'. What is that?",
+    "options": [
+      "Jobs in offices and banks",
+      "Work done by machines",
+      "Work that isn't registered or taxed",
+      "Jobs where you can wear what you like"
+    ],
+    "answer": "Work that isn't registered or taxed",
+    "explanation": "Selling snacks in the street is one example. There's no sick pay or protection if things go wrong.",
+    "hint": "The government has no record of it.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-031",
+    "subject": "geography",
+    "topic": "development",
+    "level": 8,
+    "question": "Why do countries such as China set up 'special economic zones'?",
+    "options": [
+      "Low taxes there attract foreign companies",
+      "They keep prices of food high",
+      "They protect rare animals",
+      "Nobody is allowed to work there"
+    ],
+    "answer": "Low taxes there attract foreign companies",
+    "explanation": "The fishing area of Shenzhen became one in 1980. Over 17 million people live there now.",
+    "hint": "They want companies to build factories there.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-032",
+    "subject": "geography",
+    "topic": "economy",
+    "level": 8,
+    "question": "Why are science parks often built next to universities?",
+    "options": [
+      "The land is always free",
+      "Companies can hire clever graduates",
+      "Students get free flats there",
+      "They need lots of coal nearby"
+    ],
+    "answer": "Companies can hire clever graduates",
+    "explanation": "Cambridge has had one since 1970. Companies and researchers can share ideas and equipment.",
+    "hint": "Think about who the companies want to employ.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-033",
+    "subject": "geography",
+    "topic": "water",
+    "level": 8,
+    "question": "What is 'virtual water'?",
+    "options": [
+      "Water used to make the things we buy",
+      "Water in a computer game",
+      "Water vapour in a cloud",
+      "Water that's too salty to drink"
+    ],
+    "answer": "Water used to make the things we buy",
+    "explanation": "It takes thousands of litres to produce 1 kg of beef. Buying food from a dry country uses up its water.",
+    "hint": "You can't see it in your burger, but it was needed.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-034",
+    "subject": "geography",
+    "topic": "population",
+    "level": 8,
+    "question": "What is the 'carrying capacity' of a place?",
+    "options": [
+      "How many cars its roads can hold",
+      "How much rain its rivers can take",
+      "How many ships can use its port",
+      "How many people or animals it can support"
+    ],
+    "answer": "How many people or animals it can support",
+    "explanation": "If there are more than that, food or water starts to run out.",
+    "hint": "Think about food, water and space.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-035",
+    "subject": "geography",
+    "topic": "development",
+    "level": 8,
+    "question": "In 1960 Walt Rostow said that countries develop in a certain way. What was his idea?",
+    "options": [
+      "They all pass through the same five stages",
+      "They all develop at the same speed",
+      "Rich ones always end up poor again",
+      "Only hot countries can get rich"
+    ],
+    "answer": "They all pass through the same five stages",
+    "explanation": "Critics say it ignores colonies, debt and trade rules, which can hold a country back.",
+    "hint": "He thought of it like climbing stairs.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-036",
+    "subject": "geography",
+    "topic": "places",
+    "level": 8,
+    "question": "What is the Sahel?",
+    "options": [
+      "A sea between Europe and Asia",
+      "A mountain range in Morocco",
+      "A dry strip along the south of the Sahara",
+      "A rainforest in central Africa"
+    ],
+    "answer": "A dry strip along the south of the Sahara",
+    "explanation": "It runs across Africa from Senegal to Sudan. Droughts there make it easier for the desert to spread.",
+    "hint": "It's between the desert and the wetter land.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-037",
+    "subject": "geography",
+    "topic": "places",
+    "level": 8,
+    "question": "Which river forms a long part of the border between the USA and Mexico?",
+    "options": [
+      "The Colorado",
+      "The Mississippi",
+      "The Rio Grande",
+      "The Amazon"
+    ],
+    "answer": "The Rio Grande",
+    "explanation": "Its name means 'big river' in Spanish. In Mexico it's called the Río Bravo.",
+    "hint": "It means 'big river' in Spanish.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-038",
+    "subject": "geography",
+    "topic": "places",
+    "level": 8,
+    "question": "Which large lake, 3,800 metres up in the Andes, is shared by Peru and Bolivia?",
+    "options": [
+      "Lake Superior",
+      "Lake Titicaca",
+      "Lake Garda",
+      "Lake Victoria"
+    ],
+    "answer": "Lake Titicaca",
+    "explanation": "Some people there live on floating islands made from reeds. Bolivia's navy trains on it.",
+    "hint": "Bolivia has a navy there, though it has no coast.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-039",
+    "subject": "geography",
+    "topic": "countries",
+    "level": 8,
+    "question": "Haiti shares its island with one other country. Which one?",
+    "options": [
+      "Puerto Rico",
+      "Jamaica",
+      "The Dominican Republic",
+      "Cuba"
+    ],
+    "answer": "The Dominican Republic",
+    "explanation": "The island is called Hispaniola. Columbus landed there on his first voyage in 1492.",
+    "hint": "Lots of people go there on beach holidays, to places such as Punta Cana.",
+    "checkBy": null
+  },
+  {
+    "id": "geography-l8-040",
+    "subject": "geography",
+    "topic": "globalisation",
+    "level": 8,
+    "question": "Why does the Strait of Malacca, between Malaysia and Indonesia, matter so much to the world?",
+    "options": [
+      "It's the deepest place on Earth",
+      "It has the world's clearest water",
+      "It's where coffee was first grown",
+      "It's one of the busiest shipping routes"
+    ],
+    "answer": "It's one of the busiest shipping routes",
+    "explanation": "It's the shortest way by sea between India and China. Much of Asia's oil goes through it.",
+    "hint": "Look at what's on each side: the Indian Ocean and the Pacific.",
+    "checkBy": null
   }
 ]

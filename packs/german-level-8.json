@@ -338,5 +338,345 @@
     "explanation": "'So tun, als ob' means to act as if something is true.",
     "hint": "'Als ob' means 'as if'.",
     "checkBy": null
+  },
+  {
+    "id": "german-l8-021",
+    "subject": "german",
+    "topic": "passive",
+    "level": 8,
+    "question": "What does 'Das Auto wird repariert' mean?",
+    "options": [
+      "The car will need repairs",
+      "He's repairing his car",
+      "The car has been repaired",
+      "The car is being repaired"
+    ],
+    "answer": "The car is being repaired",
+    "explanation": "'Wird' with a participle is the passive. It's happening now.",
+    "hint": "The car is at the garage right now.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-022",
+    "subject": "german",
+    "topic": "passive",
+    "level": 8,
+    "question": "What does 'Mein Fahrrad ist gestohlen worden' mean?",
+    "options": [
+      "My bike has been stolen",
+      "My bike is being stolen",
+      "My bike was found",
+      "I have stolen a bike"
+    ],
+    "answer": "My bike has been stolen",
+    "explanation": "'Ist ... worden' makes the passive in the perfect tense.",
+    "hint": "You'd be upset.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-023",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "What does 'Bevor er kam, hatte ich gekocht' mean?",
+    "options": [
+      "I had cooked before he came",
+      "He had cooked before I came",
+      "I cooked after he came",
+      "I was going to cook for him"
+    ],
+    "answer": "I had cooked before he came",
+    "explanation": "'Hatte' with a participle shows which thing happened first.",
+    "hint": "The cooking came first.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-024",
+    "subject": "german",
+    "topic": "past-tense",
+    "level": 8,
+    "question": "What does 'Ich habe ihn singen hören' mean?",
+    "options": [
+      "I've told him to sing",
+      "He heard me singing",
+      "I heard him singing",
+      "I heard him and sang"
+    ],
+    "answer": "I heard him singing",
+    "explanation": "With 'hören' and 'sehen', German uses two infinitives here, not 'gehört'.",
+    "hint": "Who was singing?",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-025",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 8,
+    "question": "What does 'Ich wünschte, ich könnte fliegen' mean?",
+    "options": [
+      "I hope to fly soon",
+      "I wanted to fly",
+      "I know I can fly",
+      "I wish I could fly"
+    ],
+    "answer": "I wish I could fly",
+    "explanation": "'Wünschte' and 'könnte' show that it isn't real.",
+    "hint": "It's a dream that can't come true.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-026",
+    "subject": "german",
+    "topic": "conditional",
+    "level": 8,
+    "question": "What does 'An deiner Stelle würde ich warten' mean?",
+    "options": [
+      "You should have waited",
+      "I'd wait here with you",
+      "If I were you, I'd wait",
+      "I'll wait at your house"
+    ],
+    "answer": "If I were you, I'd wait",
+    "explanation": "'An deiner Stelle' is literally 'in your place'.",
+    "hint": "It's advice.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-027",
+    "subject": "german",
+    "topic": "cases",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Am Ende ___ Woche' (at the end of the week)",
+    "options": [
+      "der",
+      "des",
+      "dem",
+      "die"
+    ],
+    "answer": "der",
+    "explanation": "'Woche' is feminine. In the genitive, 'die' becomes 'der'.",
+    "hint": "'Des' is for masculine and neuter words.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-028",
+    "subject": "german",
+    "topic": "cases",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Ich stelle die Flasche auf ___ Tisch.' (onto the table)",
+    "options": [
+      "das",
+      "dem",
+      "den",
+      "der"
+    ],
+    "answer": "den",
+    "explanation": "Something is moving onto the table, so it's accusative. 'Auf dem Tisch' is where it is afterwards.",
+    "hint": "The bottle is on the move.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-029",
+    "subject": "german",
+    "topic": "cases",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Er hilft ___ alten Frau.' (He helps the old woman.)",
+    "options": [
+      "dem",
+      "die",
+      "den",
+      "der"
+    ],
+    "answer": "der",
+    "explanation": "'Helfen' takes the dative, so 'die Frau' becomes 'der Frau'.",
+    "hint": "'Helfen' always takes the dative.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-030",
+    "subject": "german",
+    "topic": "adjectives",
+    "level": 8,
+    "question": "Which word completes the sentence? 'Ich trage ein ___ Hemd.' (I'm wearing a white shirt.)",
+    "options": [
+      "weißer",
+      "weißes",
+      "weiße",
+      "weißen"
+    ],
+    "answer": "weißes",
+    "explanation": "'Hemd' is neuter. 'Ein' doesn't show that, so the adjective takes the '-es'.",
+    "hint": "It's 'das Hemd', so think of the last letter of 'das'.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-031",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "What does 'Man darf hier nicht parken' mean?",
+    "options": [
+      "I don't park here",
+      "The man can't park here",
+      "You can't park here",
+      "Nobody is parked here"
+    ],
+    "answer": "You can't park here",
+    "explanation": "'Man' means 'you' or 'people' in general. 'Der Mann' has two n's.",
+    "hint": "It's a rule for everybody.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-032",
+    "subject": "german",
+    "topic": "pronouns",
+    "level": 8,
+    "question": "What does 'alles, was ich brauche' mean?",
+    "options": [
+      "All of the time I need",
+      "What everyone needs",
+      "Everything I need",
+      "Nothing I need"
+    ],
+    "answer": "Everything I need",
+    "explanation": "After 'alles', German uses 'was' for 'that'.",
+    "hint": "'Brauchen' means to need.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-033",
+    "subject": "german",
+    "topic": "conjunctions",
+    "level": 8,
+    "question": "What does 'Er kommt nicht, weder heute noch morgen' mean?",
+    "options": [
+      "He came today, not tomorrow",
+      "He's coming neither today nor tomorrow",
+      "He isn't coming today, but tomorrow",
+      "He's coming either today or tomorrow"
+    ],
+    "answer": "He's coming neither today nor tomorrow",
+    "explanation": "'Weder ... noch' is 'neither ... nor'.",
+    "hint": "'Weder ... noch' rules out both.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-034",
+    "subject": "german",
+    "topic": "conjunctions",
+    "level": 8,
+    "question": "What does 'Er spielt Gitarre, während sie singt' mean?",
+    "options": [
+      "He plays guitar after she sings",
+      "He plays guitar while she sings",
+      "He plays guitar when he sings",
+      "He plays guitar, but she can't sing"
+    ],
+    "answer": "He plays guitar while she sings",
+    "explanation": "'Während' is 'while', and it sends the verb to the end.",
+    "hint": "They're doing it at the same time.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-035",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 8,
+    "question": "What does 'Er ist sehr sympathisch' mean?",
+    "options": [
+      "He's very likeable",
+      "He feels sorry for you",
+      "He's very ill",
+      "He's very sad"
+    ],
+    "answer": "He's very likeable",
+    "explanation": "'Sympathetic' is 'mitfühlend' or 'verständnisvoll'.",
+    "hint": "You'd enjoy meeting him.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-036",
+    "subject": "german",
+    "topic": "false-friends",
+    "level": 8,
+    "question": "A German friend says 'Ich wohne in einer WG.' What do they live in?",
+    "options": [
+      "A big garden",
+      "A caravan",
+      "A shared flat",
+      "A hostel for tourists"
+    ],
+    "answer": "A shared flat",
+    "explanation": "It's short for 'Wohngemeinschaft'. Lots of students live in one.",
+    "hint": "Lots of students do it to save rent.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-037",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 8,
+    "question": "A German says 'Ich glaube, ich spinne!' What do they mean?",
+    "options": [
+      "I think I see a spider",
+      "I'm turning round",
+      "I can't believe this",
+      "I think I'm dizzy"
+    ],
+    "answer": "I can't believe this",
+    "explanation": "'Spinnen' is to spin, but here it means to be crazy.",
+    "hint": "They're shocked by something.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-038",
+    "subject": "german",
+    "topic": "idioms",
+    "level": 8,
+    "question": "What does 'Das ist nicht mein Bier' mean?",
+    "options": [
+      "That's not my problem",
+      "I've finished my drink",
+      "That isn't very tasty",
+      "I'd like a different drink"
+    ],
+    "answer": "That's not my problem",
+    "explanation": "Literally it's 'That's not my beer'.",
+    "hint": "It isn't really about drinks. They don't want to get involved.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-039",
+    "subject": "german",
+    "topic": "vocabulary",
+    "level": 8,
+    "question": "'Muskelkater' is literally a 'muscle tomcat'. What is it?",
+    "options": [
+      "A pulled hamstring",
+      "A famous bodybuilder",
+      "Aching legs after hard exercise",
+      "A very strong cat"
+    ],
+    "answer": "Aching legs after hard exercise",
+    "explanation": "It's the stiff feeling you get a day or two later. 'Ein Kater' is a tomcat.",
+    "hint": "You might have it the day after a long run.",
+    "checkBy": null
+  },
+  {
+    "id": "german-l8-040",
+    "subject": "german",
+    "topic": "reading",
+    "level": 8,
+    "question": "'Wegen des Streiks fahren heute nur wenige Züge.' What's the problem?",
+    "options": [
+      "There are no buses",
+      "The station has moved",
+      "There aren't many trains today",
+      "The trains are all late"
+    ],
+    "answer": "There aren't many trains today",
+    "explanation": "'Streik' is a strike, and 'wenige' means 'few'.",
+    "hint": "'Wenige' means 'few'.",
+    "checkBy": null
   }
 ]

@@ -338,5 +338,345 @@
     "explanation": "'En retard' means late, and 'le retard' is the delay.",
     "hint": "You'll be waiting for a while.",
     "checkBy": null
+  },
+  {
+    "id": "french-l7-021",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'Nous nous sommes bien amusés' mean?",
+    "options": [
+      "We had a good time",
+      "We got a bit bored",
+      "We are having fun",
+      "We were very funny"
+    ],
+    "answer": "We had a good time",
+    "explanation": "'S'amuser' means to have fun. The second 'nous' goes with the verb and isn't translated.",
+    "hint": "It's something you'd say after a great party.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-022",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "Which word completes the sentence? 'J'ai ___ ma valise.' (I opened my suitcase.)",
+    "options": [
+      "ouvri",
+      "ouvrir",
+      "ouvré",
+      "ouvert"
+    ],
+    "answer": "ouvert",
+    "explanation": "'Ouvrir' doesn't follow the usual pattern. 'Offrir' is the same: 'offert'.",
+    "hint": "It looks like the English word 'overt'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-023",
+    "subject": "french",
+    "topic": "past-tense",
+    "level": 7,
+    "question": "What does 'Il a oublié ses clés' mean?",
+    "options": [
+      "He found his keys",
+      "He needs his keys",
+      "He broke his keys",
+      "He forgot his keys"
+    ],
+    "answer": "He forgot his keys",
+    "explanation": "'Oublier' means to forget.",
+    "hint": "He might not be able to get in.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-024",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "What does 'Je leur ai écrit' mean?",
+    "options": [
+      "I wrote to them",
+      "I wrote it down",
+      "I wrote to him",
+      "They wrote to me"
+    ],
+    "answer": "I wrote to them",
+    "explanation": "'Leur' means 'to them'. 'Lui' would be 'to him' or 'to her'.",
+    "hint": "There's more than one person getting the letter.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-025",
+    "subject": "french",
+    "topic": "pronouns",
+    "level": 7,
+    "question": "'Tu veux des frites?' Which answer means 'Yes, I want some'?",
+    "options": [
+      "Oui, je veux",
+      "Oui, j'y veux",
+      "Oui, j'en veux",
+      "Oui, je les veux"
+    ],
+    "answer": "Oui, j'en veux",
+    "explanation": "'En' stands for 'some of it' or 'some of them'.",
+    "hint": "The little word for 'some' has two letters.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-026",
+    "subject": "french",
+    "topic": "future",
+    "level": 7,
+    "question": "Which word completes the sentence? 'Ils ___ demain.' (They will come tomorrow.)",
+    "options": [
+      "viendront",
+      "venaient",
+      "viennent",
+      "sont venus"
+    ],
+    "answer": "viendront",
+    "explanation": "'Venir' changes to 'viendr-' in the future.",
+    "hint": "The future ending for 'ils' is '-ont'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-027",
+    "subject": "french",
+    "topic": "future",
+    "level": 7,
+    "question": "What does 'Il faudra attendre' mean?",
+    "options": [
+      "We had to wait",
+      "We don't have to wait",
+      "We'll have to wait",
+      "We should have waited"
+    ],
+    "answer": "We'll have to wait",
+    "explanation": "'Il faudra' is the future of 'il faut'.",
+    "hint": "The waiting hasn't happened yet.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-028",
+    "subject": "french",
+    "topic": "conditional",
+    "level": 7,
+    "question": "What does 'À ta place, je resterais ici' mean?",
+    "options": [
+      "You should have stayed here",
+      "If I were you, I'd stay here",
+      "I'll stay here in your house",
+      "I've kept a place for you here"
+    ],
+    "answer": "If I were you, I'd stay here",
+    "explanation": "'À ta place' is literally 'in your place'. It's a handy way to give advice.",
+    "hint": "It's advice to a friend.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-029",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 7,
+    "question": "What does 'Je n'ai aucune idée' mean?",
+    "options": [
+      "I like the idea",
+      "I have no idea",
+      "I have one idea",
+      "I have a good idea"
+    ],
+    "answer": "I have no idea",
+    "explanation": "'Aucun' or 'aucune' means 'not one'.",
+    "hint": "It's what you'd say if you didn't know.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-030",
+    "subject": "french",
+    "topic": "negatives",
+    "level": 7,
+    "question": "'Elle a dit de ne pas toucher.' What did she say?",
+    "options": [
+      "That she hadn't touched it",
+      "To touch gently",
+      "That it doesn't touch",
+      "Not to touch"
+    ],
+    "answer": "Not to touch",
+    "explanation": "Before a verb such as 'toucher', 'ne' and 'pas' stay together.",
+    "hint": "You might see it written in a museum.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-031",
+    "subject": "french",
+    "topic": "adjectives",
+    "level": 7,
+    "question": "Which is correct for 'a new car'?",
+    "options": [
+      "une nouveau voiture",
+      "un nouveau voiture",
+      "une nouvel voiture",
+      "une nouvelle voiture"
+    ],
+    "answer": "une nouvelle voiture",
+    "explanation": "'Voiture' is feminine, so 'nouveau' becomes 'nouvelle'.",
+    "hint": "'Voiture' is a feminine word.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-032",
+    "subject": "french",
+    "topic": "comparisons",
+    "level": 7,
+    "question": "What does 'de plus en plus difficile' mean?",
+    "options": [
+      "A little more difficult",
+      "Not difficult any more",
+      "The most difficult of all",
+      "More and more difficult"
+    ],
+    "answer": "More and more difficult",
+    "explanation": "'De moins en moins' is the opposite: less and less.",
+    "hint": "'Plus' is in there twice.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-033",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 7,
+    "question": "What does 'Je suis déçu' mean?",
+    "options": [
+      "I'm delighted",
+      "I'm being tricked",
+      "I've decided",
+      "I'm disappointed"
+    ],
+    "answer": "I'm disappointed",
+    "explanation": "It looks like 'deceived', but it's how you feel when something lets you down.",
+    "hint": "It's how fans feel after losing.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-034",
+    "subject": "french",
+    "topic": "false-friends",
+    "level": 7,
+    "question": "In France, what does 'sympathique', or 'sympa', tell you about a person?",
+    "options": [
+      "They cry a lot",
+      "They're nice",
+      "They're ill",
+      "They feel sorry for you"
+    ],
+    "answer": "They're nice",
+    "explanation": "'Sympa' is one of the most common ways to say that someone is friendly.",
+    "hint": "You'd like to meet them.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-035",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 7,
+    "question": "Your French friend says 'J'ai la pêche!' What do they mean?",
+    "options": [
+      "I've caught a fish",
+      "I'm full of energy",
+      "I'm blushing",
+      "I'm hungry for fruit"
+    ],
+    "answer": "I'm full of energy",
+    "explanation": "Literally it's 'I have the peach'.",
+    "hint": "It's a cheerful thing to say.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-036",
+    "subject": "french",
+    "topic": "idioms",
+    "level": 7,
+    "question": "What does 'Ce n'est pas la mer à boire' mean?",
+    "options": [
+      "It's not that hard",
+      "The sea is far away",
+      "It's not for drinking",
+      "It's too salty"
+    ],
+    "answer": "It's not that hard",
+    "explanation": "Literally it's 'It's not as if you have to drink the sea'.",
+    "hint": "Drinking the whole sea would be really difficult.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-037",
+    "subject": "french",
+    "topic": "reading",
+    "level": 7,
+    "question": "'Le magasin est ouvert tous les jours sauf le lundi.' On how many days a week is the shop open?",
+    "options": [
+      "Seven",
+      "One",
+      "Five",
+      "Six"
+    ],
+    "answer": "Six",
+    "explanation": "'Tous les jours' is every day, and 'sauf' means 'except'.",
+    "hint": "'Sauf' means 'except'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-038",
+    "subject": "french",
+    "topic": "reading",
+    "level": 7,
+    "question": "'Il a dû rentrer à pied car il avait raté le dernier bus.' Why did he walk home?",
+    "options": [
+      "He had no money",
+      "The bus broke down",
+      "He likes walking",
+      "He missed the last bus"
+    ],
+    "answer": "He missed the last bus",
+    "explanation": "'Rater' means to miss. 'Car' means 'because' here, so there's no car in the story.",
+    "hint": "'Car' means 'because'.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-039",
+    "subject": "french",
+    "topic": "prepositions",
+    "level": 7,
+    "question": "What does 'grâce à toi' mean?",
+    "options": [
+      "In front of you",
+      "Instead of you",
+      "Thanks to you",
+      "Because of her"
+    ],
+    "answer": "Thanks to you",
+    "explanation": "You use it for good things. For bad things, you'd say 'à cause de toi'.",
+    "hint": "You'd say it to someone who has helped.",
+    "checkBy": null
+  },
+  {
+    "id": "french-l7-040",
+    "subject": "french",
+    "topic": "time",
+    "level": 7,
+    "question": "What does 'tout de suite' mean?",
+    "options": [
+      "Straight away",
+      "Every week",
+      "In a while",
+      "All sweet"
+    ],
+    "answer": "Straight away",
+    "explanation": "'J'arrive tout de suite' means 'I'll be right there'.",
+    "hint": "It isn't about sweets. Think of someone in a hurry.",
+    "checkBy": null
   }
 ]

@@ -338,5 +338,345 @@
     "explanation": "He'd come back from retirement before the 1990 World Cup, where he scored four.",
     "hint": "He was over 40.",
     "checkBy": "2027-06-30"
+  },
+  {
+    "id": "international-football-l7-021",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "England were losing 2-1 to France in the 2022 World Cup quarter-final. What did Harry Kane do in the 84th minute?",
+    "options": [
+      "Scored an own goal",
+      "Hit a penalty over the bar",
+      "Asked to come off",
+      "Got a red card"
+    ],
+    "answer": "Hit a penalty over the bar",
+    "explanation": "He'd already scored one penalty that night, to equal England's goals record.",
+    "hint": "He had a great chance from 12 yards.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-022",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 7,
+    "question": "Jadon Sancho and Bukayo Saka missed penalties in the Euro 2020 final shoot-out. Who was the third England player to miss?",
+    "options": [
+      "Raheem Sterling",
+      "Jack Grealish",
+      "Marcus Rashford",
+      "Harry Maguire"
+    ],
+    "answer": "Marcus Rashford",
+    "explanation": "He hit the post. All three were sent racist abuse afterwards, and thousands of people wrote to support them.",
+    "hint": "He'd campaigned for free school meals.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-023",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 7,
+    "question": "Patrik Schick scored from nearly 50 yards against Scotland at Euro 2020. Who was he playing for?",
+    "options": [
+      "Czech Republic",
+      "Croatia",
+      "Poland",
+      "Austria"
+    ],
+    "answer": "Czech Republic",
+    "explanation": "Scotland's goalkeeper, David Marshall, had come a long way out and ended up tangled in his own net.",
+    "hint": "Their capital is Prague.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-024",
+    "subject": "international-football",
+    "topic": "northern-ireland",
+    "level": 7,
+    "question": "Who scored a hat-trick when Northern Ireland beat Spain 3-2 in 2006?",
+    "options": [
+      "Kyle Lafferty",
+      "Steven Davis",
+      "Keith Gillespie",
+      "David Healy"
+    ],
+    "answer": "David Healy",
+    "explanation": "He's Northern Ireland's record scorer, with 36 goals. A year earlier he'd scored the winner against England.",
+    "hint": "He's their record scorer.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-025",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 7,
+    "question": "Who is the Republic of Ireland's record scorer, with 68 goals?",
+    "options": [
+      "Robbie Keane",
+      "Shane Long",
+      "Roy Keane",
+      "Niall Quinn"
+    ],
+    "answer": "Robbie Keane",
+    "explanation": "He celebrated with a cartwheel, a roll and pretending to shoot arrows. He played for Tottenham and Leeds.",
+    "hint": "He shares a surname with a Manchester United captain.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-026",
+    "subject": "international-football",
+    "topic": "managers",
+    "level": 7,
+    "question": "Which England World Cup winner managed the Republic of Ireland at the 1990 and 1994 World Cups?",
+    "options": [
+      "Bobby Moore",
+      "Alan Ball",
+      "Jack Charlton",
+      "Nobby Stiles"
+    ],
+    "answer": "Jack Charlton",
+    "explanation": "In 1990 they reached the quarter-finals without winning a match in normal time.",
+    "hint": "His brother won the World Cup in 1966 too.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-027",
+    "subject": "international-football",
+    "topic": "fans",
+    "level": 7,
+    "question": "Which Northern Ireland striker had a hit song about him at Euro 2016, but never got on the pitch?",
+    "options": [
+      "Kyle Lafferty",
+      "Will Grigg",
+      "Conor Washington",
+      "Josh Magennis"
+    ],
+    "answer": "Will Grigg",
+    "explanation": "'Will Grigg's on Fire' was sung to the tune of a 1990s dance song. He was playing for Wigan.",
+    "hint": "The song said he was 'on fire'.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-028",
+    "subject": "international-football",
+    "topic": "womens-football",
+    "level": 7,
+    "question": "Which Australian scored a 30-yard goal against England in the 2023 World Cup semi-final?",
+    "options": [
+      "Mary Fowler",
+      "Caitlin Foord",
+      "Hayley Raso",
+      "Sam Kerr"
+    ],
+    "answer": "Sam Kerr",
+    "explanation": "She'd missed most of the tournament with a calf injury. England still won 3-1.",
+    "hint": "She played for Chelsea.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-029",
+    "subject": "international-football",
+    "topic": "lionesses",
+    "level": 7,
+    "question": "Why did Lauren James miss England's 2023 World Cup quarter-final and semi-final?",
+    "options": [
+      "She'd been sent off for a stamp",
+      "She'd broken her arm",
+      "She'd missed the plane",
+      "She'd fallen out with the manager"
+    ],
+    "answer": "She'd been sent off for a stamp",
+    "explanation": "She trod on Nigeria's Michelle Alozie and said sorry later. She came back for the final.",
+    "hint": "She'd lost her temper in the match before.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-030",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Why was the 2022 World Cup held in November and December?",
+    "options": [
+      "It clashed with the Olympics",
+      "TV companies wanted it at Christmas",
+      "Qatar is too hot in summer",
+      "The stadiums weren't finished"
+    ],
+    "answer": "Qatar is too hot in summer",
+    "explanation": "Summer temperatures there can go over 40°C. European leagues had to stop for weeks.",
+    "hint": "Think about the weather in the Gulf.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-031",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "In which US state was the 2026 World Cup final played?",
+    "options": [
+      "New Jersey",
+      "Florida",
+      "California",
+      "Texas"
+    ],
+    "answer": "New Jersey",
+    "explanation": "The stadium is just across the river from New York City.",
+    "hint": "It's next to New York.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-032",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Which country will host the 2034 men's World Cup?",
+    "options": [
+      "Egypt",
+      "China",
+      "Australia",
+      "Saudi Arabia"
+    ],
+    "answer": "Saudi Arabia",
+    "explanation": "It was the only country that offered. It'll be the second World Cup in the Middle East, after Qatar.",
+    "hint": "Cristiano Ronaldo moved to a club there.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-033",
+    "subject": "international-football",
+    "topic": "players",
+    "level": 7,
+    "question": "Who scored an overhead kick from 30 yards against England in November 2012?",
+    "options": [
+      "Zlatan Ibrahimović",
+      "Cristiano Ronaldo",
+      "Mario Balotelli",
+      "Karim Benzema"
+    ],
+    "answer": "Zlatan Ibrahimović",
+    "explanation": "He got all four goals as Sweden won 4-2. Joe Hart had headed the ball out to him.",
+    "hint": "He was Sweden's captain.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-034",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Why did Neymar miss Brazil's 7-1 defeat in the 2014 World Cup semi-final?",
+    "options": [
+      "He'd had a row with the coach",
+      "He'd been sent off",
+      "He'd broken a bone in his back",
+      "He'd eaten bad food"
+    ],
+    "answer": "He'd broken a bone in his back",
+    "explanation": "A Colombia player had kneed him in the quarter-final. Team-mates held up his shirt before the match.",
+    "hint": "He'd been injured in the quarter-final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-035",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "What did Luis Suárez do to Italy's Giorgio Chiellini at the 2014 World Cup?",
+    "options": [
+      "Bit him",
+      "Pulled his hair",
+      "Spat at him",
+      "Kicked him in the head"
+    ],
+    "answer": "Bit him",
+    "explanation": "He was banned from football for four months. He'd been banned for the same thing twice before.",
+    "hint": "It's something you'd expect from a dog.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-036",
+    "subject": "international-football",
+    "topic": "world-cup",
+    "level": 7,
+    "question": "Robin van Persie scored an amazing diving header at the 2014 World Cup. Who did the Dutch beat 5-1 that day?",
+    "options": [
+      "Germany",
+      "Spain",
+      "Brazil",
+      "Portugal"
+    ],
+    "answer": "Spain",
+    "explanation": "They were the world champions, and had beaten the Dutch in the final four years before. They went out in the group.",
+    "hint": "They were the holders.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-037",
+    "subject": "international-football",
+    "topic": "goalkeepers",
+    "level": 7,
+    "question": "Tim Howard made a record number of saves in one match against Belgium at the 2014 World Cup. Who was he playing for?",
+    "options": [
+      "Canada",
+      "USA",
+      "England",
+      "Australia"
+    ],
+    "answer": "USA",
+    "explanation": "He stopped at least 15 shots. Belgium still won 2-1 after extra time.",
+    "hint": "He spent ten years at Everton, a long way from home.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-038",
+    "subject": "international-football",
+    "topic": "awards",
+    "level": 7,
+    "question": "Who won the Golden Ball for best player at the 2018 World Cup?",
+    "options": [
+      "Luka Modrić",
+      "Kylian Mbappé",
+      "Antoine Griezmann",
+      "Eden Hazard"
+    ],
+    "answer": "Luka Modrić",
+    "explanation": "His Croatia team lost the final 4-2. He won the Ballon d'Or that year too.",
+    "hint": "His team lost the final.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-039",
+    "subject": "international-football",
+    "topic": "competitions",
+    "level": 7,
+    "question": "Who won the first UEFA Nations League, in 2019?",
+    "options": [
+      "Netherlands",
+      "England",
+      "France",
+      "Portugal"
+    ],
+    "answer": "Portugal",
+    "explanation": "They beat the Netherlands 1-0 in the final at home in Porto. They won it again in 2025.",
+    "hint": "The hosts won it.",
+    "checkBy": null
+  },
+  {
+    "id": "international-football-l7-040",
+    "subject": "international-football",
+    "topic": "euros",
+    "level": 7,
+    "question": "Who curled in a brilliant goal against France at Euro 2024, aged only 16?",
+    "options": [
+      "Lamine Yamal",
+      "Gavi",
+      "Nico Williams",
+      "Pedri"
+    ],
+    "answer": "Lamine Yamal",
+    "explanation": "He's the youngest scorer in the history of the Euros. He turned 17 the day before the final.",
+    "hint": "He plays for Barcelona.",
+    "checkBy": null
   }
 ]

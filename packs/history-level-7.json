@@ -338,5 +338,345 @@
     "explanation": "The name means 'night of broken glass'. About 30,000 Jewish men were sent to concentration camps.",
     "hint": "Its name refers to broken glass.",
     "checkBy": null
+  },
+  {
+    "id": "history-l7-021",
+    "subject": "history",
+    "topic": "anglo-saxons",
+    "level": 7,
+    "question": "Which Anglo-Saxon king is the great bank and ditch along the Welsh border named after?",
+    "options": [
+      "Edmund",
+      "Offa",
+      "Harold",
+      "Alfred"
+    ],
+    "answer": "Offa",
+    "explanation": "Offa ruled Mercia, in the Midlands, in the 700s. You can still walk along much of his dyke.",
+    "hint": "There's a long-distance path called ____'s Dyke.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-022",
+    "subject": "history",
+    "topic": "medieval",
+    "level": 7,
+    "question": "Eleanor of Aquitaine was married to two kings in the 1100s. Which countries did they rule?",
+    "options": [
+      "Scotland and Wales",
+      "Denmark and Norway",
+      "Spain and Portugal",
+      "France and England"
+    ],
+    "answer": "France and England",
+    "explanation": "Her first husband was Louis VII, and her second was Henry II. Richard the Lionheart was her son.",
+    "hint": "Her second husband was Henry II.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-023",
+    "subject": "history",
+    "topic": "wars-of-the-roses",
+    "level": 7,
+    "question": "Which powerful earl was called 'the Kingmaker' in the Wars of the Roses?",
+    "options": [
+      "The Earl of Sandwich",
+      "The Earl of Warwick",
+      "The Earl of Essex",
+      "The Earl of Leicester"
+    ],
+    "answer": "The Earl of Warwick",
+    "explanation": "Richard Neville helped to put Edward IV on the throne, then changed sides and brought back Henry VI.",
+    "hint": "His title comes from a Midlands town with a famous castle.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-024",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 7,
+    "question": "What did Henry VIII and the king of France do at the Field of the Cloth of Gold in 1520?",
+    "options": [
+      "Showed off at a huge, rich meeting",
+      "Swapped their wives",
+      "Signed away their crowns",
+      "Fought a battle on horses"
+    ],
+    "answer": "Showed off at a huge, rich meeting",
+    "explanation": "It went on for over two weeks, with feasts and jousting. The tents were made with gold cloth.",
+    "hint": "It was meant to make them friends.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-025",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 7,
+    "question": "Who was Elizabeth I's famous spymaster?",
+    "options": [
+      "Francis Walsingham",
+      "Walter Raleigh",
+      "Thomas Cromwell",
+      "Guy Fawkes"
+    ],
+    "answer": "Francis Walsingham",
+    "explanation": "His spies read secret letters and uncovered plots, including the one that led to Mary, Queen of Scots' death.",
+    "hint": "A village in Norfolk shares his surname.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-026",
+    "subject": "history",
+    "topic": "tudors",
+    "level": 7,
+    "question": "English settlers landed at Roanoke, in America, in 1587. What happened to them?",
+    "options": [
+      "They sailed on to China",
+      "They started New York",
+      "They won a war with Spain",
+      "They vanished without a trace"
+    ],
+    "answer": "They vanished without a trace",
+    "explanation": "A ship came back in 1590 and found nobody. The word 'CROATOAN' was carved on a post.",
+    "hint": "It's known as the 'Lost Colony'.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-027",
+    "subject": "history",
+    "topic": "stuarts",
+    "level": 7,
+    "question": "Where did Charles II hide from Cromwell's soldiers after losing the Battle of Worcester in 1651?",
+    "options": [
+      "Under a bridge",
+      "In an oak tree",
+      "In a barrel",
+      "In a coal mine"
+    ],
+    "answer": "In an oak tree",
+    "explanation": "Hundreds of pubs are still called the Royal Oak because of it.",
+    "hint": "Think of a common pub name.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-028",
+    "subject": "history",
+    "topic": "georgians",
+    "level": 7,
+    "question": "What were the Highland Clearances in Scotland?",
+    "options": [
+      "Snow cleared from the roads",
+      "Forests planted for the navy",
+      "Families forced off their land",
+      "A war against wolves"
+    ],
+    "answer": "Families forced off their land",
+    "explanation": "Landowners could make more money from sheep. Many families moved to the coast, or to Canada.",
+    "hint": "The land was wanted for sheep.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-029",
+    "subject": "history",
+    "topic": "america",
+    "level": 7,
+    "question": "Which country's ships and soldiers helped the Americans to win independence from Britain?",
+    "options": [
+      "France",
+      "Portugal",
+      "Russia",
+      "Sweden"
+    ],
+    "answer": "France",
+    "explanation": "The help at Yorktown in 1781 was vital. It cost so much money that it helped to cause a revolution back home.",
+    "hint": "It was Britain's old enemy across the Channel.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-030",
+    "subject": "history",
+    "topic": "france",
+    "level": 7,
+    "question": "Which queen of France was executed by guillotine in 1793?",
+    "options": [
+      "Joan of Arc",
+      "Catherine the Great",
+      "Josephine",
+      "Marie Antoinette"
+    ],
+    "answer": "Marie Antoinette",
+    "explanation": "She came from Austria and was hated for spending so much. There's no proof she said 'Let them eat cake'.",
+    "hint": "People say she told the poor to eat cake.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-031",
+    "subject": "history",
+    "topic": "egypt",
+    "level": 7,
+    "question": "The Rosetta Stone was found in Egypt in 1799. What did it help experts to do?",
+    "options": [
+      "Map the River Nile",
+      "Read hieroglyphs",
+      "Date the pyramids",
+      "Find Tutankhamun's tomb"
+    ],
+    "answer": "Read hieroglyphs",
+    "explanation": "It has the same text in hieroglyphs, another Egyptian script and Greek, which they could already read.",
+    "hint": "It has the same message in three kinds of writing.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-032",
+    "subject": "history",
+    "topic": "victorians",
+    "level": 7,
+    "question": "What was the 'Penny Black' of 1840?",
+    "options": [
+      "A type of steam engine",
+      "A cheap newspaper",
+      "The world's first postage stamp",
+      "A famous race horse"
+    ],
+    "answer": "The world's first postage stamp",
+    "explanation": "Before it, the person getting a letter usually had to pay. Queen Victoria's head is on it.",
+    "hint": "You'd stick it on a letter.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-033",
+    "subject": "history",
+    "topic": "victorians",
+    "level": 7,
+    "question": "The Charge of the Light Brigade in 1854 was a disaster. Why?",
+    "options": [
+      "They ran out of food",
+      "Their horses were asleep",
+      "They got a muddled order",
+      "They attacked their own side"
+    ],
+    "answer": "They got a muddled order",
+    "explanation": "They rode straight at heavy Russian guns. A famous poem by Tennyson tells the story.",
+    "hint": "It was a mistake in the message.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-034",
+    "subject": "history",
+    "topic": "empire",
+    "level": 7,
+    "question": "Which African army beat the British at Isandlwana in 1879, mostly using spears and shields?",
+    "options": [
+      "The Moroccans",
+      "The Ethiopians",
+      "The Egyptians",
+      "The Zulus"
+    ],
+    "answer": "The Zulus",
+    "explanation": "About 20,000 warriors took part. The British went on to win the war later that year.",
+    "hint": "They lived in what is now eastern South Africa.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-035",
+    "subject": "history",
+    "topic": "exploration",
+    "level": 7,
+    "question": "Which explorer's team reached the South Pole first, in December 1911?",
+    "options": [
+      "Ernest Shackleton",
+      "James Cook",
+      "Roald Amundsen",
+      "Captain Scott"
+    ],
+    "answer": "Roald Amundsen",
+    "explanation": "The Norwegian used dog sledges. Captain Scott's team got there five weeks later and died on the way back.",
+    "hint": "He was Norwegian.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-036",
+    "subject": "history",
+    "topic": "world-war-one",
+    "level": 7,
+    "question": "What did Britain bring in during 1916 because there weren't enough volunteers for the war?",
+    "options": [
+      "A shorter war",
+      "Conscription",
+      "Votes for soldiers",
+      "Rationing of guns"
+    ],
+    "answer": "Conscription",
+    "explanation": "Men could now be made to join up. People who refused because of their beliefs were called conscientious objectors.",
+    "hint": "It means making people join the army.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-037",
+    "subject": "history",
+    "topic": "between-the-wars",
+    "level": 7,
+    "question": "Why did 200 men walk from Jarrow to London in 1936?",
+    "options": [
+      "To join the army",
+      "To ask for jobs for their town",
+      "To raise money for a new pit",
+      "To see the king crowned"
+    ],
+    "answer": "To ask for jobs for their town",
+    "explanation": "The town's shipyard had closed, and most of its men were out of work. The walk took nearly a month.",
+    "hint": "Their town's shipyard had closed.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-038",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 7,
+    "question": "What did the RAF's 'bouncing bombs' destroy in May 1943?",
+    "options": [
+      "German dams",
+      "Italian factories",
+      "A French bridge",
+      "A Japanese airport"
+    ],
+    "answer": "German dams",
+    "explanation": "The Dambusters had to fly very low over water at night. Barnes Wallis designed the bomb.",
+    "hint": "The squadron got a nickname from it.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-039",
+    "subject": "history",
+    "topic": "world-war-two",
+    "level": 7,
+    "question": "Why was the Battle of Stalingrad so important in the Second World War?",
+    "options": [
+      "It brought the USA into the war",
+      "It gave Germany all of its oil",
+      "A whole German army was lost there",
+      "It ended the war in one day"
+    ],
+    "answer": "A whole German army was lost there",
+    "explanation": "It ended in February 1943, after months of fighting in ruined streets. Germany was mostly pushed back after that.",
+    "hint": "It was a turning point in the east.",
+    "checkBy": null
+  },
+  {
+    "id": "history-l7-040",
+    "subject": "history",
+    "topic": "cold-war",
+    "level": 7,
+    "question": "Who was the first person to go into space, in April 1961?",
+    "options": [
+      "Yuri Gagarin",
+      "John Glenn",
+      "Neil Armstrong",
+      "Buzz Aldrin"
+    ],
+    "answer": "Yuri Gagarin",
+    "explanation": "He went round the Earth once in 108 minutes. The Soviet Union was ahead of the USA at that point.",
+    "hint": "He was from the Soviet Union.",
+    "checkBy": null
   }
 ]
